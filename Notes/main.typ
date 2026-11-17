@@ -56,6 +56,14 @@ Por hacer: Sábado]
 #include "chapters/ch_miscelaneos.typ"
 
 #pagebreak()
+= El Aporte de la Discretización
+#include "chapters/ch_discretizacion.typ"
+
+#pagebreak()
+= Modelos de Sueño y Vigilia
+#include "chapters/ch_sueno_vigilia.typ"
+
+#pagebreak()
 = Apéndice
 <apendice>
 #include "chapters/ch_apendix.typ"

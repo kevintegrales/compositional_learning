@@ -500,6 +500,7 @@ Repetir S veces:                     # S = número de pasos de entrenamiento
 - *Transformer*: Arquitectura de red neuronal diseñada específicamente para procesar y generar datos secuenciales, como el lenguaje natural. Consisten en un _encoder_ (que convierte la entrada en una matriz) y en un _decoder_ (que genera una secuencia final en base a lo que generó el encoder y escogiendo aquella con mayor probabilidad de aparición).
 
 == El Aporte de la Discretización
+<aporte_discretizacion>
 
 Aquí discutimos el avance que se realiza desde el LPN al NLI (de, prácticamente, los mismos autores).
 
