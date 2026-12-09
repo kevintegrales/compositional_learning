@@ -1,0 +1,146 @@
+\section{Metodología}\label{sec:metodologia}
+
+El trabajo combinó una revisión de la literatura con un experimento sobre ella: en lugar de entrenar
+modelos, construimos y analizamos un grafo de la evidencia publicada, con un procedimiento
+reproducible. Antes de describirlo, resumimos la estructura que comparten los ejemplos anteriores y
+sus problemas, que llevan a descomponer la discretización en seis piezas.
+
+\subsection{Una estructura común: los VAEs}\label{sec:vae}
+
+Un VAE aprende un codificador $q_\phi(z\mid x)$ y un decodificador $p_\theta(x\mid z)$ maximizando
+la cota inferior de la evidencia \citep{kingma2014},
+\begin{equation}\label{eq:elbo}
+  \mathcal{L}(x) = \mathbb{E}_{q_\phi(z\mid x)}\bigl[\log p_\theta(x\mid z)\bigr]
+  - \KL\bigl(q_\phi(z\mid x)\,\big\|\,p(z)\bigr),
+\end{equation}
+donde el primer término pide reconstruir bien los datos y el segundo, la divergencia de
+Kullback-Leibler (KL), mantiene la representación cerca de un prior simple, usualmente gaussiano. En
+un VQ-VAE \citep{vandenoord2017}, el codificador produce un vector que
+se reemplaza por el código más cercano de un diccionario aprendido $\{e_1,\dots,e_K\}$. Como esa
+proyección no es diferenciable, el gradiente se copia a través de ella (estimador
+\emph{straight-through}); con un prior uniforme sobre los códigos, el término KL de \eqref{eq:elbo}
+se vuelve la constante $\log K$, y para generar se entrena después un prior autorregresivo sobre los
+códigos. Una tercera opción es Gumbel-Softmax \citep{jang2017}, una relajación continua del muestreo
+categórico, controlada por una temperatura, que entrega vectores casi \emph{one-hot}: una segunda
+forma de discretizar, con una geometría distinta a la de VQ-VAE.
+
+\subsection{Problemas: colapso posterior y colapso de diccionario}\label{sec:problemas}
+
+En el \glosario{colapso posterior}, un decodificador suficientemente potente modela los datos sin
+usar $z$, y el término KL empuja al codificador hacia el prior, de modo que el latente deja de
+informar. Hay dos lecturas de este fenómeno: como una \emph{transición de fase}, que ocurre a partir
+de cierto peso del KL o de cierta varianza de los datos \citep{li2025}, y como un problema de
+\emph{no identificabilidad}, en que el latente no queda determinado por los datos \citep{wang2021}.
+El VQ-VAE evita el colapso posterior, porque su KL es constante y el decodificador no puede ignorar
+los códigos. Pero en él surge el \emph{colapso de diccionario}: solo una fracción de los códigos
+recibe actualizaciones y el resto queda sin usar, lo que desperdicia capacidad. Es decir, discretizar
+no es una solución gratuita. Además, un VQ-VAE cambia muchas cosas a la vez respecto de un VAE gaussiano,
+lo que lleva a la pregunta de la siguiente sección.
+
+\subsection{¿Ayuda realmente discretizar?}\label{sec:paquete}
+
+Cuando una representación pasa de continua a discreta, identificamos seis piezas que cambian
+simultáneamente. Cada una la representamos como un bit, y escribimos sus definiciones operativas en
+una rúbrica fijada antes de la extracción. Cada una tiene su propia justificación:
+
+\begin{enumerate}
+  \item \pieza{Capacidad}. El bit vale 1 cuando el código lleva pocos bits por unidad: un
+    diccionario de $K$ entradas lleva a lo más $\log_2 K$ bits. Lo mismo logran, sin discretizar,
+    el ruido calibrado (sumar ruido de varianza conocida al latente, que borra los detalles más
+    finos que ese ruido) o la esparsidad (forzar que la mayoría de las coordenadas sean cero). Se
+    justifica con el principio de longitud mínima de descripción (MDL): entre las explicaciones que
+    ajustan los datos, la más corta tiende a generalizar mejor.
+  \item \pieza{Geometría}. El bit vale 1 cuando el código se entrega a la red siguiente como
+    indicador \emph{one-hot}, con todos los códigos equidistantes como en Gumbel-Softmax, y 0
+    cuando se entrega como un vector del diccionario, con códigos cercanos y lejanos como en
+    VQ-VAE. La geometría decide qué códigos trata como parecidos el resto de la red.
+  \item \pieza{Pérdida}. El bit vale 1 cuando predecir un código lleva a clasificar con
+    \glosario{entropía cruzada} en vez de regresionar con error cuadrático. Ese cambio puede mejorar
+    la optimización sin que la discreción en sí tenga mérito.
+  \item \pieza{Modos}. El bit vale 1 cuando el modelo predice una distribución sobre códigos, que
+    puede repartir probabilidad entre varios futuros posibles, mientras que un predictor de vectores
+    tiende a entregar su promedio, que puede no ser ninguno de ellos, como ocurre en los modelos del
+    mundo de Dreamer o en MoP-JEPA.
+  \item \pieza{Redondeo}. El bit vale 1 cuando el estado propagado se proyecta al código más
+    cercano, lo que borra los errores pequeños, como en los códigos correctores de errores. Para
+    verlo, consideremos un modelo mínimo de acumulación de errores, en que cada paso de predicción
+    agrega un ruido acotado: el error de predicción evoluciona como $e_{t+1}=e_t+\xi_t$ con $|\xi_t|\le\sigma$: sin redondeo puede crecer
+    hasta $\sigma T$ en $T$ pasos, mientras que con códigos separados por una distancia $\delta$ se
+    anula en cada paso si $\sigma<\delta/2$, a cambio de saltar a un código equivocado cuando el
+    ruido supera ese margen. La ventaja se espera, entonces, en predicciones de muchos pasos con ruido
+    pequeño.
+  \item \pieza{Identidad exacta}. El bit vale 1 cuando dos estados se comparan por igualdad
+    exacta: son el mismo código o no lo son, sin tolerancias arbitrarias. Esto permite enumerar, reutilizar, comparar y componer, como hace la biblioteca de
+    DreamCoder, y es la pieza más ligada a la composicionalidad. A diferencia de otras piezas, esta
+    no la tomamos de ablaciones publicadas, sino de lo que hacen los sistemas composicionales con
+    sus símbolos: DreamCoder compara subprogramas para comprimir su biblioteca, la exploración por
+    conteo cuenta las visitas a una misma clave y los modelos de habla eliminan unidades repetidas.
+    Todos dependen de decidir si dos estados son el mismo, algo que una representación continua
+    solo puede aproximar con un umbral.
+\end{enumerate}
+
+Cuando un artículo reporta que \enquote{discretizar mejoró}, casi nunca dice qué pieza fue la
+responsable. Medir cuánto se ha aislado cada una es el objetivo del experimento.
+
+\subsection{Experimento: el hipercubo del paquete}\label{sec:hipercubo}
+
+Cada condición experimental de un artículo se codifica como un vector de seis bits, en el orden
+anterior, es decir, como un vértice de $\{0,1\}^6$: por ejemplo, \bits{000000} es una representación
+continua pura y \bits{111111} activa las seis piezas. El hipercubo tiene $2^6=64$ vértices y
+$6\cdot2^5=192$ aristas, que unen vértices a distancia de Hamming 1. Un vértice aislado no tiene
+\enquote{efecto}: el efecto aparece al comparar dos condiciones. Por eso la unidad de análisis es el
+\emph{contraste}, un par de condiciones con su métrica y su resultado. Cuando un artículo no permite
+decidir un bit, este se marca con \enquote{?}; la condición se ubica entonces en todos los vértices
+compatibles y no cuenta como evidencia firme. Cada contraste lleva, además, una etiqueta de certeza:
+\cert{establecido} si hay un experimento controlado, \cert{sugerido} si la evidencia es indirecta o
+tiene confusores, y \cert{conjetura} si es una propuesta nuestra.
+
+Tres nociones conviene distinguir. Un contraste \cert{establecido} puede comparar vértices a
+cualquier distancia: por ejemplo, un VAE gaussiano (\bits{000000}) contra un VQ-VAE con modelo
+autorregresivo (\bits{111111}), o el paso de DreamerV1 a DreamerV2 (\bits{000000} a \bits{111110}).
+Esos contrastes a distancia mayor que 1 no ocupan ninguna arista y no aparecen en el grafo, porque
+mezclan varias piezas. Una \emph{ablación limpia} es un contraste a distancia exactamente 1, sin
+\enquote{?}, con certeza \cert{establecido} y sin otras diferencias relevantes, como el tamaño del
+modelo, el estimador del gradiente o los hiperparámetros; aísla el efecto de una sola pieza. Por
+último, una \emph{arista limpia} es una arista del hipercubo que tiene al menos una ablación limpia.
+
+Antes de mirar los datos, marcamos como \emph{improbables} los vértices que a primera vista parecen
+contradictorios, agrupados en tres familias: (A) geometría \emph{one-hot} sin redondeo, que solo se
+construye entregando probabilidades sobre $K$ códigos sin elegir uno; (B) identidad exacta sin
+redondeo, que exige comparar una clave discreta auxiliar mientras el estado sigue continuo; y (C)
+redondeo sin capacidad acotada, que exige una retícula muy fina o no acotada. Las tres familias
+reúnen 40 de los 64 vértices. La conjetura tiene dos grados: en su versión débil, estos vértices
+son poco explorados; en su versión fuerte, no se pueden construir, y con una lectura estricta de la
+rúbrica los 24 de las familias A y B ni siquiera estarían definidos. Ambas versiones son una
+\cert{conjetura}, que contrastamos con la evidencia en la \cref{sec:dudosos}.
+
+\subsection{Procedimiento}\label{sec:procedimiento}
+
+El procedimiento tuvo cuatro fases, cada una con reglas escritas antes de empezar:
+\begin{enumerate}
+  \item \textbf{Corpus.} Partimos de los artículos citados en un capítulo de revisión propio sobre
+    discretización y ampliamos siguiendo citas y búsquedas de ablaciones, registrando cada búsqueda.
+    Entraba un artículo si reportaba al menos una comparación numérica entre dos condiciones que
+    difieren en alguna pieza. De 106 artículos revisados quedaron 59, y una segunda ronda, dirigida a
+    tokenizadores, pérdidas y a las piezas de redondeo e identidad, agregó 20, para un total de 79.
+  \item \textbf{Extracción.} Para cada artículo, un modelo de lenguaje aplicó la rúbrica y registró
+    en un archivo estructurado las condiciones, sus bits, las dudas de cada \enquote{?}, la métrica,
+    los valores copiados tal cual, la ubicación exacta (tabla, figura o sección) y los confusores. La
+    regla central fue no inventar: \enquote{no encontrado} es una respuesta válida, y una afirmación
+    sin ubicación no entra.
+  \item \textbf{Grafo.} Un programa determinista, sin modelos de lenguaje, calculó para cada
+    contraste la distancia entre sus vértices, decidió si era limpio y construyó la cobertura del
+    hipercubo; los bits indeterminados generan aristas candidatas.
+  \item \textbf{Verificación.} Lectores independientes, que no habían visto las extracciones,
+    cotejaron las cifras de 191 comparaciones con los textos originales: 190 coincidían y en una
+    estaba mal la ubicación de la tabla, que se corrigió.
+\end{enumerate}
+
+\subsection{Extensión a sueño-vigilia}\label{sec:metodo-sv}
+
+Aplicamos el mismo método a los algoritmos de sueño-vigilia, cuya ventaja reportada también suele
+venir acompañada de cambios simultáneos. Con el mismo procedimiento de búsqueda y extracción, de 168
+candidatos se incluyeron 100 artículos, y 93 de ellos reportan condiciones que se pueden codificar
+con los mismos seis bits. Las unimos al corpus como un análisis aparte: el grafo base sigue siendo
+el de los 79 artículos de discretización, y medimos qué vértices y aristas agregan los de
+sueño-vigilia. La verificación automática de cifras contra los textos no encontró errores.

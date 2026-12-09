@@ -1,0 +1,93 @@
+% Compilar con pdfLaTeX y Biber:
+%   pdflatex informe && biber informe && pdflatex informe && pdflatex informe
+% Las figuras se generan con codigo/figura_hipercubo.py.
+\documentclass[11pt,a4paper]{article}
+
+% Idioma y fuentes
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% Coma decimal en modo matemático: un punto seguido de un dígito se imprime como coma
+\makeatletter
+\mathchardef\punto@orig=\mathcode`\.
+\newif\ifpunto@dig
+\def\punto@decidir{\punto@digfalse
+  \@tfor\punto@d:=0123456789\do{\expandafter\ifx\punto@d\punto@sig\punto@digtrue\fi}%
+  \ifpunto@dig{,}\else\punto@orig\fi}
+\begingroup\lccode`\~=`\.\lowercase{\endgroup\def~}{\futurelet\punto@sig\punto@decidir}
+\AtBeginDocument{\mathcode`\.="8000 }
+\makeatother
+
+% Página
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% Matemática
+\usepackage{amsmath,amssymb}
+\DeclareMathOperator{\KL}{KL}
+
+% Figuras, tablas y listas
+\usepackage{graphicx}
+\graphicspath{{figuras/}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{caption}
+\captionsetup{labelfont=bf,labelsep=period,font=small}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=4pt}
+
+% Referencias (APA 7)
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber,natbib=true]{biblatex}
+\addbibresource{referencias.bib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
+\usepackage[nameinlink,noabbrev,spanish]{cleveref}
+\crefname{section}{sección}{secciones}
+\Crefname{section}{Sección}{Secciones}
+\crefname{subsection}{sección}{secciones}
+\Crefname{subsection}{Sección}{Secciones}
+\crefname{table}{Tabla}{Tablas}
+\Crefname{table}{Tabla}{Tablas}
+\crefname{figure}{Figura}{Figuras}
+\Crefname{figure}{Figura}{Figuras}
+\crefname{equation}{ecuación}{ecuaciones}
+
+% Notación
+\newcommand{\glosario}[1]{\textbf{\MakeUppercase{#1}}}  % término del glosario
+\newcommand{\bits}[1]{\texttt{#1}}                       % vértice del hipercubo
+\newcommand{\pieza}[1]{\textsc{#1}}                      % pieza del paquete
+\newcommand{\cert}[1]{\emph{#1}}                         % etiqueta de certeza
+
+\title{¿Ayuda realmente discretizar?}
+\author{Kevin Cardemil\textsuperscript{a} y
+  Mircea Petrache\textsuperscript{b}\\[6pt]
+  \parbox{0.92\linewidth}{\small\centering
+  \textsuperscript{a}Instituto de Ingeniería Matemática y Computacional, Escuela de Ingeniería,
+  Pontificia Universidad Católica de Chile. Cuarto año,
+  \href{mailto:kevin.cardemil@uc.cl}{kevin.cardemil@uc.cl}.\\
+  \textsuperscript{b}Facultad de Matemáticas, Pontificia Universidad Católica de Chile.
+  Profesor Asistente, \href{mailto:mpetrache@mat.uc.cl}{mpetrache@mat.uc.cl}.}}
+\date{Diciembre de 2026}
+
+\begin{document}
+\maketitle
+
+\input{secciones/00-resumen}
+\input{secciones/01-introduccion}
+\input{secciones/02-metodologia}
+\input{secciones/03-resultados}
+\input{secciones/04-conclusiones}
+\input{secciones/05-glosario}
+\input{secciones/06-declaracion-ia}
+
+\printbibliography[title=Referencias]
+
+\end{document}

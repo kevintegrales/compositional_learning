@@ -1,0 +1,224 @@
+\section{Resultados y discusión}\label{sec:resultados}
+
+\subsection{Cobertura del hipercubo}\label{sec:cobertura}
+
+Los 79 artículos del corpus aportan 340 condiciones experimentales y 513 comparaciones. En 101
+condiciones, casi un tercio, el texto no permitió decidir algún bit: los artículos rara vez dicen
+cuántos bits lleva el código, cómo entra a la red siguiente o si se muestrea. La
+\cref{fig:hipercubo} resume la cobertura. Solo 14 de los 64 vértices tienen una condición observada
+sin dudas, otros 36 solo los alcanzan condiciones con algún \enquote{?} y 14 no tienen ninguna
+evidencia. En cuanto a las aristas, apenas 7 de 192 tienen un contraste directo, es decir, a
+distancia exacta 1, y solo \textbf{5 tienen una ablación limpia}, una por pieza salvo la identidad
+exacta, que no tiene ninguna. Además, 62 comparaciones cambian únicamente algo que no es una pieza,
+como el tamaño del modelo o el tokenizador, y quedan a distancia 0.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{hipercubo}
+  \caption{Cobertura del hipercubo del paquete con el corpus de 79 artículos. Cada columna agrupa
+    los vértices por número de piezas activas, y cada vértice se rotula con sus seis bits en el
+    orden capacidad, geometría, pérdida, modos, redondeo e identidad exacta. El relleno indica si
+    hay una condición observada sin dudas (oscuro), solo condiciones con algún bit indeterminado
+    (gris) o ninguna (blanco), y el borde punteado marca los 40 vértices que conjeturamos
+    improbables. Las líneas azules gruesas son las cinco aristas con ablación limpia, rotuladas con
+    la pieza que aíslan, y las discontinuas, los dos contrastes directos con confusores; las grises
+    son las 192 aristas posibles. Las comparaciones entre vértices a distancia mayor que 1 no se
+    dibujan, porque no ocupan ninguna arista.}
+  \label{fig:hipercubo}
+\end{figure}
+
+La cobertura es, además, muy desigual. De las 56 ablaciones limpias, 46 están en una sola arista, la
+que pasa de regresión a clasificación sobre un estado continuo (\bits{000000}--\bits{001000}), y
+cuatro de las cinco aristas limpias unen vértices con a lo más dos piezas activas, lejos de las
+configuraciones que la literatura llama \enquote{discretas}, que activan cinco o seis. El éxito de
+DreamerV2 es un ejemplo: su comparación entre latentes categóricos y gaussianos va de \bits{000000} a
+\bits{111110}, de modo que cambia cinco piezas a la vez \citep[Tabla 2]{hafner2021}. Por último, la
+segunda ronda del corpus, que buscó expresamente comparaciones de redondeo e identidad, agregó 20
+artículos y 29 comparaciones, pero ninguna arista limpia nueva. Estos resultados apoyan la tesis:
+la mayor parte de lo que se cita a favor de discretizar proviene de comparaciones que mezclan varias
+piezas.
+
+\subsection{Qué dice la evidencia sobre cada pieza}\label{sec:piezas}
+
+La \cref{tab:piezas} cuenta, por pieza, los contrastes directos y su resultado; no son estudios
+independientes, pues un mismo artículo puede aportar varios. La \cref{fig:direccion} desglosa los
+mismos contrastes por arista e indica hacia qué extremo apunta cada resultado.
+
+\begin{table}[tbp]
+  \centering
+  \caption{Contrastes directos (distancia exacta 1) por pieza, en el corpus de 79 artículos: cuántas
+    de las 32 aristas de cada pieza tienen algún contraste directo y cuántas una ablación limpia, y
+    en cuántos contrastes la condición con la pieza activa resulta mejor, peor, o empata o da un
+    resultado mixto.}
+  \label{tab:piezas}
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    & \multicolumn{2}{c}{Aristas} & & \multicolumn{3}{c}{Resultado de la pieza activa} \\
+    \cmidrule(lr){2-3}\cmidrule(l){5-7}
+    Pieza & directas & limpias & Contrastes & mejor & peor & empate o mixto \\
+    \midrule
+    1 Capacidad        & 3 & 1 & 32 & 18 & 4  & 10 \\
+    2 Geometría        & 1 & 1 & 2  & 0  & 1  & 1  \\
+    3 Pérdida          & 1 & 1 & 71 & 45 & 14 & 12 \\
+    4 Modos            & 1 & 1 & 33 & 25 & 4  & 4  \\
+    5 Redondeo         & 1 & 1 & 15 & 2  & 8  & 5  \\
+    6 Identidad exacta & 0 & 0 & 0  & -- & -- & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{aristas_direccion}
+  \caption{Dirección de los contrastes directos en cada una de las siete aristas que tienen alguno.
+    Cada fila une el vértice sin la pieza (izquierda) con el vértice con la pieza (derecha). La
+    flecha azul apunta al vértice con la pieza y cuenta los contrastes en que este resulta mejor; la
+    naranja apunta al vértice sin la pieza y cuenta aquellos en que resulta peor. El grosor crece con
+    el número de contrastes, y la línea es continua si la arista tiene una ablación limpia y
+    discontinua si solo tiene contrastes con confusores.}
+  \label{fig:direccion}
+\end{figure}
+
+\paragraph{Pérdida.} Clasificar gana en 45 de 71 contrastes, pierde en 14 y empata o es mixto en
+12, de 16 artículos, aunque toda esa
+evidencia está en una sola arista, y el efecto depende del entorno. En aprendizaje por refuerzo en
+línea, entrenar la función de valor con entropía cruzada mejora de forma consistente sobre el error
+cuadrático \citep[Figuras 1 y 4]{farebrother2024}. En el offline, en cambio, no es un cambio que se
+pueda enchufar sin más: con IQL, la entropía cruzada obtiene 61,6 frente a 74,1 de la regresión en
+D4RL Gym-MuJoCo y 16,5 frente a 60,8 en AntMaze, mientras que con ReBRAC empata en el primero (80,6
+frente a 81,2) y gana en el segundo (89,4 frente a 76,8) \citep[Tablas 1 y 2]{tarasov2024}. Ambos
+resultados son \cert{establecidos}, pues solo cambia la pérdida.
+
+\paragraph{Modos.} Es la evidencia más pareja: la pieza activa gana en 25 de 33 contrastes, pierde
+en 4 y empata o es mixta en 4, de 7 artículos. El mejor caso aislado compara un predictor de seis cabezas con asignación dura contra uno
+de una sola cabeza con el mismo número de parámetros, y reduce el \emph{Energy Score} de las
+trayectorias de 2,8426 a 2,0766 \citep[Tabla 2]{song2026}. Como la arista parte de \bits{000000}, el
+estado sigue siendo continuo: elegir entre varios futuros no exige discretizar el estado
+(\cert{establecido}).
+
+\paragraph{Capacidad.} Limitar la información gana en 18 de 32 contrastes, pierde en 4 y empata o
+es mixto en 10.
+Por ejemplo, en aprendizaje por refuerzo continuo un autoencoder esparso obtiene una recompensa de
+$574\pm57$ frente a $382\pm33$ de uno denso, aunque con un latente más grande \citep[Tabla
+1]{meyer2024} (\cert{sugerido}).
+
+\paragraph{Redondeo.} La pieza activa casi no gana: gana en 2 de 15 contrastes, pierde en 8 y
+empata o es mixta en 5, de 3 artículos, y 10 de los 15 provienen de un solo artículo, que compara
+acciones latentes cuantizadas con acciones continuas con ruido o esparsidad \citep{garrido2026}.
+Ninguno mide el régimen en que el modelo mínimo de la \cref{sec:paquete} anticipa la ventaja, las
+predicciones de muchos pasos, de modo que esa predicción sigue sin ponerse a prueba.
+
+\paragraph{Geometría e identidad exacta.} La geometría tiene una sola arista limpia, con 2
+contrastes de un único artículo (uno pierde y otro es mixto) y resultados solo en figuras, donde entregar el código como \emph{one-hot} no supera a
+entregarlo como vector; el caso más citado a su favor \citep{meyer2024} cambia en realidad dos o tres
+piezas. La identidad exacta no tiene \emph{ningún} contraste. El intento más cercano es la
+exploración por conteo con SimHash, que lleva el puntaje en Frostbite de 2869 a 4683 al contar
+visitas sobre una clave discreta del estado \citep[Tabla 1]{tang2017}; pero esa comparación va de
+\bits{000000} a \bits{100001} y cambia a la vez la capacidad y la identidad.
+
+En síntesis, las piezas mejor respaldadas, la pérdida y los modos, \emph{no requieren discretizar el
+estado}; la capacidad tiene un efecto moderado; el redondeo no muestra ventaja en lo que se ha medido;
+y la geometría y la identidad exacta están prácticamente sin medir. Los experimentos más limpios
+muestran, por lo tanto, ventajas \emph{condicionales} de piezas que también pueden activarse en una
+representación continua, y no un mérito de la discreción en sí.
+
+\subsection{Extensión a sueño-vigilia}\label{sec:resultados-sv}
+
+Los 93 artículos de sueño-vigilia aportan 191 condiciones, 83 de ellas con algún \enquote{?}. La
+mayoría de sus comparaciones contrastan otras cosas, como entrenar con o sin sueño o el estimador del
+gradiente, y solo 39 cambian alguna de las seis piezas. Ninguna de ellas es una ablación limpia, y
+solo una es un contraste directo: en un modelo del mundo por difusión, muestrear con tres pasos en
+vez de uno, lo que leímos como activar los modos (\bits{000000}--\bits{000100}), aunque con una sola
+semilla en una de las variantes (\cert{sugerido}). Las condiciones firmes se concentran en
+\bits{000000} (68), \bits{111110} (14) y \bits{000100} (13), es decir, en los mismos vértices que ya
+cubría el corpus de discretización.
+
+El aporte del sueño-vigilia está en otra parte. Al unir ambos corpus, los vértices con evidencia firme
+suben de 14 a 17, pero las aristas limpias siguen siendo 5. Los tres vértices nuevos, \bits{000011},
+\bits{001111} y \bits{011100}, son todos improbables, y los dos primeros los ocupan sistemas de
+síntesis de programas, como DreamCoder \citep{ellis2021}, que caen justo en la región vacía
+\bits{0????1} (\cref{sec:dudosos}). Además, el sueño-vigilia memorizado \citep{hewitt2020} ofrece el
+único indicio sobre la identidad exacta: guarda en una memoria los mejores programas encontrados para
+cada dato, deduplicados por igualdad exacta, y entrena el reconocimiento con ellos, en vez de usar
+solo las muestras del momento, como el sueño-vigilia reponderado. Esa comparación va de \bits{?01110}
+a \bits{?01111} y favorece a la memoria en las cuatro tareas reportadas; por ejemplo, la
+log-verosimilitud negativa en Omniglot baja de 0,363 a 0,311 bits por píxel con $K=3$ \citep[Tabla 1]{hewitt2020}.
+Sin embargo, el bit de capacidad queda indeterminado y la memoria cambia también qué datos ve el
+reconocimiento, por lo que es solo \cert{sugerido}.
+
+\subsection{Combinaciones improbables: conjetura frente a evidencia}\label{sec:dudosos}
+
+La \cref{tab:dudosos} contrasta la conjetura de la \cref{sec:hipercubo} con los datos. La conjetura
+anticipa bien dónde \emph{no} hay evidencia: tiene evidencia firme la mitad de los 24 vértices no
+improbables, pero solo 2 de los 40 improbables, y los 14 vértices sin ninguna evidencia son todos
+improbables. Sin embargo, en su versión fuerte (\cref{sec:hipercubo}), según la cual esas
+combinaciones no se pueden construir, queda refutada, porque los dos vértices improbables con evidencia firme corresponden a
+sistemas reales. El conteo con SimHash \citep{tang2017} está en \bits{100001} (familia B): compara por
+igualdad exacta una clave discreta auxiliar mientras la política recibe el estado continuo. Los
+tokenizadores iFSQ con 5 o 6 bits por dimensión \citep{lin2026} están en \bits{011110} (familia C):
+redondean a una retícula tan fina que no imponen un cuello de botella. Y al unir el corpus de
+sueño-vigilia aparecen tres vértices improbables más con evidencia firme, entre ellos \bits{001111},
+ocupado por DreamCoder \citep{ellis2021}. Por lo tanto, la conjetura se corrige a su versión débil: estas
+combinaciones no son imposibles, sino \emph{poco exploradas}, y lo que las hacía parecer imposibles era una lectura
+demasiado estricta de las piezas, que no admitía claves auxiliares, códigos blandos ni retículas
+finas.
+
+\begin{table}[tbp]
+  \centering
+  \caption{Vértices improbables por familia y su evidencia en el corpus general (79 artículos). Las
+    familias se solapan, por lo que la fila total no es la suma de las anteriores. La última columna
+    da los vértices con evidencia firme al unir el corpus de sueño-vigilia.}
+  \label{tab:dudosos}
+  \begin{tabularx}{\linewidth}{@{}Xccccc@{}}
+    \toprule
+    Familia & Vértices & Firme & Solo con «?» & Ninguna & Firme (unión) \\
+    \midrule
+    A: \emph{one-hot} sin redondeo   & 16 & 0 & 12 & 4  & 1 \\
+    B: identidad sin redondeo        & 16 & 1 & 8  & 7  & 1 \\
+    C: redondeo sin capacidad        & 16 & 1 & 8  & 7  & 3 \\
+    \midrule
+    Total improbables                & 40 & 2 & 24 & 14 & 5 \\
+    No improbables                   & 24 & 12 & 12 & 0 & 12 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+El patrón de los vértices vacíos es, además, muy nítido: los 14 tienen la identidad exacta activa y
+la capacidad inactiva (\bits{0????1}). Es decir, en la literatura sobre representaciones latentes
+nadie compara estados por igualdad exacta sin limitar a la vez la información del código. Esa región
+es justamente la que ocupan los sistemas de síntesis de programas, cuyos programas son objetos
+discretos, comparables por igualdad y sin un tamaño máximo: al unir el corpus de sueño-vigilia,
+DreamCoder y otros dos sistemas de síntesis la cubren en \bits{000011} y \bits{001111}. En otras
+palabras, la parte del hipercubo más ligada a la composición es la que la literatura sobre
+discretización no ha explorado.
+
+\subsection{Combinaciones sin evidencia que valdría la pena probar}\label{sec:candidatas}
+
+Encontramos ocho aristas cuyos dos extremos ya están implementados por separado, pero que nunca se
+han comparado. Dado que estas aristas son fácilmente comparables, pues hay experimentos que ya
+implementan cada extremo, son las primeras ablaciones que conviene correr. Dos de ellas aíslan la
+identidad exacta. La primera es \bits{100000}--\bits{100001}: la exploración con SimHash
+\citep{tang2017} proyecta el estado a una clave binaria corta y suma a la recompensa un bono
+$\beta/\sqrt{n(\phi(s))}$, donde $n(\phi(s))$ cuenta cuántas veces apareció exactamente esa clave;
+el extremo sin identidad calcularía, sobre la misma clave, un pseudo-conteo por similitud, sumando
+las visitas a claves cercanas con un núcleo. La segunda es \bits{110010}--\bits{110011}: los
+sistemas de habla que entregan a un modelo de lenguaje unidades discretas obtenidas por $k$-medias
+sobre un codificador preentrenado, y que luego eliminan las unidades repetidas consecutivas y las
+agrupan en subpalabras, dependen de que dos unidades sean exactamente iguales; el extremo sin
+identidad entregaría los mismos tokens sin esas operaciones. En ambos casos el diccionario es el
+mismo, por lo que la capacidad queda fija y solo cambia la identidad (\cert{conjetura}). Más en general, proponemos una ablación factorial que mantenga fija la
+capacidad y varíe solo la identidad exacta, por ejemplo comparando la síntesis con lenguajes
+interpretados neuronalmente \citep{macfarlane2026} con LPN \citep{macfarlane2025} y con un brazo
+continuo que use una clave discreta auxiliar (\cert{conjetura}). Antes de proponerlos
+como experimentos nuevos, sin embargo, conviene ampliar la búsqueda en esos vértices
+(\cref{sec:trabajo-futuro}), para no afirmar que la literatura no los ha tratado.
+
+\subsection{Limitaciones}\label{sec:limitaciones}
+
+Los vectores de bits los asignaron modelos de lenguaje siguiendo la rúbrica, y solo las cifras
+pasaron por una verificación independiente; las 191 comparaciones verificadas pertenecen, además, a
+los primeros 59 artículos. Por otra parte, 101 de las 513 comparaciones están solo en figuras, una
+arista bien ubicada puede tener confusores que el artículo no reporta, como un mayor número de pasos
+de entrenamiento, y varios artículos son de 2026, sin otras fuentes con que contrastarlos. Con todo,
+estas limitaciones tienden a reducir, y no a aumentar, el número de aristas limpias, por lo que no
+cambian la conclusión principal.

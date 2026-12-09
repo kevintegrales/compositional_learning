@@ -2,3 +2,15 @@ Notes/pendientes_apunte.pdf
 Preguntas
 Week 10/epub/_construccion/
 Week 10/epub/libro.html
+
+# Artefactos de compilación LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.toc

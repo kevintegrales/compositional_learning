@@ -1,0 +1,50 @@
+\section{Conclusiones}\label{sec:conclusiones}
+
+Partimos de una afirmación frecuente en la literatura sobre representaciones latentes,
+\enquote{discretizar mejora el aprendizaje}, y planteamos la tesis de que discretizar es un
+paquete de seis cambios simultáneos cuyo efecto casi nunca se ha aislado. Los resultados respaldan la
+tesis: de las 192 aristas del hipercubo, solo 5 tienen una ablación limpia, y buena parte de la
+evidencia que se cita a favor de discretizar, como la mejora de DreamerV2, proviene de comparaciones
+que cambian cinco o seis piezas a la vez. Por lo tanto, la pregunta correcta no es si discretizar
+ayuda, sino \emph{qué pieza} ayuda y \emph{en qué condiciones}.
+
+De los resultados extraemos tres conclusiones. Primero, las piezas mejor respaldadas, entrenar con
+entropía cruzada y conservar varios modos, no exigen discretizar el estado, y la primera depende del
+contexto: ayuda en aprendizaje por refuerzo en línea, pero no siempre en el offline. Segundo, la
+identidad exacta, la pieza más ligada a la composición, es justamente la que no tiene ninguna
+comparación, y los 14 vértices sin evidencia son los que la combinan con una capacidad no acotada,
+región que ocupan los sistemas de síntesis de programas como DreamCoder; nuestra conjetura sobre las
+combinaciones improbables anticipó bien dónde falta evidencia, pero no resultó correcta al declararlas
+imposibles. Tercero, los 93 artículos de sueño-vigilia no agregan ninguna ablación limpia, pero sí
+llenan parte de esa región vacía con sistemas de síntesis de programas, y el sueño-vigilia memorizado
+da el único indicio, aún con confusores, de que la identidad exacta ayuda.
+
+El aporte del trabajo es un marco para leer estos resultados, el paquete y su hipercubo, con un
+procedimiento reproducible y un mapa de lo que falta. En la práctica, sugiere que quien diseñe un
+modelo composicional no debería adoptar un latente discreto por defecto, sino preguntarse qué pieza necesita y si puede obtenerla con una representación
+continua.
+
+\subsection{Trabajo futuro}\label{sec:trabajo-futuro}
+
+El paso inmediato es \textbf{ampliar la literatura}, con énfasis en las combinaciones del hipercubo
+que hoy no tienen evidencia. Como la búsqueda por citas tiende a encontrar una y otra vez los mismos
+artículos, proponemos una búsqueda dirigida por vértice, en cuatro pasos:
+\begin{enumerate}
+  \item \textbf{Priorizar los vértices.} Ordenar los vértices vacíos o solo ambiguos según cuántos
+    vecinos con evidencia firme tienen, porque una comparación nueva ahí completaría una arista, y
+    según si activan la identidad exacta, la pieza sin medir.
+  \item \textbf{Traducir cada vértice a comunidades vecinas.} Cada combinación improbable tiene una
+    construcción concreta que indica dónde buscar fuera de la literatura sobre discretización. Por
+    ejemplo, la identidad exacta con capacidad no acotada aparece en síntesis de programas y
+    aprendizaje de bibliotecas, en las tablas de transposición de la planificación por búsqueda en
+    árboles, en la exploración por conteo y en los archivos de celdas; las consultas se generan a
+    partir de esas construcciones y no del nombre de la pieza.
+  \item \textbf{Resolver los «?» de mayor valor.} Para cada condición ambigua, calcular cuántas
+    aristas limpias aparecerían si se resolvieran sus bits, y revisar primero los apéndices o el
+    código publicado de las que más completarían.
+  \item \textbf{Detenerse por saturación.} Registrar cada búsqueda y cerrar la ronda de un vértice
+    cuando una serie fija de artículos consecutivos, por ejemplo diez, no agregue vértices ni aristas.
+\end{enumerate}
+Con el corpus ampliado quedarían, como pasos posteriores, una revisión humana independiente de la
+codificación de bits y los experimentos de la \cref{sec:candidatas}, evaluados en pruebas que sí
+miden la composicionalidad, como SCAN o ARC-AGI.

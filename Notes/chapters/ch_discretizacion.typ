@@ -191,10 +191,10 @@ Una combinación sola no tiene "efecto": el efecto aparece al compararla con otr
 
 === Resultados
 
-Revisamos 106 papers; 59 traían comparaciones útiles, de los que salieron 305 condiciones y 484 comparaciones. De las 191 comparaciones verificadas, 190 coincidían con el texto original y en una estaba mal la tabla.
+En una primera ronda revisamos 106 papers y 59 traían comparaciones útiles; una segunda ronda, dirigida a tokenizadores, pérdidas, redondeo e identidad, agregó 20. De los 79 papers salieron 340 condiciones y 513 comparaciones. De las 191 comparaciones verificadas (de los primeros 59 papers), 190 coincidían con el texto original y en una estaba mal la tabla. El informe final del IPre (_¿Ayuda realmente discretizar?_, carpeta `Informe Final/`) desarrolla estos resultados.
 
 *Lo principal: casi nadie ha desarmado el paquete.*
-- Solo *14 de los 64 vértices* tienen una condición observada sin dudas; 34 solo se alcanzan con algún bit en "?" y 16 no tienen nada.
+- Solo *14 de los 64 vértices* tienen una condición observada sin dudas; 36 solo se alcanzan con algún bit en "?" y 14 no tienen nada.
 - Solo *5 de las 192 aristas* tienen una ablación limpia (una por pieza, salvo la identidad, que no tiene ninguna).
 - DreamerV2 es el ejemplo típico: su mejora (0,25 frente a 0,19 sin latentes discretos) mezcla cinco bits a la vez.
 
@@ -206,11 +206,11 @@ Revisamos 106 papers; 59 traían comparaciones útiles, de los que salieron 305 
     table.hline(stroke: 0.6pt),
     table.header([*Pieza*], [*Aristas con contraste directo*], [*Papers*], [*Aristas limpias*]),
     table.hline(stroke: 0.4pt),
-    [1 Capacidad], [3], [6], [1],
+    [1 Capacidad], [3], [8], [1],
     [2 Geometría], [1], [1], [1],
-    [3 Pérdida], [1], [9], [1],
-    [4 Modos], [1], [5], [1],
-    [5 Redondeo], [1], [2], [1],
+    [3 Pérdida], [1], [16], [1],
+    [4 Modos], [1], [7], [1],
+    [5 Redondeo], [1], [3], [1],
     [6 Identidad], [0], [0], [0],
     table.hline(stroke: 0.6pt),
   ),
@@ -218,10 +218,10 @@ Revisamos 106 papers; 59 traían comparaciones útiles, de los que salieron 305 
 )
 
 Pieza por pieza:
-- *Modos* es la evidencia más pareja: gana en 22 de 30 contrastes, en cinco papers. El mejor aislado es MoP-JEPA, con 6 cabezas frente a 1 y parámetros igualados: el _Energy Score_ baja de 2,8426 a 2,0766 (establecido). Además, todos los vértices implicados tienen el estado continuo: *elegir entre futuros no exige discretizar*.
-- *Pérdida* gana en 35 de 59 contrastes, pero depende del entorno. En RL en línea ayuda (54,2 frente a 49,6 en TD-MPC2). En RL _offline_ no es un cambio gratuito: con IQL, la entropía cruzada rinde 16,5 donde la regresión rinde 60,8 en una de las tablas de Zhang et al. (establecido).
-- *Capacidad* gana en 15 de 29 contrastes y empata en 8. El caso más claro es la esparsidad en Meyer et al. (574 frente a 382 contra un autoencoder denso; sugerido).
-- *Redondeo* casi no gana: 2 de 13 contrastes, con 6 en contra. Pero casi todo lo medido es reconstrucción o un paso, *no* rollouts largos, que es donde esperábamos el beneficio. El mejor indicio es Discrete-JEPA, que pierde a 10 pasos y gana a 1000 (LPIPS 0,0242 frente a 0,1554), aunque con otras cosas cambiadas a la vez (sugerido).
+- *Modos* es la evidencia más pareja: gana en 25 de 33 contrastes, en siete papers. El mejor aislado es MoP-JEPA, con 6 cabezas frente a 1 y parámetros igualados: el _Energy Score_ baja de 2,8426 a 2,0766 (establecido). Además, todos los vértices implicados tienen el estado continuo: *elegir entre futuros no exige discretizar*.
+- *Pérdida* gana en 45 de 71 contrastes, pero depende del entorno. En RL en línea ayuda (54,2 frente a 49,6 en TD-MPC2). En RL _offline_ no es un cambio gratuito: con IQL, la entropía cruzada rinde 16,5 donde la regresión rinde 60,8 en una de las tablas de Tarasov et al. (establecido).
+- *Capacidad* gana en 18 de 32 contrastes, pierde en 4 y empata o es mixta en 10. El caso más claro es la esparsidad en Meyer et al. (574 frente a 382 contra un autoencoder denso; sugerido).
+- *Redondeo* casi no gana: 2 de 15 contrastes, con 8 en contra. Pero casi todo lo medido es reconstrucción o un paso, *no* rollouts largos, que es donde esperábamos el beneficio. El mejor indicio es Discrete-JEPA, que pierde a 10 pasos y gana a 1000 (LPIPS 0,0242 frente a 0,1554), aunque con otras cosas cambiadas a la vez (sugerido).
 - *Geometría* no tiene un ganador universal y solo está medida a medias.
 - *Identidad exacta* no tiene ninguna comparación. El único intento (conteo con SimHash) cambia además la capacidad. Es la pieza que considerábamos más propia de lo discreto, y por ahora es una *conjetura sin evidencia*.
 
@@ -239,10 +239,9 @@ En total, 40 de los 64 vértices caen en alguna de estas familias. Con una *lect
 
 === Combinaciones sin Evidencia que Valdría la Pena Probar
 
-(Conjetura.)
-- *$100100$*: capacidad y modos, sin redondeo. Varias cabezas sobre un latente continuo con ruido calibrado; debería dar la elección entre futuros sin el costo del redondeo.
-- *$101100$*: capacidad, entropía cruzada y modos, sin proyectar. Separaría el redondeo del resto del paquete, que hoy casi siempre viaja junto.
-- *$100001$*: igualdad exacta sobre una clave auxiliar, con el estado continuo. Es la única vía que vemos para tocar la pieza 6 sin discretizar.
+(Conjetura.) Hay 8 aristas cuyos dos extremos ya tienen evidencia firme por separado, pero sin ningún contraste directo. Como cada extremo ya está implementado, son las ablaciones más baratas de correr. Dos aíslan la identidad exacta:
+- *$100000$–$100001$*: el conteo con SimHash cuenta visitas exactas a una clave binaria; el extremo sin identidad usaría, sobre la misma clave, un pseudo-conteo por similitud.
+- *$110010$–$110011$*: los modelos de habla con unidades de $k$-medias que eliminan las unidades repetidas dependen de la igualdad exacta; el extremo sin identidad entregaría los mismos tokens sin esa operación.
 
 Para el hueco principal, la propuesta es correr el diseño factorial sobre NLI frente a LPN con un brazo continuo con ruido calibrado y una clave discreta auxiliar para comparar por igualdad. Si ese brazo recupera la ventaja de NLI, la identidad exacta sobra; si no, queda como candidata.
 
@@ -252,7 +251,7 @@ Para el hueco principal, la propuesta es correr el diseño factorial sobre NLI f
 + *La pérdida y los modos son lo que mejor sostiene la evidencia*, y no requieren discretizar el estado.
 + *Capacidad y redondeo, tal como están medidos, no muestran una ventaja clara de lo discreto*, pero la hipótesis de los rollouts largos sigue sin una prueba limpia.
 + *La identidad exacta es hoy una conjetura sin evidencia.* Si hay algo propio de lo discreto, es aquí.
-+ *Falta reportar mejor.* En 92 de 305 condiciones no se pudo decidir algún bit: casi nadie dice cuántos bits lleva el código, cómo entra a la red siguiente o si se muestrea.
++ *Falta reportar mejor.* En 101 de 340 condiciones no se pudo decidir algún bit: casi nadie dice cuántos bits lleva el código, cómo entra a la red siguiente o si se muestrea.
 
 #nota[Límites: los vectores de bits los decidieron modelos de lenguaje siguiendo la rúbrica; solo las cifras tuvieron verificación independiente, así que conviene que una persona revise las combinaciones con evidencia firme. No se pudo leer Stochastic MuZero, y varios papers son de 2026, sin otras fuentes con las que contrastarlos.]
 

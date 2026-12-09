@@ -1,0 +1,26 @@
+\begin{abstract}
+Varios algoritmos que buscan aprender de forma composicional, como DreamCoder, Dreamer o los
+espacios latentes de programas, dependen de una representación latente aprendida, construida en
+general con autoencoders variacionales. En esa literatura se repite que \emph{discretizar} la
+representación mejora el aprendizaje. Sostenemos que la afirmación se puede detallar:
+discretizar no es una intervención única, sino un paquete de seis cambios simultáneos
+(capacidad, geometría, pérdida, modos, redondeo e identidad exacta), y nuestra tesis es que la
+literatura casi nunca aísla cuál de ellos produce la mejora. Para ponerla a prueba, representamos
+cada configuración del paquete como un vértice del hipercubo $\{0,1\}^6$ y cada comparación
+revisada como un par de vértices; una ablación limpia compara dos condiciones que difieren en una
+sola pieza y en nada más, y por eso ocupa una arista. Con modelos de lenguaje guiados por una rúbrica
+codificamos 513 comparaciones de 79 artículos, las ubicamos en el hipercubo con programas
+deterministas y verificamos 191 de ellas contra los textos originales. Solo 14 de los 64 vértices
+tienen evidencia sin ambigüedad y solo 5 de las 192 aristas tienen una ablación limpia; ninguna
+corresponde a la identidad exacta, la pieza más ligada a la composición. Además, los 14 vértices sin
+ninguna evidencia encontrada combinan identidad exacta con capacidad no acotada, una región que
+ocupan los sistemas de síntesis de programas. La evidencia limpia favorece entrenar con entropía cruzada (con
+excepciones en aprendizaje por refuerzo offline) y conservar varios modos, dos piezas que no exigen
+discretizar el estado; de hecho, el redondeo casi nunca gana. Al incorporar 93 artículos de
+sueño-vigilia, los de síntesis de programas ocupan esa región, pero ninguno agrega una ablación
+limpia. Concluimos que la pregunta correcta no es si discretizar ayuda, sino qué pieza ayuda y en qué condiciones.
+
+\medskip
+\noindent\textbf{Palabras clave:} aprendizaje composicional; sueño-vigilia; autoencoder
+variacional; discretización; ablación.
+\end{abstract}

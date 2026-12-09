@@ -1,0 +1,89 @@
+\section{Introducción}\label{sec:intro}
+
+\subsection{Aprendizaje composicional y sueño-vigilia}\label{sec:intro-conceptos}
+
+Un sistema aprende de forma composicional cuando adquiere piezas reutilizables, como primitivas,
+conceptos o subrutinas, y las combina para resolver problemas que nunca vio. A diferencia de la
+generalización usual, en el \glosario{aprendizaje composicional} lo que se pide generalizar son
+\emph{combinaciones nuevas de piezas conocidas}, y no puntos nuevos de la misma distribución. Esta
+capacidad es característica del razonamiento humano y es una de las debilidades mejor documentadas
+de las redes neuronales.
+
+Una familia de algoritmos que ataca este problema es la de \glosario{sueño-vigilia}, que alternan dos
+fases \citep{hinton1995}. En la \emph{vigilia}, el sistema aprende de datos externos; en el
+\emph{sueño}, entrena algún componente con datos generados internamente, como ejemplos imaginados o
+trayectorias soñadas, o con experiencias guardadas que reutiliza para consolidar lo aprendido.  En la
+práctica, el sueño aumenta los datos y reorganiza el conocimiento, por ejemplo al comprimir
+soluciones en una biblioteca reutilizable.
+
+\subsection{¿Cómo se mide la composicionalidad?}\label{sec:medicion}
+
+Las pruebas más usadas en esta línea miden aspectos distintos de la composicionalidad:
+\begin{itemize}
+  \item \textbf{ARC-AGI.} Cada tarea entrega unos pocos pares de entrada y salida en grillas de
+    colores, y la regla que los relaciona es nueva; resolverla exige inducir un programa combinando
+    transformaciones conocidas, como rotar, rellenar o copiar \citep{chollet2019}.
+  \item \textbf{Dominios de DreamCoder.} Procesamiento de listas, gráficos LOGO o expresiones
+    regulares, entre otros. Miden si una biblioteca de primitivas aprendidas se reutiliza para
+    resolver más tareas con programas más cortos \citep{ellis2021}.
+  \item \textbf{Generalización sistemática.} En SCAN se entrena con ciertas combinaciones de
+    instrucciones y se prueba con otras que nunca aparecieron juntas, como aprender \emph{saltar}
+    por separado y probar con \emph{saltar dos veces}; las redes recurrentes estándar fallan casi por
+    completo en ese régimen \citep{lake2018}.
+  \item \textbf{Imágenes y control.} Los modelos discretos se evalúan a menudo en ImageNet o en
+    Atari, pruebas que \emph{no} miden la composicionalidad directamente, sino la reconstrucción o la
+    recompensa. Su relación con el tema es indirecta: los códigos discretos forman un vocabulario
+    finito que otro modelo aprende a combinar.
+\end{itemize}
+Una mejora en estas pruebas dice \emph{que} un modelo funciona mejor, pero rara vez dice \emph{por
+qué}. Esa brecha entre el resultado y su causa motiva este trabajo.
+
+\subsection{Ejemplos de algoritmos composicionales}\label{sec:ejemplos}
+
+El ejemplo más claro de composición explícita es DreamCoder \citep{ellis2021}, un sistema de
+\glosario{síntesis de programas}: resuelve tareas escribiendo programas en un lenguaje que va
+ampliando. En la vigilia busca programas guiado por una
+red de reconocimiento; en el sueño de abstracción extrae subprogramas repetidos y los agrega a su
+biblioteca si comprimen el conjunto de soluciones, un criterio de longitud mínima de descripción; y
+en el sueño de ensoñación entrena la red de reconocimiento con programas imaginados. Sus piezas son
+símbolos discretos y la composición es literal.
+
+Dreamer, en cambio, aprende un \glosario{modelo del mundo} y entrena al agente dentro de trayectorias
+\emph{imaginadas} por ese modelo, lo que constituye otra forma de sueño. Desde DreamerV2 su estado
+latente es un conjunto de variables categóricas en vez de un vector gaussiano, cambio que elevó la
+media normalizada por el récord humano en 55 juegos de Atari de 0,19 a 0,25 \citep[Tabla
+2]{hafner2021}. De resultados como este nació, en buena parte, la creencia de que discretizar ayuda.
+
+Por último, dos trabajos recientes trasladan la síntesis de programas a espacios latentes. LPN codifica cada tarea en un vector \emph{continuo}, entrenado como un autoencoder
+variacional, y busca en ese espacio con gradiente durante la prueba \citep{macfarlane2025}; la
+síntesis con lenguajes interpretados neuronalmente usa, en cambio, una secuencia \emph{discreta} de
+instrucciones que un intérprete neuronal ejecuta \citep{macfarlane2026}. Ambos atacan ARC-AGI, y
+muestran que elegir entre un latente continuo y uno discreto es una decisión central de diseño. Los
+tres casos comparten, así, una pieza: una representación latente aprendida, típicamente mediante un
+\glosario{autoencoder variacional} (VAE).
+
+\subsection{Pregunta guía, tesis y objetivos}\label{sec:objetivos}
+
+Ambas líneas convergen en una pregunta de diseño: \emph{¿qué propiedades de la representación interna
+favorecen realmente la composición?} En la literatura sobre representaciones latentes se repite una
+respuesta: la \glosario{discretización}, es decir, restringir el latente a un conjunto finito de
+códigos, mejora el aprendizaje. Nuestra tesis es que esa afirmación se puede pulir: discretizar no
+es una intervención única, sino un \emph{paquete} de cambios simultáneos (nosotros proponemos seis),
+y la literatura casi nunca aísla cuál de ellos produce la mejora reportada.
+
+La pregunta tiene relevancia práctica. Los modelos generativos actuales de imágenes, audio y video,
+así como los modelos del mundo que se entrenan para robótica y conducción autónoma, convierten sus
+datos en códigos discretos o en vectores continuos, y esa elección se repite en cada nuevo sistema,
+con un costo de cómputo considerable. Si la ventaja atribuida a discretizar proviene en realidad de
+una sola pieza, como la pérdida, se puede obtener sin las desventajas de las demás. Esto importa
+también en Chile, donde la investigación en inteligencia artificial cuenta con recursos de cómputo
+más acotados que los de los grandes laboratorios, y saber qué pieza ayuda permite ahorrar
+experimentos costosos.
+
+Para poner a prueba esta tesis, el trabajo tiene cuatro objetivos: (i) descomponer la discretización en seis
+piezas con definiciones operativas; (ii) organizar la evidencia publicada en un grafo, el
+\emph{hipercubo del paquete}, en que cada \glosario{ablación} que cambia una sola pieza ocupa una
+arista, para medir qué parte se ha aislado; (iii) contrastar con los datos nuestras conjeturas sobre
+qué combinaciones son improbables e identificar las que no tienen evidencia; y (iv) aplicar la misma
+lente a los algoritmos de sueño-vigilia, incorporándolos al mismo hipercubo, pues su ventaja
+reportada también suele venir acompañada de cambios que no se controlan.
