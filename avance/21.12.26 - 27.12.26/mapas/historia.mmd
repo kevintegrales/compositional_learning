@@ -1,0 +1,48 @@
+%%{init: {"theme":"base","themeVariables":{"fontSize":"16px","edgeLabelBackground":"#ffffff","clusterBkg":"#fafafa","clusterBorder":"#bbbbbb","lineColor":"#444444"},"flowchart":{"wrappingWidth":420,"nodeSpacing":35,"rankSpacing":38,"subGraphTitleMargin":{"top":0,"bottom":0}}}}%%
+flowchart TD
+  M(["Meta: encontrar combinaciones poco estudiadas<br/>para proponer un modelo nuevo"])
+  M --> CAP["Capítulo sobre discretización"]
+  CAP -->|"define"| RUB["6 piezas = 6 bits<br/>64 vértices, 192 aristas"]
+  CAP -->|"su bibliografía da"| B["<b>CORPUS GENERAL</b><br/>51 referencias<br/>(8 de noviembre)"]
+
+  subgraph G[" "]
+    direction TB
+    B -->|"más búsquedas web<br/>y citas"| R1["106 papers revisados<br/>59 incluidos"]
+    R1 -->|"segunda ronda,<br/>22 de noviembre"| R2["20 más<br/>79 incluidos"]
+  end
+  subgraph V[" "]
+    direction TB
+    W["<b>CORPUS SUEÑO-VIGILIA</b><br/>168 candidatos<br/>(22 de noviembre)"] -->|"8 temas"| W2["100 incluidos"]
+  end
+  M -->|"¿las piezas sirven<br/>también aquí?"| W
+
+  R2 --> UN["Unión: 172 papers"]
+  W2 --> UN
+  RUB -->|"cada experimento<br/>recibe sus 6 bits"| MAPA
+  UN --> MAPA["Mapa antes de ampliar:<br/>17 vértices firmes, 47 ambiguos<br/>5 aristas limpias"]
+
+  MAPA -.->|"dos problemas"| P1{{"No se podía repetir<br/>cómo se encontraron"}}
+  MAPA -.-> P2{{"Casi sin datos<br/>de las piezas 2 y 6"}}
+
+  subgraph AMP[" "]
+    direction TB
+    H["<b>AMPLIACIÓN · 26 de diciembre</b><br/>Origen de cada paper:<br/>34 semillas, 124 conectados,<br/>18 huérfanos"] --> CI["Vía 1: citas<br/>2.849 candidatos"]
+    DI["Vía 2: 16 consultas<br/>352 papers nuevos"]
+    CI --> PR["455 prioritarios"]
+    DI --> PR
+    PR --> LE["Lectura del texto"]
+  end
+  P1 -.->|"se responde con"| H
+  P2 -.->|"se responde con"| DI
+
+  LE -->|"actualiza"| M2["Mapa ampliado"]
+  M2 --> T["Tareas 2 a 5:<br/>validar bits → visualizar → tu revisión → elegir qué estudiar"]
+
+  classDef hecho fill:#d9f2e0,stroke:#2e7d4f,color:#111
+  classDef curso fill:#fff3cd,stroke:#a67c00,color:#111
+  classDef falta fill:#ececf6,stroke:#66668a,stroke-dasharray:4 3,color:#111
+  classDef aviso fill:#fde2dd,stroke:#b5483a,color:#111
+  class CAP,RUB,B,R1,R2,W,W2,UN,MAPA,H,CI,DI,PR hecho
+  class LE curso
+  class M2,T falta
+  class P1,P2 aviso
