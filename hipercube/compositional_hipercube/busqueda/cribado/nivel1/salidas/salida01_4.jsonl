@@ -1,0 +1,50 @@
+{"n": 151, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Estudia información requerida en el estado abstracto."}
+{"n": 152, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador visual discreto de longitud dinámica."}
+{"n": 153, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura y guía en generación por escalas."}
+{"n": 154, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión."}
+{"n": 155, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Tokens discretos frente a representaciones continuas."}
+{"n": 156, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción de unidades de habla para leer labios."}
+{"n": 157, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Retrasos de observación en RL."}
+{"n": 158, "decision": "si", "codigo": "S1", "piezas": "1;5", "nota": "Eventos binarios dispersos frente a VQ."}
+{"n": 159, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Comprime características con cuantización residual."}
+{"n": 160, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA con predicción secuencial."}
+{"n": 161, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo JEPA para humanoide."}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA audiovisual sin colapso."}
+{"n": 163, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa latente VQ para edición de imágenes."}
+{"n": 164, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Pares contrafactuales para modelo de mundo JEPA."}
+{"n": 165, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Anotación de datos; sin resumen."}
+{"n": 166, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente para pacientes."}
+{"n": 167, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente para planificación."}
+{"n": 168, "decision": "si", "codigo": "S1", "piezas": "5;1;4", "nota": "Compara tokenizador, vocabulario y muestreo."}
+{"n": 169, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Mejora entrenamiento de modelos de consistencia."}
+{"n": 170, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Desajuste de latentes en modelos generativos."}
+{"n": 171, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Planificación con incertidumbre en MBRL."}
+{"n": 172, "decision": "duda", "codigo": "D2", "piezas": "1", "nota": "Sin resumen; título sugiere comprimir latente."}
+{"n": 173, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Predicción paralela en modelos de mundo con tokens."}
+{"n": 174, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Discretiza toda modalidad en tokens."}
+{"n": 175, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Blindaje para RL seguro."}
+{"n": 176, "decision": "duda", "codigo": "D3", "piezas": "5;3", "nota": "Oraciones visuales tokenizadas; estudia escala."}
+{"n": 177, "decision": "si", "codigo": "S1", "piezas": "1", "nota": "Compara tokenizadores de longitud variable."}
+{"n": 178, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Protección de música con perturbaciones."}
+{"n": 179, "decision": "si", "codigo": "S1", "piezas": "5;3;4", "nota": "Latente discreto frente a predictores continuos."}
+{"n": 180, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice características latentes contrafactuales."}
+{"n": 181, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo factorizado para planificación."}
+{"n": 182, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códigos VQ de longitud variable."}
+{"n": 183, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Atención sobre codebook en radiografías."}
+{"n": 184, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara supervisión con acciones latentes, incluidas discretas."}
+{"n": 185, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión con memoria para video largo."}
+{"n": 186, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión."}
+{"n": 187, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelo con física para eficiencia en RL."}
+{"n": 188, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen."}
+{"n": 189, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Seguridad con métodos lagrangianos en Dreamer."}
+{"n": 190, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones autosupervisadas con teoría de juegos."}
+{"n": 191, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokens visuales discretos estructurados."}
+{"n": 192, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Etiquetado de acciones en videos."}
+{"n": 193, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Grafo causal sobre estados latentes."}
+{"n": 194, "decision": "si", "codigo": "S1", "piezas": "1;5", "nota": "Analiza acento según tamaño de codebook."}
+{"n": 195, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Tokens discretos de movimiento desde video."}
+{"n": 196, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión."}
+{"n": 197, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Tokens continuos con difusión frente a VQ."}
+{"n": 198, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento prediciendo ocupación y características."}
+{"n": 199, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Cuello de botella en difusión para representaciones."}
+{"n": 200, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia colapso en cuantización vectorial."}

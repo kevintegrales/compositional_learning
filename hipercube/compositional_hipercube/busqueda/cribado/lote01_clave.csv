@@ -1,0 +1,101 @@
+n,origen,s2,titulo
+1,control_si,39f21d40df79bbb982c898f7eb863f77e41f92b3,Harnessing Discrete Representations For Continual Reinforcement Learning
+2,control_no,ebcb6a31403776f660fdb7682ad1c6b12293207b,Smaller World Models for Reinforcement Learning
+3,cita,7b08fa8b15cd58659601f730603b3c499d534cbc,Human Action Anticipation: A Survey
+4,cita,9c464f92cb3ab18a7c09f5bcee8e6e80bdec3b3b,Transformer-VQ: Linear-Time Transformers via Vector Quantization
+5,cita,5e0c4268d2c67f5ef2ba7a68ae23a1f7b2ddac91,End-to-End Speech Recognition of Central Miao Language Based on Wav2Vec 2.0
+6,cita,2226c20a209ceaa49b15aa404afb2ea8ad33f337,On the Optimality of Neural Compression for Structured Stationary Sources
+7,cita,26a53f49a45e931f67e66ae4bec47f35a251952b,Combining Reconstruction and Contrastive Methods for Multimodal Representations in RL
+8,control_si,ad4a0938c48e61b7827869e4ac3baffd0aefab35,Emerging Properties in Self-Supervised Vision Transformers
+9,cita,bbf9ed2d2881c9bd0434b74dbd56d46e18a22492,UAV-Assisted Cooperative Edge Inference for Low-Altitude Economy via MoE-based Hierarchical Deep Reinforcement Learning
+10,cita,3ca7cd6a4d660832b71a073c14e14c9c5a742f97,DeCo: Frequency-Decoupled Pixel Diffusion for End-to-End Image Generation
+11,cita_hub,559f884a9f15e70d0d4bedc2abdc08eade6c4a87,Txt2Vid: Ultra-Low Bitrate Compression of Talking-Head Videos via Text
+12,cita_hub,c660442b3c2adf87bc7cce5b50358878ce429069,Continuous Masked Diffusion for Autonomous Driving
+13,control_si,4638833430905ccead0ee73e80256d081d23ff7f,DreamingV2: Reinforcement Learning with Discrete World Models without Reconstruction
+14,control_no,f4eab975249c6c3196a588e074c19a4354a6ac4c,The Central Role of the Loss Function in Reinforcement Learning
+15,control_no,370869e0978b27f496008cd434e2b00f8bea93de,"Selftok: Discrete Visual Tokens of Autoregression, by Diffusion, and for Reasoning"
+16,ref,b7feaa923a1aec0cbad81c44fa08942bf06abaa6,"The Open Molecules 2025 (OMol25) Dataset, Evaluations, and Models"
+17,cita,55e31baa3ae5f32fb5e695761892319e26dbc639,Beyond Just Vision: A Review on Self-Supervised Representation Learning on Multimodal and Temporal Data
+18,cita,06dc4acecafa8f8c5490cab6142a9389b804f173,Mind the GAP! The Challenges of Scale in Pixel-based Deep Reinforcement Learning
+19,control_si,0ee4154dfc950aff101f36e7bd5b90f1d139e79d,AD3: Implicit Action is the Key for World Models to Distinguish the Diverse Visual Distractors
+20,control_si,f2d952a183dfb0a1e031b8a3f535d9f8423d7a6e,Mastering Diverse Domains through World Models
+21,ref,530db1b5821c0921f864f73db86e26b8e02aa191,LongCat-Next: Lexicalizing Modalities as Discrete Tokens
+22,cita_hub,8407bc30c6a28bbf0097c8bfb348e3c9e7bdb6b0,Monocular distance estimation: from geometric foundations and deep learning innovations to industrial deployment challenges
+23,control_si,c064de2c71ebc5cf05493f49dc312b033c36b3b9,Genie: Generative Interactive Environments
+24,ref,268d347e8a55b5eb82fb5e7d2f800e33c75ab18a,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale
+25,control_si,6562e258e43a0fbc3622dc6353afd7c3251977c8,HOME: Heatmap Output for future Motion Estimation
+26,ref,ad4fd2c149f220a62441576af92a8a669fe81246,Scikit-learn: Machine Learning in Python
+27,control_si,39ec601dbe64a4f1a7a4805e29766721664b54c2,Effectiveness of self-supervised pre-training for speech recognition
+28,control_si,adef00a531c2ab8a2f2a160ced6c7b0fd36a4040,Training-Free Vector Quantization via Gaussian VAEs
+29,ref,42525a5143c6a87d3ab466684dfa471dc43a5bd0,"AI-GAs: AI-generating algorithms, an alternate paradigm for producing general artificial intelligence"
+30,cita_hub,158809423368a6a54e79f0728d88ac18555297ac,THESAURUS: Contrastive Graph Clustering by Swapping Fused Gromov-Wasserstein Couplings
+31,ref,5ba1525dc6d382ee0a4a1ca3c64fc5907ca64c67,Making LLaMA SEE and Draw with SEED Tokenizer
+32,control_no,e348168a9c4d0ecbb086f94f04ca2d3a37f5743a,Understanding Dimensional Collapse in Contrastive Self-supervised Learning
+33,control_si,1d36dd3d333659d72df8eb5666edfd5cde54c84f,Stop Regressing: Training Value Functions via Classification for Scalable Deep RL
+34,control_no,62c76ca0b2790c34e85ba1cce09d47be317c7235,Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation
+35,cita_hub,0d8bdd40adad7f7309bdb28f27905d52f1c2c4de,Detection of Pathological Voice Samples Using a Text-to-Speech–Inspired Approach With Multiple Model Architectures: Method Development and Comparative Evaluation Study
+36,cita_hub,fbc658e60c2bd1d9ec4b5557c649b789c236e8d0,Blending Low and High-Level Semantics of Time Series for Better Masked Time Series Generation
+37,ref,46d71d947231f86e1f9d4581e61212385debbe14,OpenML: networked science in machine learning
+38,cita,dd65599fa69cd03c6997435fab55e47ff071e0ed,"Edge General Intelligence Through World Models, Large Language Models, and Agentic AI: Fundamentals, Solutions, and Challenges"
+39,cita_hub,d0c8cecb9b00508a7b7c210956c0a8e4707f144f,Surprised by Attention: Predictable Query Dynamics for Time Series Anomaly Detection
+40,cita_hub,c1760758d7b2ce315155de4d80b65158d54f546c,Speech Emotion Recognition based on Multi COATTENTION Acoustic Feature Fusion
+41,cita_hub,d0cb77678b48ed8644174668cc479f10e0a1fd3e,SFDATrack: Generalized Source-Free Domain Adaptive Tracking Under Adverse Weather Conditions
+42,ref,d46eef8b0d46cfdebefe9941a0f60aeeed31ded0,Temporal Difference Learning for Model Predictive Control
+43,cita,18484b41c018d56532712def40b6700a6f220732,Task-Oriented JPEG AI for Remote Sensing Image Compression
+44,control_no,9caaf626a13174ba6e81d15be9514e6d33a504f9,Rectifying Regression in Reinforcement Learning
+45,cita,473b6858ab4686c40809eb09e0cb5afd93f0490a,Localizing Concepts in Visual Autoregressive Models
+46,cita_hub,9ebe6d562bde27d3017f0e6a59baafd13a88b4cc,MPEX AI Digital Twins Milestone Report
+47,ref,f659a8f83d98c35f6d73548ac8f675ad81c37ccd,A Survey on Imitation Learning Techniques for End-to-End Autonomous Vehicles
+48,cita_hub,269eeacacfc4b2fc458d6a91bd5b825ca29481ae,GeoSAE: Geometric Prior-Guided Layer-Wise Sparse Autoencoder Annotation of Brain MRI Foundation Models
+49,cita_hub,8cf5c821e7722c06f314b5c9fb2c1c526fd4cbc6,A multi-step approach for tongue image classification in patients with diabetes
+50,cita,bba2cf431d516faf3fd94350b9ee2dced44d65ae,PearlVLA: Progressive Embodied Action-Plan Refinement in Latent Space
+51,cita,ed50775333725a311635f786b52bd98c5cf71cbf,Latent Actions from Factorized Transition Effects under Agent Ambiguity
+52,control_no,c520bf47db3360ae3a52219771390a354ed8a91f,Go-Explore: a New Approach for Hard-Exploration Problems
+53,cita_hub,57678cff44406f463ccbecc328a8cbb49c9a2159,High-Fidelity Diffusion-Based Audio Codec
+54,cita,7421005b334f41cca4a1389dbbc0c7c5032b08d0,Multi-Agent Long-Term 3D Human Pose Forecasting via Interaction-Aware Trajectory Conditioning
+55,ref,9e6f36ed8b0b614318143cd5098e2eb6cac6c112,Social-WaGDAT: Interaction-aware Trajectory Prediction via Wasserstein Graph Double-Attention Network
+56,cita_hub,6ce98d70f8401e6f45bdd5d9c6c44a5368998179,Self-supervised Video Representation Learning with Cascade Positive Retrieval
+57,ref,44121878a5f390f178e241310a65afef1ccac33c,AgentFormer: Agent-Aware Transformers for Socio-Temporal Multi-Agent Forecasting
+58,cita_hub,d7e5d7703ed3913312ba3ef58f974c21a97be770,Dream360: Diverse and Immersive Outdoor Virtual Scene Creation via Transformer-Based 360° Image Outpainting
+59,ref,16aa01ca0834a924c25faad5d8bfef3fd1acfcfe,Universal Adversarial Perturbations
+60,control_si,6cad90c73648c42d63d1d2f85629cc5c581eac8e,Investigating the Histogram Loss in Regression
+61,cita_hub,6a9247fe471690218ef04cea5f6f4b59b3b50747,A Contour-Aware Monocular Depth Estimation Network Using Swin Transformer and Cascaded Multiscale Fusion
+62,ref,1e31f4a4ccfc0d1e461be05361d77b5e045f4d37,An Image is Worth 32 Tokens for Reconstruction and Generation
+63,cita_hub,4d7574c0c4aca70e5811a8e33906f0106d6b76e6,Emergence of Invariance and Disentanglement in Deep Representations
+64,cita_hub,d84cf745c534c010b8e55e5a4a04878906848dc3,TEST: Text Prototype Aligned Embedding to Activate LLM's Ability for Time Series
+65,control_si,58ee28b8712b8ba512b7d65e7c3ae37ffbaa6548,LAOF: Robust Latent Action Learning with Optical Flow Constraints
+66,ref,c8844833b24cc60a0fd5622b1eac7c234da58a75,Normalized Object Coordinate Space for Category-Level 6D Object Pose and Size Estimation
+67,ref,f6ca0f76ef6b69a3c1ef63251c78116af34626b4,Structure Aware Single-Stage 3D Object Detection From Point Cloud
+68,cita,b1540ed141abf15a84193f4670b34ae87d2c7dd5,Token-Shuffle: Towards High-Resolution Image Generation with Autoregressive Models
+69,cita,60ec1e5d7adce0108658ac2eaa1af20eb2df5657,Compact Robot Policies Need Fine-Grained Visual Representations
+70,control_si,48d3977d42da0b6444999d085e6ebd6d1ff5145b,SOCS: Semantically-aware Object Coordinate Space for Category-Level 6D Object Pose Estimation under Large Shape Variations
+71,cita_hub,6f40661e8a0e5d20dad4ff5bbeb0903e02833dcc,MonoLoss: A Training Objective for Interpretable Monosemantic Representations
+72,ref,f15f208a0421d330c50270ed10b716f1c01d38a3,MIDI-VAE: Modeling Dynamics and Instrumentation of Music with Applications to Style Transfer
+73,cita_hub,3f4fb3a7439f44ad65de221c505992c708010838,Bayesian Prototype Learning for Few-Shot Radar Signal Intra-Pulse Modulation Recognition
+74,cita_hub,471787745977e5abdcd643492326e07d161323c9,Look But Don't Touch with Sparse Autoencoders for Unlearning in Diffusion Models
+75,cita,a3b39ea37dcda444ba4b5ba5938e5d2ea4c2b2e6,Scaling Reinforcement Learning in World Models for Generalist Embodied Agents
+76,ref,f777d45c4ab4b34fae5551a41305dcc40be07654,Bootstrapped Representations in Reinforcement Learning
+77,cita,9b27e8de79da90b913560559b0dd4f8ae8476e94,Time-series Imputation of Temporally-occluded Multiagent Trajectories
+78,cita,a45512e25d9d2bb7412fda77099af46ca2e4a546,Machine learning for antimicrobial peptide identification and design
+79,ref,c5f7039c922221fb44c08a9f39a2ed5d4e8627f4,Conditional Probability Models for Deep Image Compression
+80,cita_hub,dc15c446f8c932a1b77b379b656e2039ebbab4a3,Comparative Analysis of MDL-VAE vs. Standard VAE on 202 Years of Gynecological Data
+81,ref,70bc865301a87cba2ddd892f6a5ee88368c1b271,"Perceive, Predict, and Plan: Safe Motion Planning Through Interpretable Semantic Representations"
+82,cita,2f2bbc293cba62c8332e7b83ca715e17dc9c55db,dNaViT: Discrete Codes are General-Purpose Visual Representations
+83,cita_hub,a736a428691e1518e6e6f71d0397bdfb2e1e72ba,"Discovering ""Words"" in Music: Unsupervised Learning of Compositional Sparse Code for Symbolic Music"
+84,cita_hub,90ca5d95e55f8cb908e65bf76023ce0a47ffe7a8,Drive-JEPA: Video JEPA Meets Multimodal Trajectory Distillation for End-to-End Driving
+85,ref,6b7bf6cf5d0e1004d4468edfac4e8f81c0d0c50d,"MineRL Diamond 2021 Competition: Overview, Results, and Lessons Learned"
+86,cita,8fa893de662830ba281038238b9516f7944430c1,End-to-End Speaker Height and age estimation using Attention Mechanism with LSTM-RNN
+87,cita,581c81facb2e8bd468cef151f05020cc9e9d593b,Non-Linear Data-Driven Transforms and Intra Prediction Modes for Block-Based Video Compression
+88,ref,2563841725316b29bdc03dd17827e2f138c1096d,Differentiable Product Quantization for End-to-End Embedding Compression
+89,ref,744139d65c3bf6da6a6acd384a32d94a06f44f62,Reinforcement Learning with Augmented Data
+90,cita_hub,8a5279188cfeb06ca8e9c40c071a8b9fdaafb3e9,The Quadratic Geometry of Flow Matching: Semantic Granularity Alignment for Text-to-Image Synthesis
+91,ref,ed51f41683184f25a087630d7e2c5c120898662f,Trajectory Optimisation in Learned Multimodal Dynamical Systems via Latent-ODE Collocation
+92,control_no,616ac6772508e72084360158078058dfa8bda7e7,"First return, then explore"
+93,cita,8da5e78806c6e7bc6d503c0fe52e9f6470c18920,Bitstream Collisions in Neural Image Compression via Adversarial Perturbations
+94,ref,78194075df46c7653b17cb47ba52d25c44ea774f,Playable Environments: Video Manipulation in Space and Time
+95,control_no,bbc3981589948f7c9d14a20980a50e8065d732c6,Efficient World Models with Context-Aware Tokenization
+96,control_si,6fc584dc24a486879de6178df6b88c7423b166a6,Decoding-based Regression
+97,cita,ab67cd3159544aa0121fbebaa6021da8b1ba5722,Toward Visual Pronunciation Learning: A Speech-to-Articulatory Animation Pipeline Leveraging wav2vec 2.0 and rtMRI Landmarks
+98,ref,4be02694125b71876552900a53c85c47a2a83614,CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks
+99,control_si,418d6e44dda3327bdf19f079c1bdd54153777657,Exploring Social Posterior Collapse in Variational Autoencoder for Interaction Modeling
+100,control_no,6e055faba27eb92e14018672dfa4fa2beff3ddb5,Latent Denoising Makes Good Tokenizers

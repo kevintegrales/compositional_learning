@@ -1,0 +1,50 @@
+{"n": 1, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice estados compactos de navegación; pieza no especificada"}
+{"n": 2, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente por chunks; pérdida no especificada"}
+{"n": 3, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Mejora CPC; el resumen no detalla piezas"}
+{"n": 4, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Predice siguiente estado por regresión en Q-network"}
+{"n": 5, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Dinámica latente tipo Dreamer con estado estocástico"}
+{"n": 6, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "SSL sobre tokens semánticos precomputados"}
+{"n": 7, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Limita capacidad temporal para desenredar en códec"}
+{"n": 8, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Cambia prior sobre uso de prototipos en SSL"}
+{"n": 9, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Propone alternativa a VQ y la compara"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Cambia función de divergencia en modelo RSSM"}
+{"n": 11, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Habilidades discretas cuantizadas con refinamiento residual"}
+{"n": 12, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa códigos de Jukebox; estudia representaciones para MIR"}
+{"n": 13, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Tokenizador continuo y discreto; propone cuantización"}
+{"n": 14, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens discretos jerárquicos comprimidos para planificar"}
+{"n": 15, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokenizador discreto de agarres"}
+{"n": 16, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Representación secuencial de grafos y predicción enmascarada"}
+{"n": 17, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Cambia pérdida de reconstrucción en códec neuronal"}
+{"n": 18, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Alinea latentes a distribución objetivo con flujo"}
+{"n": 19, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes; pieza no especificada"}
+{"n": 20, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aceleración por poda de tokens en VAR"}
+{"n": 21, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Compresión y cuantización de modelos latentes; revisión con experimentos"}
+{"n": 22, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estructura de cuantización RVQ por bandas"}
+{"n": 23, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Compara objetivos SSL: contrastivo, reconstrucción, features, difusión"}
+{"n": 24, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara abstracciones de acción: semilla, códigos, símbolos"}
+{"n": 25, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Propone cuello de botella de información variacional"}
+{"n": 26, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Genera representaciones semánticas como objetivos intermedios"}
+{"n": 27, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara tokens discretos supervisados, no supervisados y continuos"}
+{"n": 28, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Propuestas por flujo sobre modelo de mundo congelado"}
+{"n": 29, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Predicción de etiquetas discretas frente a reconstrucción"}
+{"n": 30, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión usada para generar música desde video"}
+{"n": 31, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantiza features intermedias con RVQ a bajo bitrate"}
+{"n": 32, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Prototipos binarizados para sondeo; cuello de pooling"}
+{"n": 33, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE como herramienta para volúmenes sísmicos"}
+{"n": 34, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Reducción de horizonte en RL offline"}
+{"n": 35, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión como generador de estados para exploración"}
+{"n": 36, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador 1D discreto o continuo"}
+{"n": 37, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Reduce tokens procesados en modelo de mundo"}
+{"n": 38, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones con GAN bidireccional"}
+{"n": 39, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sin experimentos propios"}
+{"n": 40, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Benchmark de algoritmos SSL en pez cebra"}
+{"n": 41, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "Usa codebook y difusión para generar rostros"}
+{"n": 42, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Transformer como modelo de dinámica; representación no indicada"}
+{"n": 43, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokenización discreta estructurada de 3D"}
+{"n": 44, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Optimización binivel entre preentrenamiento y ajuste"}
+{"n": 45, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión para generar música; aporte en entrenamiento"}
+{"n": 46, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes y alineación de acciones"}
+{"n": 47, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Compara pérdida perceptual con pérdida por píxel"}
+{"n": 48, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Propone tokens en espacio de lenguaje para imágenes"}
+{"n": 49, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Representaciones discretas de tasa variable"}
+{"n": 50, "decision": "si", "codigo": "S2", "piezas": "", "nota": "Regulariza geometría latente en JEPA para planificar"}

@@ -1,0 +1,50 @@
+{"n": 51, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 52, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente con contexto de deriva"}
+{"n": 53, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Inpainting con MAE; objetivo no especificado"}
+{"n": 54, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Interfaz de interpretabilidad; no queda claro qué experimenta"}
+{"n": 55, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Imaginación latente con acciones híbridas"}
+{"n": 56, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "IDs semánticos cuantizados residualmente para ubicaciones"}
+{"n": 57, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo para conducción"}
+{"n": 58, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones composicionales block-slot en video"}
+{"n": 59, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Modelo de dinámica con múltiples cabezas"}
+{"n": 60, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Capacidad de tokens discretos con cuantización de producto"}
+{"n": 61, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Aprende codebook unificado multimodal"}
+{"n": 62, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Modelo de mundo con incertidumbre epistémica"}
+{"n": 63, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Tokenización y difusión latente conjuntas"}
+{"n": 64, "decision": "duda", "codigo": "D1", "piezas": "4;5", "nota": "VAR texto-imagen con muestreo estable de tokens"}
+{"n": 65, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Tokens RVQ y predicción frente a reconstrucción y contraste"}
+{"n": 66, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Formulación probabilística para vistas nuevas"}
+{"n": 67, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "FSQ para robustez al ruido"}
+{"n": 68, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Doblaje con flow matching"}
+{"n": 69, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Mejora cuantización vectorial residual"}
+{"n": 70, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente con MPC"}
+{"n": 71, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Arquitectura de mundo con objetivo generativo"}
+{"n": 72, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador discreto unidimensional semántico"}
+{"n": 73, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 74, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Imágenes convertidas en tokens del vocabulario del LLM"}
+{"n": 75, "decision": "si", "codigo": "S2", "piezas": "2;3", "nota": "Estructura el espacio de predicción de tokens"}
+{"n": 76, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Difusión conjunta con semántica comprimida"}
+{"n": 77, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Acciones latentes con codebook composicional"}
+{"n": 78, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Clustering de estados latentes para exploración"}
+{"n": 79, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 80, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Subobjetivos latentes JEPA"}
+{"n": 81, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Recuperación generativa con tokenizador de audio"}
+{"n": 82, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "FSQ frente a codebooks aprendidos"}
+{"n": 83, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo con datos no curados"}
+{"n": 84, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Acciones abstractas mediante cuantización vectorial"}
+{"n": 85, "decision": "duda", "codigo": "D1", "piezas": "1;5", "nota": "Balance de asignaciones a clusters"}
+{"n": 86, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Autorregresión en flujos; estudia arquitectura"}
+{"n": 87, "decision": "si", "codigo": "S2", "piezas": "3;4", "nota": "Objetivo de score matching frente a distancia latente"}
+{"n": 88, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Códec de habla desentrelazado"}
+{"n": 89, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Compresión latente para imágenes 4K"}
+{"n": 90, "decision": "no", "codigo": "N2", "piezas": "5", "nota": "Revisión de VQGAN"}
+{"n": 91, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia tokenización como tasa-distorsión"}
+{"n": 92, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Marca de agua sobre tokens"}
+{"n": 93, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Tokenizador por bandas de frecuencia"}
+{"n": 94, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Condiciones cuantizadas para difusión"}
+{"n": 95, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone cuantización vectorial piramidal"}
+{"n": 96, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 97, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo centrado en objetos"}
+{"n": 98, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Predice conceptos cuantizados con VQ"}
+{"n": 99, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo multitarea; pérdida no detallada"}
+{"n": 100, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}

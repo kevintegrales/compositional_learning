@@ -1,0 +1,50 @@
+{"n": 101, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador de grafos con RVQ"}
+{"n": 102, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modela tokens de texto e imagen autorregresivamente"}
+{"n": 103, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "flow matching usado; aporte es condicionamiento por frecuencia"}
+{"n": 104, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "destila varios codebooks en uno solo"}
+{"n": 105, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cambia objetivo residual en autorregresión multiescala"}
+{"n": 106, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos visión-lenguaje-acción"}
+{"n": 107, "decision": "no", "codigo": "N2", "piezas": "", "nota": "introducción conceptual a modelos de mundo"}
+{"n": 108, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "mejora FSQ y compara discreto con continuo"}
+{"n": 109, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "tokenizador binario con codebook masivo"}
+{"n": 110, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "latentes composicionales discretos muestreados con GFlowNets"}
+{"n": 111, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ajuste contrastivo de autoencoders enmascarados"}
+{"n": 112, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "genera subobjetivos latentes para planificar"}
+{"n": 113, "decision": "no", "codigo": "N1", "piezas": "", "nota": "técnica de normalización para optimización"}
+{"n": 114, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "aceleración de decodificación híbrida"}
+{"n": 115, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "destilación vectorialmente cuantizada de parches"}
+{"n": 116, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "generación autorregresiva multietapa de audio"}
+{"n": 117, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "intercala tokens semánticos y RGB"}
+{"n": 118, "decision": "si", "codigo": "S2", "piezas": "1;4", "nota": "acciones latentes continuas regularizadas y difusión"}
+{"n": 119, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "cuantización vectorial para aproximar atención cruzada"}
+{"n": 120, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "revisión de difusión con comparación experimental propia"}
+{"n": 121, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; variante JEPA"}
+{"n": 122, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predice representaciones latentes futuras"}
+{"n": 123, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "difusión por token sobre latentes continuos"}
+{"n": 124, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokeniza poses en tokens jerárquicos"}
+{"n": 125, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "combina representaciones discretas con flow matching"}
+{"n": 126, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "reemplaza VQ por FSQ y compara"}
+{"n": 127, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador de circuitos VQ"}
+{"n": 128, "decision": "no", "codigo": "N3", "piezas": "", "nota": "restauración facial guiada por texto"}
+{"n": 129, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "unidades discretas de voz e imagen"}
+{"n": 130, "decision": "no", "codigo": "N3", "piezas": "", "nota": "prompting de cadena de pensamiento musical"}
+{"n": 131, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "tokenizador con longitud adaptativa de tokens"}
+{"n": 132, "decision": "no", "codigo": "N1", "piezas": "", "nota": "conjunto de datos de manipulación"}
+{"n": 133, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "orden aleatorio en entrenamiento autorregresivo de tokens"}
+{"n": 134, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "diccionario compartido de prototipos"}
+{"n": 135, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "tokenizador visual; desacopla gradientes"}
+{"n": 136, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "tokenizador continuo con posteriores categóricas suaves"}
+{"n": 137, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "difusión latente con VAE como herramienta"}
+{"n": 138, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo latente discriminativo de acciones"}
+{"n": 139, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "tokenización de movimiento guiada por lenguaje"}
+{"n": 140, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "VQ-VAE 3D y predicción de índices"}
+{"n": 141, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "genera tokens de audio con códec preentrenado"}
+{"n": 142, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "VQ-VAE temporal multiescala"}
+{"n": 143, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "simuladores recurrentes; analiza factores de desempeño"}
+{"n": 144, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "tokens discretos para pronóstico probabilístico"}
+{"n": 145, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; bolsa de palabras visuales"}
+{"n": 146, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos de difusión"}
+{"n": 147, "decision": "no", "codigo": "N3", "piezas": "", "nota": "modelos de mundo con sensores asíncronos"}
+{"n": 148, "decision": "no", "codigo": "N2", "piezas": "", "nota": "panorama sin experimentos propios"}
+{"n": 149, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "objetivo autorregresivo por bloques de píxeles"}
+{"n": 150, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "modelos de estado discreto frente a difusión"}

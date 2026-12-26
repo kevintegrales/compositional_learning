@@ -1,0 +1,50 @@
+{"n": 151, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo de reducción de redundancia entre embeddings"}
+{"n": 152, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; arquitectura Dyna"}
+{"n": 153, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Enmascara conceptos en espacio latente"}
+{"n": 154, "decision": "duda", "codigo": "D3", "piezas": "4;5", "nota": "Usa RSSM y Koopman como representaciones"}
+{"n": 155, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Codec de puntos faciales para tokenizar expresiones"}
+{"n": 156, "decision": "duda", "codigo": "D1", "piezas": "4;5", "nota": "Corrompe parches muestreando tokens de BEiT"}
+{"n": 157, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA de tiempo continuo con campo vectorial"}
+{"n": 158, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Codec ligero; aporte es arquitectura espectral"}
+{"n": 159, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Codebook de gestos con ablación"}
+{"n": 160, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; lenguaje aprendido de estructuras proteicas"}
+{"n": 161, "decision": "duda", "codigo": "D1", "piezas": "5;3", "nota": "Examina codebooks y objetivos de enmascarado"}
+{"n": 162, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de tokenización discreta y continua"}
+{"n": 163, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión conjunta para generar y separar música"}
+{"n": 164, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Condicionamiento en modelo autorregresivo continuo"}
+{"n": 165, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Incluye estimación de valor distribucional"}
+{"n": 166, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Beneficios de jerarquía en políticas"}
+{"n": 167, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Generación de texturas con empaquetado de vistas"}
+{"n": 168, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Tokenizador de centroides k-means como objetivo"}
+{"n": 169, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Planificador de orden en difusión discreta"}
+{"n": 170, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Desacopla representación y dinámica en world model"}
+{"n": 171, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Pérdida focal de regresión en espacio unificado"}
+{"n": 172, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; aleatorización de dominio en RL"}
+{"n": 173, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Máscara estocástica sobre observaciones"}
+{"n": 174, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Decodificación paralela sin reentrenar"}
+{"n": 175, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "World model latente sin reconstrucción para imitación"}
+{"n": 176, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; título genérico"}
+{"n": 177, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dreamer 4; piezas no descritas"}
+{"n": 178, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "VQ sin codificación entrópica"}
+{"n": 179, "decision": "duda", "codigo": "D2", "piezas": "1", "nota": "Sin resumen; diccionarios acoplados"}
+{"n": 180, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Tokeniza habla e imagen para traducir"}
+{"n": 181, "decision": "duda", "codigo": "D2", "piezas": "1", "nota": "Sin resumen; beta-VAE con restricción"}
+{"n": 182, "decision": "si", "codigo": "S1", "piezas": "5;4;2", "nota": "Vectores reales con mezcla frente a tokens discretos"}
+{"n": 183, "decision": "si", "codigo": "S1", "piezas": "5;3;4", "nota": "Compara tokens discretos con flow matching continuo"}
+{"n": 184, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Personalización de video con atención de referencia"}
+{"n": 185, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Contrastivo con múltiples hipótesis positivas"}
+{"n": 186, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "SSM probabilístico gaussiano para RL"}
+{"n": 187, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenización EEG por microestados"}
+{"n": 188, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Tokenizador VQ semántico como objetivo"}
+{"n": 189, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantiza características de lenguaje en gaussianas"}
+{"n": 190, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "AR continuo sobre latentes de representación"}
+{"n": 191, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Pérdidas perceptuales para tokenizador discreto"}
+{"n": 192, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Métrica temporal aprendida sobre latente congelado"}
+{"n": 193, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Recompensas intrínsecas de LLM en world model"}
+{"n": 194, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Estado latente variacional para POMDP"}
+{"n": 195, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Profundidad autorregresiva multiescala"}
+{"n": 196, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de arquitecturas LVLM"}
+{"n": 197, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Guía en inferencia para modelos AR"}
+{"n": 198, "decision": "si", "codigo": "S1", "piezas": "1", "nota": "Compara espacios latentes para world models"}
+{"n": 199, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dinámica latente multimodal autosupervisada"}
+{"n": 200, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Planificación multiagente con modelo y MCTS"}

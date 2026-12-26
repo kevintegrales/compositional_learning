@@ -1,0 +1,13 @@
+# Avance de esta semana
+
+- [ ] Añadir más papers. Para esto, debemos revisar la manera en que hemos ido ampliando la búsqueda de papers. La manera en que nosotros lo hagamos debe ser reproducible. Probablemente lo correcto sea ir partiendo desde los papers que tenemos y con las referencias de ellos hacer una especie de BFS o DFS (cómo se suele hacer en la literatura?) de modo que conozcamos la mayor cantidad de papers posibles y que estén relacionadas al tema. Supongo que ahí podemos descartar aquellos que no parezcan relacionados con nuestro objetivo (pero es esto riguroso?)
+- [ ] Comprobar con agentes independientes que:
+    - [ ] La clasificación de los locus coincide y se les asigna la misma codificación en bits. Hay que ver qué hacer en caso de que los bits sean distintos. La arquitectura que propongo es la siguiente:
+        - Un modelo independiente clasifica cada paper.
+        - Otro modelo compara si los locus encontrados y la clasificación hecha es correcta. Este modelo vincula los locus que coincidan.
+        - Otro modelo resuelve los conflictos en bits de aquellos locus que sí coincidan, pero difieran en algún/o bit/s.
+    - [ ] Escoger uno o dos papers que ya hayamos estudiado (e.g. LPN, VQ-VAE y DreamCoder) y revisar si los resultados de la codificación coinciden con lo que nosotros habríamos hecho. Para esto, no tenemos que haber visto el locus ni sus codificaciones en bits.
+    > La idea de estos pasos es tener una validación de los resultados que hemos explorado. La validación de ellos no es estrictamente necesaria, pero la gracia es que sea lo suficientemente correcta como para que podamos crear un nuevo modelo que ocupe elementos que todavía no se exploran.
+- [ ] Proponer una mejor manera de visualizar y explorar el grafo. Este trabajo será exclusivamente humano (hecho por mí). La implemetación será asistida con IA.
+- [ ] Antes de los resultados, YO debo revisar aquellas propuestas de combinaciones que parecieran no tener sentido y revisar los resultados de la investigación, a ver si alguno dio con algo.
+- [ ] Con los resultados de la investigación exhaustiva, ver qué casos no han sido estudiados, ver cuál/es llama/n más la atención y luego proponer varias maneras de abordarlo. Aquí la investigación exhaustiva tiene un rol de guía, pues nos ayuda a conocer en qué áreas podemos aplicar el algoritmo (qué dominio, e.g. síntesis de programas, clasificación visual, modelos de mundo para RL, etc.) y así ver qué alternativas tenemos incluso en la arquitectura. 

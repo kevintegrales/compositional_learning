@@ -1,0 +1,50 @@
+{"n": 51, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "espacio de representación condicionado por acciones"}
+{"n": 52, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; tokenización con regularización de estado"}
+{"n": 53, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "comprime historial en tokens ordenados por saliencia"}
+{"n": 54, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "distribuciones discretas jerárquicas como modelo generativo"}
+{"n": 55, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "objetivos discretos por clustering para predicción"}
+{"n": 56, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "tokeniza modalidades; aporta arquitectura y escala"}
+{"n": 57, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "usa Genie; aporta datos de agente RL"}
+{"n": 58, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantización de producto y longitud de tokens"}
+{"n": 59, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "VQ-VAE más Transformer para video"}
+{"n": 60, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "MAR con tokens continuos; aporta lienzo"}
+{"n": 61, "decision": "no", "codigo": "N3", "piezas": "", "nota": "compara protocolos de evaluación autosupervisada"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador de movimiento cuantizado y causal"}
+{"n": 63, "decision": "no", "codigo": "N1", "piezas": "", "nota": "método de ajuste por extrapolación negativa"}
+{"n": 64, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; RL basado en modelo con lenguaje"}
+{"n": 65, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "post-entrenamiento de tokenizadores discretos y continuos"}
+{"n": 66, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "usa VAR para editar imágenes"}
+{"n": 67, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título ambiguo"}
+{"n": 68, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "propone difusión con cota variacional ponderada"}
+{"n": 69, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "analiza fallos de dinámica latente en telas"}
+{"n": 70, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "espacio de acciones latentes y tokenizador de video"}
+{"n": 71, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión sin experimentos propios"}
+{"n": 72, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predicción latente tipo JEPA en dos etapas"}
+{"n": 73, "decision": "no", "codigo": "N3", "piezas": "", "nota": "función de activación ELU"}
+{"n": 74, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "tokens discretos frente a continuos"}
+{"n": 75, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "tokenizador de proteínas sin búsqueda de codebook"}
+{"n": 76, "decision": "no", "codigo": "N3", "piezas": "", "nota": "caché de características para acelerar MAR"}
+{"n": 77, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "usa tokens VQ para reconocer emociones"}
+{"n": 78, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; distancia métrica en autorregresivos"}
+{"n": 79, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "códec; aporta arquitectura Transformer"}
+{"n": 80, "decision": "no", "codigo": "N3", "piezas": "", "nota": "aplicación autosupervisada a defectos en alcantarillas"}
+{"n": 81, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "VQ-VAE y predicción autorregresiva frente a regresión"}
+{"n": 82, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "estados abstractos aprendidos para planificación"}
+{"n": 83, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "capa de prototipos para recuperación"}
+{"n": 84, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; autorregresivo continuo según título"}
+{"n": 85, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "compara con y sin cuantización en voz"}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "política de difusión multimodal"}
+{"n": 87, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "espacio latente unificado para comprender y generar"}
+{"n": 88, "decision": "si", "codigo": "S1", "piezas": "1;3", "nota": "compara compresiones y decodificador difusión frente a regresión"}
+{"n": 89, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "pérdida multivista de representaciones"}
+{"n": 90, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "tokenización de longitud variable"}
+{"n": 91, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo multiagente con pérdida ponderada"}
+{"n": 92, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "difusión discreta sobre tokens VQ acústicos"}
+{"n": 93, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "clustering en línea de pseudoetiquetas"}
+{"n": 94, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "representaciones basadas en modelo linealizan valor"}
+{"n": 95, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "genera secuencias simbólicas discretas"}
+{"n": 96, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización y decodificación suave de tokens"}
+{"n": 97, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo que decodifica estado privilegiado"}
+{"n": 98, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "difusión latente para generar materiales"}
+{"n": 99, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "representación de habilidades con VQ-VAE"}
+{"n": 100, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "relajación continua de variables discretas"}

@@ -1,0 +1,50 @@
+{"n": 51, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "incertidumbre conjunta en modelo, muestreo de Thompson"}
+{"n": 52, "decision": "no", "codigo": "N3", "piezas": "", "nota": "RL sin modelo con aumento de datos"}
+{"n": 53, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "predice distribución de latentes discretos enmascarados"}
+{"n": 54, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión taxonómica"}
+{"n": 55, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "desenredo de latentes en modelo de mundo"}
+{"n": 56, "decision": "si", "codigo": "S2", "piezas": "1;4", "nota": "representación continua relevante y flujo rectificado"}
+{"n": 57, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "doble codebook en VQ"}
+{"n": 58, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "latente continuo comprimido con consistencia"}
+{"n": 59, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia escalar RL en modelo de mundo"}
+{"n": 60, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia búsqueda y sesgo de sobreestimación"}
+{"n": 61, "decision": "no", "codigo": "N3", "piezas": "", "nota": "cambio de arquitectura en DreamerV3"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "1;4", "nota": "acciones en latente VAE frente a espacio original"}
+{"n": 63, "decision": "no", "codigo": "N3", "piezas": "", "nota": "atención multi-query para decodificar rápido"}
+{"n": 64, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "ponderación de pérdida del modelo consciente de tarea"}
+{"n": 65, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización residual multiescala"}
+{"n": 66, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "latente compacto para modelo de mundo"}
+{"n": 67, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 68, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "posición con benchmarks sobre abstracción física"}
+{"n": 69, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "nueva clase generativa adversarial de flujo"}
+{"n": 70, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "aplica Dreamer-v3 a inserción táctil"}
+{"n": 71, "decision": "duda", "codigo": "D2", "piezas": "5;6", "nota": "sin resumen; título sugiere modelos discretos"}
+{"n": 72, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "distribuciones de predicción por modo y flujo"}
+{"n": 73, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA sobre trazos, estudia orden"}
+{"n": 74, "decision": "no", "codigo": "N3", "piezas": "", "nota": "generación de gráficos para señuelos"}
+{"n": 75, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "tokenizador visual multiescala"}
+{"n": 76, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "analiza errores del modelo latente y adaptación"}
+{"n": 77, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión comparativa"}
+{"n": 78, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "compara tokenizadores continuos y discretos"}
+{"n": 79, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "emergencia de símbolos discretos"}
+{"n": 80, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "codebooks adaptativos por imagen"}
+{"n": 81, "decision": "duda", "codigo": "D2", "piezas": "3", "nota": "discusión discreto-continuo; experimentos no claros"}
+{"n": 82, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de RL en generación visual"}
+{"n": 83, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "estudia representación del cambio visual"}
+{"n": 84, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura en bucle y control de cámara"}
+{"n": 85, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "información mutua en pérdida de representación"}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "1;4", "nota": "cuello de botella y estado latente probabilístico"}
+{"n": 87, "decision": "duda", "codigo": "D3", "piezas": "5;3", "nota": "informe de competencia con latentes discretos"}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "colapso de codebook en VQ"}
+{"n": 89, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "desenredo de factores de cámara en modelo de mundo"}
+{"n": 90, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "diccionario esparso de conceptos"}
+{"n": 91, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "espacio de acciones y política de flujo"}
+{"n": 92, "decision": "si", "codigo": "S2", "piezas": "1;3", "nota": "códec con penalización de tasa y pérdida MSE"}
+{"n": 93, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantización residual con expertos"}
+{"n": 94, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predice incrementos latentes en vez de estado"}
+{"n": 95, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "compara tokenizadores visuales existentes"}
+{"n": 96, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "particiona etapas RVQ por frecuencia"}
+{"n": 97, "decision": "si", "codigo": "S2", "piezas": "1;3", "nota": "slots y transporte óptimo frente a l1/l2"}
+{"n": 98, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "discretiza acciones continuas de grueso a fino"}
+{"n": 99, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "sin resumen; título menciona cuantización vectorial"}
+{"n": 100, "decision": "si", "codigo": "S1", "piezas": "4", "nota": "compara predicción directa y generación por denoising"}

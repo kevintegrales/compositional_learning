@@ -1,0 +1,50 @@
+{"n": 101, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción directa de video para planificación"}
+{"n": 102, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Estudia colisiones de identificadores semánticos discretos"}
+{"n": 103, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Error de cuantización VQ-VAE como métrica"}
+{"n": 104, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aplicación de modelo del mundo a cosecha"}
+{"n": 105, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo mundo-acción preentrenado; codificación no descrita"}
+{"n": 106, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 107, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Modela píxeles como probabilidad discreta"}
+{"n": 108, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Predicción de códigos por clasificación en vez de vecino"}
+{"n": 109, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "VLM como transición latente sin reconstrucción"}
+{"n": 110, "decision": "duda", "codigo": "D1", "piezas": "1;5", "nota": "Códec con cuantizador; aporte son Transformers preentrenados"}
+{"n": 111, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de agentes corporizados"}
+{"n": 112, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia unidad de generación autorregresiva por bloques"}
+{"n": 113, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura convolucional para difusión"}
+{"n": 114, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone libros de códigos en cascada"}
+{"n": 115, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Acelera decodificación con dos modelos"}
+{"n": 116, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Ruido no semántico debido a objetivos MIM"}
+{"n": 117, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aprendizaje federado dividido y comunicación"}
+{"n": 118, "decision": "si", "codigo": "S1", "piezas": "1;5", "nota": "Compara representación dispersa con VQ"}
+{"n": 119, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Postentrenamiento de JEPA para planificar"}
+{"n": 120, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Objetivos de valor en RL basado en modelo"}
+{"n": 121, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantiza estados de la mano"}
+{"n": 122, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Estados textuales del mundo como objetivos"}
+{"n": 123, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Objetivo discriminativo para afinar generativos"}
+{"n": 124, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización vectorial de baja dimensión a baja tasa"}
+{"n": 125, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone tokenización jerárquica discreta, compara con plana"}
+{"n": 126, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizadores discretos de imagen y movimiento"}
+{"n": 127, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; título menciona cuantizador de imágenes"}
+{"n": 128, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Compara predicción latente con predicción de píxeles"}
+{"n": 129, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de difusión"}
+{"n": 130, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Marco y análisis de benchmarks, sin experimentos"}
+{"n": 131, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenización FSQ sobre representaciones JEPA"}
+{"n": 132, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos del mundo en borde"}
+{"n": 133, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes; representación no descrita"}
+{"n": 134, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; códec de audio para música"}
+{"n": 135, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización multigrupo, compara con VAE"}
+{"n": 136, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa autorregresión multiescala para síntesis de vistas"}
+{"n": 137, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Latente matriz de densidad para múltiples futuros"}
+{"n": 138, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Tokenizador híbrido frente a solo discreto"}
+{"n": 139, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Capacidad de tokens en autoencoders de compresión"}
+{"n": 140, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Representaciones simbólicas frente a continuas"}
+{"n": 141, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia parche de compresión del libro VQ"}
+{"n": 142, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Modifica cuantización para equivarianza a traslación"}
+{"n": 143, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Optimización de datos no etiquetados"}
+{"n": 144, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Continuo con GMM frente a cuantización residual"}
+{"n": 145, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Métrica para evaluar codificadores visuales"}
+{"n": 146, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; título sobre cuantización vectorial"}
+{"n": 147, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de alineamiento de vistas"}
+{"n": 148, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa decodificador de difusión para generación multimodal"}
+{"n": 149, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara acciones continuas y tokenización discreta"}
+{"n": 150, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Propuesta teórica sobre infantes"}

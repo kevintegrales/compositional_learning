@@ -4,3 +4,9 @@ sueno_vigilia/**/*.pdf
 sueno_vigilia/corpus/parcial/*.txt
 sueno_vigilia/papers/
 sueno_vigilia/corpus/papers/
+busqueda/crudo/
+busqueda/textos/
+# resúmenes de terceros: se regeneran con los scripts de busqueda/
+busqueda/cribado/**/entrada_*.jsonl
+busqueda/cribado/lote01_entrada.jsonl
+busqueda/cribado/lote01_revision_humana.csv

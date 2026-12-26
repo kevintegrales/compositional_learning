@@ -1,0 +1,50 @@
+{"n": 101, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Reemplaza RVQ por FSQ y compara"}
+{"n": 102, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Modelos de mundo latentes; aporte es RL offline"}
+{"n": 103, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokenizador códec de música"}
+{"n": 104, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Cambia ruido en difusión discreta"}
+{"n": 105, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Modelo de mundo de conducción con difusión"}
+{"n": 106, "decision": "duda", "codigo": "D2", "piezas": "3", "nota": "Sin resumen; título sugiere regresión frente a bins"}
+{"n": 107, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 108, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; códec jerárquico de música"}
+{"n": 109, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Entrena tokenizador y generador conjuntamente"}
+{"n": 110, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Flow matching piramidal para eficiencia"}
+{"n": 111, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo de representación para tokenizador latente"}
+{"n": 112, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Difusión discreta unificada multimodal"}
+{"n": 113, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia repetición priorizada de experiencias"}
+{"n": 114, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelos parciales para adaptación"}
+{"n": 115, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Latentes discretos para modelar estocasticidad en MCTS"}
+{"n": 116, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de síntesis de canto"}
+{"n": 117, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Conflicto de gradientes en modelos unificados"}
+{"n": 118, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA con flujo óptico y contenido"}
+{"n": 119, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Objetivos auxiliares y factorización latente en JEPA"}
+{"n": 120, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Lenguaje físico discreto para transiciones"}
+{"n": 121, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantización en frecuencia frente a VQ-VAE"}
+{"n": 122, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Restringe información hacia el latente"}
+{"n": 123, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos fundacionales médicos"}
+{"n": 124, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador discreto multipaso"}
+{"n": 125, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de mundo de video"}
+{"n": 126, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "VQ con cuello de botella de información"}
+{"n": 127, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; evaluación de OCR"}
+{"n": 128, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Añade trayectorias como objetivo de reconstrucción"}
+{"n": 129, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA de audio con predicción latente"}
+{"n": 130, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Generador de video afinado para mundo 4D"}
+{"n": 131, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara con y sin cuantización vectorial"}
+{"n": 132, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Escala y destilación semisupervisada"}
+{"n": 133, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Un transformer para autorregresión y difusión"}
+{"n": 134, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Aprende coste latente frente a MSE para planificar"}
+{"n": 135, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; título menciona FSQ"}
+{"n": 136, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa RSSM junto a modelo multimodal"}
+{"n": 137, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "VAE y difusión latente para LiDAR"}
+{"n": 138, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Modelo de mundo congelado genera experiencia"}
+{"n": 139, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Profundidad adaptativa de cómputo en planificación"}
+{"n": 140, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sobre modelos de mundo y codificación predictiva"}
+{"n": 141, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aplicación de características preentrenadas a visualización"}
+{"n": 142, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; unidades discretas de habla"}
+{"n": 143, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "Memoria de habilidades verificadas reutilizables"}
+{"n": 144, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; título menciona VQ-VAE"}
+{"n": 145, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones de objetos con slot attention"}
+{"n": 146, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Regularizador de dinámica inversa en modelo latente"}
+{"n": 147, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Benchmark de modelos fundacionales sEMG"}
+{"n": 148, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "DreamerV3 con VAE para LiDAR"}
+{"n": 149, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "Predicados simbólicos para verificar fallos"}
+{"n": 150, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Adaptación en prueba del predictor latente"}

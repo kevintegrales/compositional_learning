@@ -1,0 +1,50 @@
+{"n": 51, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa VAR para destilar datos; aporte en amplificación"}
+{"n": 52, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Penaliza número de transformaciones distintas en dinámica latente"}
+{"n": 53, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura de agregación de contexto"}
+{"n": 54, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Evalúa distintos tokenizadores de imagen"}
+{"n": 55, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 56, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Predicción de fotogramas condicionada a acciones"}
+{"n": 57, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Estado de video con memoria inercial"}
+{"n": 58, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Habilidades latentes cuantizadas para control"}
+{"n": 59, "decision": "si", "codigo": "S1", "piezas": "5;3;4", "nota": "Autorregresión continua sin VQ con reglas de puntuación"}
+{"n": 60, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Agentes que generan código de simulación"}
+{"n": 61, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Jerarquía y macro-acciones latentes en LeWM"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Tokenizador unificado con decodificador de flujo"}
+{"n": 63, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Modifica difusión: aprende varianzas y objetivo"}
+{"n": 64, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo en espacio de features"}
+{"n": 65, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 66, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Tokenizador acústico para modelado enmascarado"}
+{"n": 67, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo con predicción entre vistas"}
+{"n": 68, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ataque backdoor a agentes con modelo de mundo"}
+{"n": 69, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "Reformula códigos discretos como variables Dirichlet continuas"}
+{"n": 70, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Modelo de espacio de estados con mezcla de preferencias"}
+{"n": 71, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Añade pérdida de reconstrucción en rollout libre"}
+{"n": 72, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Adaptación continua en tiempo de prueba"}
+{"n": 73, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Analiza y modifica cuantización vectorial en grafos"}
+{"n": 74, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 75, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Compuerta esparsa antes de cuantizar"}
+{"n": 76, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivos de representación futura en video autorregresivo"}
+{"n": 77, "decision": "duda", "codigo": "D2", "piezas": "3", "nota": "Teoría sobre latentes predictivos; experimentos no claros"}
+{"n": 78, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Prompts discretos con VQ frente a continuos"}
+{"n": 79, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Imagen codificada en un vector con ecuaciones de onda"}
+{"n": 80, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara tokenizadores VQ aprendidos y manuales en ADN"}
+{"n": 81, "decision": "duda", "codigo": "D1", "piezas": "4;3", "nota": "Modelo de mundo con pérdida flow matching"}
+{"n": 82, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA e identificabilidad de estados causales"}
+{"n": 83, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión para simular video egocéntrico"}
+{"n": 84, "decision": "si", "codigo": "S2", "piezas": "", "nota": "Estudia geometría de clusters en hiperesfera"}
+{"n": 85, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Imagen reconstruida autorregresivamente desde un vector"}
+{"n": 86, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo lineal-cuadrático con regularización gaussiana"}
+{"n": 87, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Sustituye tokenizador discreto por VAE continuo con flow"}
+{"n": 88, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Compresión y generación de trayectorias PDE"}
+{"n": 89, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 90, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Estudia histogram loss frente a regresión"}
+{"n": 91, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Idempotencia de códecs con tokens"}
+{"n": 92, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Reducir presupuesto de planificación"}
+{"n": 93, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Uso de VLM congelado con registro de interacciones"}
+{"n": 94, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Metodología estadística de evaluación"}
+{"n": 95, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantiza momentos de video con codebook"}
+{"n": 96, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA con ODE neuronales para estado latente"}
+{"n": 97, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Generación 3D con estructura latente triplano"}
+{"n": 98, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo con flujo óptico como acción"}
+{"n": 99, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Alineación Gram de latentes en difusión"}
+{"n": 100, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Catálogo cuantizado de tipos de oponente"}

@@ -1,0 +1,50 @@
+{"n": 1, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Benchmark de video estratégico, sin método propio de representación"}
+{"n": 2, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "VQ-VAE para tráfico de red, comparado con representación continua"}
+{"n": 3, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "RSSM con muestreo latente consciente de duración para sueño"}
+{"n": 4, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Propone VAE con latente desenredado para difusión"}
+{"n": 5, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenización espectral anidada para generación autorregresiva"}
+{"n": 6, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento JEPA de video; no claro qué pieza estudia"}
+{"n": 7, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de mundo"}
+{"n": 8, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "DINO con clusters y pseudoetiquetas para verificación de hablante"}
+{"n": 9, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Recupera acciones latentes desde videos sin acciones"}
+{"n": 10, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión como herramienta; estudia el codificador de texto"}
+{"n": 11, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenización 3D ordenada por semántica"}
+{"n": 12, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización esférica Leech residual en códec de voz"}
+{"n": 13, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representación desde video por diferencias temporales"}
+{"n": 14, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE como herramienta para rebalancear datos"}
+{"n": 15, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo continuo; repaso generativo e intrínseco"}
+{"n": 16, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Profundidad adaptativa en predictor latente"}
+{"n": 17, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "MLLM con mejoras de tokenización sin detalle"}
+{"n": 18, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Dinámica estocástica de partículas con acciones latentes"}
+{"n": 19, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone cuantización hiperesférica para representaciones visuales"}
+{"n": 20, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regularización de entropía por score contra colapso"}
+{"n": 21, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo auxiliar de alcanzabilidad en modelo latente"}
+{"n": 22, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Estructura del espacio latente de difusión, suavidad y dispersión"}
+{"n": 23, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; tutorial de aprendizaje basado en energía"}
+{"n": 24, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Diagnóstico de errores en modelos de mundo latentes"}
+{"n": 25, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Dinámica latente como mezcla de gaussianas por tarea"}
+{"n": 26, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Modelo de mundo quirúrgico con acciones latentes tipo Genie"}
+{"n": 27, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Pronóstico de políticas de opioides; estudia conocimiento y dependencias"}
+{"n": 28, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Título de actas; resumen sobre poda de Stable Diffusion"}
+{"n": 29, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "AR sobre tokens en orden aleatorio; estudia el orden"}
+{"n": 30, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Difusión de audio prediciendo representación autosupervisada de espectrograma"}
+{"n": 31, "decision": "si", "codigo": "S2", "piezas": "5;3;1", "nota": "SwAV predice asignaciones de clusters en vez de características"}
+{"n": 32, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Dreamer como herramienta para retardos de observación"}
+{"n": 33, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Estudia presupuesto de tokens latentes continuos"}
+{"n": 34, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Compara embeddings cuantizados y continuos en segmentación"}
+{"n": 35, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Autoencoder VQ de dos etapas para generación 3D"}
+{"n": 36, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Pretexto de clasificar posiciones en vez de reconstruir contenido"}
+{"n": 37, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Estado recurrente factorizado en modelo de mundo latente"}
+{"n": 38, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenización residual ordenada de acciones"}
+{"n": 39, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Técnicas de entrenamiento de GANs; piezas no claras"}
+{"n": 40, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regularización contrastiva por movimiento en JEPA"}
+{"n": 41, "decision": "si", "codigo": "S1", "piezas": "5;4;3", "nota": "Difusión continua enmascarada frente a vocabularios discretos"}
+{"n": 42, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Router por cuantización vectorial en mezcla de expertos"}
+{"n": 43, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente continuo con ODE"}
+{"n": 44, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Futuros simulados guiados por LLM para políticas robóticas"}
+{"n": 45, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "Predice actualizaciones tipadas que un compilador aplica"}
+{"n": 46, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 47, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantización vectorial para estilo, fusionada con latente continuo"}
+{"n": 48, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Tokenizador de voz; compara métodos de tokenización"}
+{"n": 49, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Compara objetivos de tokenizador: píxeles contra características"}
+{"n": 50, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador piramidal de video alineado con lenguaje"}

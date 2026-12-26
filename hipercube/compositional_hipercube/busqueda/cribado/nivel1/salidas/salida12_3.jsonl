@@ -1,0 +1,50 @@
+{"n": 101, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Informe de competencia de estimación de profundidad"}
+{"n": 102, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Compara pérdidas autosupervisadas en RL desde píxeles"}
+{"n": 103, "decision": "si", "codigo": "S1", "piezas": "3;5;4", "nota": "Compara predicción continua con tokens discretos"}
+{"n": 104, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Autoencoder que unifica latentes semánticos y de píxel"}
+{"n": 105, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Compresión dispersa con cuantización residual"}
+{"n": 106, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo generativo latente modular de movimiento"}
+{"n": 107, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Acciones latentes continuas con difusión frente a discretas"}
+{"n": 108, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Programación de contexto en world model congelado"}
+{"n": 109, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Latentes continuos y discretos con FSQ"}
+{"n": 110, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantiza características intermedias y elige niveles"}
+{"n": 111, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Representaciones discretas de estado en RL"}
+{"n": 112, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Predicción del siguiente embedding sin tokens discretos"}
+{"n": 113, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Generación de videos largos mediante keyframes"}
+{"n": 114, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Estudia interpretabilidad de codebooks en RL"}
+{"n": 115, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Barlow Twins adaptado a audio"}
+{"n": 116, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "Difusión multinomial sobre latentes comprimidos"}
+{"n": 117, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Regulariza codebook esférico en VQ-VAE"}
+{"n": 118, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de interfaces video a control"}
+{"n": 119, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Aprendizaje contrastivo visual SimCLR"}
+{"n": 120, "decision": "si", "codigo": "S1", "piezas": "3;5;4", "nota": "Pérdida de difusión en vez de VQ categórico"}
+{"n": 121, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantiza latente para evitar colapso en RL"}
+{"n": 122, "decision": "si", "codigo": "S1", "piezas": "3;4;5", "nota": "Compara MSE, difusión y espacio cuantizado"}
+{"n": 123, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia generalización física de generadores de video"}
+{"n": 124, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Ponderación de estado para world models JEPA"}
+{"n": 125, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "BERT preentrenado con representaciones de texto"}
+{"n": 126, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Método diferenciable de cuantización vectorial"}
+{"n": 127, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Mapea latentes VQ discretos a continuos"}
+{"n": 128, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuello de botella VQ en autosupervisión médica"}
+{"n": 129, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Biblioteca y benchmark de GANs"}
+{"n": 130, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Convierte Gaussian VAE en VQ-VAE y compara"}
+{"n": 131, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Predicción latente en vez de píxeles"}
+{"n": 132, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador binario para texto en imágenes"}
+{"n": 133, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Reemplaza MLP por KAN en Dreamer"}
+{"n": 134, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara representaciones discretas y continuas de audio"}
+{"n": 135, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo autorregresivo 3D de cerebro"}
+{"n": 136, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Vectores continuos con difusión en vez de discretos"}
+{"n": 137, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Fidelidad de intervención en world models latentes"}
+{"n": 138, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "LLM audio-texto con tokens cuantizados de salida"}
+{"n": 139, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Codec de habla con entrenamiento multietapa"}
+{"n": 140, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Regulariza códigos de acción latente"}
+{"n": 141, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Vocabulario de motivos con VQ residual"}
+{"n": 142, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone cuantización esférica y estudia escalado"}
+{"n": 143, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokens continuos en vez de discretos"}
+{"n": 144, "decision": "si", "codigo": "S1", "piezas": "5;1;3", "nota": "Mensajes binarios contra acuerdo continuo"}
+{"n": 145, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Moldea distribución latente de VAE y compara priors"}
+{"n": 146, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de audio en LLMs"}
+{"n": 147, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador con cuantización adaptativa sobre modelo fundacional"}
+{"n": 148, "decision": "duda", "codigo": "D3", "piezas": "5;1", "nota": "Bajo rango con VQ para decodificar rápido"}
+{"n": 149, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Autoencoder semántico para difusión latente"}
+{"n": 150, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Aprende tokens visuales discretos recursivos"}

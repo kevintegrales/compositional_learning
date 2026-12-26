@@ -1,0 +1,50 @@
+{"n": 51, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión; aporte es arquitectura y guía de clasificador"}
+{"n": 52, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Mezcla gaussiana como herramienta en aprendizaje contrastivo jerárquico"}
+{"n": 53, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone tokenizador de grafos con cuantizador riemanniano"}
+{"n": 54, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones de voz con pérdida CTC"}
+{"n": 55, "decision": "si", "codigo": "S2", "piezas": "3;4", "nota": "Propone objetivo variacional probabilístico en espacio de representación"}
+{"n": 56, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión existente; aporte es mitigar deriva"}
+{"n": 57, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Estado latente compacto en modelo de mundo"}
+{"n": 58, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Predicción estocástica de cuadros para representación"}
+{"n": 59, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Explora técnicas de cuantización en el códec"}
+{"n": 60, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens discretos para bioseñales; analiza codebook"}
+{"n": 61, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Propone tokenización con pocos tokens por cuadro"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Predice latente futuro con difusión, frente a píxeles"}
+{"n": 63, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Analiza PQ, VQ y escalar; codebook y dimensión"}
+{"n": 64, "decision": "si", "codigo": "S1", "piezas": "1;5", "nota": "Equilibrio entre tamaño de codebook y dimensión"}
+{"n": 65, "decision": "si", "codigo": "S1", "piezas": "3;1", "nota": "Compara MSE y VICReg; geometría y cuellos de observación"}
+{"n": 66, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "VQVAE 3D multiescala para generación autorregresiva"}
+{"n": 67, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Título: modelos de mundo discretos para planificación"}
+{"n": 68, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ajuste por RL de generadores autorregresivos"}
+{"n": 69, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Autosupervisado con módulo de clusters residual"}
+{"n": 70, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Combina VQ y difusión; compara con cada uno"}
+{"n": 71, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokenizador 1D híbrido visual y textual"}
+{"n": 72, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Consolida candidatos multimodales de planificadores existentes"}
+{"n": 73, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Propone tokenización híbrida discreta para audio"}
+{"n": 74, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo de estados físicos y habilidades verificadas"}
+{"n": 75, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "BSQ en predicción JEPA para comprimir actividad neural"}
+{"n": 76, "decision": "si", "codigo": "S2", "piezas": "4;1", "nota": "Predice distribución de estados futuros en latente"}
+{"n": 77, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Cambia objetivo: sin reconstrucción en Dreamer"}
+{"n": 78, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara KSOM con EMA-VQ"}
+{"n": 79, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Borrado de conceptos con DPO"}
+{"n": 80, "decision": "si", "codigo": "S2", "piezas": "3;1", "nota": "Cambia objetivo de reconstrucción de tokens latentes"}
+{"n": 81, "decision": "si", "codigo": "S2", "piezas": "5;3;1", "nota": "VQ-VAE guiado por entropía y pérdida ponderada"}
+{"n": 82, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de MLLMs"}
+{"n": 83, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador de voz con objetivo de LM; varía vocabulario"}
+{"n": 84, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Estado causal estructurado en modelo de mundo latente"}
+{"n": 85, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa tokens VQVAE-GAN; aporte es enmascarado causal"}
+{"n": 86, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Informe exploratorio sin experimentos"}
+{"n": 87, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Representación discreta sobre vector latente para 3D"}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone cuantización binaria jerárquica"}
+{"n": 89, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Pérdida contrastiva jerárquica para representaciones celulares"}
+{"n": 90, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; representaciones en modelos de mundo táctiles"}
+{"n": 91, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Combina predicción latente y reconstrucción de forma de onda"}
+{"n": 92, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Decodificador de resolución arbitraria sobre latente existente"}
+{"n": 93, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador de video jerárquico con codebooks"}
+{"n": 94, "decision": "duda", "codigo": "D3", "piezas": "5;3", "nota": "VQ-VAE para pronóstico; pérdida ponderada MSE"}
+{"n": 95, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo transformer multiagente"}
+{"n": 96, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador VQ con semántica CLIP"}
+{"n": 97, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Propone cuantizador jerárquico multiescala"}
+{"n": 98, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo de estados latentes clínicos"}
+{"n": 99, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Transformer generativo enmascarado; aporte es prompting"}
+{"n": 100, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de comunicación semántica"}
