@@ -7,7 +7,9 @@
 - **18 papers del corpus no tienen un origen justificable.** De ellos, 15 vienen de la ampliación de 20 papers del 22 de
   noviembre. Sin ellos, **las 5 aristas limpias del informe se mantienen**.
 - Revisamos por título y resumen **2.849 candidatos nuevos**: descartamos 597 y quedan 2.252 para mirar su texto completo.
-  **Todavía no hemos agregado ningún paper al corpus.**
+- Ejecutamos además 16 consultas dirigidas a las piezas 2 y 6, y **leímos 291 papers**. Las aristas limpias pasan de 5 a
+  **13**. Los resultados y las opciones están en `resultados_y_opciones.md`.
+- **El mapa ampliado va aparte:** no se mezcló con el corpus ni con las cifras del informe entregado.
 
 ## Palabras que uso
 | Palabra | Qué significa |
@@ -96,6 +98,25 @@ Se sorteó con la lista anterior de candidatos, antes de cambiar las semillas.
   Opus habrían pasado cerca de 84 de los 597 (entre 9 % y 21 %).
 - **Gasto:** unos 2,35 millones de tokens el cribado y 154.000 la segunda revisión.
 
+### Consultas dirigidas y lectura
+La vía de citas ampliaba sobre todo lo que ya conocíamos, así que agregamos 16 consultas fijas para las piezas 2 y 6
+(`consultas_dirigidas.md`).
+
+| Paso | Resultado |
+|---|---:|
+| Papers nuevos por cribar | 352 |
+| Pasan el cribado / descartados | 301 / 51 |
+| Controles escondidos que pasaron | 31 de 31 |
+| Prioritarios entre las dos vías | 455 |
+| Leídos / por recorte / sin texto | 291 / 48 / 116 |
+| Comparaciones con segunda revisión | 64 |
+| **Comparaciones limpias** | **28, de 21 papers** |
+
+- **Recorte:** dejamos sin leer 48 papers de la vía de citas que no trataban las piezas 2 ni 6, para no alargar la búsqueda.
+- **Segunda revisión:** otro modelo volvió al texto en 63 de las 64 comparaciones. Rechazó más de la mitad de las que el primer lector
+  creía de un solo cambio, casi siempre porque comparaban dos métodos completos.
+- **Sin calcular:** la información nueva por nivel del protocolo. Paramos por decisión práctica, no por saturación.
+
 ## Límites
 - El cribado descarta solo 1 de cada 5 papers. Quedan demasiados para leerlos enteros con un modelo.
 - Sonnet y Opus son modelos de la misma familia y pueden equivocarse en lo mismo.
@@ -106,11 +127,9 @@ Se sorteó con la lista anterior de candidatos, antes de cambiar las semillas.
 
 ## Qué falta
 1. **Tu revisión de 10 papers** en `revision_10_papers.md`: 7 son casos en que Sonnet y Opus no coincidieron.
-2. **Texto completo de los 2.252:** un script, sin gastar tokens, busca cuáles comparan alguna pieza. Un modelo lee solo los
-   fragmentos de esos.
-3. **Búsquedas dirigidas, ahora la prioridad:** 16 consultas para las piezas 2 y 6 en `consultas_dirigidas.md`. Están
-   propuestas y no se han ejecutado.
-4. Agregar al corpus los que cumplan y calcular cuánta información nueva aportan.
+2. **Elegir una dirección** entre las opciones de `resultados_y_opciones.md`. Solo para esa arista se buscaría a fondo, incluidos los
+   guardados y los que no tienen texto.
+3. **Fijar los criterios dudosos** de la rúbrica, que son parte de la tarea 2.
 
 ## Dónde está todo
 En `hipercube/compositional_hipercube/busqueda/`:
@@ -122,3 +141,4 @@ En `hipercube/compositional_hipercube/busqueda/`:
 | `candidatos_nivel1.csv.gz` | Todos los papers encontrados, con su número de enlaces |
 | `resumen_nivel1.md` | Los recuentos |
 | `cribado/` | El lote de prueba y, en `nivel1/decisiones.csv`, la decisión sobre cada candidato |
+| `lectura/` | Las fichas de lectura, la segunda revisión y el mapa ampliado |

@@ -25,6 +25,19 @@ def jl(patron):
     return [json.loads(x) for p in sorted(L.glob(patron)) for x in p.read_text(encoding="utf-8").splitlines() if x.strip()]
 
 
+def correcciones():
+    """(artículo, bits del primer lector) -> bits del segundo revisor; "" si quedó sin decidir o si dos revisiones no coinciden."""
+    vistos = defaultdict(set)
+    for r in jl("verificacion/vertices_juicio_*.jsonl"):
+        vistos[(r["clave"], r["bits_lector"])].add("" if r["veredicto"] == "indeciso" else r["bits"])
+    listas = {r["id"]: r for r in jl("verificacion/lista_*.jsonl")}
+    for r in jl("verificacion/juicio_*.jsonl"):
+        for x in ("bits_a", "bits_b"):
+            vistos[(r["id"].split("#")[0], listas[r["id"]][x])].add(r[x])
+    choque = {k for k, v in vistos.items() if len(v) > 1}
+    return {k: "" if k in choque else next(iter(v)) for k, v in vistos.items()}, choque
+
+
 def main():
     firme = {r["bits"] for r in leer(U / "vertices_cobertura.csv") if r["evidencia"] == "firme"}
     rev, prov = defaultdict(set), defaultdict(set)
@@ -35,10 +48,16 @@ def main():
     for r in jl("verificacion/bits_resueltos.jsonl"):
         if "?" not in r["bits_despues"]:
             (rev if r["confianza"] == "alta" else prov)[r["bits_despues"]].add(r["paper_id"])
+    fix, choque = correcciones()
+    for r in jl("verificacion/vertices_juicio_*.jsonl"):
+        k = (r["clave"], r["bits_lector"])
+        if "?" not in r["bits"] and r["veredicto"] != "indeciso":
+            (prov if k in choque else rev)[r["bits"]].add(r["clave"])
     for f in jl("fichas/*.jsonl"):
         for c in f.get("condiciones", []):
-            if "?" not in c["bits"]:
-                prov[c["bits"]].add(f["clave"])
+            b = fix.get((f["clave"], c["bits"]), c["bits"])
+            if b and "?" not in b:
+                prov[b].add(f["clave"])
     ar = defaultdict(lambda: {"antes": 0, "nuevas": [], "res": Counter()})
     for r in leer(U / "contrastes.csv"):
         if r["limpia"] == "sí":
@@ -51,13 +70,14 @@ def main():
             g = j["resultado"]
             alto = j["bits_a"] if g.startswith("a mejor") else j["bits_b"] if g.startswith("b mejor") else None
             x["res"]["con la pieza" if alto == b else "sin la pieza" if alto else "empate o mixto"] += 1
+    usados = firme | set(rev)  # se fija antes de recorrer: consultar rev[...] crearía claves nuevas
     V = []
     for i in range(64):
         b = f"{i:06b}"
         n = "firme" if b in firme else "firme_revisado" if b in rev else "provisional" if b in prov else "sin_firme"
         vec = [b[:k] + str(1 - int(b[k])) + b[k + 1:] for k in range(6)]
         V.append({"bits": b, "nivel": n, "revisados": ";".join(sorted(rev[b])), "n_provisional": len(prov[b]), "provisionales": ";".join(sorted(prov[b])),
-                  "vecinos_firmes": sum(v in firme or v in rev for v in vec)})
+                  "vecinos_firmes": sum(v in usados for v in vec)})
     with open(L / "mapa_vertices.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, list(V[0]))
         w.writeheader()
@@ -72,6 +92,7 @@ def main():
     print(Counter(v["nivel"] for v in V))
     for n in ("firme_revisado", "provisional", "sin_firme"):
         print(n, [(v["bits"], v["n_provisional"], v["vecinos_firmes"]) for v in V if v["nivel"] == n])
+    print("revisiones que no coinciden:", sorted(choque))
     print((L / "mapa_aristas.csv").read_text())
 
 

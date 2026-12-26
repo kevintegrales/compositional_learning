@@ -32,10 +32,10 @@ flowchart TD
   O -.->|"el resto"| G["Guardados sin leer<br/>(no descartados)"]
   U -.-> G
 
-  A -->|"con texto"| L["Lectura del texto:<br/>¿qué hace con las piezas?"]
-  A -->|"sin texto"| Z["Pendientes"]
-  L --> L1["Comparación limpia:<br/>cambia una sola pieza"]
-  L --> L2["Comparación confundida:<br/>cambian varias cosas"]
+  A -->|"con texto"| L["291 leídos:<br/>¿qué hace con las piezas?"]
+  A -->|"116 sin texto,<br/>48 por recorte"| Z["Pendientes"]
+  L -->|"con segunda revisión"| L1["28 comparaciones limpias,<br/>de 21 papers"]
+  L --> L2["Confundida:<br/>cambian varias cosas"]
   L --> L3["Solo uso:<br/>la usa, no la compara"]
   L --> L4["Nada:<br/>excluido con motivo"]
   L1 --> E["Elegir una arista<br/>y buscar a fondo solo esa"]
@@ -49,8 +49,7 @@ flowchart TD
   classDef falta fill:#ececf6,stroke:#66668a,stroke-dasharray:4 3,color:#111
   classDef aviso fill:#fde2dd,stroke:#b5483a,color:#111
   classDef aparte fill:#ffffff,stroke:#888,color:#111
-  class S,T,N,O,Q,R,U,A hecho
-  class L,L1,L2,L3,L4 curso
+  class S,T,N,O,Q,R,U,A,L,L1,L2,L3,L4 hecho
   class E falta
   class X aviso
   class G,Z aparte
@@ -91,21 +90,20 @@ flowchart TD
     DI["Vía 2: 16 consultas<br/>352 papers nuevos"]
     CI --> PR["455 prioritarios"]
     DI --> PR
-    PR --> LE["Lectura del texto"]
+    PR --> LE["291 leídos<br/>28 comparaciones limpias"]
   end
   P1 -.->|"se responde con"| H
   P2 -.->|"se responde con"| DI
 
-  LE -->|"actualiza"| M2["Mapa ampliado"]
+  LE -->|"actualiza"| M2["Mapa ampliado:<br/>29 vértices usados, 6 provisionales<br/>13 aristas limpias"]
   M2 --> T["Tareas 2 a 5:<br/>validar bits → visualizar → tu revisión → elegir qué estudiar"]
 
   classDef hecho fill:#d9f2e0,stroke:#2e7d4f,color:#111
   classDef curso fill:#fff3cd,stroke:#a67c00,color:#111
   classDef falta fill:#ececf6,stroke:#66668a,stroke-dasharray:4 3,color:#111
   classDef aviso fill:#fde2dd,stroke:#b5483a,color:#111
-  class CAP,RUB,B,R1,R2,W,W2,UN,MAPA,H,CI,DI,PR hecho
-  class LE curso
-  class M2,T falta
+  class CAP,RUB,B,R1,R2,W,W2,UN,MAPA,H,CI,DI,PR,LE,M2 hecho
+  class T falta
   class P1,P2 aviso
 ```
 
