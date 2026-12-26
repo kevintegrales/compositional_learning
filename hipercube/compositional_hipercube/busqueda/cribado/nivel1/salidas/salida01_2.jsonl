@@ -1,0 +1,50 @@
+{"n": 51, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compresión sin pérdida del replay buffer."}
+{"n": 52, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Detección forense de códecs neuronales."}
+{"n": 53, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA en ECG, predice latentes en vez de reconstruir."}
+{"n": 54, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen."}
+{"n": 55, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; título menciona VQ."}
+{"n": 56, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone lenguaje universal de símbolos discretos."}
+{"n": 57, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen."}
+{"n": 58, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes para clonar conducta desde video."}
+{"n": 59, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Modelo autorregresivo unificado sobre tokens discretos."}
+{"n": 60, "decision": "si", "codigo": "S1", "piezas": "1;5", "nota": "Estudia compresión frente a generación en tokenización."}
+{"n": 61, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Guía autocontrastiva para difusión y autorregresivos."}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokens de trazos vectoriales."}
+{"n": 63, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Adapta AudioLM para generar acompañamientos."}
+{"n": 64, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estabilidad de codificadores en RL visual."}
+{"n": 65, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone cuantización multiescala de movimiento."}
+{"n": 66, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Tokenizadores multimodales para humanos digitales."}
+{"n": 67, "decision": "duda", "codigo": "D2", "piezas": "4", "nota": "Sin resumen; título sugiere flow matching."}
+{"n": 68, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Estado explícito junto a video en modelo de mundo."}
+{"n": 69, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regularización contra colapso en JEPA."}
+{"n": 70, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ataques adversarios a agentes con modelo de mundo."}
+{"n": 71, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión."}
+{"n": 72, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Estudia latentes cuantizados y calidad del habla."}
+{"n": 73, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Códec diseñado para predicción de tokens."}
+{"n": 74, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Compara tareas de pretexto autosupervisadas en música."}
+{"n": 75, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Autorregresión multiescala de nubes de puntos."}
+{"n": 76, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códec discreto desenredado de bajo bitrate."}
+{"n": 77, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión para replay generativo."}
+{"n": 78, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantiza variaciones del mundo con VQ-VAE."}
+{"n": 79, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone representar habla como texto simbólico."}
+{"n": 80, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Modelo de lenguaje para generar video."}
+{"n": 81, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representación causal para generalización en RL."}
+{"n": 82, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción enmascarada en espacio latente para RL."}
+{"n": 83, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Transición latente afín en el estado."}
+{"n": 84, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Revisión con comparaciones experimentales de tokens discretos."}
+{"n": 85, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Unidades discretas por clustering guían al estudiante."}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone códec VQ de alta compresión."}
+{"n": 87, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Cabeza auxiliar de Fourier estructura latente."}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Anclas VQ-VAE para distribuciones multimodales."}
+{"n": 89, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia colapso en cuantización vectorial."}
+{"n": 90, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códigos discretos aprendidos que guían el modelo."}
+{"n": 91, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Tokenizador de escenas 3D; no precisa discretización."}
+{"n": 92, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Cuello de botella en acciones latentes."}
+{"n": 93, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Sorpresa musical sobre latentes preentrenados."}
+{"n": 94, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Representación continua unificada basada en VAE."}
+{"n": 95, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predictor en latente DINOv2."}
+{"n": 96, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Prototipos como vocabulario discreto."}
+{"n": 97, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Tokenización de acciones para condicionar modelo de mundo."}
+{"n": 98, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokens visuales estratificados."}
+{"n": 99, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE como herramienta diagnóstica."}
+{"n": 100, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Imitación por transporte óptimo adversarial."}

@@ -1,0 +1,50 @@
+{"n": 151, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "JEPA con flow matching y restricción gaussiana"}
+{"n": 152, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Unifica modalidades mediante tokens discretos"}
+{"n": 153, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Latente híbrido continuo y discreto"}
+{"n": 154, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Comparación de métodos SSL en cirugía"}
+{"n": 155, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión como herramienta para avatares"}
+{"n": 156, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Cuello de botella selectivo en códec"}
+{"n": 157, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Difusión como autoencoder enmascarado"}
+{"n": 158, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Representaciones de video siamesas"}
+{"n": 159, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Simulación de conducción con datos no expertos"}
+{"n": 160, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Planificación y política fuera de política"}
+{"n": 161, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Propiedades de estados latentes con experimentos sintéticos"}
+{"n": 162, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Modelo de mundo con tokenizador en multiagente"}
+{"n": 163, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Modelo de mundo de difusión multipaso"}
+{"n": 164, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Video sincronizado con audio"}
+{"n": 165, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Mezcla gaussiana por característica"}
+{"n": 166, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Representaciones discretas para modelo de mundo"}
+{"n": 167, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Representaciones de voz cuantizadas para TTS"}
+{"n": 168, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Objetivo contrastivo de Rényi"}
+{"n": 169, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura de flujos normalizantes"}
+{"n": 170, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokenización de movimiento por partes"}
+{"n": 171, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 172, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo basado en lenguaje"}
+{"n": 173, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Generación condicionada por recuperación"}
+{"n": 174, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador de video con prior autorregresivo"}
+{"n": 175, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Proyecta predicciones a espacio imagen-texto"}
+{"n": 176, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo de predicción en lenguaje abstracto"}
+{"n": 177, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Evalúa efectos de acciones en modelos de mundo"}
+{"n": 178, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "VAE y transformer autorregresivo para escritura"}
+{"n": 179, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura de codificador para Atari"}
+{"n": 180, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Latentes centrados en objetos e interacciones"}
+{"n": 181, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Optimización de política en inferencia"}
+{"n": 182, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Optimización de diccionario por grupos"}
+{"n": 183, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones centradas en control con bisimulación"}
+{"n": 184, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Colapso de prototipos discretos"}
+{"n": 185, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "VQ para producción de lengua de señas"}
+{"n": 186, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Preentrenamiento enmascarado de reconocimiento de texto"}
+{"n": 187, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Diseña objetivos blandos según señal posterior"}
+{"n": 188, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokenizador 1D de longitud adaptativa"}
+{"n": 189, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Eficiencia en Transformers no autorregresivos"}
+{"n": 190, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Decodificación especulativa con similitud de tokens"}
+{"n": 191, "decision": "si", "codigo": "S1", "piezas": "4;5", "nota": "Continuo con mezcla gaussiana frente a RVQ"}
+{"n": 192, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Píxeles de entrada y tokens VQ objetivo"}
+{"n": 193, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Modelo de mundo sobre tokens discretos"}
+{"n": 194, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión conjunta de video y acción"}
+{"n": 195, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 196, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "Generación directa sobre tokens de bits"}
+{"n": 197, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "VQ-VAE y difusión discreta para gestos"}
+{"n": 198, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Cuantización de pesos para acelerar inferencia"}
+{"n": 199, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Autoencoder semántico de alta compresión"}
+{"n": 200, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Códigos semánticos para recomendación generativa"}

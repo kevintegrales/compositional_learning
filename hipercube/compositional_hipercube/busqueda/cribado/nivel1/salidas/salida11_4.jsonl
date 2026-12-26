@@ -1,0 +1,50 @@
+{"n": 151, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Cambia decodificador determinista por difusión iterativa"}
+{"n": 152, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización jerárquica estocástica, uso de codebook"}
+{"n": 153, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone codebook de texturas para superresolución"}
+{"n": 154, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Códec con codebooks; aporte es canales variables"}
+{"n": 155, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Analiza qué codifica la cabeza de proyección"}
+{"n": 156, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Separa colisiones de IDs semánticos RQ-VAE"}
+{"n": 157, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Latente estructurado hamiltoniano en modelo de mundo"}
+{"n": 158, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelo de recompensa para generación de video"}
+{"n": 159, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acopla MLLM y latentes del modelo de mundo"}
+{"n": 160, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Cuello de botella futuro y latentes separados"}
+{"n": 161, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Libro de texto"}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Representaciones de objetos en slots para predicción"}
+{"n": 163, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokenizador con número dinámico de tokens por agrupamiento"}
+{"n": 164, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Sustituye predicción sobre vocabulario por embedding objetivo"}
+{"n": 165, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Regularización de capacidad de variedad en representaciones"}
+{"n": 166, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "Compensa residuos de cuantización en códec existente"}
+{"n": 167, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokenizador de vecino más cercano estático"}
+{"n": 168, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de dinámica"}
+{"n": 169, "decision": "si", "codigo": "S2", "piezas": "5;2;4", "nota": "Modelo de mundo con representaciones discretas"}
+{"n": 170, "decision": "duda", "codigo": "D2", "piezas": "1", "nota": "Sin resumen; representaciones semánticas compactas"}
+{"n": 171, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelado de video continuo autorregresivo, contexto largo"}
+{"n": 172, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códec con cuantizador vectorial residual"}
+{"n": 173, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aprendizaje local sin retropropagación en RL"}
+{"n": 174, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Gemelos digitales con Gaussian Splatting y simulador"}
+{"n": 175, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ajuste de planificadores VLM con modelo de video"}
+{"n": 176, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "Sustituye prior MLP por prior generativo enmascarado"}
+{"n": 177, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Edición de audio con control de atención"}
+{"n": 178, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador jerárquico de acciones con VQ"}
+{"n": 179, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador discreto de 256 tokens"}
+{"n": 180, "decision": "duda", "codigo": "D1", "piezas": "5;4", "nota": "Vocabulario compartido y render por difusión"}
+{"n": 181, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Códigos latentes binarios para generación y representación"}
+{"n": 182, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Modelo de mundo con difusión como herramienta"}
+{"n": 183, "decision": "si", "codigo": "S1", "piezas": "1", "nota": "Compara modelos en píxeles y latentes comprimidos"}
+{"n": 184, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Diseña tokens predecibles de señas; niveles de refinamiento"}
+{"n": 185, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Distribución latente discreta frente a prior continuo"}
+{"n": 186, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Sondea codificación de acciones latentes"}
+{"n": 187, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Predicción en latente en vez de reconstrucción"}
+{"n": 188, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura transformer para clasificar audio"}
+{"n": 189, "decision": "si", "codigo": "S2", "piezas": "5;1;4", "nota": "Cuantización sin búsqueda por grupos y decodificador generativo"}
+{"n": 190, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo visuo-táctil"}
+{"n": 191, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia sustrato predictor PDE frente a atención"}
+{"n": 192, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ataques adversarios a modelos de mundo"}
+{"n": 193, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantiza rasgos de StyleGAN para edición"}
+{"n": 194, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador discreto compacto con decodificador de consistencia"}
+{"n": 195, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokenizador flexible 1D con dropout anidado"}
+{"n": 196, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de dinámica inversa predice acciones"}
+{"n": 197, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Recolección y selección de datos para aprendizaje continuo"}
+{"n": 198, "decision": "duda", "codigo": "D3", "piezas": "4;5", "nota": "Difusión discreta enmascarada como herramienta de planificación"}
+{"n": 199, "decision": "si", "codigo": "S2", "piezas": "3;4", "nota": "Objetivos auxiliares de posteriores GMM en JEPA"}
+{"n": 200, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; códec de voz con segmentación adaptativa"}

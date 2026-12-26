@@ -1,0 +1,181 @@
+m,lote,n,s2,titulo,decision,codigo
+1,12,146,c5615ac883cd1da4fa4dd748319c261059db311c,Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking,no,N2
+2,4,135,f3960205a32478fdfc19d544779fa4d67b8b0604,Make It Efficient: Dynamic Sparse Attention for Autoregressive Image Generation,no,N3
+3,5,60,6f16b0482db2db9ec0d8699abddd4d45066e6838,DiffDreamer: Coupling World Models with Differentiable Simulation for Agile Quadrotor Control,no,N3
+4,11,54,7f76263a0611a938310d8ab5cb6d94dab084ca83,SiamCTC: Learning Speech Representations through Monotonic Temporal Alignment,duda,D1
+5,12,166,c06b641dadbb927ffcab44c882fc5568ce64877d,On the benefits of pixel-based hierarchical policies for task generalization,no,N3
+6,5,101,3ab22b61f425980501cbb57cbf15cacfc45fe3d1,TRW: TRACE-RealWorld - An Auditable Consistency Contract for World Models as Materialized Views,no,N3
+7,14,97,39fc6702bf267abfd08eed129b988c9e4fa16ae9,"Wow, wo, val! A Comprehensive Embodied World Model Evaluation Turing Test",no,N1
+8,1,10,d3aafbba470966bb188a51339c473c617775412f,Latent Wasserstein Adversarial Imitation Learning,duda,D1
+9,13,190,1473e0d6ae0790fb0834729577a42b37d68d829c,Video as the New Language for Real-World Decision Making,no,N2
+10,7,176,8632a7555d26f426f620348fa62423f74b396499,Towards Zero-Shot Task Transfer with Neurosymbolic World Models,si,S2
+11,10,90,a1e6d8348c87a3bb63103d744d48393e509f341c,Calibrated Value-Aware Model Learning with Stochastic Environment Models,duda,D2
+12,14,65,1b588a1f24442ef275101ea9c53d7f1476ccf37b,BELT: Bootstrapping Electroencephalography-to-Language Decoding and Zero-Shot Sentiment Classification by Natural Language Supervision,duda,D3
+13,6,188,4c3726f9ef7d725ecb179ef110cd529442f3c5df,Autoregressive Image Generation with Linear Complexity: A Spatial-Aware Decay Perspective,no,N3
+14,7,76,dd5ce6f25c7a600b5757cf102a445f7ec62f058d,CIVA: Critic-Induced Value-Subspace Attacks on Visual World-Model Agents,no,N3
+15,10,40,5124614af8a17d7aca0e6a7e05c259ea1c978f67,"Adapt for Planning, Not just Prediction: Optimistic Test-Time World Model Adaptation",no,N3
+16,4,169,55e31baa3ae5f32fb5e695761892319e26dbc639,Beyond Just Vision: A Review on Self-Supervised Representation Learning on Multimodal and Temporal Data,no,N2
+17,5,149,bb4c59fc93d5be6b3d85dfde9d08e3dab80db9b7,"Exploring Speech Recognition, Translation, and Understanding with Discrete Speech Units: A Comparative Study",si,S1
+18,10,97,fceb6d9646a64e59708946c4ca9d01bb0b4d4e5d,An Introduction to Neural Data Compression,no,N2
+19,10,168,e9809d8eb473d5dc20479c815faa6f149f9497b0,WoW: Towards a World omniscient World model Through Embodied Interaction,no,N3
+20,11,150,8c6905e25db1f385e69678e580f1e2fe98427d18,ARROW: Augmented Replay for RObust World models,no,N3
+21,9,71,abaa3687ae7ec7e5e47d8de9dcb18e85a5ff5c52,"PAN: A world model for general, actionable, and long-horizon world simulation",duda,D1
+22,4,61,0ec2d30e68cea1ac8926538e26ceb0d9bc3f9a40,TransDreamerV3: Implanting Transformer In DreamerV3,no,N3
+23,3,181,6d8bfe049352982a767154d892d0fd2d7e1c7e87,From Specific-MLLMs to Omni-MLLMs: A Survey on MLLMs Aligned with Multi-modalities,no,N2
+24,4,127,7d98aad330a81f130db2c1e545e41246f41e0141,Exploring the Interplay Between Video Generation and World Models in Autonomous Driving: A Survey,no,N2
+25,2,31,36678afd216047b1c600f8f5872dbed00d92a22f,Self-supervised semantic segmentation of retinal pigment epithelium cells in flatmount fluorescent microscopy images,no,N3
+26,5,178,993c8df81acf8aad54f80f13c02e3c64717739e1,Fast Adaptation with Behavioral Foundation Models,no,N3
+27,12,44,bffdca2a8f44e13e7144527799bb9077d06259fe,WorldPrediction: A Benchmark for High-level World Modeling and Long-horizon Procedural Planning,no,N1
+28,7,64,0ca068ff114c27b6aaf2d8d97fdc4fd0cd7689c4,Fly-JEPA: Learning Dynamics Via Joint Embedding Predictive Architectures for Aerial Robots,si,S2
+29,7,51,cc9a859a8139ad27eea546ffc6c6c4813943c474,Efficient Reinforcement Learning Through Adaptively Pretrained Visual Encoder,no,N3
+30,14,90,f078a1a30ba9aa02c032c1e2741919364845cfab,"A Survey on Generative Model Unlearning: Fundamentals, Taxonomy, Evaluation, and Future Direction",no,N2
+31,5,14,01d64ed282872d20451249ef218fa376f9324c8f,Toward Guidance-Free AR Visual Generation via Condition Contrastive Alignment,no,N3
+32,1,189,067239c3a60c8649db4ab2791a8bbddb7b4c7c99,SafeDreamer: Safe Reinforcement Learning with World Models,no,N3
+33,4,22,1e47097e876355e93859a5bb4729922fc9a4a9cd,"Predicting representations, modeling worlds, recovering causes: A critical review of JEPA, world models, and causal representation learning",no,N2
+34,2,107,db57f4141f970332fd34960aa6e7e6920e3cbbde,An Introduction to World Models for Generalist Agents,no,N2
+35,7,180,f218a95e583841c6f668e360a90739d7e4f4610b,HarmonyDream: Task Harmonization Inside World Models,no,N3
+36,5,10,7b81c34d39995b890d22285d368eb115a68879d3,Masked Image Modeling: A Survey,no,N2
+37,13,145,a8ad39fc162c238b5c126a2d350d00dd7ab1ba87,Overcoming Knowledge Barriers: Online Imitation Learning from Visual Observation with Pretrained World Models,no,N3
+38,2,182,6b14e454643d04d096b65b5f59ec96be26f4e3fb,A Survey on Video Prediction: From Deterministic to Generative Approaches,no,N2
+39,3,13,2993723421b03e5bf678f977eedf4339ba6cab41,VideoPhy: Evaluating Physical Commonsense for Video Generation,no,N1
+40,13,93,0b4d03f26ce810fda5311371d537d7e6449371ce,Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models,no,N3
+41,1,178,5eaa92bec1b4c6a2a32d06edbbf718ef46debb91,MUSICSHIELD: Protection for Musicians in the Era of Generative AI,no,N1
+42,12,123,7a0f9a591fbb8b224e385351256b61c7a54be8f9,How Far is Video Generation from World Model: A Physical Law Perspective,no,N3
+43,13,149,e049e65408084f3cdbaf1bd6afaeeffbad7c4cf2,World-Env: Leveraging World Model as a Virtual Environment for VLA Post-Training,no,N3
+44,5,64,3d703c610e2c60b6fa52c5fe772f1f341c0c44f8,ModularAgent: A Task-Aware Modular Framework for Joint Optimization of Multimodal Large Language Models and World Models,no,N3
+45,3,147,854f95b05bba63b2a4ec1e1a1ce1fbeefbb5e350,"NetBurst: Event-Centric Forecasting of Bursty, Intermittent Time Series",duda,D1
+46,2,130,78164b272db4afa960e3e0e62e3331dc36a48cd2,Analyzable Chain-of-Musical-Thought Prompting for High-Fidelity Music Generation,no,N3
+47,2,12,96910d8365709393ea33630e200f6229fe947178,The Essential Role of Causality in Foundation World Models for Embodied AI,no,N2
+48,5,13,23e1f9f79bc1b066aa879be532df0712c127099a,Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence,no,N3
+49,9,128,cc10faf6501a40f6a6d80e7c70f5ac0031c96d8b,Progressive Checkerboards for Autoregressive Multiscale Image Generation,no,N3
+50,12,82,665cb3688363364aadaa650d41c30ce4df82c2ac,Temporally Consistent Transformers for Video Generation,no,N3
+51,4,152,374ebdc8240a35820cb7ab8bfca37e180e21b605,Sparks of Large Audio Models: A Survey and Outlook,no,N2
+52,13,158,7c76cda0915a56f298020b380e9b7cb67ab324f4,Towards World Models in Biomedical Research,no,N2
+53,10,64,d5076534b9fa8aaa70d12f14ed87d3d63fd6acaa,The effectiveness of MAE pre-pretraining for billion-scale pretraining,no,N3
+54,7,39,ed1c8aeff103d20a45857d6ca56383921a58065d,ORIGIN-0: Embracing Action-Centric Physical AI Pretraining,si,S2
+55,9,180,b2a988ca779e548ba665d0db170ebe2800088fc8,Generative AI for Autonomous Driving: A Review,no,N2
+56,7,61,688c324664b8bf6147281f2771e9b17edeabf45d,Kinetix: Investigating the Training of General Agents through Open-Ended Physics-Based Control Tasks,no,N3
+57,6,93,024006d4c2a89f7acacc6e4438d156525b60a98f,Continuous control with deep reinforcement learning,no,N3
+58,6,178,40cfe84ce5ce0d24f4ac189f8aac441992ab3233,Exploring Efficient Few-shot Adaptation for Vision Transformers,no,N3
+59,4,116,3c8a456509e6c0805354bd40a35e3f2dbf8069b1,"PyTorch: An Imperative Style, High-Performance Deep Learning Library",no,N1
+60,1,70,700b550466085e82b1da943a199d9ce24fc2c286,WMAttack: Automated Attack Search for Adversarial Evaluation of World-Model Agents,no,N3
+61,5,158,562dfd11039a06404b32988f957f6113a3e05186,FOSSIL: Harnessing Feedback on Suboptimal Samples for Data-Efficient Generalisation with Imitation Learning for Embodied Vision-and-Language Tasks,no,N3
+62,2,42,204e3073870fae3d05bcbc2f6a8e263d9b72e776,Attention is All you Need,no,N3
+63,1,50,1d1f04ba91b9d4125d0e7fbf7af18c5196f9c163,Discrete Tokenization for Multimodal LLMs: A Comprehensive Survey,no,N2
+64,13,53,1f668aebd03b5150c2c2fddae48f4a65cb4a80a8,Container: Context Aggregation Network,no,N3
+65,3,150,6dfd0612b20a5a8d0039d28b2c8988d71b011836,Augmenting Replay in World Models for Continual Reinforcement Learning,no,N3
+66,9,90,0526e39de589ad5539e5bb50f635bfef4dea3716,VQGAN in Image Processing: A Survey of Discrete Representation Evolution and Cross-Task Applications,no,N2
+67,7,24,d6a9c89fcb4fb1a6327124ba223b51a674021f41,Teaching Masked Autoencoder With Strong Augmentations,no,N3
+68,13,39,20caa91008e36416067e52d688b1e8520e8c0885,Foundation Models in Medical Imaging - A Review and Outlook,no,N2
+69,3,152,4830a4db3ba056d19c7c1aff75d44a73f57f9fa7,Demystifying Cross-Domain Policy Adaptation with World Models,no,N3
+70,15,103,19094c7f72b9ceb2c1034c45ac33f516d42ca285,CST-WM: A Causally Structured World Model for Embodied Visual Tracking,duda,D1
+71,5,187,6534cd07cf88680dd38747597bb6990b6fa64eb0,Efficient Imitation Learning with Conservative World Models,no,N3
+72,14,42,a8ecc82fda078322b512ac92a66cb97e06b2333e,Embodied AI: From LLMs to World Models [Feature],no,N2
+73,2,89,4a351b95bc4aa42cef83cd2b53c798bd52a298fb,"Multi-Modal Generative AI: Multi-Modal LLMs, Diffusions, and the Unification",no,N2
+74,10,177,4d77e3192d1246d6247dc62d418a5d17b95a1f73,Recent Advances in Speech Language Models: A Survey,no,N2
+75,15,82,c396c7f4fa1cd38346d603a6ed71bea452852462,MFTF: Mask-free Training-free Object Level Layout Control Diffusion Model,no,N3
+76,7,107,656fd716acf2196c1b22bd9007f54fab4a999a8d,Model Based Reinforcement Learning Pre-Trained with Various State Data,no,N3
+77,7,170,21b786b3f870fc7fa247c143aa41de88b1fc6141,Glow: Generative Flow with Invertible 1x1 Convolutions,no,N3
+78,6,143,0901b9ca33ad548a6f6ec47927d421ad72b31c0b,Collaborative Unlabeled Data Optimization,no,N3
+79,7,132,97b1f4980fc173e59ff3a3bdaf1b9a13965fb32e,To Compress or Not to Compress—Self-Supervised Learning and Information Theory: A Review,no,N2
+80,8,160,14a9af0783ad2919970fcde80985f50a60041b7e,Causal representation learning through higher-level information extraction,no,N2
+81,10,16,97ec847e5ff46abb4ea92e680bcf735fda16923c,The Planning Limits of Latent World Models,no,N3
+82,2,16,6e651f7953e42a6cf65c47ea17d4b47d217a9f93,Poly-View Contrastive Learning,no,N3
+83,5,174,23263324e84fbccc9f57d3409018fcbc07bf2264,Generative emergent communication: large language model is a collective world model,no,N2
+84,12,188,599be9043ef3571f65758cf36e184c9dc1781baf,BEiT v2: Masked Image Modeling with Vector-Quantized Visual Tokenizers,si,S2
+85,12,116,426c9d639c11514df7ba6e96d2343695561ba0eb,ImageBART: Bidirectional Context with Multinomial Diffusion for Autoregressive Image Synthesis,duda,D3
+86,12,60,29d9b8b3b12979f46544a5f14caab5bb7d357878,Context-Aware Autoregressive Models for Multi-Conditional Image Generation,no,N3
+87,9,169,2c03df8b48bf3fa39054345bafabfeff15bfd11d,Deep Residual Learning for Image Recognition,no,N3
+88,4,154,075716d6f537dec7eac69dbffddddb86d07be341,ADAPT: Adapting Vision Foundation Models to Dermatology on a Single GPU,no,N3
+89,12,168,b4c06459fc90a9480709c9aa6a8d2728f038bc1d,Centroid-centered Modeling for Efficient Vision Transformer Pre-training,si,S2
+90,8,55,d07284a6811f1b2745d91bdb06b040b57f226882,Decoupled Weight Decay Regularization,no,N1
+91,9,193,22598a2887869eced004b13586ae245b47316edb,Predictive Training with Latent Imagination for Visual Quadruped Navigation,duda,D1
+92,6,190,8393d483d202f9f81203f1f02f0d81cba579fb8c,Language-conditioned world model improves policy generalization by reading environmental descriptions,no,N3
+93,6,129,6487ec82f6d8082a5b402a5416ea03009acb1679,State of the Art on Diffusion Models for Visual Computing,no,N2
+94,7,90,357f3f5db90e264669e2840db1e91cd3678ae331,Fractal Generative Models,no,N3
+95,14,179,9c55572e3815e754877f8a0873ef09f03812e3f0,Hadamax Encoding: Elevating Performance in Model-Free Atari,no,N3
+96,2,147,9c96e49704259bf3f9890cc1d059c69e33f08a0b,World Models Under Asynchronous Sensor Observations,no,N3
+97,6,158,157ae9fe598f1f5c0ae60d286bae2712bf360d93,Trajectory World Models for Heterogeneous Environments,no,N3
+98,12,24,bbe46d9a24c69147d985f68f31fbb7fd571a52ea,Image Editing with Diffusion Models: A Survey,no,N2
+99,1,29,6809721592e714becb63022f061f877bcf9e4787,Learning Robotic Policy with Imagined Transition: Mitigating the Trade-Off Between Robustness and Optimality,no,N3
+100,10,149,c1785306645975af4e5759bb43d93101671b0899,Contrasting Deepfakes Diffusion via Contrastive Learning and Global-Local Similarities,no,N3
+101,9,154,2e9f57757bd4c34da4e3aec5e78d8a8b9deebefc,LaTtE-Flow: Layerwise Timestep-Expert Flow-based Transformer,no,N3
+102,7,81,799f3d22f244ee2a28f11ca4ef9daf80c1510f22,Action-Conditioned Video World Model as a Generalist Robotic Data Platform,no,N3
+103,2,36,46fd1d308e83c09e25eeae2f489e62a99e3d0bdf,A Simple Framework for Self-Supervised Learning of Sample-Efﬁcient World Models,duda,D2
+104,9,119,5fd3b203d431d31a2fbb76df6b3298d9cedf1650,Toward Parking Spot Occupancy Recognition: A Self-Supervised Approach,no,N3
+105,10,164,89e616516cd2868af86bcc33a740c7824137ccba,AMS-KV: Adaptive KV Caching in Multi-Scale Visual Autoregressive Transformers,no,N3
+106,13,191,e3844668447a247b2447f681878ebed9765249e3,Spectral Image Tokenizer,si,S2
+107,14,19,37203ec0aa5a3af033e92d6cd6cc7b1697362ca3,Trust the Model Where It Trusts Itself - Model-Based Actor-Critic with Uncertainty-Aware Rollout Adaption,no,N3
+108,4,186,65ec60cc51128b80dface1532c57bc90edf8c5e7,Prevailing Research Areas for Music AI in the Era of Foundation Models,no,N2
+109,10,129,4b6bcfc8ed6716deee880726eeb83a4714fd7be9,Vector Quantization for Recommender Systems: A Review and Outlook,no,N2
+110,15,78,bedb750285d8f8a1f97481a6ed0c11d429d25794,Policy-based Tuning of Autoregressive Image Models with Instance- and Distribution-Level Rewards,duda,D3
+111,10,30,ab012dd7a7aed880274799f9da431be5eace4752,A Survey of AI Music Generation Tools and Models,no,N2
+112,14,46,cf5cf758f1b00214d70e34f8a57813557dc03e17,Adam: A Method for Stochastic Optimization,no,N1
+113,2,19,ddfe191f758ed8d74ceaf769392af5c5c9546e52,World Model for Robot Learning: A Comprehensive Survey,no,N2
+114,8,20,8ee0166cbbcdaccba8efc5eb8dd25acea80a14fd,Efficient Generation of Diverse Cooperative Agents with World Models,no,N3
+115,6,8,e58759cbb09e65132cf39b718a876300d3ebb764,From Generation to Simulation: How Far Are World Models from Being True Simulators?,no,N2
+116,10,190,ecce8e9e9966f2f9fa6625c333ba3affa825a64e,HySparK: Hybrid Sparse Masking for Large Scale Medical Image Pre-Training,no,N3
+117,6,82,2083db194e35ee209d876f52dd9544af2d5616b9,"We are IntechOpen, the world’s leading publisher of Open Access books Built by scientists, for scientists",no,N1
+118,4,145,ff33108442c9bfa3506b69a86d31114b8d17c40a,Vision as a Dialect: Unifying Visual Understanding and Generation via Text-Aligned Representations,si,S2
+119,5,89,4724ecf6334947fd1f77c7ae543fbd5f5b9cbe81,Plausible Videos Can Lead to Poor Decisions: Diagnosing and CURE-ing World Models for Planning,no,N3
+120,5,61,5f2e17546d47f0ee4ae70b05cc6a61e4c0562f43,Retriever: Learning Content-Style Representation as a Token-Level Bipartite Graph,si,S2
+121,6,74,63df5f97fbfb22f438de2cc36f08967bdd73fd78,Neural Motion Simulator Pushing the Limit of World Models in Reinforcement Learning,no,N3
+122,6,35,e48adf930e776b6a56e3389de32f99d43f10c600,"A Survey on Music Generation from Single-Modal, Cross-Modal, and Multi-Modal Perspectives",no,N2
+123,14,94,268d347e8a55b5eb82fb5e7d2f800e33c75ab18a,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,no,N3
+124,11,68,c7c41bc384afd858d5ec44712697ebfe4fff117c,AR-GRPO: Training Autoregressive Image Generation Models via Reinforcement Learning,no,N3
+125,9,200,0c452403a79f774da360934716f63191270fe0dc,Large-Scale Bidirectional Training for Zero-Shot Image Captioning,no,N3
+126,11,174,ae4777da2f510f459e6e87c174d86d2564024d35,Dream to Manipulate: Compositional World Models Empowering Robot Imitation Learning with Imagination,no,N3
+127,3,197,6568423cfaca7e24c88ea208cb0e67129e43aa9b,Image Augmentation Is All You Need: Regularizing Deep Reinforcement Learning from Pixels,no,N3
+128,11,175,4515d9ec91c61961acf1bf16b049d6b280209255,DreamPlan: Efficient Reinforcement Fine-Tuning of Vision-Language Planners via Video World Models,no,N3
+129,3,120,083e59cb7fb606f7666086a20e3f37b4bf5c2760,PruneVAR: Training-Free Acceleration of Visual Autoregressive Modeling via Two-Stage Redundancy Reduction,no,N3
+130,3,172,ad1875465522b1437b45db00cbeebc51daafe367,"Progressive Growing of GANs for Improved Quality, Stability, and Variation",no,N3
+131,5,127,69e76e16740ed69f4dc55361a3d319ac2f1293dd,Asynchronous Methods for Deep Reinforcement Learning,no,N1
+132,6,104,b70a4aaff4ea1f077ec99004faa1f8479ec8d4d8,OrchardWorld-Sim: Physics-Grounded Action-Conditioned World Models for Robotic Apple Harvesting in Digital Orchards,no,N3
+133,14,139,091b12a35e2731bffe801b2741b9c42e479bada2,Universal Image Restoration Pre-training via Masked Degradation Classification,no,N3
+134,12,143,e5050a4c1a310bce69ce10f9c8a2a281e4974d8c,RadioAR: Autoregressive Modeling for Accurate Radio Map Estimation,si,S2
+135,10,126,feb88ac48c04bd03b8b01c445cd4b2ffc68d0753,Progressive Supernet Training for Efficient Visual Autoregressive Modeling,no,N3
+136,8,116,1a7a761736808b1484ffddd12647f34f686522ea,Synthetic Singers: A Review of Deep-Learning-based Singing Voice Synthesis Approaches,no,N2
+137,8,95,ec840755867d3f5cf175cb57de963f042297f4ef,FACTS: A Factored State-Space Framework For World Modelling,no,N3
+138,9,12,fd8e6b51c53816ebda2f218baf2bd21b906dcbd5,Generative Physical AI in Vision: A Survey,no,N2
+139,12,174,a92d98081899dffed1ba7dcbc8fab263e58de1e8,ZipAR: Parallel Autoregressive Image Generation through Spatial Locality,no,N3
+140,7,25,08fcfc31c98203b18464c6054d1fb8631b70b04f,WildWorld: A Large-Scale Dataset for Dynamic World Modeling with Actions and Explicit State toward Generative ARPG,no,N1
+141,7,12,fdc795e6928d0b1bb150906cd9c4e57fe5615474,ADE: A Zero-Training Unlearning Method for Latent World Models,no,N3
+142,10,196,c2825808f46fe6ee508b286007e059c2e0540c84,ScaleWeaver: Weaving Efficient Controllable T2I Generation with Multi-Scale Reference Attention,no,N3
+143,3,139,b8f116cecb0f342985c865f42659a56b0bd62b9b,Tactile-Guided Robot Learning: From Representation Learning to Foundation Models,no,N2
+144,13,96,7222103eee2a0d4543b3feef256079977058d346,Learning State-Space Models of Dynamic Systems from Arbitrary Data using Joint Embedding Predictive Architectures,duda,D1
+145,4,63,dc52b09089704ebd6f471177474bc29741c50023,Fast Transformer Decoding: One Write-Head is All You Need,no,N3
+146,5,26,a3a7a2940e2c56aa96e87bb262c74e14cf114cbe,GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation,no,N3
+147,5,110,45567115bc7c494832455358b1ad2735b7fd9446,World-Action Models for Robot Learning and Control: A Survey,no,N2
+148,9,42,d93a27ac98f6e5be7ac1c3189988816dd70e7b86,Denoising with a Joint-Embedding Predictive Architecture,si,S2
+149,14,84,680c71be9fbfd2bc707eaec4c2473b5e4779b148,Group Critical-token Policy Optimization for Autoregressive Image Generation,no,N3
+150,9,153,3afbdb34709bc596fa19284a5aed75fe8e2328a8,VTBench: Evaluating Visual Tokenizers for Autoregressive Image Generation,si,S1
+151,13,184,db64ea958cd723627904ec75a6ecd0d4c374f80c,"Think Fast, Plan Selectively: Adaptive Deliberation for Efficient Data-Driven MPC",no,N3
+152,3,56,6c64ddd2190909de2c680dd18abc9b92e80c39f9,"Unified-IO 2: Scaling Autoregressive Multimodal Models with Vision, Language, Audio, and Action",duda,D3
+153,6,25,2c0697de3deccb0fb88ca6674cfa3648943a8b00,PixWizard: Versatile Image-to-Image Visual Assistant with Open-Language Instructions,no,N3
+154,10,86,46fc9e8cdcba7e149c775d1e90f5f710f4206499,DigitCode: Symbolic Tokenization of Hand Motion by Anatomical Units,si,S1
+155,6,150,1594dd6440e9cb528c580022ef5a781b23e69f12,Helpless infants are learning a foundation model,no,N2
+156,2,184,6dff73ea50eeafe4faa15de70eee3cb28228aaa6,MAPLE: Multimodal Mamba Agent for Event Based Policy With Adaptive Value Estimation,no,N3
+157,4,144,f710484b08c12f6ba8064585c407f7da42323393,Joint Embedding Predictive Architecture for autonomous vehicle safety and security: A comprehensive survey,no,N2
+158,3,45,178279e88ff79672e36b6c2778298ff91125cfa2,TRAP: Tail-aware Ranking Attack for World-Model Planning,no,N3
+159,13,74,68dea2e724317e09791d76a183c614f51a21a0ae,FLIP: Flow-Centric Generative Planning for General-Purpose Manipulation Tasks,duda,D2
+160,5,144,a8eeaa10c87f7ae7746ddd35eb20746c33d4b3fe,WorldWeaver: Generating Long-Horizon Video Worlds via Rich Perception,no,N3
+161,9,88,a609b98fa07cf8984162423e00f286b5b0656766,DisCo-Speech: Controllable Zero-Shot Speech Generation with A Disentangled Speech Codec,duda,D1
+162,1,144,7dd4d28614cb2d482e0463267692877c958f8e6a,Hallucination in World Models is Predictable and Preventable,no,N3
+163,11,79,81294508893b253564c821bb8d489e1192a00d30,VCE: Safe Autoregressive Image Generation via Visual Contrast Exploitation,no,N3
+164,5,20,606f236b88fa79cadd3e5e0b87f73ae5705621d4,Text-Driven Image Editing via Learnable Regions,no,N3
+165,9,100,5caa84d3419ce586fe296e421a23e6c90bf105ec,From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data,no,N2
+166,3,198,a57a42164155e20902149cde9f3d058330933d82,MIM-Refiner: A Contrastive Learning Boost from Intermediate Pre-Trained Representations,no,N3
+167,10,88,bc4119c314e72e5006cd008608e8476a85920c58,T2M-HiFiGPT: Generating High Quality Human Motion from Textual Descriptions with Residual Discrete Representations,si,S1
+168,12,108,017c81c59e851d6cbb9d435305abfce00e9fa0b6,Remembering What Matters for Long-Horizon Robotic World Models,no,N3
+169,7,177,6f1ba907c5b0895a570b915a2489e842ea38d0a5,From Image to Video: An Empirical Study of Diffusion Representations,no,N3
+170,4,52,e06c005e98281af455c454ce2478285f6f3afeca,Mastering Visual Continuous Control: Improved Data-Augmented Reinforcement Learning,no,N3
+171,14,159,39105983af026daa733b3939f4c669c79c054547,ReSim: Reliable World Simulation for Autonomous Driving,no,N3
+172,14,23,85fe8cb5cd1e9479b19d70edad352a477d1c4ba3,StyleAR: Customizing Multimodal Autoregressive Model for Style-Aligned Text-to-Image Generation,no,N3
+173,3,116,8277845f8230dfa1468b188b6e0943d5e9aeed18,Remote Sensing-Oriented World Model,no,N3
+174,2,187,23aa5694202c8ed111c2d54471d2df226b986370,Studying Image Tokenizers as Visual Languages in Unified Multimodal Models,si,S1
+175,14,164,ab9b25eba3b3a02b9e0a265b5d025b9794846c08,Audio-Sync Video Generation with Multi-Stream Temporal Control,no,N3
+176,14,113,5670e59032e9b70f5af366ef8641282c204b555e,Masked Modeling for Self-supervised Representation Learning on Vision and Beyond,no,N2
+177,6,145,885f8ff0661a155f0e370bbced92172232c9dc28,A Strong Baseline for Evaluating Vision Encoders in Multimodal Large Language Models,no,N3
+178,8,82,675f27d2cc7fd19d0c7d3802a37618175eafdce7,Masked Generative Nested Transformers with Decode Time Scaling,no,N3
+179,8,152,ef700496beeebf3e7630931798843c97f730f0f5,HACK++: Towards More Effective Head-Aware Key-Value Compression for Efficient Visual Autoregressive Modeling,no,N3
+180,2,176,488f04863ad90deac7f799237f79fb1b1ba4268d,"For Pre-Trained Vision Models in Motor Control, Not All Policy Learning Methods are Created Equal",no,N3

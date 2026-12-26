@@ -1,0 +1,180 @@
+{"n": 1, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos multimodales de audio"}
+{"n": 2, "decision": "no", "codigo": "N3", "piezas": "", "nota": "atención dispersa y KV-cache en generación autorregresiva"}
+{"n": 3, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo latente con simulación diferenciable"}
+{"n": 4, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "pérdida CTC entre vistas; no aclara si hay clases discretas"}
+{"n": 5, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia jerarquía de políticas y generalización"}
+{"n": 6, "decision": "no", "codigo": "N1", "piezas": "", "nota": "contrato de consistencia y verificación, no representación"}
+{"n": 7, "decision": "no", "codigo": "N1", "piezas": "", "nota": "benchmark de modelos de mundo en video"}
+{"n": 8, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "imitación con Wasserstein en espacio latente aprendido"}
+{"n": 9, "decision": "no", "codigo": "N2", "piezas": "", "nota": "artículo de posición sobre generación de video"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "propone estado latente con componentes simbólicos"}
+{"n": 11, "decision": "duda", "codigo": "D2", "piezas": "4", "nota": "sin resumen; modelos estocásticos orientados al valor"}
+{"n": 12, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "codificador VQ como componente; aporte es supervisión con lenguaje"}
+{"n": 13, "decision": "no", "codigo": "N3", "piezas": "", "nota": "atención lineal para generación autorregresiva"}
+{"n": 14, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ataques adversarios a agentes con modelo de mundo"}
+{"n": 15, "decision": "no", "codigo": "N3", "piezas": "", "nota": "adaptación optimista en tiempo de prueba"}
+{"n": 16, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de aprendizaje autosupervisado multimodal"}
+{"n": 17, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "estudio comparativo de unidades discretas de habla"}
+{"n": 18, "decision": "no", "codigo": "N2", "piezas": "", "nota": "introducción a compresión neuronal"}
+{"n": 19, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "difusión (DiT) como herramienta; aporte en datos y escala"}
+{"n": 20, "decision": "no", "codigo": "N3", "piezas": "", "nota": "búfer de repetición para RL continuo"}
+{"n": 21, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "estado latente con LLM y difusión; aporte es el sistema"}
+{"n": 22, "decision": "no", "codigo": "N3", "piezas": "", "nota": "cambia arquitectura: transformer en DreamerV3"}
+{"n": 23, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de Omni-MLLM"}
+{"n": 24, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de video y modelos de mundo en conducción"}
+{"n": 25, "decision": "no", "codigo": "N3", "piezas": "", "nota": "segmentación celular autosupervisada"}
+{"n": 26, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estrategias de adaptación rápida de políticas"}
+{"n": 27, "decision": "no", "codigo": "N1", "piezas": "", "nota": "benchmark de planificación procedimental"}
+{"n": 28, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA predice latentes con objetivo multipaso"}
+{"n": 29, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia aumentación adaptativa al preentrenar el codificador"}
+{"n": 30, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión sobre desaprendizaje, según el título"}
+{"n": 31, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ajuste fino para eliminar guía CFG"}
+{"n": 32, "decision": "no", "codigo": "N3", "piezas": "", "nota": "RL seguro con métodos lagrangianos en Dreamer"}
+{"n": 33, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión crítica, según el título"}
+{"n": 34, "decision": "no", "codigo": "N2", "piezas": "", "nota": "introducción conceptual a modelos de mundo"}
+{"n": 35, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "equilibra pérdidas de observación y recompensa; tipo no especificado"}
+{"n": 36, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelado de imágenes enmascaradas"}
+{"n": 37, "decision": "no", "codigo": "N3", "piezas": "", "nota": "imitación con interacción en línea y regularizador de datos"}
+{"n": 38, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de predicción de video, según el título"}
+{"n": 39, "decision": "no", "codigo": "N1", "piezas": "", "nota": "benchmark de física en video generado"}
+{"n": 40, "decision": "no", "codigo": "N3", "piezas": "", "nota": "VLM congelado con experiencia en contexto"}
+{"n": 41, "decision": "no", "codigo": "N1", "piezas": "", "nota": "protección de música contra IA generativa"}
+{"n": 42, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "difusión como herramienta; estudia generalización física y escala"}
+{"n": 43, "decision": "no", "codigo": "N3", "piezas": "", "nota": "modelo de mundo como simulador para postentrenar VLA"}
+{"n": 44, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "acopla MLLM con latente del modelo de mundo"}
+{"n": 45, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "representación de ráfagas; no aclara codificación ni pérdida"}
+{"n": 46, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "pensamientos musicales CLAP antes de tokens; codificación no especificada"}
+{"n": 47, "decision": "no", "codigo": "N2", "piezas": "", "nota": "artículo de posición sobre causalidad"}
+{"n": 48, "decision": "no", "codigo": "N3", "piezas": "", "nota": "infraestructura y escala de MBRL offline"}
+{"n": 49, "decision": "no", "codigo": "N3", "piezas": "", "nota": "orden de muestreo paralelo en generación autorregresiva"}
+{"n": 50, "decision": "duda", "codigo": "D3", "piezas": "1;5", "nota": "comprime embeddings y usa MaskGit; aporte es consistencia temporal"}
+{"n": 51, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de grandes modelos de audio"}
+{"n": 52, "decision": "no", "codigo": "N2", "piezas": "", "nota": "propuesta conceptual de modelos de mundo biomédicos"}
+{"n": 53, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia escala y prepreentrenamiento con MAE"}
+{"n": 54, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predicción del siguiente latente sin píxeles; pérdida no especificada"}
+{"n": 55, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de IA generativa en conducción"}
+{"n": 56, "decision": "no", "codigo": "N1", "piezas": "", "nota": "entorno y motor físico para RL"}
+{"n": 57, "decision": "no", "codigo": "N3", "piezas": "", "nota": "algoritmo actor-crítico para control continuo"}
+{"n": 58, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ajuste eficiente de ViT con pocos ejemplos"}
+{"n": 59, "decision": "no", "codigo": "N1", "piezas": "", "nota": "biblioteca de software"}
+{"n": 60, "decision": "no", "codigo": "N3", "piezas": "", "nota": "búsqueda automática de ataques adversarios"}
+{"n": 61, "decision": "no", "codigo": "N3", "piezas": "", "nota": "retroalimentación en lenguaje para imitación"}
+{"n": 62, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura Transformer"}
+{"n": 63, "decision": "no", "codigo": "N2", "piezas": "5", "nota": "revisión de tokenización discreta y VQ"}
+{"n": 64, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura de agregación de contexto"}
+{"n": 65, "decision": "no", "codigo": "N3", "piezas": "", "nota": "búfer de repetición para RL continuo"}
+{"n": 66, "decision": "no", "codigo": "N2", "piezas": "5", "nota": "revisión de VQGAN"}
+{"n": 67, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "MAE siamés con maestro; tipo de pérdida no especificado"}
+{"n": 68, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos fundacionales médicos"}
+{"n": 69, "decision": "no", "codigo": "N3", "piezas": "", "nota": "adaptación entre dominios con ensambles de dinámica"}
+{"n": 70, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estructura causal de transición para seguimiento visual"}
+{"n": 71, "decision": "no", "codigo": "N3", "piezas": "", "nota": "optimización conservadora para imitación"}
+{"n": 72, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de IA corpórea"}
+{"n": 73, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de IA generativa multimodal"}
+{"n": 74, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos de lenguaje hablado"}
+{"n": 75, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "difusión como herramienta; aporte es control de disposición"}
+{"n": 76, "decision": "no", "codigo": "N3", "piezas": "", "nota": "preentrena modelo de mundo con datos diversos"}
+{"n": 77, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "flujo invertible con latentes; no aclara si toca pieza"}
+{"n": 78, "decision": "no", "codigo": "N3", "piezas": "", "nota": "optimización de datos no etiquetados"}
+{"n": 79, "decision": "no", "codigo": "N2", "piezas": "1", "nota": "revisión de teoría de información y autosupervisión"}
+{"n": 80, "decision": "no", "codigo": "N2", "piezas": "", "nota": "perspectiva y revisión breve, sin experimentos"}
+{"n": 81, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia horizonte de planificación útil"}
+{"n": 82, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "objetivos contrastivos multivista; no aclara pieza"}
+{"n": 83, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión y perspectiva teórica"}
+{"n": 84, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "tokenizador VQ como objetivo de predicción enmascarada"}
+{"n": 85, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "propone difusión multinomial con modelo autorregresivo"}
+{"n": 86, "decision": "no", "codigo": "N3", "piezas": "", "nota": "condicionamiento múltiple, posiciones y atención"}
+{"n": 87, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura residual"}
+{"n": 88, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "destilación enmascarada por token; pérdida no especificada"}
+{"n": 89, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "centroides k-means como tokens; predice índices y píxeles"}
+{"n": 90, "decision": "no", "codigo": "N1", "piezas": "", "nota": "sin resumen; regularización de optimizador"}
+{"n": 91, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predictor auxiliar JEPA con SIGReg sobre estado oculto"}
+{"n": 92, "decision": "no", "codigo": "N3", "piezas": "", "nota": "codificador con atención a lenguaje sobre DreamerV3"}
+{"n": 93, "decision": "no", "codigo": "N2", "piezas": "", "nota": "estado del arte en difusión"}
+{"n": 94, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura fractal recursiva para generación por píxel"}
+{"n": 95, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura de codificador para RL"}
+{"n": 96, "decision": "no", "codigo": "N3", "piezas": "", "nota": "observaciones asíncronas y calendario de muestreo"}
+{"n": 97, "decision": "no", "codigo": "N3", "piezas": "", "nota": "datos y arquitectura para entornos heterogéneos"}
+{"n": 98, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de edición con difusión"}
+{"n": 99, "decision": "no", "codigo": "N3", "piezas": "", "nota": "locomoción con transiciones imaginadas como referencia"}
+{"n": 100, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "espacio de embedding contrastivo para detectar deepfakes; pieza no clara"}
+{"n": 101, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "flow matching como herramienta; aporte es arquitectura eficiente"}
+{"n": 102, "decision": "no", "codigo": "N3", "piezas": "", "nota": "modelo de video como plataforma de datos robóticos"}
+{"n": 103, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; modelos de mundo autosupervisados"}
+{"n": 104, "decision": "no", "codigo": "N3", "piezas": "", "nota": "aplicación de SimCLR a estacionamientos"}
+{"n": 105, "decision": "no", "codigo": "N3", "piezas": "", "nota": "política de caché KV en VAR"}
+{"n": 106, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "propone tokenizador discreto del espectro de la imagen"}
+{"n": 107, "decision": "no", "codigo": "N3", "piezas": "", "nota": "longitud de rollouts según incertidumbre"}
+{"n": 108, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de áreas de IA musical"}
+{"n": 109, "decision": "no", "codigo": "N2", "piezas": "5", "nota": "revisión de VQ en recomendadores"}
+{"n": 110, "decision": "duda", "codigo": "D3", "piezas": "4;5", "nota": "tokens VQGAN como base; aporte es RL con recompensa de diversidad"}
+{"n": 111, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de herramientas de generación musical"}
+{"n": 112, "decision": "no", "codigo": "N1", "piezas": "", "nota": "optimizador"}
+{"n": 113, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos de mundo en robótica"}
+{"n": 114, "decision": "no", "codigo": "N3", "piezas": "", "nota": "generación de compañeros diversos con trayectorias simuladas"}
+{"n": 115, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de capacidades de 200 trabajos"}
+{"n": 116, "decision": "no", "codigo": "N3", "piezas": "", "nota": "enmascaramiento para arquitectura híbrida CNN-Transformer"}
+{"n": 117, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título editorial no identifica el contenido"}
+{"n": 118, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "propone tokenizador discreto alineado con vocabulario del LLM"}
+{"n": 119, "decision": "no", "codigo": "N3", "piezas": "", "nota": "certificados de confianza para planificar"}
+{"n": 120, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "representación contenido-estilo con tokens de contenido cuantizados"}
+{"n": 121, "decision": "no", "codigo": "N3", "piezas": "", "nota": "predicción precisa del estado físico"}
+{"n": 122, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de generación musical"}
+{"n": 123, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura Vision Transformer y escala"}
+{"n": 124, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ajuste por RL de generadores autorregresivos"}
+{"n": 125, "decision": "no", "codigo": "N3", "piezas": "", "nota": "entrenamiento bidireccional a gran escala para descripciones"}
+{"n": 126, "decision": "no", "codigo": "N3", "piezas": "", "nota": "gemelo digital con Gaussian Splatting y simulador"}
+{"n": 127, "decision": "no", "codigo": "N3", "piezas": "", "nota": "aumentación de imágenes en RL"}
+{"n": 128, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ajuste de VLM con modelo de video"}
+{"n": 129, "decision": "no", "codigo": "N3", "piezas": "", "nota": "poda de capas para acelerar VAR"}
+{"n": 130, "decision": "no", "codigo": "N3", "piezas": "", "nota": "entrenamiento progresivo de GAN"}
+{"n": 131, "decision": "no", "codigo": "N3", "piezas": "", "nota": "entrenamiento asíncrono en RL"}
+{"n": 132, "decision": "no", "codigo": "N3", "piezas": "", "nota": "aplicación a cosecha robótica de manzanas"}
+{"n": 133, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "preentrenamiento combina clasificación y reconstrucción enmascarada"}
+{"n": 134, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokens continuos para evitar artefactos de cuantización"}
+{"n": 135, "decision": "no", "codigo": "N3", "piezas": "", "nota": "subredes de profundidad variable en VAR"}
+{"n": 136, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de síntesis de voz cantada"}
+{"n": 137, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura recurrente factorizada con memoria en grafo"}
+{"n": 138, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de generación con física"}
+{"n": 139, "decision": "no", "codigo": "N3", "piezas": "", "nota": "decodificación paralela para acelerar generación"}
+{"n": 140, "decision": "no", "codigo": "N1", "piezas": "", "nota": "conjunto de datos y benchmark"}
+{"n": 141, "decision": "no", "codigo": "N3", "piezas": "", "nota": "desaprendizaje en modelos de mundo latentes"}
+{"n": 142, "decision": "no", "codigo": "N3", "piezas": "", "nota": "atención de referencia para control en VAR"}
+{"n": 143, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de aprendizaje táctil"}
+{"n": 144, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA con ODE neuronal y pérdidas contractivas en latente"}
+{"n": 145, "decision": "no", "codigo": "N3", "piezas": "", "nota": "variante de atención para decodificar rápido"}
+{"n": 146, "decision": "no", "codigo": "N3", "piezas": "", "nota": "filtrado y refuerzo de demostraciones para VLA"}
+{"n": 147, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos mundo-acción"}
+{"n": 148, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "pérdida de difusión modela distribución por token continuo"}
+{"n": 149, "decision": "no", "codigo": "N3", "piezas": "", "nota": "RL sobre tokens críticos en generación autorregresiva"}
+{"n": 150, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "compara tokenizadores discretos con VAE continuos"}
+{"n": 151, "decision": "no", "codigo": "N3", "piezas": "", "nota": "alterna política rápida y planificación"}
+{"n": 152, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "tokeniza modalidades como herramienta; aporte es escala multimodal"}
+{"n": 153, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "DiT como base; aporte es asistente multitarea y datos"}
+{"n": 154, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "compara unidades y cuantizadores para tokenizar la mano"}
+{"n": 155, "decision": "no", "codigo": "N2", "piezas": "", "nota": "artículo de posición sobre cognición infantil"}
+{"n": 156, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura Mamba multimodal con cámaras de eventos"}
+{"n": 157, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de JEPA vehicular, según el título"}
+{"n": 158, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ataque de puerta trasera a planificación"}
+{"n": 159, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; planificación generativa centrada en flujo"}
+{"n": 160, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "difusión como base; aporte es consistencia en video largo"}
+{"n": 161, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "propone códec que desenreda y produce tokens contenido-prosodia"}
+{"n": 162, "decision": "no", "codigo": "N3", "piezas": "", "nota": "alucinación como problema de cobertura de datos"}
+{"n": 163, "decision": "no", "codigo": "N3", "piezas": "", "nota": "borrado de conceptos con DPO"}
+{"n": 164, "decision": "no", "codigo": "N3", "piezas": "", "nota": "edición de imágenes con regiones aprendidas"}
+{"n": 165, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de videos humanos para VLA"}
+{"n": 166, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "refina representaciones MIM con objetivo contrastivo; pieza no clara"}
+{"n": 167, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "compara RVQ-VAE con VQ-VAE para movimiento"}
+{"n": 168, "decision": "no", "codigo": "N3", "piezas": "", "nota": "gestión de contexto con tokenizador congelado"}
+{"n": 169, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "representaciones de difusión; compara imagen con video"}
+{"n": 170, "decision": "no", "codigo": "N3", "piezas": "", "nota": "RL sin modelo con aumentación de datos"}
+{"n": 171, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "transformer de difusión como base; aporte en datos y control"}
+{"n": 172, "decision": "no", "codigo": "N3", "piezas": "", "nota": "curación de datos para generación con estilo"}
+{"n": 173, "decision": "no", "codigo": "N3", "piezas": "", "nota": "tarea y benchmark en teledetección"}
+{"n": 174, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "compara tokenizadores de imagen y tamaño de vocabulario"}
+{"n": 175, "decision": "no", "codigo": "N3", "piezas": "", "nota": "video sincronizado con pistas de audio separadas"}
+{"n": 176, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelado enmascarado"}
+{"n": 177, "decision": "no", "codigo": "N1", "piezas": "", "nota": "métrica para evaluar codificadores visuales"}
+{"n": 178, "decision": "no", "codigo": "N3", "piezas": "", "nota": "escala de modelo variable al decodificar"}
+{"n": 179, "decision": "no", "codigo": "N3", "piezas": "", "nota": "compresión de caché KV en VAR"}
+{"n": 180, "decision": "no", "codigo": "N3", "piezas": "", "nota": "compara métodos de aprendizaje de políticas"}

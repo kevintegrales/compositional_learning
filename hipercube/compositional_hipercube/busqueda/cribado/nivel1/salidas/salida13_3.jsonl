@@ -1,0 +1,50 @@
+{"n": 101, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Memoria de prototipos para priors de forma"}
+{"n": 102, "decision": "si", "codigo": "S2", "piezas": "5;1;3", "nota": "Representación esparsa cuantizada DCT y predicción categórica"}
+{"n": 103, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Adaptador de refinamiento en arquitectura VAR"}
+{"n": 104, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Pérdida auxiliar de alineación acción-consecuencia en modelo latente"}
+{"n": 105, "decision": "no", "codigo": "N2", "piezas": "5", "nota": "Revisión de tokenizadores discretos"}
+{"n": 106, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Resumen ilegible"}
+{"n": 107, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Representación semántica más código estocástico con difusión"}
+{"n": 108, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen"}
+{"n": 109, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Destilación mediante codebook vectorial cuantizado"}
+{"n": 110, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción del siguiente chunk desde estado latente"}
+{"n": 111, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA de video y modelo de mundo latente"}
+{"n": 112, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Clustering de trayectorias con transporte óptimo"}
+{"n": 113, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara acciones latentes continuas con VQ"}
+{"n": 114, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "CPC: predicción latente con pérdida contrastiva"}
+{"n": 115, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen"}
+{"n": 116, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "Etiquetas CTC greedy sobre embeddings para alinear voz"}
+{"n": 117, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Plataforma de investigación y benchmarks"}
+{"n": 118, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Beta-VAE con optimización robusta para metas"}
+{"n": 119, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-GAN como herramienta para detección OOD"}
+{"n": 120, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Objetivo auxiliar distribucional para modelo de mundo"}
+{"n": 121, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "RL como pérdida frente a MLE sobre tokens"}
+{"n": 122, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Modelos de mundo JEPA; estudia capacidad del predictor"}
+{"n": 123, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Estudia jerarquía de tokens discretos para control"}
+{"n": 124, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códigos latentes discretos para síntesis de programas"}
+{"n": 125, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Reconstrucción visual latente en MLLM"}
+{"n": 126, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Códec de voz semántico simplificado"}
+{"n": 127, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de mundo"}
+{"n": 128, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Marco que integra varias técnicas de cuantización"}
+{"n": 129, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Teoría sobre equivarianza; experimentos no claros"}
+{"n": 130, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen"}
+{"n": 131, "decision": "duda", "codigo": "D2", "piezas": "3", "nota": "Sin resumen; principio de estimación"}
+{"n": 132, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente para monitorear fallos"}
+{"n": 133, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Evalúa features profundas como métrica perceptual"}
+{"n": 134, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Añade pérdida de regresión auxiliar al modelo de mundo"}
+{"n": 135, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantización vectorial guiada por movimiento"}
+{"n": 136, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Benchmark de generación de video"}
+{"n": 137, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 138, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Decision Transformer multijuego; piezas no detalladas"}
+{"n": 139, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens globales en autoencoder cuantizado"}
+{"n": 140, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dinámica de aprendizaje en SSL conjunto"}
+{"n": 141, "decision": "si", "codigo": "S1", "piezas": "4;3", "nota": "Flujo para predecir vectores continuos frente a difusión"}
+{"n": 142, "decision": "si", "codigo": "S2", "piezas": "", "nota": "Propone acciones representadas como imágenes"}
+{"n": 143, "decision": "duda", "codigo": "D3", "piezas": "4;1", "nota": "VAE de video y difusión para texto a video"}
+{"n": 144, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Invarianza y dinámica inversa en JEPA"}
+{"n": 145, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Imitación con modelos preentrenados e interacción online"}
+{"n": 146, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa tokenizador preentrenado para segmentar WSI"}
+{"n": 147, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Transferencia entre tareas en RL basado en modelos"}
+{"n": 148, "decision": "duda", "codigo": "D1", "piezas": "5;3", "nota": "Q autorregresiva discreta con dinámica tokenizada"}
+{"n": 149, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Post-entrenamiento RL de VLA con simulador"}
+{"n": 150, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura Mamba para generación autorregresiva"}

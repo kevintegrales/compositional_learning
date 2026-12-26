@@ -1,0 +1,50 @@
+{"n": 51, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura con contexto largo para difusión de mundo"}
+{"n": 52, "decision": "si", "codigo": "S2", "piezas": "1;4;5", "nota": "Diseña tokens continuos de alta dimensión con flow matching"}
+{"n": 53, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Autoencoders discretos autorregresivos para música cruda"}
+{"n": 54, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Genera representaciones SSL para condicionar generador"}
+{"n": 55, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Posición relativa continua frente a índices en rejilla"}
+{"n": 56, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokenizador con asignación adaptativa de primitivas de codebook"}
+{"n": 57, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Distancia de rasgos lentos en latente JEPA"}
+{"n": 58, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 59, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokens visuales morph de doble propósito"}
+{"n": 60, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Acopla modelo de mundo con simulación diferenciable"}
+{"n": 61, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens de contenido mediante VQ con restricciones"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador discreto dual para EEG"}
+{"n": 63, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Discretiza video a tokens textuales vía codebook"}
+{"n": 64, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Acoplamiento entre MLLM y modelo de mundo"}
+{"n": 65, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Sustituye VQ por ruido; compara con STE"}
+{"n": 66, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Evalúa tokenizadores de acciones y propone LipVQ-VAE"}
+{"n": 67, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "VQ jerárquico de acciones frente a k-means y difusión"}
+{"n": 68, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Añade cuantización vectorial para robustez"}
+{"n": 69, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Artículo de posición"}
+{"n": 70, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción latente tipo JEPA sobre memoria de mapas"}
+{"n": 71, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "PQ con dropout para tasa variable"}
+{"n": 72, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Restricción de política sobre TD-MPC"}
+{"n": 73, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Contexto añadido al modelo de mundo de Dreamer"}
+{"n": 74, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Eficiencia de reconstrucción parcial en MIM"}
+{"n": 75, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE como herramienta; aporte principal es dataset"}
+{"n": 76, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Asignación adaptativa de tokens, cuello de botella variable"}
+{"n": 77, "decision": "si", "codigo": "S2", "piezas": "1;4", "nota": "Cambia prior del VAE para secuencias continuas"}
+{"n": 78, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Horizonte adaptativo con simulación diferenciable"}
+{"n": 79, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "Cabeza shortcut para tokens continuos sin cuantizar"}
+{"n": 80, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión de políticas en modelos de mundo latentes"}
+{"n": 81, "decision": "no", "codigo": "N3", "piezas": "", "nota": "MBRL multiagente con comunicación"}
+{"n": 82, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Pérdida contrastiva con score matching"}
+{"n": 83, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ para separar estilos en detección de frases"}
+{"n": 84, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Preentrenamiento solo imagen; estudia datos y supervisión"}
+{"n": 85, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Benchmark de causalidad en video"}
+{"n": 86, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Flujo óptico como representación de acción"}
+{"n": 87, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Restricción de sensibilidad a acciones en latentes"}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens discretos unificados de voz"}
+{"n": 89, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Certificado de confianza para modelos de mundo"}
+{"n": 90, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Agrupa tokens en parches para predicción autorregresiva"}
+{"n": 91, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Entropía cruzada frente a MSE en funciones de valor"}
+{"n": 92, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; combina tokenizadores VQ-VAE y difusión"}
+{"n": 93, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión con MAR; aporte arquitectónico"}
+{"n": 94, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Mejora estimador straight-through en VQ"}
+{"n": 95, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Latente conjunto video-acción con cabezas de difusión"}
+{"n": 96, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokens alineados a objetos, menos tokens latentes"}
+{"n": 97, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión de trayectorias completas como modelo de mundo"}
+{"n": 98, "decision": "si", "codigo": "S2", "piezas": "", "nota": "Impone estructura de grupo al espacio latente"}
+{"n": 99, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Nuevo tokenizador de video en tokens discretos"}
+{"n": 100, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenización discreta por VQ residual de señal nanoporo"}

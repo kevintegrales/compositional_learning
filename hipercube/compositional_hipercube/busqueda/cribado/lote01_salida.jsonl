@@ -1,0 +1,100 @@
+{"n": 1, "decision": "si", "codigo": "S1", "piezas": "2;5;1", "nota": "Compara representaciones discretas y continuas en RL"}
+{"n": 2, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "World model sobre códigos VQ-VAE"}
+{"n": 3, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de anticipación de acciones"}
+{"n": 4, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Llaves cuantizadas permiten atención lineal"}
+{"n": 5, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "wav2vec 2.0 aplicado; no menciona cuantización"}
+{"n": 6, "decision": "si", "codigo": "S1", "piezas": "1;5", "nota": "Compara modelos de entropía y códigos discretos/continuos"}
+{"n": 7, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Compara reconstrucción y contraste; pieza incierta"}
+{"n": 8, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Autodestilación; no se ve la pieza"}
+{"n": 9, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Compresión de features y decisiones discretas"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Difusión en píxeles con flow matching"}
+{"n": 11, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Video comprimido a texto"}
+{"n": 12, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "De-discretiza trayectorias; continuo frente a vocabulario"}
+{"n": 13, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "World model con latentes categóricos"}
+{"n": 14, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión y teoría sobre funciones de pérdida"}
+{"n": 15, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Tokenizador discreto; compara prior AR y espacial"}
+{"n": 16, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Conjunto de datos molecular"}
+{"n": 17, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de aprendizaje autosupervisado"}
+{"n": 18, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia arquitectura y escala del encoder"}
+{"n": 19, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones implícitas latentes"}
+{"n": 20, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "World model sin detalle de representación"}
+{"n": 21, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Modalidades como tokens discretos"}
+{"n": 22, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de estimación de distancia"}
+{"n": 23, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador de video y acciones latentes"}
+{"n": 24, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia arquitectura Transformer para imágenes"}
+{"n": 25, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Salida como heatmap de probabilidad multimodal"}
+{"n": 26, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Biblioteca de software"}
+{"n": 27, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara cuantizar y no cuantizar audio"}
+{"n": 28, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara métodos de cuantización vectorial"}
+{"n": 29, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Artículo de posición"}
+{"n": 30, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Prototipos semánticos como asignaciones"}
+{"n": 31, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador discreto de imágenes para LLM"}
+{"n": 32, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Colapso dimensional de embeddings"}
+{"n": 33, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Entropía cruzada frente a MSE en valor"}
+{"n": 34, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara estimadores para neuronas estocásticas binarias"}
+{"n": 35, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aumento de datos y ensambles de voz"}
+{"n": 36, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Latentes VQ para generar series"}
+{"n": 37, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Plataforma para compartir datos"}
+{"n": 38, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de world models en edge"}
+{"n": 39, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice queries latentes con encoder EMA"}
+{"n": 40, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Fusión de features acústicos"}
+{"n": 41, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Prototipos en espacio hiperesférico"}
+{"n": 42, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de dinámica latente orientado a tarea"}
+{"n": 43, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Compresión aprendida optimizando latentes y bitrate"}
+{"n": 44, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Compara entropía cruzada y pérdida cuadrática"}
+{"n": 45, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Localiza conceptos en modelos autorregresivos visuales"}
+{"n": 46, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Informe de avance de proyecto"}
+{"n": 47, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de aprendizaje por imitación"}
+{"n": 48, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Autoencoder esparso guiado por geometría"}
+{"n": 49, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Features VQ-VAE para agrupar imágenes"}
+{"n": 50, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Código de acción latente continuo"}
+{"n": 51, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Codebook composicional para acciones latentes"}
+{"n": 52, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Recuerda y regresa a estados visitados"}
+{"n": 53, "decision": "si", "codigo": "S2", "piezas": "5;1;4", "nota": "Códec de difusión con cuantizador híbrido"}
+{"n": 54, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Predicción multimodal de trayectorias y poses"}
+{"n": 55, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Distribución de trayectorias futuras"}
+{"n": 56, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia minado de positivos"}
+{"n": 57, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Predicción estocástica con intención latente"}
+{"n": 58, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Outpainting con codebook VQGAN"}
+{"n": 59, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Perturbaciones adversarias, sin representación propia"}
+{"n": 60, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Histogram loss frente a regresión"}
+{"n": 61, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "Profundidad como clasificación en bins"}
+{"n": 62, "decision": "si", "codigo": "S1", "piezas": "1;5", "nota": "Tokenizador 1D compacto frente a 2D"}
+{"n": 63, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Cuello de información; no menciona experimentos"}
+{"n": 64, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Embeddings de series alineados a prototipos"}
+{"n": 65, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes con flujo óptico"}
+{"n": 66, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Espacio canónico; no dice cómo se predice"}
+{"n": 67, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia estructura en detección 3D"}
+{"n": 68, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Reduce tokens visuales en modelos autorregresivos"}
+{"n": 69, "decision": "si", "codigo": "S1", "piezas": "1;4", "nota": "Compara presupuesto de tokens y cuello variacional"}
+{"n": 70, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regresión a espacio canónico semántico"}
+{"n": 71, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Pérdida para autoencoders esparsos"}
+{"n": 72, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Modelo VAE de música"}
+{"n": 73, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Prototipos con inferencia variacional"}
+{"n": 74, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Evalúa intervención en autoencoders esparsos"}
+{"n": 75, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia escala de RL en world model"}
+{"n": 76, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones según reglas de bootstrapping"}
+{"n": 77, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "VAE aprende distribución de trayectorias"}
+{"n": 78, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sobre péptidos antimicrobianos"}
+{"n": 79, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Modelo de contexto para símbolos cuantizados"}
+{"n": 80, "decision": "si", "codigo": "S1", "piezas": "1", "nota": "VAE con MDL frente a estándar"}
+{"n": 81, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representación de ocupación semántica intermedia"}
+{"n": 82, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Vocabulario visual discreto"}
+{"n": 83, "decision": "si", "codigo": "S2", "piezas": "1;6", "nota": "Diccionario de patrones musicales con código esparso"}
+{"n": 84, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "JEPA y destilación de trayectorias multimodales"}
+{"n": 85, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Reporte de competencia"}
+{"n": 86, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Atención para estimar altura y edad"}
+{"n": 87, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Transformadas aprendidas con cuantización"}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización de producto diferenciable de embeddings"}
+{"n": 89, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia aumento de datos"}
+{"n": 90, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Geometría de MSE en flow matching"}
+{"n": 91, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Dinámica multimodal con mezcla de expertos"}
+{"n": 92, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Recuerda estados y regresa antes de explorar"}
+{"n": 93, "decision": "si", "codigo": "S2", "piezas": "6;5", "nota": "Colisiones exactas de bitstreams"}
+{"n": 94, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones aprendidas sin supervisión"}
+{"n": 95, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Autoencoder discreto de deltas estocásticos"}
+{"n": 96, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Regresión decodificada con entropía cruzada"}
+{"n": 97, "decision": "no", "codigo": "N3", "piezas": "", "nota": "wav2vec para contornos articulatorios"}
+{"n": 98, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Benchmark de manipulación"}
+{"n": 99, "decision": "si", "codigo": "S2", "piezas": "4;1", "nota": "Colapso posterior en VAE de trayectorias"}
+{"n": 100, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokenizador entrenado con latentes corruptos"}

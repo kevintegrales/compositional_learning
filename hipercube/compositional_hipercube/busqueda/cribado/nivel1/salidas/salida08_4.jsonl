@@ -1,0 +1,50 @@
+{"n": 151, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; RL basado en modelo con distractores"}
+{"n": 152, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compresión de caché KV en VAR"}
+{"n": 153, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Verosimilitud discreta por conteo sobre latentes VQ"}
+{"n": 154, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de mundo JEPA"}
+{"n": 155, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokenizador que estudia dimensionalidad latente"}
+{"n": 156, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Escalado de modelo multimodal basado en tokens"}
+{"n": 157, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Modelo de mundo offline para carreras"}
+{"n": 158, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Tokenizador de proteínas con flow matching"}
+{"n": 159, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Tokenizador unificado para comprensión y reconstrucción"}
+{"n": 160, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Posición y revisión sobre causalidad"}
+{"n": 161, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Codebook VQ frente a k-means"}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones predictivas multiescala en GCRL"}
+{"n": 163, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Espacio latente consciente de valor para planificar"}
+{"n": 164, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokens wavelet con barrido de presupuesto latente"}
+{"n": 165, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Aprendizaje de acciones latentes multipaso"}
+{"n": 166, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 167, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Difusión latente como base para INR"}
+{"n": 168, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Conjunto de datos hiperespectral"}
+{"n": 169, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelo de mundo con completado de nubes"}
+{"n": 170, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Corrige tokens muestreados en paralelo"}
+{"n": 171, "decision": "si", "codigo": "S2", "piezas": "3;4", "nota": "Distribución discreta conjunta sobre píxeles"}
+{"n": 172, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "VQ con topología de mapa autoorganizado"}
+{"n": 173, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "Tokens continuos con flow matching en lugar de VQ"}
+{"n": 174, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokens visuales discretos para RL"}
+{"n": 175, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara métodos de cuantización vectorial"}
+{"n": 176, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Variable latente para mapeo uno a muchos"}
+{"n": 177, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Escalado de difusión discreta multimodal"}
+{"n": 178, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión con espacio de estados para memoria"}
+{"n": 179, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Niveles de ruido variables en difusión audiovisual"}
+{"n": 180, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Escala y datos en preentrenamiento"}
+{"n": 181, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Añade rasgos cuantizados al modelo de habla"}
+{"n": 182, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos autorregresivos de visión"}
+{"n": 183, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Analiza autodestilación de parches enmascarados"}
+{"n": 184, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Segmentos de preacción en esqueletos"}
+{"n": 185, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Estructura aditiva en espacio de acciones latentes"}
+{"n": 186, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Codebooks por parte para movimiento"}
+{"n": 187, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "JEPA con regularizador gaussiano del latente"}
+{"n": 188, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Dispersidad de pesos y tokens para eficiencia"}
+{"n": 189, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Ruido impuesto en embeddings continuos autorregresivos"}
+{"n": 190, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Claves cuantizadas para atención lineal"}
+{"n": 191, "decision": "si", "codigo": "S2", "piezas": "2;5", "nota": "Guía por esperanza cuantizada en difusión discreta"}
+{"n": 192, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Supervisión de tokens no enmascarados en MIM"}
+{"n": 193, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Analiza tokens de imagen y modelos preentrenados"}
+{"n": 194, "decision": "si", "codigo": "S1", "piezas": "3;4", "nota": "Compara autorregresión y difusión como preentrenamiento"}
+{"n": 195, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de seguridad en modelos de mundo"}
+{"n": 196, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Codebooks separados por fuente sonora"}
+{"n": 197, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenización genómica con cuantización residual"}
+{"n": 198, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Codificador visual de estado para modelos de mundo"}
+{"n": 199, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 200, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Representación de frase en vector de longitud fija"}

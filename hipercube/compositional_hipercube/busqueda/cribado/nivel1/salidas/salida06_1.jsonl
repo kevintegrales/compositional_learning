@@ -1,0 +1,50 @@
+{"n": 1, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone tokenizador causal 1D con decodificador MeanFlow"}
+{"n": 2, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia agregación de tokens de parches en MIM"}
+{"n": 3, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Compara Feature Quantization, VQ-VAE y AE post-cuantizado"}
+{"n": 4, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; título sugiere abstracción aprendida"}
+{"n": 5, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Explora varias representaciones latentes discretas como condición autorregresiva"}
+{"n": 6, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Diccionario dinámico contrastivo; no queda claro si toca pieza"}
+{"n": 7, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo del mundo con representaciones comprimidas, sin detalles"}
+{"n": 8, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Estudio de trabajos publicados, sin experimentos propios"}
+{"n": 9, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Compara predicción latente con reconstrucción de píxeles"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Estudia tokenizadores discretos y robustez a tokens erróneos"}
+{"n": 11, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sobre transferencia de estilo"}
+{"n": 12, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Códec con enmascaramiento de tokens y presupuesto de bits"}
+{"n": 13, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Evalúa representaciones por objetos; piezas no claras"}
+{"n": 14, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia contexto de demostraciones para elegir acciones"}
+{"n": 15, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivos latentes en modelo del mundo; codificación no descrita"}
+{"n": 16, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa difusión latente como herramienta de segmentación"}
+{"n": 17, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 18, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Prototipos no paramétricos para aprendizaje autosupervisado"}
+{"n": 19, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "VQ-VAE: códigos discretos frente a continuos"}
+{"n": 20, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Sostiene que representación discreta de política es crítica"}
+{"n": 21, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; modelado generativo enmascarado por objetos"}
+{"n": 22, "decision": "si", "codigo": "S2", "piezas": "1;4", "nota": "Analiza cuello de botella en modelos latentes discretos"}
+{"n": 23, "decision": "si", "codigo": "S1", "piezas": "4;3", "nota": "Espacio de diseño de enmascarados y difusión"}
+{"n": 24, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa VAE como herramienta en modelo del mundo"}
+{"n": 25, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Asistente imagen a imagen; estudia tareas y arquitectura"}
+{"n": 26, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone cuantización vectorial jerárquica"}
+{"n": 27, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenización de ítems con FSQ"}
+{"n": 28, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia eficiencia y arquitectura de generación de video"}
+{"n": 29, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones por objetos en modelo del mundo"}
+{"n": 30, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Marco generativo adversarial; no claro si toca piezas"}
+{"n": 31, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Tokeniza con VQVAE y predice con difusión discreta"}
+{"n": 32, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Usa flow matching y variable latente de intención"}
+{"n": 33, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Compara cuatro estrategias de tokenización"}
+{"n": 34, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia recuperación de memoria episódica"}
+{"n": 35, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de generación musical"}
+{"n": 36, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokenizador con presupuesto reducido, discreto y continuo"}
+{"n": 37, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Teoría de objetivos; no queda claro si experimenta"}
+{"n": 38, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa difusión latente para marcas de agua"}
+{"n": 39, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento de síntesis visual; tokens no descritos"}
+{"n": 40, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone representaciones discretas jerárquicas de imágenes"}
+{"n": 41, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Destilación y entrenamiento de transformers de visión"}
+{"n": 42, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia memoria bajo observabilidad parcial"}
+{"n": 43, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa VQGAN como componente para generar terrenos"}
+{"n": 44, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Propone VQ-VAE 3D y difusión vectorial cuantizada"}
+{"n": 45, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 46, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 47, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aceleración por selección de tokens en modelo del mundo"}
+{"n": 48, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone fusión de tokens y cuantización LFQ"}
+{"n": 49, "decision": "duda", "codigo": "D2", "piezas": "1", "nota": "Sin resumen; códec con tasa de cuadros dinámica"}
+{"n": 50, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aprende la actualización de planes, no representación"}

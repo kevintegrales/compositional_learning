@@ -1,0 +1,50 @@
+{"n": 151, "decision": "no", "codigo": "N3", "piezas": "", "nota": "RL seguro offline-a-online con modelos de mundo"}
+{"n": 152, "decision": "duda", "codigo": "D1", "piezas": "5;4", "nota": "Transformer generativo autorregresivo para PDE; tokenización no indicada"}
+{"n": 153, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "Usa tokenizador y difusión para editar canciones"}
+{"n": 154, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Compara nubes de puntos y RGB-D como entrada"}
+{"n": 155, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "SSL con agrupamiento de parches de eventos"}
+{"n": 156, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión crítica sin experimentos"}
+{"n": 157, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Genera audio muestra a muestra; pérdida no indicada"}
+{"n": 158, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Posición sobre modelos de mundo biomédicos"}
+{"n": 159, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Control JEPA de PDE con distancia latente"}
+{"n": 160, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "SSL contextual con modelo de mundo"}
+{"n": 161, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Cambia objetivos de predicción latente con estados físicos"}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA centrado en objetos multivista"}
+{"n": 163, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Agentes LLM sintetizan políticas desde código"}
+{"n": 164, "decision": "duda", "codigo": "D1", "piezas": "5;4", "nota": "Estado latente espacial con predicciones MaskGIT"}
+{"n": 165, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantiza espacio de estilo con codebook"}
+{"n": 166, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Slot Attention con queries aprendibles"}
+{"n": 167, "decision": "duda", "codigo": "D1", "piezas": "5;3", "nota": "Modelo de mundo GPT con predicción de tokens"}
+{"n": 168, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Restricción topológica en cuantización FSQ y VQ"}
+{"n": 169, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Mantiene varias hipótesis latentes en Dreamer"}
+{"n": 170, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Modelo generativo 3D de cerebro"}
+{"n": 171, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Abstracciones como grafo aprendido para planificar"}
+{"n": 172, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokenización triplano con menos tokens"}
+{"n": 173, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Recompensas definidas en espacio de códigos discretos"}
+{"n": 174, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Codebook discreto frente a SSL continuo"}
+{"n": 175, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Benchmark de robustez con datos sintéticos"}
+{"n": 176, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Propuesta de posición sin experimentos visibles"}
+{"n": 177, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sobre pérdida de plasticidad"}
+{"n": 178, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantización vectorial jerárquica espaciotemporal"}
+{"n": 179, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Condiciona dinámica latente con morfología"}
+{"n": 180, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Codebook VQ secundario en representación 3D"}
+{"n": 181, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión según título"}
+{"n": 182, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Codebook de composiciones para nubes de puntos"}
+{"n": 183, "decision": "duda", "codigo": "D2", "piezas": "3", "nota": "Teoría sobre representación; experimentos no claros"}
+{"n": 184, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Enrutamiento adaptativo entre política y planificación"}
+{"n": 185, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "PixelCNN condicional; verosimilitud sobre píxeles"}
+{"n": 186, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VAR como herramienta de restauración facial"}
+{"n": 187, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Guía con metadatos discretos y continuos"}
+{"n": 188, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Vocabulario de árboles de cómputo como tokens"}
+{"n": 189, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VAR para generación controlable"}
+{"n": 190, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Artículo de posición sobre generación de video"}
+{"n": 191, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokeniza el espectro wavelet de imágenes"}
+{"n": 192, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Representación de imagen para modelo autorregresivo"}
+{"n": 193, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Separa latentes y ajusta pérdidas de flujo"}
+{"n": 194, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Cambia objetivo a CPC en modelo de mundo"}
+{"n": 195, "decision": "duda", "codigo": "D1", "piezas": "1;5", "nota": "Compresión generativa con distintos bitrates"}
+{"n": 196, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Espacio latente compartido y modelado enmascarado"}
+{"n": 197, "decision": "si", "codigo": "S2", "piezas": "", "nota": "Pérdida de bisimulación para entrenar encoder"}
+{"n": 198, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens de voz gruesos de tasa controlable"}
+{"n": 199, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de inpainting con difusión"}
+{"n": 200, "decision": "no", "codigo": "N2", "piezas": "5", "nota": "Marco de organización sin experimentos visibles"}

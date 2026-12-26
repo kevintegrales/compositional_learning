@@ -1,0 +1,50 @@
+{"n": 151, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "latente JEPA sin decodificador para acción"}
+{"n": 152, "decision": "no", "codigo": "N3", "piezas": "", "nota": "adaptación entre dominios con modelos de mundo"}
+{"n": 153, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "espacio latente binario y difusión binaria"}
+{"n": 154, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "consistencia temporal latente como representación"}
+{"n": 155, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "códigos aprendidos con cuello de botella en audio"}
+{"n": 156, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "regularización gaussiana correlacionada de embeddings"}
+{"n": 157, "decision": "no", "codigo": "N3", "piezas": "", "nota": "usa características de difusión para correspondencia"}
+{"n": 158, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "trayectorias como tokens discretos"}
+{"n": 159, "decision": "si", "codigo": "S1", "piezas": "1;4", "nota": "autoencoder frente a variacional; estructura del latente"}
+{"n": 160, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "difusión en latente comprimido de autoencoder"}
+{"n": 161, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "objetivos autosupervisados en modelo autorregresivo"}
+{"n": 162, "decision": "si", "codigo": "S1", "piezas": "4;5", "nota": "difusión frente a autorregresión de prosodia cuantizada"}
+{"n": 163, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión sin experimentos propios"}
+{"n": 164, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "codec con único codebook binario"}
+{"n": 165, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización residual con rotación para habilidades"}
+{"n": 166, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "transiciones latentes residuales en modelo de mundo"}
+{"n": 167, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia heterogeneidad de arquitecturas"}
+{"n": 168, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "usa difusión para corregir tokens generados"}
+{"n": 169, "decision": "no", "codigo": "N1", "piezas": "", "nota": "datos sintéticos para segmentación"}
+{"n": 170, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título sobre replay recurrente"}
+{"n": 171, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "FSQ para resistir ruido"}
+{"n": 172, "decision": "no", "codigo": "N3", "piezas": "", "nota": "método de entrenamiento progresivo de GAN"}
+{"n": 173, "decision": "no", "codigo": "N3", "piezas": "", "nota": "acelera modelo de mundo con arquitectura SSM"}
+{"n": 174, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "inferencia activa con modelo de mundo"}
+{"n": 175, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión sin experimentos propios"}
+{"n": 176, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantización residual frente a codebook único"}
+{"n": 177, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "auditoría causal; limita tokenizador de modelo astronómico"}
+{"n": 178, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo latente contrastivo multiagente"}
+{"n": 179, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "consistencia cíclica con acciones latentes"}
+{"n": 180, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; destilación en video enmascarado"}
+{"n": 181, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión sin experimentos propios"}
+{"n": 182, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA multimodal para dinámica submarina"}
+{"n": 183, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de dinámica latente con restricciones"}
+{"n": 184, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "codebook VQGAN para generar espectrogramas"}
+{"n": 185, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "usa tokenizador existente para síntesis de vistas"}
+{"n": 186, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; embeddings para planificación JEPA"}
+{"n": 187, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "estudia tasa-distorsión de tokenizadores"}
+{"n": 188, "decision": "duda", "codigo": "D3", "piezas": "1", "nota": "usa VAE; aporta descomposición del modelo"}
+{"n": 189, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "representación de dinámica desde pares de videos"}
+{"n": 190, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "representación compacta predicha junto con política"}
+{"n": 191, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "difusión para aumentar trayectorias"}
+{"n": 192, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "predice tokens visuales discretos enmascarados"}
+{"n": 193, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "convierte regresión en formulación de clasificación"}
+{"n": 194, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "índice por cuantización vectorial en streaming"}
+{"n": 195, "decision": "no", "codigo": "N3", "piezas": "", "nota": "modelo de fundación para observación terrestre"}
+{"n": 196, "decision": "no", "codigo": "N3", "piezas": "", "nota": "destilación para ViT ligeros"}
+{"n": 197, "decision": "no", "codigo": "N3", "piezas": "", "nota": "aumento de datos en RL"}
+{"n": 198, "decision": "no", "codigo": "N3", "piezas": "", "nota": "refinamiento contrastivo de modelos MIM"}
+{"n": 199, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "tokens discretos frente a continuos en habla"}
+{"n": 200, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantización vectorial residual para compresión"}

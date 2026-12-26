@@ -1,0 +1,50 @@
+{"n": 51, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia escala y datos no curados en autosupervisión"}
+{"n": 52, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Representaciones semánticas y físicas en RSSM"}
+{"n": 53, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Posición y propuesta de arquitectura sin experimentos"}
+{"n": 54, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura Mamba para variaciones en modelo del mundo"}
+{"n": 55, "decision": "no", "codigo": "N3", "piezas": "", "nota": "RL basado en modelo en robots, optimización en línea"}
+{"n": 56, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Visión y propuesta sobre creación artística simbiótica"}
+{"n": 57, "decision": "si", "codigo": "S1", "piezas": "5;3;4", "nota": "Representaciones continuas con difusión frente a tokens discretos"}
+{"n": 58, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone tokens discretos residuales para respuestas de sala"}
+{"n": 59, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Revisión con experimentos sobre tokens y compresión"}
+{"n": 60, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización vectorial para comprimir caché KV"}
+{"n": 61, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Códec neuronal espectral; cuantizador no descrito"}
+{"n": 62, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 63, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Predicción de embeddings frente a reconstrucción de coordenadas"}
+{"n": 64, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Asignación adaptativa de tokens según redundancia temporal"}
+{"n": 65, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Red de submetas reemplaza búsqueda jerárquica"}
+{"n": 66, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa Stable Diffusion como base para control espacial"}
+{"n": 67, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Ensamble de dinámicas latentes con incertidumbre"}
+{"n": 68, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenización como conjunto y difusión discreta"}
+{"n": 69, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone cuantización vectorial residual frente a escalar"}
+{"n": 70, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Identificadores discretos de nodos con VQ"}
+{"n": 71, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara cuantizadores, generadores y latentes continuos"}
+{"n": 72, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Tokens continuos con pérdida de flow matching"}
+{"n": 73, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara aproximaciones de cuantización en compresión"}
+{"n": 74, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Predice estado físico; estudia precisión del modelo"}
+{"n": 75, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Extiende texto a imagen hacia video"}
+{"n": 76, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa códec neuronal y difusión latente para canto"}
+{"n": 77, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Optimiza ruido inicial de modelos de difusión"}
+{"n": 78, "decision": "duda", "codigo": "D2", "piezas": "3", "nota": "Teoría; no queda claro si hay experimentos"}
+{"n": 79, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Explora estrategias de cuantización de series temporales"}
+{"n": 80, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokenizador híbrido con presupuesto adaptativo de tokens"}
+{"n": 81, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone VQ diferenciable"}
+{"n": 82, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Página de editorial de libros"}
+{"n": 83, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Introduce tokens visuales discretos como plan intermedio"}
+{"n": 84, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Compresor neuronal; estudia transferencia entre modalidades"}
+{"n": 85, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Codificador de bisimulación con latente reducido"}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "6;5", "nota": "Aprende modelo del mundo como programas"}
+{"n": 87, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia arquitectura y escala en difusión"}
+{"n": 88, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Compara objetivos de preentrenamiento; pérdidas no detalladas"}
+{"n": 89, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 90, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia objetivo de planificación con modelo congelado"}
+{"n": 91, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Estado latente variacional para narrativa"}
+{"n": 92, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Códigos discretos en vez de regresión continua"}
+{"n": 93, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Algoritmo de control continuo actor-crítico"}
+{"n": 94, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Cuantización suave dispersa frente a VQ dura"}
+{"n": 95, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo para aprender modelo latente informado"}
+{"n": 96, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Pérdida predictiva densa en video"}
+{"n": 97, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia fuga de instrucción en modelos del mundo"}
+{"n": 98, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Entrenamiento conjunto de VAE y difusión"}
+{"n": 99, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Predicción latente enmascarada para simulación física"}
+{"n": 100, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "VQ hiperbólica comparada con VQ tradicional"}

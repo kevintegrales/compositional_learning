@@ -1,0 +1,50 @@
+{"n": 51, "decision": "no", "codigo": "N3", "piezas": "", "nota": "preentrenamiento de codificador con aumentos adaptativos"}
+{"n": 52, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "estudia tokens discretos frente a necesidades continuas"}
+{"n": 53, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "tokenización discreta adaptativa de imágenes"}
+{"n": 54, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "aprende representación conjunta; pieza no clara"}
+{"n": 55, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "estados latentes JEPA con objetivos predictivos"}
+{"n": 56, "decision": "no", "codigo": "N3", "piezas": "", "nota": "política de programación del muestreo"}
+{"n": 57, "decision": "si", "codigo": "S1", "piezas": "4;5", "nota": "tokens discretos frente a gaussiana y difusión"}
+{"n": 58, "decision": "si", "codigo": "S1", "piezas": "4", "nota": "núcleos estocásticos frente a flow matching"}
+{"n": 59, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "predice más códigos para reducir pérdida por VQ"}
+{"n": 60, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 61, "decision": "no", "codigo": "N3", "piezas": "", "nota": "entornos y agentes generalistas"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador consciente del contexto global"}
+{"n": 63, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "dinámica latente sobre tokens ancla"}
+{"n": 64, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "JEPA con objetivo multipaso"}
+{"n": 65, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "compara tokens continuos y discretos"}
+{"n": 66, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA aplicado a planificación de recursos"}
+{"n": 67, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 68, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "futuros en espacio de características decodificados a eventos"}
+{"n": 69, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "difusión por bloques evita tokens discretos"}
+{"n": 70, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "propone modelos generativos de difusión"}
+{"n": 71, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "codificador VQ como parte; aporte es interpretabilidad"}
+{"n": 72, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "códec de bajo bitrate; cuantización no descrita"}
+{"n": 73, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos unificados"}
+{"n": 74, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 75, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 76, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ataque adversarial a agentes"}
+{"n": 77, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título menciona planificación latente discreta"}
+{"n": 78, "decision": "no", "codigo": "N3", "piezas": "", "nota": "adaptación por contexto en MBRL"}
+{"n": 79, "decision": "no", "codigo": "N3", "piezas": "", "nota": "texto superpuesto en imagen de entrada"}
+{"n": 80, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título sobre difusión discreta"}
+{"n": 81, "decision": "no", "codigo": "N3", "piezas": "", "nota": "plataforma de datos robóticos"}
+{"n": 82, "decision": "no", "codigo": "N3", "piezas": "", "nota": "corrección residual en línea de modelo preentrenado"}
+{"n": 83, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "predicción latente multipaso para representar tareas"}
+{"n": 84, "decision": "no", "codigo": "N3", "piezas": "", "nota": "acelera muestreo de difusión en video"}
+{"n": 85, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "tokenizador VQ para series temporales"}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "suaviza espacio latente de VAE"}
+{"n": 87, "decision": "no", "codigo": "N3", "piezas": "", "nota": "preentrenamiento continuo para segmentación"}
+{"n": 88, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; revisión y estudio empírico"}
+{"n": 89, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "modifica aprendizaje de acciones latentes"}
+{"n": 90, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura generativa recursiva"}
+{"n": 91, "decision": "no", "codigo": "N3", "piezas": "", "nota": "decodificación especulativa para acelerar"}
+{"n": 92, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "FSQ residual por bloques para emoción"}
+{"n": 93, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "compara representaciones discretas y continuas"}
+{"n": 94, "decision": "no", "codigo": "N3", "piezas": "", "nota": "detección de música generada"}
+{"n": 95, "decision": "si", "codigo": "S2", "piezas": "6;1", "nota": "biblioteca reutilizable de habilidades atómicas"}
+{"n": 96, "decision": "no", "codigo": "N3", "piezas": "", "nota": "recompensas verificables para postentrenamiento"}
+{"n": 97, "decision": "no", "codigo": "N3", "piezas": "", "nota": "MBRL con acciones parametrizadas"}
+{"n": 98, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "tokens semánticos como condición para mejora de voz"}
+{"n": 99, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "usa modelo UniT para adaptar dominio"}
+{"n": 100, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "destila dinámica latente entre modelos de mundo"}

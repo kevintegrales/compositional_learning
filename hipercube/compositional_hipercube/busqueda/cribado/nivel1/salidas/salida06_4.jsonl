@@ -1,0 +1,50 @@
+{"n": 151, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Jerarquía autorregresiva enmascarada con cabeza de difusión"}
+{"n": 152, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de correlación audiovisual"}
+{"n": 153, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Secuencia de tokens 1D de grueso a fino"}
+{"n": 154, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 155, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Combina y compara tokens discretos y continuos"}
+{"n": 156, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compresión de caché KV en VAR"}
+{"n": 157, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Pérdida discriminativa para entrenar DiT más rápido"}
+{"n": 158, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Datos y arquitectura para modelos del mundo heterogéneos"}
+{"n": 159, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen útil"}
+{"n": 160, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia adaptación en contexto y escala"}
+{"n": 161, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokens con estructura tipo PCA"}
+{"n": 162, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Usa VAE y difusión; aporta flujos 3D y semánticos"}
+{"n": 163, "decision": "duda", "codigo": "D1", "piezas": "1;5", "nota": "Máscaras binarias de impulsores como cuello de botella"}
+{"n": 164, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de representaciones de habla"}
+{"n": 165, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Tokenizador de acciones FSQ, compara con difusión"}
+{"n": 166, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Regularización de tasa de codificación en DINO"}
+{"n": 167, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Libros de códigos VQ de tasa variable"}
+{"n": 168, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización por producto frente a escalar y vectorial"}
+{"n": 169, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Comparación de marcos autosupervisados para reconocer hablantes"}
+{"n": 170, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento autorregresivo sobre tokens visuales"}
+{"n": 171, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Aprende representaciones con dinámica latente"}
+{"n": 172, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa rasgos de modelo de difusión"}
+{"n": 173, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Planificador con disparo múltiple"}
+{"n": 174, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de lenguaje con tokens de audio"}
+{"n": 175, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de generación de video"}
+{"n": 176, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo del mundo centrado en objetos"}
+{"n": 177, "decision": "duda", "codigo": "D3", "piezas": "5;1", "nota": "Usa VQ por agrupamiento para estilo"}
+{"n": 178, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ajuste de ViT con pocos ejemplos"}
+{"n": 179, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Condiciona el modelo del mundo al paso temporal"}
+{"n": 180, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Acciones codificadas como latentes en modelo de video"}
+{"n": 181, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códigos de bits para espacio latente grueso"}
+{"n": 182, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión autorregresiva como herramienta para danza"}
+{"n": 183, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia colapso dimensional en VQ-VAE"}
+{"n": 184, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Adaptación ante cambio de distribución con expertos locales"}
+{"n": 185, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura de hiperredes para INR"}
+{"n": 186, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Tokenización jerárquica con cuantización residual"}
+{"n": 187, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Colisiones de identificadores semánticos cuantizados"}
+{"n": 188, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Atención lineal para generación autorregresiva"}
+{"n": 189, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelos fundacionales como función de recompensa"}
+{"n": 190, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Codificador con lenguaje para modelo del mundo"}
+{"n": 191, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción latente autosupervisada en espectros"}
+{"n": 192, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Compresión discreta con VQ-VAE bajo MDL"}
+{"n": 193, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara FSQ residual con RVQ"}
+{"n": 194, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Latentes compartidos de baja dimensión entre agentes"}
+{"n": 195, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa VQVAE; estudia transformers con retención"}
+{"n": 196, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Destila VQ-VAE seleccionando subconjunto de latentes"}
+{"n": 197, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador facial con FSQ"}
+{"n": 198, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión multimodal en diseño de ingeniería"}
+{"n": 199, "decision": "si", "codigo": "S1", "piezas": "5;3;1", "nota": "Compara decisiones de diseño de acciones latentes"}
+{"n": 200, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelos de espacio de estados para memoria"}

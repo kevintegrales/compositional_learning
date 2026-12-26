@@ -1,0 +1,50 @@
+{"n": 1, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Códec neuronal de audio; no detalla la cuantización"}
+{"n": 2, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente; estudia regímenes de entrenamiento"}
+{"n": 3, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Benchmark de tokenizadores de audio y estabilidad de códigos"}
+{"n": 4, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "JEPA con subobjetivos latentes y objetivo de regresión"}
+{"n": 5, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "MPC con modelo de mundo; aporte en política"}
+{"n": 6, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente del conductor; sin detalle"}
+{"n": 7, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones latentes causales; piezas no claras"}
+{"n": 8, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone mejoras a la cuantización vectorial"}
+{"n": 9, "decision": "si", "codigo": "S1", "piezas": "3;4", "nota": "Regresión decodificando cadenas con CE frente a puntual"}
+{"n": 10, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa VQGAN para generar videos largos"}
+{"n": 11, "decision": "si", "codigo": "S1", "piezas": "3;4;5", "nota": "Compara predicción categórica y continua en modelos de mundo"}
+{"n": 12, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 13, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Latente de escritura y dinámica en bucle abierto"}
+{"n": 14, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Propone objetivo contrastivo en lugar de reconstrucción"}
+{"n": 15, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Simulador de video controlable; pérdida de movimiento"}
+{"n": 16, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelo multimodal unificado; escala y datos"}
+{"n": 17, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Síntesis de aplicaciones, sin experimentos"}
+{"n": 18, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Resumen solo contiene la cita"}
+{"n": 19, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Posición; no queda claro si hay experimentos"}
+{"n": 20, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Destilación de flow maps para generación en pocos pasos"}
+{"n": 21, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 22, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representación estructurada Block-Slot; discreción no explicitada"}
+{"n": 23, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Benchmark de modelos de mundo; estudia cobertura de datos"}
+{"n": 24, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo para climatización"}
+{"n": 25, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; título sugiere cuantización vectorial"}
+{"n": 26, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "VAE de video con latentes desacoplados"}
+{"n": 27, "decision": "duda", "codigo": "D3", "piezas": "5;3", "nota": "DeepCluster aplicado a nubes"}
+{"n": 28, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Transforma tokens de compresión neuronal de audio"}
+{"n": 29, "decision": "duda", "codigo": "D3", "piezas": "5;1", "nota": "Evalúa códecs a distintos bitrates en verificación"}
+{"n": 30, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Predice embeddings latentes enmascarados en espectrogramas"}
+{"n": 31, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Prototipos en modelo de mundo latente"}
+{"n": 32, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Consistencia en texto a imagen sin entrenamiento"}
+{"n": 33, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "RSSM con actividad latente dispersa"}
+{"n": 34, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Analiza tokenizador, modelo de mundo y decodificador"}
+{"n": 35, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Gestos con AQ-GT; compara entrada semántica"}
+{"n": 36, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "TDMPC2 con codificador de grafos"}
+{"n": 37, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Compresor de video con autoencoder"}
+{"n": 38, "decision": "si", "codigo": "S2", "piezas": "5;1;4", "nota": "FSQ-VAE y difusión discreta de subobjetivos"}
+{"n": 39, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa RVQ-VAE para tokens; aporte es RL"}
+{"n": 40, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representación geométrica 4D para difusión de video"}
+{"n": 41, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Aprende vocabulario discreto compartido de eventos"}
+{"n": 42, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Pérdida de difusión por token en espacio continuo"}
+{"n": 43, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo recurrente con intención discreta"}
+{"n": 44, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudio de robustez VLA frente a WAM"}
+{"n": 45, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Guía de acción latente para navegación humanoide"}
+{"n": 46, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Actor estocástico de máxima entropía"}
+{"n": 47, "decision": "no", "codigo": "N3", "piezas": "", "nota": "MCTS como guía de RL"}
+{"n": 48, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Escalado en inferencia con entropía de tokens"}
+{"n": 49, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Cuello de botella de un token como estado"}
+{"n": 50, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Plataforma de datos de transporte"}

@@ -1,0 +1,50 @@
+{"n": 101, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Contrato de consistencia para estado predicho"}
+{"n": 102, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Nueva organización de tokens visuales en pirámide"}
+{"n": 103, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sin experimentos propios"}
+{"n": 104, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenización de música con RQ-VAE"}
+{"n": 105, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Salida temprana en VAR mediante pérdidas de frecuencia"}
+{"n": 106, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "Difusión sobre rasgos VQ multiescala"}
+{"n": 107, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara cuantizadores; optimización discreta y continua conjunta"}
+{"n": 108, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura en bucle para modelos de mundo"}
+{"n": 109, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "VQ residual por grupos guiada por entropía"}
+{"n": 110, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sin experimentos propios"}
+{"n": 111, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Descomposición contenido-estilo en VAR"}
+{"n": 112, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Codebook jerárquico semántico"}
+{"n": 113, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Unidades discretas en streaming; aporte es eficiencia"}
+{"n": 114, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de aprendizaje autosupervisado"}
+{"n": 115, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regulariza rango de última capa del proyector"}
+{"n": 116, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo Mamba con término de entropía"}
+{"n": 117, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Mejora VQ residual de audio con ablaciones"}
+{"n": 118, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Intercambio de módulos VQ en tokenizadores"}
+{"n": 119, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Transformer sobre códigos; aporte es condicionamiento multimodal"}
+{"n": 120, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Conjunto de tareas de referencia"}
+{"n": 121, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Eventos dispersos y estados estocásticos en jerarquía"}
+{"n": 122, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Propone autoencoder k-disperso"}
+{"n": 123, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes; forma no especificada"}
+{"n": 124, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia códigos FSQ de muebles como representación"}
+{"n": 125, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción cruzada de vistas en JEPA"}
+{"n": 126, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Agregación de trayectorias frente a promedio de representaciones"}
+{"n": 127, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Método de optimización asíncrona para RL"}
+{"n": 128, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 129, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción enmascarada markoviana sobre tokens multiescala"}
+{"n": 130, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Sesgo de exposición en AR por escalas"}
+{"n": 131, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 132, "decision": "si", "codigo": "S2", "piezas": "1;3", "nota": "Predicción de tokens gruesa a fina por similitud"}
+{"n": 133, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokens profundos muy comprimidos para video"}
+{"n": 134, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Plataforma de código abierto"}
+{"n": 135, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Latente más pequeño con decodificador guiado por difusión"}
+{"n": 136, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Política como optimización de trayectorias diferenciable"}
+{"n": 137, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Latente continuo causal en vez de discretización"}
+{"n": 138, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de compresión neuronal"}
+{"n": 139, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE con decodificador de difusión"}
+{"n": 140, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; título no informativo"}
+{"n": 141, "decision": "no", "codigo": "N3", "piezas": "", "nota": "SSL de video apoyado en modelo de imagen"}
+{"n": 142, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Agente de código como estado del mundo"}
+{"n": 143, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Codebooks según segmentación lingüística"}
+{"n": 144, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Video largo con condiciones perceptuales"}
+{"n": 145, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Códigos enteros cortos para transmitir activaciones"}
+{"n": 146, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia aumentos de datos y escala"}
+{"n": 147, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "IDs semánticos con árbol de ramificación adaptativa"}
+{"n": 148, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Crítico categórico con entropía cruzada frente a MSE"}
+{"n": 149, "decision": "si", "codigo": "S1", "piezas": "5;6", "nota": "Explora unidades discretas y deduplicación en habla"}
+{"n": 150, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuello FSQ para codificación de voz"}

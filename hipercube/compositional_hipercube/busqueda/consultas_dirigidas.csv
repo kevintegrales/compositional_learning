@@ -1,0 +1,17 @@
+id,grupo,vertices,consulta,que_busca,estado
+A1,Pieza 2,?0??1? frente a ?1??1?,one hot versus codebook embedding as input discrete latent codes,El mismo código entregado como one-hot o como vector del diccionario,propuesta
+A2,Pieza 2,?0??1? frente a ?1??1?,token embeddings learned from scratch versus codebook vectors vector quantized,Tabla de embeddings propia o vectores del VQ,propuesta
+A3,Pieza 2,?0??1? frente a ?1??1?,integer label encoding versus one hot encoding discrete latent state world model,Etiqueta entera o one-hot en un modelo del mundo,propuesta
+B1,Pieza 2 sin redondeo,?1??0?,gumbel softmax soft relaxation versus hard discrete latent variables comparison,One-hot blando frente a código duro,propuesta
+B2,Pieza 2 sin redondeo,?1??0?,simplex latent representation softmax groups without quantization,"Vectores de probabilidad por grupos, sin redondear",propuesta
+B3,Pieza 2 sin redondeo,?1??0?,full categorical distribution instead of sampled one hot latent state dynamics model,Entregar la distribución completa en vez de una muestra,propuesta
+C1,Pieza 6 con estado continuo,????01,state hashing visit counts exploration deep reinforcement learning,Contar visitas con una clave discreta,propuesta
+C2,Pieza 6 con estado continuo,????01,archive of discretized cells return to state exploration,Guardar y retomar estados por celda,propuesta
+C3,Pieza 6 con estado continuo,????01,episodic memory table exact state lookup reinforcement learning,Tabla que se consulta por igualdad de estado,propuesta
+C4,Pieza 6 con estado continuo,????01,merging identical states transposition table tree search learned model,Fusionar estados iguales al planificar,propuesta
+D1,Pieza 6 con redondeo,????11,graph search planning over discrete latent states learned world model,Buscar en un grafo de estados discretos aprendidos,propuesta
+D2,Pieza 6 con redondeo,????11,program synthesis observational equivalence pruning duplicate programs neural guided search,Eliminar programas repetidos durante la búsqueda,propuesta
+D3,Pieza 6 con redondeo,????11,library learning reusable abstractions program synthesis ablation,Reutilizar piezas identificadas,propuesta
+E1,Piezas 2 y 6,?1???1,learned propositional symbols from images classical planning autoencoder,Símbolos aprendidos que usa un planificador clásico,propuesta
+E2,Piezas 2 y 6,?1???1,tabular planning on discrete codes learned from observations one hot,Planificación por tabla sobre códigos aprendidos,propuesta
+E3,Piezas 2 y 6,?1???1,extracting finite state machine from recurrent network discrete hidden states,Estados internos discretos tratados como un autómata,propuesta

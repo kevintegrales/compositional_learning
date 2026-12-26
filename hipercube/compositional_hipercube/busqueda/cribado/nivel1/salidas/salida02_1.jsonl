@@ -1,0 +1,50 @@
+{"n": 1, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelos de mundo latente y difusión; pieza no precisada"}
+{"n": 2, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; representación de acciones"}
+{"n": 3, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador personalizado de IDs semánticos"}
+{"n": 4, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "compara FSQ con RVQ ante ruido"}
+{"n": 5, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo generativo de trayectorias autocodificado"}
+{"n": 6, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "compara cuantización reticular con RVQ"}
+{"n": 7, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "tokens visuales para comunicación; asignación adaptativa"}
+{"n": 8, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; tokens acústicos"}
+{"n": 9, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "autodestilación; objetivo no precisado en resumen"}
+{"n": 10, "decision": "no", "codigo": "N1", "piezas": "", "nota": "conjunto de datos de video egocéntrico"}
+{"n": 11, "decision": "no", "codigo": "N3", "piezas": "", "nota": "enmascarado de atención para control de layout"}
+{"n": 12, "decision": "no", "codigo": "N2", "piezas": "", "nota": "posición sobre causalidad sin experimentos"}
+{"n": 13, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "estudia estadística de tokens visuales discretos"}
+{"n": 14, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "códec; aporte es estrategia de arquitectura"}
+{"n": 15, "decision": "no", "codigo": "N3", "piezas": "", "nota": "simulación de contactos entre cuerpos rígidos"}
+{"n": 16, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia número de vistas en contrastivo"}
+{"n": 17, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título menciona cuantización"}
+{"n": 18, "decision": "si", "codigo": "S2", "piezas": "5;4;3", "nota": "tokens binarios generados con cabeza de difusión"}
+{"n": 19, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos de mundo"}
+{"n": 20, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "propone entropía cruzada agrupada sobre tokens"}
+{"n": 21, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "vocabulario de contornos de tono con VQ-VAE"}
+{"n": 22, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "códec de baja latencia; aporte arquitectónico"}
+{"n": 23, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador VQ-VAE de estructura proteica"}
+{"n": 24, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización vectorial multiescala para 3D"}
+{"n": 25, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; parece revisión"}
+{"n": 26, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo con predicciones probabilísticas"}
+{"n": 27, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "flow matching en latentes continuos para rollout"}
+{"n": 28, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "estrategias de entrenamiento e inferencia de tokens enmascarados"}
+{"n": 29, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión según título, sin resumen"}
+{"n": 30, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "sondeo de representaciones; varía formulación del objetivo"}
+{"n": 31, "decision": "no", "codigo": "N3", "piezas": "", "nota": "segmentación autosupervisada de células"}
+{"n": 32, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "reconstrucción de tokens de imagen enmascarados"}
+{"n": 33, "decision": "no", "codigo": "N3", "piezas": "", "nota": "animación facial desde voz"}
+{"n": 34, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "identificabilidad de latentes con regularización gaussiana"}
+{"n": 35, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "RVQ de tasa variable"}
+{"n": 36, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; modelos de mundo autosupervisados"}
+{"n": 37, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "estudia dimensión latente del tokenizador visual"}
+{"n": 38, "decision": "no", "codigo": "N3", "piezas": "", "nota": "algoritmo de exploración y entrenamiento de transiciones"}
+{"n": 39, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "guía sin clasificador en difusión"}
+{"n": 40, "decision": "si", "codigo": "S1", "piezas": "4;3", "nota": "decodificador de difusión frente a pérdida GAN"}
+{"n": 41, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de transformers multimodales"}
+{"n": 42, "decision": "no", "codigo": "N3", "piezas": "", "nota": "propone arquitectura Transformer"}
+{"n": 43, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "códigos compartidos con distribución sobre codebook"}
+{"n": 44, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA unificado; predicción de embeddings"}
+{"n": 45, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA secuencial con representaciones separadas"}
+{"n": 46, "decision": "no", "codigo": "N3", "piezas": "", "nota": "modelo de mundo centrado en arquitectura Mamba"}
+{"n": 47, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokens VQ y modelado enmascarado de marcadores"}
+{"n": 48, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "geometría de transiciones latentes y planificación"}
+{"n": 49, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "revisión con comparaciones; no claro si propias"}
+{"n": 50, "decision": "no", "codigo": "N3", "piezas": "", "nota": "preentrenamiento MAE multivista para manipulación"}

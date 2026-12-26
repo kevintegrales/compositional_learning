@@ -1,0 +1,50 @@
+{"n": 151, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Destilación cruzada de distribuciones sobre prototipos"}
+{"n": 152, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Ensambles probabilísticos de dinámica con muestreo"}
+{"n": 153, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Coordenadas como representación compacta, ruido gaussiano"}
+{"n": 154, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Herramienta de ingeniería para aprendizaje robótico"}
+{"n": 155, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura híbrida Mamba-Transformer"}
+{"n": 156, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión guiada por modelo de lenguaje para música"}
+{"n": 157, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Generación multimodal de respuestas conversacionales"}
+{"n": 158, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenización discreta dentro de difusión continua"}
+{"n": 159, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Cuantización por canal comparada con VQ"}
+{"n": 160, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones contrastivas para exploración"}
+{"n": 161, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Memoria coreográfica de unidades de baile"}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Alineamiento de representaciones en LLM autorregresivos"}
+{"n": 163, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo del mundo multimodal con lenguaje"}
+{"n": 164, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Política de caché KV en VAR"}
+{"n": 165, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "VQ-VAE y difusión como herramientas para gestos"}
+{"n": 166, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ajuste one-shot de difusión para video"}
+{"n": 167, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento autorregresivo de imágenes; objetivo no detallado"}
+{"n": 168, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelo del mundo a gran escala con datos de interacción"}
+{"n": 169, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Cuantización continua frente a muestreo de tokens"}
+{"n": 170, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión para avatares interactivos"}
+{"n": 171, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "DINO temporal para predecir acciones"}
+{"n": 172, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura GAN para síntesis de audio"}
+{"n": 173, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Segmentación jerárquica por sorpresa"}
+{"n": 174, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Múltiples codebooks para escalar representación semántica"}
+{"n": 175, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone tokenizador multiescala asimétrico en modelo del mundo"}
+{"n": 176, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Flow matching frente a regresión en acciones latentes"}
+{"n": 177, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de lenguaje hablado"}
+{"n": 178, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regresión expectil de retornos; pérdida de valor"}
+{"n": 179, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice tokens futuros en espacio de características"}
+{"n": 180, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Modelos del mundo multimodales con IMLE"}
+{"n": 181, "decision": "duda", "codigo": "D1", "piezas": "4;5", "nota": "Modulación dinámica con categóricas en RSSM"}
+{"n": 182, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Espacio de estados con salidas probabilísticas"}
+{"n": 183, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Benchmark de generalización a cambios de reglas"}
+{"n": 184, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Subespacios latentes lineal y no lineal"}
+{"n": 185, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Desenredo de representaciones de habla con información mutua"}
+{"n": 186, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dinámica latente desacoplada dispersa"}
+{"n": 187, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Identifica factores latentes de transición"}
+{"n": 188, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Base de datos Places para reconocimiento de escenas"}
+{"n": 189, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Título: VQ con VAE gaussiano; sin resumen"}
+{"n": 190, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Preentrenamiento con enmascaramiento en imágenes médicas"}
+{"n": 191, "decision": "duda", "codigo": "D3", "piezas": "5;3", "nota": "Tokens VQ para modelar y planificar conducción"}
+{"n": 192, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Automatización de investigación con LLM"}
+{"n": 193, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Minimiza neuronas inactivas en RL visual"}
+{"n": 194, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Unidades discretas de habla; evalúa FSQ"}
+{"n": 195, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Estudia niveles de compresión temporal en VAE"}
+{"n": 196, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Control en VAR con atención de referencia"}
+{"n": 197, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Escala el codebook de VQGAN"}
+{"n": 198, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Panoramas con VAR sin reentrenar"}
+{"n": 199, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compresión de caché KV en VAR"}
+{"n": 200, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Transformer unificado con tokens visuales y lingüísticos"}
