@@ -1,0 +1,50 @@
+{"n": 1, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Clustering autosupervisado con objetivo de sorpresa nuevo"}
+{"n": 2, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ataque de envenenamiento a modelos de mundo"}
+{"n": 3, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador de voz con tasa variable"}
+{"n": 4, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes desde diferencias de observaciones"}
+{"n": 5, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Cambia objetivos del tokenizador VQ"}
+{"n": 6, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Compara objetivos continuos y tokens discretos"}
+{"n": 7, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Propone difusión discreta para búsqueda implícita"}
+{"n": 8, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Prior de difusión como herramienta"}
+{"n": 9, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Cambia objetivo de reconstrucción a características semánticas"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Generación con RVQ prediciendo embeddings colectivos"}
+{"n": 11, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Nueva cuantización y supervisión del predictor"}
+{"n": 12, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Puntos de referencia latentes, quizá discretos"}
+{"n": 13, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Objetivos actor y crítico como clasificación"}
+{"n": 14, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia recompensa intrínseca semántica"}
+{"n": 15, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia preentrenamiento multivista con codificador congelado"}
+{"n": 16, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokenizador 1D de longitud variable"}
+{"n": 17, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Planificador sobre modelo JEPA congelado"}
+{"n": 18, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone cuantización local de parches"}
+{"n": 19, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Longitud de rollouts según incertidumbre"}
+{"n": 20, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Cambia pirámide de tokens multiescala"}
+{"n": 21, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo RSSM con razonamiento lógico"}
+{"n": 22, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokenizador de video adaptativo por teoría de información"}
+{"n": 23, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Generación con estilo; foco en datos"}
+{"n": 24, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Regulariza información mutua en dinámica latente"}
+{"n": 25, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 26, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice embeddings continuos como condición"}
+{"n": 27, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 28, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aplicación de modelos de mundo a comunicaciones"}
+{"n": 29, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción directa de resultados en modelo latente"}
+{"n": 30, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara VQ discreto con representación continua"}
+{"n": 31, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Acelera VAR omitiendo tokens"}
+{"n": 32, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Base de código"}
+{"n": 33, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 34, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Colapso de representaciones en JEPA"}
+{"n": 35, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Condicionamiento markoviano en VAR"}
+{"n": 36, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Combina JEPA y contrastivo en MRI"}
+{"n": 37, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Orden de muestreo de tokens en MaskGIT"}
+{"n": 38, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Optimización de acciones con modelo congelado"}
+{"n": 39, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Mezcla y contrasta tokens discretos y continuos"}
+{"n": 40, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Orden aleatorio y decodificación paralela"}
+{"n": 41, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Diccionario VQ por instancia más difusión"}
+{"n": 42, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 43, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 44, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Entrenamiento autorregresivo de difusión de video"}
+{"n": 45, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador semántico de audio de un diccionario"}
+{"n": 46, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Optimizador"}
+{"n": 47, "decision": "si", "codigo": "S2", "piezas": "2;5", "nota": "Combina entrada continua y tokens discretos"}
+{"n": 48, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Condiciones para difusión preentrenada en control"}
+{"n": 49, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Cuantización vectorial factorizada y difusión"}
+{"n": 50, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}

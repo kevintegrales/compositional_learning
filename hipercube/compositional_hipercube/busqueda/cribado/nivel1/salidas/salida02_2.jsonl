@@ -1,0 +1,50 @@
+{"n": 51, "decision": "no", "codigo": "N3", "piezas": "", "nota": "síntesis de CT con modelos preentrenados"}
+{"n": 52, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "propone cuantización de características de lenguaje"}
+{"n": 53, "decision": "no", "codigo": "N1", "piezas": "", "nota": "descomposición del retorno mediante ventajas"}
+{"n": 54, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo con pérdida contrastiva entre vistas"}
+{"n": 55, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo para meta-RL, componentes existentes"}
+{"n": 56, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantiza preferencias en tokens discretos"}
+{"n": 57, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "escala autoencoder; compromiso compresión y generación"}
+{"n": 58, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "política de generación sobre tokens"}
+{"n": 59, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; modelo de mundo"}
+{"n": 60, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "RVQ y flow matching para acciones"}
+{"n": 61, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predice subobjetivos latentes"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador híbrido con tokens discretos y residuales"}
+{"n": 63, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "analiza geometría de acciones en modelo latente"}
+{"n": 64, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "modelo de tópicos sobre codebooks VQ"}
+{"n": 65, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título menciona tokenizador discreto"}
+{"n": 66, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "módulo de cuantización vectorial para robustez"}
+{"n": 67, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "cuello gaussiano continuo frente a cuantizadores"}
+{"n": 68, "decision": "no", "codigo": "N3", "piezas": "", "nota": "adaptación de pesos por valores singulares"}
+{"n": 69, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "difusión conjunta de latentes y características"}
+{"n": 70, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo social con rasgos latentes"}
+{"n": 71, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "factoriza latente en controlable y no controlable"}
+{"n": 72, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "política multimodal con mezcla de analizadores"}
+{"n": 73, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "secuencia probabilística con nuevos tipos de token"}
+{"n": 74, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predicción autorregresiva de tokens de video"}
+{"n": 75, "decision": "si", "codigo": "S1", "piezas": "2;1", "nota": "proyección softmax a símplices frente a sin normalizar"}
+{"n": 76, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "orden y agrupación de generación autorregresiva"}
+{"n": 77, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predice representaciones latentes multimodales"}
+{"n": 78, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "difusión aumentada con recuperación"}
+{"n": 79, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "predicción autorregresiva de acciones frente a difusión"}
+{"n": 80, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "nuevo gradiente para cuantización vectorial"}
+{"n": 81, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "regulariza sensibilidad de dinámica latente"}
+{"n": 82, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "latente factorizado comprimido para video"}
+{"n": 83, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "programas verificados contra transiciones explicadas"}
+{"n": 84, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; distribución latente"}
+{"n": 85, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "preentrenamiento visual formulado como RL"}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "cuello de botella compacto con autodestilación"}
+{"n": 87, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "inferencia de condiciones latentes del entorno"}
+{"n": 88, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura para RL visual"}
+{"n": 89, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de IA generativa multimodal"}
+{"n": 90, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "regresión como clasificación y tokenización, con ablación"}
+{"n": 91, "decision": "si", "codigo": "S1", "piezas": "4", "nota": "compara estocasticidad en modelos de dinámica"}
+{"n": 92, "decision": "no", "codigo": "N3", "piezas": "", "nota": "modelo de mundo gaussiano para manipulación bimanual"}
+{"n": 93, "decision": "no", "codigo": "N3", "piezas": "", "nota": "conjunto de datos agrícola y adaptadores"}
+{"n": 94, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "representación dispersa de prototipos visuales"}
+{"n": 95, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "estados latentes estructurados para verificación de hablante"}
+{"n": 96, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "incertidumbre en rollouts latentes RSSM"}
+{"n": 97, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "creencias latentes con memoria recuperada"}
+{"n": 98, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "acciones latentes temporales"}
+{"n": 99, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título incompleto"}
+{"n": 100, "decision": "si", "codigo": "S1", "piezas": "4;5", "nota": "política categórica frente a gaussiana"}

@@ -1,0 +1,50 @@
+{"n": 101, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Predicción de códigos escalares cuantizados en MRI"}
+{"n": 102, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Conjunto de datos"}
+{"n": 103, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Entrena clasificadores sobre tokens en vez de píxeles"}
+{"n": 104, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Dinámica multiescala en JEPA"}
+{"n": 105, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokenización de video de longitud flexible"}
+{"n": 106, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Dos diccionarios visuales separados"}
+{"n": 107, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Esquema de teacher forcing en video"}
+{"n": 108, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Prior generativo cuántico sobre acciones latentes"}
+{"n": 109, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Propone diccionarios de formas"}
+{"n": 110, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Efecto de KL beta en representaciones"}
+{"n": 111, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 112, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Sistema de ejecución para sesiones"}
+{"n": 113, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 114, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Selección bayesiana de variables y compresión visual"}
+{"n": 115, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantización residual por grupos"}
+{"n": 116, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokenizador de video con longitud adaptativa"}
+{"n": 117, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Corrección en inferencia para flow matching"}
+{"n": 118, "decision": "si", "codigo": "S1", "piezas": "3;5", "nota": "Compara reconstrucción y predicción con FSQ"}
+{"n": 119, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen"}
+{"n": 120, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Une modelado enmascarado y contrastivo"}
+{"n": 121, "decision": "si", "codigo": "S2", "piezas": "2;5", "nota": "Embeddings blandos en lugar de tokens discretos"}
+{"n": 122, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 123, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Curación de datos para MAE"}
+{"n": 124, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Conjunto de datos"}
+{"n": 125, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 126, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Propiedades de agrupamiento en SSL"}
+{"n": 127, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA para transcripción musical"}
+{"n": 128, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Imagen continua con cabeza de difusión, sin VQ"}
+{"n": 129, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Condicionamiento por renderizado del robot"}
+{"n": 130, "decision": "si", "codigo": "S2", "piezas": "1;6", "nota": "Diccionario discreto de instrucciones reutilizables"}
+{"n": 131, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Agrupa tokens según entropía"}
+{"n": 132, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estabiliza GRPO en generación de imágenes"}
+{"n": 133, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Combina pérdidas de reconstrucción y contrastiva"}
+{"n": 134, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Prior de diccionario VQ para PET"}
+{"n": 135, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 136, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ajuste por refuerzo en simulador aprendido"}
+{"n": 137, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice representaciones latentes en vez de tokens"}
+{"n": 138, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Banco de pruebas"}
+{"n": 139, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Preentrenamiento para restauración"}
+{"n": 140, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representación posicional en modelos de mundo"}
+{"n": 141, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Análisis tipo revisión con datos"}
+{"n": 142, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE preentrenado para decodificar EEG"}
+{"n": 143, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen"}
+{"n": 144, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Marco generativo latente para cámaras de picos"}
+{"n": 145, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Nuevo algoritmo de cuantización vectorial"}
+{"n": 146, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Ajuste del decodificador con distancia de Fréchet"}
+{"n": 147, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara VAE categórico con gaussiano"}
+{"n": 148, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Algoritmo de optimización de políticas"}
+{"n": 149, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara tokens discretos y rasgos continuos"}
+{"n": 150, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Consulta a diccionario para restaurar voz"}

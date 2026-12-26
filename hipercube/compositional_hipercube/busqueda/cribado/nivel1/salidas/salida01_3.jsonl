@@ -1,0 +1,50 @@
+{"n": 101, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Compara modelos generativos para simular calorímetro."}
+{"n": 102, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen."}
+{"n": 103, "decision": "duda", "codigo": "D2", "piezas": "3;4", "nota": "Cuantiles frente a media; experimentos no claros."}
+{"n": 104, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone cuantización tipo rejilla."}
+{"n": 105, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Factoriza trayectorias latentes con polos."}
+{"n": 106, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Protocolos de evaluación en Atari."}
+{"n": 107, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Difusión discreta frente a métodos continuos."}
+{"n": 108, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Autorregresión frente a difusión para reconstruir fMRI."}
+{"n": 109, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Destila modelos generativos a redes de percepción."}
+{"n": 110, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo de entrenamiento para estados latentes JEPA."}
+{"n": 111, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Separa contexto y dinámica latente."}
+{"n": 112, "decision": "si", "codigo": "S1", "piezas": "3;5;1", "nota": "Asignaciones a clusters como objetivo en vez de L2."}
+{"n": 113, "decision": "si", "codigo": "S2", "piezas": "1;4", "nota": "Latente de longitud variable y decodificador difusivo."}
+{"n": 114, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Imagen representada por un solo token continuo."}
+{"n": 115, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE ligero; aporte en decodificador y pérdida."}
+{"n": 116, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Verosimilitud de predicción de video como recompensa."}
+{"n": 117, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Benchmark de entorno."}
+{"n": 118, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen."}
+{"n": 119, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Ajuste adversarial de decodificador latente."}
+{"n": 120, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador híbrido continuo y discreto."}
+{"n": 121, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Cuantización escalar como alternativa a RVQ."}
+{"n": 122, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión y guía sobre energía libre."}
+{"n": 123, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dinámica inversa y política de acciones latentes."}
+{"n": 124, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Planificación por gradiente con modelo de mundo."}
+{"n": 125, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "Cambia el muestreo de tokens según entropía."}
+{"n": 126, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Propone pérdida de entropía cruzada contra colapso."}
+{"n": 127, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Mejora entrenamiento VQ y uso del codebook."}
+{"n": 128, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador de identificadores semánticos sin colapso."}
+{"n": 129, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Modelo de mundo por difusión."}
+{"n": 130, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Propone modelo generativo basado en scores."}
+{"n": 131, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "TTS por tokens semánticos aplicado a canto."}
+{"n": 132, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión para insertar objetos en video."}
+{"n": 133, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura recurrente eficiente en parámetros."}
+{"n": 134, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Pérdida contrastiva en difusión condicional."}
+{"n": 135, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Discretiza mel en bins frente a tokenizadores."}
+{"n": 136, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Genera audio sobre representación discreta aprendida."}
+{"n": 137, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Evaluador de modelos de mundo."}
+{"n": 138, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Propone cuello de botella discreto clave-valor."}
+{"n": 139, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "Elige latente precuantizado con MSE como objetivo."}
+{"n": 140, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Espacios latentes para no estacionariedad."}
+{"n": 141, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokens discretos multiescala para series temporales."}
+{"n": 142, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Datos generados para estabilizar RL."}
+{"n": 143, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo transformer multientorno."}
+{"n": 144, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Alucinación explicada por cobertura de datos."}
+{"n": 145, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Unifica enmascarado y difusión."}
+{"n": 146, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "VLA y modelo de mundo unificados."}
+{"n": 147, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente de moléculas."}
+{"n": 148, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Compara imaginación difusiva y predicción autorregresiva."}
+{"n": 149, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes aprendidas de video."}
+{"n": 150, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Segmentación como generación de tokens."}

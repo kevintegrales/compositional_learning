@@ -1,0 +1,50 @@
+{"n": 151, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones 2D-3D por autodestilación"}
+{"n": 152, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sistemática"}
+{"n": 153, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara tokenizadores discretos con VAE continuos"}
+{"n": 154, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura de expertos por paso temporal"}
+{"n": 155, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 156, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Tokens continuos con flow matching"}
+{"n": 157, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Tokenizador composicional; no detalla cuantización"}
+{"n": 158, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dinámica latente orientada a la tarea"}
+{"n": 159, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo aprendido de B&B con MCTS"}
+{"n": 160, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Tokens discretos frente a Mel continuo"}
+{"n": 161, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones SSL de series satelitales"}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Código de acción centrado en física"}
+{"n": 163, "decision": "si", "codigo": "S1", "piezas": "4;3", "nota": "Compara decodificador autorregresivo y difusión"}
+{"n": 164, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 165, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Interpreta tokens de modelos VQ"}
+{"n": 166, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Ataque sobre codificador VAE"}
+{"n": 167, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Métrica de calidad de representaciones"}
+{"n": 168, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Preentrenamiento autorregresivo de parches y texto"}
+{"n": 169, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura residual"}
+{"n": 170, "decision": "duda", "codigo": "D1", "piezas": "1;5", "nota": "Tokenización global y local compacta"}
+{"n": 171, "decision": "duda", "codigo": "D1", "piezas": "5;3", "nota": "Autorregresión por fotograma con tokenización"}
+{"n": 172, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo de objetos con MCTS"}
+{"n": 173, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen y título no informativo"}
+{"n": 174, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones predictivas geométricas"}
+{"n": 175, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Mecanismo de atención para video humano"}
+{"n": 176, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Representación discreta para generar formas 3D"}
+{"n": 177, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQGAN para aumentar datos médicos"}
+{"n": 178, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Decodificación especulativa con tokens intercambiables"}
+{"n": 179, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Estudia representaciones de acción y objetivos"}
+{"n": 180, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 181, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Códec con semántica antes de RVQ"}
+{"n": 182, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "Híbrido continuo-discreto frente a solo tokens"}
+{"n": 183, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; tokenizador discreto"}
+{"n": 184, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regularización de geometría latente JEPA"}
+{"n": 185, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Orden de generación AR"}
+{"n": 186, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen"}
+{"n": 187, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelos de mundo jerárquicos, acciones abstractas"}
+{"n": 188, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Cambia objetivo de siguiente token"}
+{"n": 189, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens de acción discretos con FSQ"}
+{"n": 190, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 191, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Mejora de habla como predicción de tokens"}
+{"n": 192, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Transformer autorregresivo de forma de onda"}
+{"n": 193, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predictor JEPA auxiliar"}
+{"n": 194, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Métrica temporal aprendida en latentes JEPA"}
+{"n": 195, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Modelos de horizonte con flow matching"}
+{"n": 196, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa difusión para representaciones discriminativas"}
+{"n": 197, "decision": "duda", "codigo": "D1", "piezas": "5;3", "nota": "Tokens discretos de imagen y acción"}
+{"n": 198, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Cabeza de difusión sobre latentes continuos"}
+{"n": 199, "decision": "si", "codigo": "S2", "piezas": "2;1", "nota": "Embeddings simpliciales dispersos en actor-crítico"}
+{"n": 200, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Entrenamiento bidireccional; datos y arquitectura"}

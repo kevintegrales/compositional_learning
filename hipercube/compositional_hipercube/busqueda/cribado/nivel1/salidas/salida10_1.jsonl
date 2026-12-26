@@ -1,0 +1,50 @@
+{"n": 1, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Compresor semántico a espacio latente de baja dimensión"}
+{"n": 2, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Validación de supervisión de dinámica inversa en JEPA"}
+{"n": 3, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Latentes de baja dimensión regularizados con información mutua"}
+{"n": 4, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; título incompleto sobre síntesis de voz"}
+{"n": 5, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Agente generalista con tokens; discretización no descrita"}
+{"n": 6, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice características DINOv2 sin reconstrucción; pérdida no indicada"}
+{"n": 7, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador 2D de audio con un solo codebook"}
+{"n": 8, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Nuevo esquema de cuantización 2D comparado con otros"}
+{"n": 9, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Explota tokenizador 1D cuantizado muy comprimido"}
+{"n": 10, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara tokenizadores discretos de estructura de proteínas"}
+{"n": 11, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 12, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Proyecta latentes para planificar; post hoc"}
+{"n": 13, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Diseños de enmascaramiento en redes siamesas ConvNet"}
+{"n": 14, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Predice tokens semánticos y acústicos enmascarados"}
+{"n": 15, "decision": "si", "codigo": "S2", "piezas": "3;5;1", "nota": "Predicción por bits con vocabulario infinito"}
+{"n": 16, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia límites de planificación, horizonte y encoders"}
+{"n": 17, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Marco de evaluación de representaciones"}
+{"n": 18, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelos JEPA acoplados para control remoto"}
+{"n": 19, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códec de un solo flujo con tokens desacoplados"}
+{"n": 20, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo del mundo autorregresivo; representación no detallada"}
+{"n": 21, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes con flujo óptico; discretización no indicada"}
+{"n": 22, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones de estado y acción contrastivas"}
+{"n": 23, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Separa incertidumbre aleatoria y epistémica en rollouts"}
+{"n": 24, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códec adaptativo con cuantización escalar por grupos"}
+{"n": 25, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Correspondencia entre modelo musical y actividad cerebral"}
+{"n": 26, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización latente para desenredar"}
+{"n": 27, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Regla de optimización para GANs"}
+{"n": 28, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Codebook de parches para preentrenamiento facial"}
+{"n": 29, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 30, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de herramientas de música con IA"}
+{"n": 31, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Arquitectura de generador GAN; latentes y desenredo"}
+{"n": 32, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo jerárquico de acciones latentes"}
+{"n": 33, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Tokenización compresiva novedosa para modelo del mundo"}
+{"n": 34, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "HRSSM con enmascaramiento y bisimulación"}
+{"n": 35, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador visual discreto como clave de generación"}
+{"n": 36, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Descubrimiento de reglas en sistemas empresariales"}
+{"n": 37, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Remodela geometría latente con costos"}
+{"n": 38, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión latente; aporte en encoder y atención"}
+{"n": 39, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones por contraste temporal para RL"}
+{"n": 40, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Objetivo de adaptación en tiempo de prueba"}
+{"n": 41, "decision": "si", "codigo": "S2", "piezas": "2;4;5", "nota": "Difusión continua para datos categóricos"}
+{"n": 42, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo del mundo de radiografías en espacio latente"}
+{"n": 43, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización residual adaptativa como memoria"}
+{"n": 44, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara cuantización vectorial, producto y escalar"}
+{"n": 45, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de lenguaje hablado"}
+{"n": 46, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 47, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Modelo fundacional sobre tokens discretos multimodales"}
+{"n": 48, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Ensayo de estudios culturales"}
+{"n": 49, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Regularización generador-tokenizador en modelos AR visuales"}
+{"n": 50, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo del mundo con slots de objetos"}

@@ -1,0 +1,50 @@
+{"n": 101, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 102, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "tokenizador de video con codebook de movimiento"}
+{"n": 103, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "IDs semánticos discretos frente a alternativas"}
+{"n": 104, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelos generativos de tumores como dinámica"}
+{"n": 105, "decision": "no", "codigo": "N3", "piezas": "", "nota": "benchmark y agente de planificación"}
+{"n": 106, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "arquitectura predictiva conjunta de estados y acciones"}
+{"n": 107, "decision": "no", "codigo": "N3", "piezas": "", "nota": "preentrenamiento de modelo de mundo con datos variados"}
+{"n": 108, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "tokens de video autorregresivos; reponderación de pérdida"}
+{"n": 109, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia modularidad en modelos de dinámica"}
+{"n": 110, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "modelo de mundo con latentes cuantizados"}
+{"n": 111, "decision": "no", "codigo": "N3", "piezas": "", "nota": "decodificación especulativa para acelerar"}
+{"n": 112, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "difusión como herramienta para cabezas parlantes"}
+{"n": 113, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "añade pérdida de dinámica inversa en JEPA"}
+{"n": 114, "decision": "si", "codigo": "S1", "piezas": "5;3", "nota": "objetivo tokenizado frente a generativo continuo"}
+{"n": 115, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "usa JEPA congelado; aporte es seguridad"}
+{"n": 116, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "módulo causal en latentes de modelos de mundo"}
+{"n": 117, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "direcciones de atributos en modelo VAR preentrenado"}
+{"n": 118, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "libro de conceptos discretizado"}
+{"n": 119, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de mejora de voz"}
+{"n": 120, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de identificadores de ítems"}
+{"n": 121, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "combina audio continuo y tokens discretos"}
+{"n": 122, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 123, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "objetivo de reducción de redundancia sin decodificador"}
+{"n": 124, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "latente continuo VAE para evitar cuantización"}
+{"n": 125, "decision": "no", "codigo": "N2", "piezas": "", "nota": "capítulo de revisión"}
+{"n": 126, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "reemplaza tokens discretos por latentes continuos"}
+{"n": 127, "decision": "no", "codigo": "N3", "piezas": "", "nota": "orden radial para acelerar generación"}
+{"n": 128, "decision": "no", "codigo": "N3", "piezas": "", "nota": "consistencia cíclica con datos no pareados"}
+{"n": 129, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "espacios discretos y continuos para multitrayectos"}
+{"n": 130, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura eficiente de SSL en video"}
+{"n": 131, "decision": "no", "codigo": "N2", "piezas": "", "nota": "marco conceptual de modelado de mundo"}
+{"n": 132, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión desde teoría de la información"}
+{"n": 133, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "usa VQ-GAN; aporte es eficiencia"}
+{"n": 134, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "vocabulario de movimiento con FSQ"}
+{"n": 135, "decision": "si", "codigo": "S1", "piezas": "1;2", "nota": "compara regularizadores de agrupamiento y rango efectivo"}
+{"n": 136, "decision": "no", "codigo": "N3", "piezas": "", "nota": "gradientes desacoplados en MBRL"}
+{"n": 137, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudio de entrenamiento de ViT autosupervisado"}
+{"n": 138, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "condiciones compactas de observaciones futuras"}
+{"n": 139, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "resumen insuficiente sobre modelo de mundo"}
+{"n": 140, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "ablaciona diseño de modelo de mundo y recompensa"}
+{"n": 141, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizadores temporales multimodales"}
+{"n": 142, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "predice distribución sobre rejilla 2D"}
+{"n": 143, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "difusión para tokens continuos en restauración"}
+{"n": 144, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización vectorial residual probabilística"}
+{"n": 145, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "tokeniza estructuras de proteínas con VQ"}
+{"n": 146, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión según el título"}
+{"n": 147, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "consistencia latente por regresión"}
+{"n": 148, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokens discretos más refinador continuo"}
+{"n": 149, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización residual por partes del cuerpo"}
+{"n": 150, "decision": "no", "codigo": "N3", "piezas": "", "nota": "enmascaramiento latente en transformer de difusión"}

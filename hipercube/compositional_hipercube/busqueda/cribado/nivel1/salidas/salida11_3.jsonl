@@ -1,0 +1,50 @@
+{"n": 101, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Acciones latentes discretas con VQ-VAE para planificar"}
+{"n": 102, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Razonamiento estocástico multimodal frente a determinista"}
+{"n": 103, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Tokenización discreta de muchas modalidades; aporte es escala"}
+{"n": 104, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Adaptación LoRA de LLM para emociones"}
+{"n": 105, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Estudia objetivos autopredictivos y stop-gradient"}
+{"n": 106, "decision": "si", "codigo": "S1", "piezas": "1;3", "nota": "Estudia representaciones de distintos tokenizadores en difusión"}
+{"n": 107, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokenización global con contenido de información adaptable"}
+{"n": 108, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Cuantización adaptativa sobre modelo fundacional congelado"}
+{"n": 109, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE como base; aporte es política RL"}
+{"n": 110, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "JEPA sobre lenguaje; predice embeddings de oraciones"}
+{"n": 111, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia representaciones discretas, capacidad y muestra"}
+{"n": 112, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Modelo de mundo por predicción de tokens discretos"}
+{"n": 113, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Latentes compactos en modelo de mundo con MPC"}
+{"n": 114, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Acelera AR-difusión usando entropía"}
+{"n": 115, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Cuantiza patrones para muestrear datos"}
+{"n": 116, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Búsqueda MCTS sobre políticas VLA"}
+{"n": 117, "decision": "si", "codigo": "S1", "piezas": "1", "nota": "Compara representaciones esparsas y densas en JEPA"}
+{"n": 118, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de mundo"}
+{"n": 119, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Difusión condicional sobre códigos VQ"}
+{"n": 120, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Tarea auxiliar con asociación temporal por clusters"}
+{"n": 121, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Fusión multimodal de sensores, arquitectura y datos"}
+{"n": 122, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia colapso de codebook en grafos"}
+{"n": 123, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Memoria de slots y patrones aprendidos"}
+{"n": 124, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; aprendizaje desde videos"}
+{"n": 125, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo jerárquico con S5"}
+{"n": 126, "decision": "duda", "codigo": "D3", "piezas": "5;4", "nota": "Usa VQ-GAN y transformer; aporte es escalado"}
+{"n": 127, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Combina VAE y modelo de energía generativo"}
+{"n": 128, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Tokenizadores por modalidad en modelo fundacional astronómico"}
+{"n": 129, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Caché para acelerar difusión"}
+{"n": 130, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo ligero con generador latente"}
+{"n": 131, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Alineación de vistas en espacio latente"}
+{"n": 132, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Sondea representaciones visuales emergentes en VLM"}
+{"n": 133, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Decisiones de diseño JEPA audio; contexto y objetivo"}
+{"n": 134, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códec con cuantización dual semántica y acústica"}
+{"n": 135, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Separa dinámicas latentes controlables en modelo de mundo"}
+{"n": 136, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens discretos con sub-codebooks uniformes"}
+{"n": 137, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Acciones latentes y difusión de estados"}
+{"n": 138, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Flujo 3D como representación; difusión como herramienta"}
+{"n": 139, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Factorización identificable de latentes, compacta y suficiente"}
+{"n": 140, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Título indica revisión"}
+{"n": 141, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento contrastivo para cámaras de eventos"}
+{"n": 142, "decision": "duda", "codigo": "D1", "piezas": "3;1", "nota": "Discriminación de instancias como clasificación no paramétrica"}
+{"n": 143, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compara modelos de pronóstico de ventas"}
+{"n": 144, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Guía de recetas SSL sin experimentos descritos"}
+{"n": 145, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Título: tokenizadores cuantizados de grafos"}
+{"n": 146, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Autodestilación de representaciones de nubes de puntos"}
+{"n": 147, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dinámica latente gaussiana en RL"}
+{"n": 148, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VAR sobre tokens discretos; aporte es edición"}
+{"n": 149, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos fundacionales en robótica"}
+{"n": 150, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Buffer de replay para RL continuo"}

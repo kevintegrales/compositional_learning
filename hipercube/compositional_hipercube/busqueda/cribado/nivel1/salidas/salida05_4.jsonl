@@ -1,0 +1,50 @@
+{"n": 151, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo con tokens por objeto"}
+{"n": 152, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice latente de dosis; forma no especificada"}
+{"n": 153, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Guía el muestreo de tokens visuales"}
+{"n": 154, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción de tensores de tokens con ruido por codebook"}
+{"n": 155, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Codificación discreta semántica en tokenizador"}
+{"n": 156, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Sistema de navegación con curiosidad"}
+{"n": 157, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo siamés y colapso de representaciones"}
+{"n": 158, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Retroalimentación lingüística en imitación"}
+{"n": 159, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compara RL y planificación latente según datos"}
+{"n": 160, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Impone geometría al espacio latente"}
+{"n": 161, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Rollouts en inferencia para VLAs"}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "MIM con predicción en espacio de representaciones"}
+{"n": 163, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Objetivos auxiliares espaciales en modelo de mundo"}
+{"n": 164, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Planes compactos ejecutables y propuestas con flow"}
+{"n": 165, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Decodificador de difusión de un paso"}
+{"n": 166, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Cambia objetivo latente para incluir velocidad"}
+{"n": 167, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura de visión desacoplada en LLM"}
+{"n": 168, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 169, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aplicación de MBRL a conducción"}
+{"n": 170, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "VAE jerárquico profundo frente a autorregresivos"}
+{"n": 171, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Colapso de codebook en VQ"}
+{"n": 172, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Prototipos como contexto en dinámica latente"}
+{"n": 173, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Estudio de representaciones sensoriales en modelos de mundo"}
+{"n": 174, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión y posición sin experimentos"}
+{"n": 175, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo único para representación latente y política"}
+{"n": 176, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Claves visuales continuas para decodificadores de difusión"}
+{"n": 177, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Codebooks piramidales con semántica"}
+{"n": 178, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Adaptación rápida de modelos de comportamiento"}
+{"n": 179, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Diseño de arquitectura para VAE jerárquico"}
+{"n": 180, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 181, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Decodificador rápido de video"}
+{"n": 182, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dos tipos de tokens de audio y DPO"}
+{"n": 183, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Escalado en inferencia para AR visual"}
+{"n": 184, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización diferencial en códec de voz"}
+{"n": 185, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compara arquitecturas base de modelos de mundo"}
+{"n": 186, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia confusión causal y estado faltante"}
+{"n": 187, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Cota conservadora para imitación con modelos de mundo"}
+{"n": 188, "decision": "duda", "codigo": "D1", "piezas": "1;3", "nota": "Objetivo latente frente a pronóstico; rango limitado"}
+{"n": 189, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión comparativa de modelos de IA"}
+{"n": 190, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aplicación de JEPA a recursos inalámbricos"}
+{"n": 191, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 192, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Pesos de texto para audio e imagen"}
+{"n": 193, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Postentrenamiento por reconstrucción en modelos unificados"}
+{"n": 194, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Tokenizador wavelet para ViT"}
+{"n": 195, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Escalado y regularización de tokenizadores discretos"}
+{"n": 196, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Revisión con benchmark propio de métodos SSL"}
+{"n": 197, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Mejora emparejamiento en VICReg"}
+{"n": 198, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelo de mundo por objetos para manipulación"}
+{"n": 199, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización multi-cabeza en VQ-VAE"}
+{"n": 200, "decision": "si", "codigo": "S1", "piezas": "2;5", "nota": "Usa vectores de codebook como prototipos de clase"}

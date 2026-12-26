@@ -1,0 +1,50 @@
+{"n": 1, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "mejora VQGAN y aprendizaje del codebook"}
+{"n": 2, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia arquitectura de atención local"}
+{"n": 3, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión sin experimentos propios"}
+{"n": 4, "decision": "no", "codigo": "N1", "piezas": "", "nota": "benchmark de evaluación de video"}
+{"n": 5, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "tokenizador VQ con flujo frente a VQ-VAE"}
+{"n": 6, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "cambia objetivo de predicción sobre tokens discretos"}
+{"n": 7, "decision": "no", "codigo": "N3", "piezas": "", "nota": "compresión de caché KV"}
+{"n": 8, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo multimodal, pieza no clara"}
+{"n": 9, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "tokens VQ como base; aporta orden de generación"}
+{"n": 10, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo generativo de música, representación no descrita"}
+{"n": 11, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "códigos binarios aprendidos para comprimir"}
+{"n": 12, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "flow matching como herramienta de decodificación"}
+{"n": 13, "decision": "no", "codigo": "N1", "piezas": "", "nota": "benchmark de sentido físico en video"}
+{"n": 14, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantizador de codebook único anidado"}
+{"n": 15, "decision": "si", "codigo": "S1", "piezas": "5;3;4", "nota": "latente continuo con distancia de energía frente a RVQ"}
+{"n": 16, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura distribuida de RL"}
+{"n": 17, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "propone tokenización volumétrica compacta"}
+{"n": 18, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "descubre conceptos discretos con representaciones de objetos"}
+{"n": 19, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "métrica para acciones latentes"}
+{"n": 20, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "cambia predictor latente, pieza no clara"}
+{"n": 21, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "tokenizador 1D compacto"}
+{"n": 22, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "representaciones discretas de audio cuantizadas"}
+{"n": 23, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "prototipos en espacio hiperbólico"}
+{"n": 24, "decision": "si", "codigo": "S2", "piezas": "3;1", "nota": "reemplaza regresión L1 por predicción de prototipos"}
+{"n": 25, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "robustez de tokenizadores discretos"}
+{"n": 26, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "cuantizador en latente para predecir video"}
+{"n": 27, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "detecta patrones de modelos autorregresivos de imagen"}
+{"n": 28, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "biblioteca JEPA con ablaciones de regularización"}
+{"n": 29, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "flow matching; aporta generación multietapa"}
+{"n": 30, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "mezcla gaussiana como propuesta de acciones"}
+{"n": 31, "decision": "si", "codigo": "S1", "piezas": "3;4", "nota": "pérdida MuZero; modelos deterministas frente a estocásticos"}
+{"n": 32, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "usa unidades discretas de habla"}
+{"n": 33, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "pérdida contrastiva sobre trayectorias de modelos de mundo"}
+{"n": 34, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia escala y evaluación en contexto"}
+{"n": 35, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "tokens continuos en vez de cuantización vectorial"}
+{"n": 36, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "añade objetivo de píxel a generador de tokens"}
+{"n": 37, "decision": "no", "codigo": "N1", "piezas": "", "nota": "optimizador SAM en modelos de mundo"}
+{"n": 38, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "sistema latente lineal de Koopman"}
+{"n": 39, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo jerárquico, representación no detallada"}
+{"n": 40, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "representación de escena por objetos"}
+{"n": 41, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantización vectorial con máscara"}
+{"n": 42, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo causal para agentes"}
+{"n": 43, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; revisión con auditoría empírica"}
+{"n": 44, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "número variable de tokens"}
+{"n": 45, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ataque a ordenamiento de trayectorias"}
+{"n": 46, "decision": "no", "codigo": "N1", "piezas": "", "nota": "sin resumen; título sobre optimización de simulaciones"}
+{"n": 47, "decision": "no", "codigo": "N3", "piezas": "", "nota": "atribución de errores de transferencia"}
+{"n": 48, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "jerarquía de espacios latentes predictivos"}
+{"n": 49, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "grafo causal con estados latentes"}
+{"n": 50, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador alineado con modelo autorregresivo"}

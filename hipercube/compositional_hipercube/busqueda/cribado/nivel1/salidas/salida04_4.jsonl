@@ -1,0 +1,50 @@
+{"n": 151, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de seguridad en modelos de mundo"}
+{"n": 152, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos de audio"}
+{"n": 153, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "decorrelación para aprovechar capacidad latente"}
+{"n": 154, "decision": "no", "codigo": "N3", "piezas": "", "nota": "adaptación autosupervisada en dermatología"}
+{"n": 155, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "VQ guiada por tarea reasigna codebook"}
+{"n": 156, "decision": "no", "codigo": "N3", "piezas": "", "nota": "compresión de KV-cache"}
+{"n": 157, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "difusión discreta reemplaza token siguiente"}
+{"n": 158, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo implícito sin reconstrucción"}
+{"n": 159, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "reemplaza VAE por autoencoders de representación"}
+{"n": 160, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dreamer con distintas representaciones de entrada"}
+{"n": 161, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "codificación esparsa estructurada en VAE"}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "protocolo de evaluación de representaciones con experimentos"}
+{"n": 163, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predicción de características directa frente a residual"}
+{"n": 164, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "predicción autorregresiva por escalas"}
+{"n": 165, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "objetivos que mejoran geometría latente"}
+{"n": 166, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokens discretos de movimiento enmascarados"}
+{"n": 167, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador facial con FSQ residual"}
+{"n": 168, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 169, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de SSL multimodal"}
+{"n": 170, "decision": "si", "codigo": "S2", "piezas": "1;3", "nota": "tokenización por bytes reduce vocabulario"}
+{"n": 171, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "función de valor con flow matching"}
+{"n": 172, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "marco de ejecución sobre JEPA congelado"}
+{"n": 173, "decision": "si", "codigo": "S1", "piezas": "5;2;3", "nota": "compara latentes discretos, continuos y one-hot"}
+{"n": 174, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "señales futuras en entrenamiento autorregresivo"}
+{"n": 175, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "tokenizador con tokens holísticos"}
+{"n": 176, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización esférica binaria aditiva"}
+{"n": 177, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "modelo de mundo y biblioteca de habilidades"}
+{"n": 178, "decision": "si", "codigo": "S2", "piezas": "3;4", "nota": "crítico distribucional y actor de difusión"}
+{"n": 179, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "planificación en espacio de representación"}
+{"n": 180, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "tokens continuos con pérdida de difusión"}
+{"n": 181, "decision": "si", "codigo": "S2", "piezas": "3;4", "nota": "pérdida adversarial aprendida en lugar de fijada"}
+{"n": 182, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "códec VQ con refinamiento por flujo"}
+{"n": 183, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "revisión con estudio de caso experimental"}
+{"n": 184, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "códec neuronal con latente cuantizado"}
+{"n": 185, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "VQ para escalar redes de grafos"}
+{"n": 186, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de IA musical"}
+{"n": 187, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión sobre tacto"}
+{"n": 188, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos de mundo"}
+{"n": 189, "decision": "no", "codigo": "N2", "piezas": "", "nota": "título indica revisión, sin resumen"}
+{"n": 190, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "VQ para reutilizar cálculos idénticos"}
+{"n": 191, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "alineamiento Wasserstein de codebook"}
+{"n": 192, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "información mutua entre vistas, representaciones mixtas"}
+{"n": 193, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "autoencoder unificado con ruido y enmascarado"}
+{"n": 194, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de SSL en texto"}
+{"n": 195, "decision": "si", "codigo": "S1", "piezas": "4", "nota": "pérdida de denoising frente a predicción determinista"}
+{"n": 196, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "tokens continuos evitan cuantización vectorial"}
+{"n": 197, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización estocástica auto-recocida"}
+{"n": 198, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "geometría latente especificada por kernels"}
+{"n": 199, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "subespacios ortogonales con RVQ paralelos"}
+{"n": 200, "decision": "no", "codigo": "N3", "piezas": "", "nota": "guía para síntesis con sujeto"}

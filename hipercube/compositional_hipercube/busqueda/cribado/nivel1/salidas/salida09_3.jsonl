@@ -1,0 +1,50 @@
+{"n": 101, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "Sustituye CE por distancia de Fréchet en post-entrenamiento"}
+{"n": 102, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Tokens continuos restringidos a hiperesfera"}
+{"n": 103, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Códec generativo ante pérdida de paquetes"}
+{"n": 104, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "3D-VQGAN para restaurar video de caras"}
+{"n": 105, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Regulariza cuantización escalar binaria"}
+{"n": 106, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo latente modular"}
+{"n": 107, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 108, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Predice histogramas de palabras visuales discretas"}
+{"n": 109, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Alinea codificadores como tokenizador continuo"}
+{"n": 110, "decision": "no", "codigo": "N3", "piezas": "", "nota": "MoE y alineación en VAR; arquitectura"}
+{"n": 111, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Latentes de movimiento con predicción densa"}
+{"n": 112, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Entrenamiento contrastivo para estilo"}
+{"n": 113, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Transformer texto a video; tokens no detallados"}
+{"n": 114, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Leyes de escala de CE autorregresiva"}
+{"n": 115, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regularización de equivarianza en latentes"}
+{"n": 116, "decision": "duda", "codigo": "D1", "piezas": "5;3", "nota": "Tokenizador unificado; analiza codebooks y objetivos"}
+{"n": 117, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Revisión con método y experimentos propios de SSL"}
+{"n": 118, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Flujos normalizantes como política y Q"}
+{"n": 119, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aplicación de SimCLR a estacionamientos"}
+{"n": 120, "decision": "duda", "codigo": "D3", "piezas": "1;5", "nota": "Evalúa compresión severa en percepción"}
+{"n": 121, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión"}
+{"n": 122, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Latentes continuos con difusión en vez de tokens"}
+{"n": 123, "decision": "duda", "codigo": "D1", "piezas": "1;5", "nota": "Secuencia de granularidad por número de tokens"}
+{"n": 124, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "IDs semánticos de codewords para recuperación"}
+{"n": 125, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representación de mundo por destilación"}
+{"n": 126, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Destila modelos AR a pocos pasos"}
+{"n": 127, "decision": "duda", "codigo": "D1", "piezas": "3;4", "nota": "Difusión conjunta imagen y texto"}
+{"n": 128, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Orden de muestreo en generación AR"}
+{"n": 129, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo para conducción con riesgo"}
+{"n": 130, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA frente a reconstrucción en conducción"}
+{"n": 131, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Prompt visual para generación AR"}
+{"n": 132, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Preentrenamiento contrastivo con cuantización vectorial"}
+{"n": 133, "decision": "duda", "codigo": "D1", "piezas": "3;5", "nota": "Modelado enmascarado de tokens de video"}
+{"n": 134, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 135, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Memoria de estado latente atomístico"}
+{"n": 136, "decision": "duda", "codigo": "D1", "piezas": "5;3", "nota": "Predicción enmascarada de tokens de imagen"}
+{"n": 137, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Compresión espaciotemporal con VAE"}
+{"n": 138, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización vectorial dispersa en series temporales"}
+{"n": 139, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Entrada discretizada frente a características continuas"}
+{"n": 140, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Tokenización unificada de B-Rep"}
+{"n": 141, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA con objetivos de anclaje físico"}
+{"n": 142, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predictores latentes por dominio"}
+{"n": 143, "decision": "duda", "codigo": "D1", "piezas": "3;5", "nota": "Modelo de lenguaje sobre códigos de audio"}
+{"n": 144, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador con codebook semántico"}
+{"n": 145, "decision": "si", "codigo": "S2", "piezas": "3;4", "nota": "Colorización planteada como clasificación"}
+{"n": 146, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Tokens cocleares discretos con modelo autorregresivo"}
+{"n": 147, "decision": "si", "codigo": "S2", "piezas": "5;1;4", "nota": "Añade latentes discretos a difusión"}
+{"n": 148, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 149, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción de representaciones latentes I-JEPA"}
+{"n": 150, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantización residual hiperbólica"}

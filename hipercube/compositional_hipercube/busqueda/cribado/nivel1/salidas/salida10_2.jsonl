@@ -1,0 +1,50 @@
+{"n": 51, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo del mundo con transiciones saltadas"}
+{"n": 52, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara codificación dual y conjunta en códec neuronal"}
+{"n": 53, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Aceleración de híbridos AR-difusión"}
+{"n": 54, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Planificador con grafo sobre modelos congelados"}
+{"n": 55, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; parece revisión"}
+{"n": 56, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Canales relacionales en estado latente JEPA"}
+{"n": 57, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Título: VAE con codificación dispersa; sin resumen"}
+{"n": 58, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de LLM en recomendadores"}
+{"n": 59, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aceleración de planificación CEM"}
+{"n": 60, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Síntesis de datos para planificación por gradiente"}
+{"n": 61, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Mejora cuantización vectorial residual en MELP"}
+{"n": 62, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Razonamiento visual-textual autorregresivo para VLA"}
+{"n": 63, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador híbrido con tokens semánticos y de píxel"}
+{"n": 64, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Pre-preentrenamiento MAE y escalado"}
+{"n": 65, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Contrastivo sin negativos en vez de reconstrucción"}
+{"n": 66, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Macro-acciones latentes y modelos jerárquicos"}
+{"n": 67, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión sobre creatividad"}
+{"n": 68, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenización visual con dependencias causales"}
+{"n": 69, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Sistema de mundos 3D con planificador y código"}
+{"n": 70, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Prompt tuning sobre tokens visuales"}
+{"n": 71, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Segmentación generando tokens con VQ-VAE universal"}
+{"n": 72, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Modelo del mundo de difusión para refinar políticas"}
+{"n": 73, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Nuevo tokenizador visual 1D"}
+{"n": 74, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Extensión multibanda de cuantización residual"}
+{"n": 75, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Regresión de un paso solo da media condicional"}
+{"n": 76, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Destilación a un paso de modelos AR"}
+{"n": 77, "decision": "si", "codigo": "S1", "piezas": "5;2", "nota": "Compara representaciones discretas y continuas en RL"}
+{"n": 78, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantiza parches de esqueleto en palabras de movimiento"}
+{"n": 79, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Tokenización de cámara en modelo autorregresivo"}
+{"n": 80, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento generativo visión-lenguaje; compara objetivos"}
+{"n": 81, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Transferencia de codebook para VQ"}
+{"n": 82, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Compara SSL táctil en píxel y latente"}
+{"n": 83, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo generativo de SSL, SimVAE"}
+{"n": 84, "decision": "duda", "codigo": "D3", "piezas": "5;3", "nota": "Refinamiento de entrenamiento VAR para profundidad"}
+{"n": 85, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara VQ-VAE jerárquico y de un nivel"}
+{"n": 86, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara unidades y cuantizadores de tokens de mano"}
+{"n": 87, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Cuello de botella semántico reduciendo prototipos"}
+{"n": 88, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Representaciones RVQ, comparadas con VQ-VAE"}
+{"n": 89, "decision": "duda", "codigo": "D1", "piezas": "3;4", "nota": "Audita física de modelos del mundo congelados"}
+{"n": 90, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 91, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Predictor de estilo con cuantización residual"}
+{"n": 92, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "MCTS con muestreador de acciones por difusión"}
+{"n": 93, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión latente extendida a video"}
+{"n": 94, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador discreto de 8 tokens para modelo del mundo"}
+{"n": 95, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "VQ con mezcla gaussiana y posterior categórica"}
+{"n": 96, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Representación discreta sobre vector latente para 3D"}
+{"n": 97, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Introducción a compresión neuronal"}
+{"n": 98, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Simulador generativo universal"}
+{"n": 99, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Cambia el objetivo de predicción del siguiente estado"}
+{"n": 100, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Cadena de razonamiento causal antes de predecir"}

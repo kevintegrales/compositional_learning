@@ -1,0 +1,50 @@
+{"n": 151, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "predictor por flow matching del siguiente latente"}
+{"n": 152, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "difusión discreta sobre representaciones de alta dimensión"}
+{"n": 153, "decision": "no", "codigo": "N3", "piezas": "", "nota": "reutiliza características para acelerar muestreo"}
+{"n": 154, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "códec con cuantización escalar para difusión"}
+{"n": 155, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "aprendizaje contrastivo JEPA para desenredar factores"}
+{"n": 156, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "pseudoetiquetas discretas RVQ como objetivo"}
+{"n": 157, "decision": "si", "codigo": "S1", "piezas": "1", "nota": "capacidad variable frente a cuello fijo"}
+{"n": 158, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "evita cuantización en modelo autorregresivo"}
+{"n": 159, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos de mundo"}
+{"n": 160, "decision": "no", "codigo": "N3", "piezas": "", "nota": "adaptación en prueba con marginal de clases"}
+{"n": 161, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "nueva cuantización contra colapso de codebook"}
+{"n": 162, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "regulariza geometría y marginal del latente"}
+{"n": 163, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "tokens semánticos como plan intermedio"}
+{"n": 164, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "modela audio con representaciones discretas"}
+{"n": 165, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "crítico distribucional en lugar de escalar"}
+{"n": 166, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "consistencia multihorizonte y geometría de transiciones"}
+{"n": 167, "decision": "no", "codigo": "N3", "piezas": "", "nota": "mejora entrenamiento con información diferenciable"}
+{"n": 168, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantización multicabeza amplía capacidad discreta"}
+{"n": 169, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "boceto autorregresivo y refinamiento por difusión"}
+{"n": 170, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura de flujo generativo"}
+{"n": 171, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "alineamiento de acciones latentes"}
+{"n": 172, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "tokenizador en línea para predicción enmascarada"}
+{"n": 173, "decision": "no", "codigo": "N3", "piezas": "", "nota": "ataques adversarios con características autosupervisadas"}
+{"n": 174, "decision": "no", "codigo": "N3", "piezas": "", "nota": "escalado de GAN"}
+{"n": 175, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantización descarta información no lingüística"}
+{"n": 176, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "componentes simbólicos en el estado latente"}
+{"n": 177, "decision": "no", "codigo": "N3", "piezas": "", "nota": "compara representaciones de difusión de imagen y video"}
+{"n": 178, "decision": "no", "codigo": "N3", "piezas": "", "nota": "aprendizaje de invariancias por pretexto"}
+{"n": 179, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "usa VQ-GAN para detectar fuera de distribución"}
+{"n": 180, "decision": "no", "codigo": "N3", "piezas": "", "nota": "equilibra pérdidas del modelo de mundo"}
+{"n": 181, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "pérdida de ranking sobre latentes predichos"}
+{"n": 182, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "estudia elección del espacio latente"}
+{"n": 183, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "prototipos suaves frente a cuantización dura"}
+{"n": 184, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "doble codebook discreto"}
+{"n": 185, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "nueva cuantización residual para IDs semánticos"}
+{"n": 186, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuello con cuantización vectorial residual"}
+{"n": 187, "decision": "no", "codigo": "N1", "piezas": "", "nota": "poda de pesos para eficiencia"}
+{"n": 188, "decision": "no", "codigo": "N3", "piezas": "", "nota": "comparación de SSL con pocos datos"}
+{"n": 189, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "FSQ por modalidad contra colapso"}
+{"n": 190, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen"}
+{"n": 191, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "tokenizador por flujo frente a modelos con tokens"}
+{"n": 192, "decision": "si", "codigo": "S1", "piezas": "5;3;4", "nota": "difusión continua frente a tokens discretos"}
+{"n": 193, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "espacio discreto de alta compresión"}
+{"n": 194, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "one-hot duro y rama suave del codebook"}
+{"n": 195, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "embeddings visuomotores predictivos"}
+{"n": 196, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "codebook de baja dimensión composicional"}
+{"n": 197, "decision": "no", "codigo": "N3", "piezas": "", "nota": "retroalimentación para postentrenar modelo de mundo"}
+{"n": 198, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "códec que preserva emoción al cuantizar"}
+{"n": 199, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de síntesis multimodal"}
+{"n": 200, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estrategias de entrenamiento y verificación"}

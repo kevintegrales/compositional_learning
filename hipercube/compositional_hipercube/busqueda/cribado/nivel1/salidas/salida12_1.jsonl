@@ -1,0 +1,50 @@
+{"n": 1, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "VQ dinámico con códigos de longitud variable según información"}
+{"n": 2, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de energía predictivo; no se sabe representación usada"}
+{"n": 3, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA con enmascarado por movimiento; piezas no descritas"}
+{"n": 4, "decision": "duda", "codigo": "D3", "piezas": "5;1", "nota": "Cuantización residual dentro de autoencoder volumétrico"}
+{"n": 5, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Reemplaza reconstrucción por alineamiento latente en world model"}
+{"n": 6, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Autodestilación estilo DINO; no se detalla la salida"}
+{"n": 7, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Contrastivo en espacio de prototipos; pieza incierta"}
+{"n": 8, "decision": "si", "codigo": "S2", "piezas": "1;3", "nota": "Cambia objetivo de reconstrucción en Dreamer"}
+{"n": 9, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Modelado enmascarado de tokens acústicos ya existentes"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estudia colapso dimensional en VQVAE y propone DCVQ"}
+{"n": 11, "decision": "duda", "codigo": "D3", "piezas": "4;5", "nota": "Muestreo con rechazo sobre mapas de tokens VAR"}
+{"n": 12, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Planificación con world model estocástico; pieza no clara"}
+{"n": 13, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones de alto nivel como waypoints en world model"}
+{"n": 14, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Decodificador de difusión en tokenizador de video"}
+{"n": 15, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Cuantización multirrama para estabilidad de tokens"}
+{"n": 16, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Codebooks aleatorios para representación discreta de audio"}
+{"n": 17, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Compara tokenizadores discretos ante ataques"}
+{"n": 18, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dreamer con estados desacoplados; piezas no descritas"}
+{"n": 19, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "World model autosupervisado en radiografías"}
+{"n": 20, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Tokenizadores compartidos; aporte es atención causal"}
+{"n": 21, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Espacio latente de intención; piezas no claras"}
+{"n": 22, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Tokenizador de video que reduce número de tokens"}
+{"n": 23, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Orden y paralelismo de decodificación autorregresiva"}
+{"n": 24, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de edición con difusión"}
+{"n": 25, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Genera códigos de un codec neuronal existente"}
+{"n": 26, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Pondera pérdida de reconstrucción MAE con atención"}
+{"n": 27, "decision": "si", "codigo": "S2", "piezas": "1;4", "nota": "Fija varianza del VAE como ruido impuesto"}
+{"n": 28, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelado de dinámica multimodal en RL visual"}
+{"n": 29, "decision": "si", "codigo": "S1", "piezas": "3;2", "nota": "Sustituye one-hot por objetivos con distancia entre tokens"}
+{"n": 30, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; continuación autorregresiva de videos"}
+{"n": 31, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aceleración por caché de atención en MAR"}
+{"n": 32, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Planificación con predicciones estocásticas y energía libre"}
+{"n": 33, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones autosupervisadas locales y globales con VICReg"}
+{"n": 34, "decision": "si", "codigo": "S1", "piezas": "4;1", "nota": "Compara prior de difusión contra gaussiano en VAE"}
+{"n": 35, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción enmascarada de características entre instantes"}
+{"n": 36, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de mundo"}
+{"n": 37, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Escalado de predicción del siguiente píxel"}
+{"n": 38, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara compresión continua y tokenizada de proteínas"}
+{"n": 39, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos multimodales unificados"}
+{"n": 40, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Prior GP sobre acciones para planificar"}
+{"n": 41, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA con intenciones latentes para navegación"}
+{"n": 42, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Planificación latente JEPA inicializada por política"}
+{"n": 43, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Compara tipos de objetivo en predicción enmascarada"}
+{"n": 44, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Benchmark de planificación procedimental"}
+{"n": 45, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Regularizador dropout; sin resumen, título inequívoco"}
+{"n": 46, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa VQ de audio para generar música"}
+{"n": 47, "decision": "duda", "codigo": "D1", "piezas": "5;4", "nota": "Cuantiza estilos de conducción para política de difusión"}
+{"n": 48, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Tokenizador discreto con longitud variable aprendida"}
+{"n": 49, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; título ambiguo sobre difusión"}
+{"n": 50, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE multiescala para generar música"}

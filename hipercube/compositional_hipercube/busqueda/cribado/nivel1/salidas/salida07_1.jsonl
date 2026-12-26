@@ -1,0 +1,50 @@
+{"n": 1, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "propone tokenizador de formas 3D"}
+{"n": 2, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "estudia degradación de representaciones densas; pieza incierta"}
+{"n": 3, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "adapta tokens discretos a embeddings continuos"}
+{"n": 4, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título sobre FSQ y dimensionalidad"}
+{"n": 5, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "latente dividido en subespacio pequeño de progreso"}
+{"n": 6, "decision": "si", "codigo": "S1", "piezas": "4;1", "nota": "compara predictor determinista y multi-hipótesis; token delta"}
+{"n": 7, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "menciona tokenizadores discretos; foco en VLM sin codificador"}
+{"n": 8, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "autorregresivo probabilístico; resumen no detalla salida discreta"}
+{"n": 9, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "VQ sobre representaciones semánticas"}
+{"n": 10, "decision": "si", "codigo": "S1", "piezas": "5;2", "nota": "embeddings del codebook frente a índices discretos congelados"}
+{"n": 11, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "EEG como acción latente; predice representaciones futuras"}
+{"n": 12, "decision": "no", "codigo": "N3", "piezas": "", "nota": "método de desaprendizaje en modelos de mundo"}
+{"n": 13, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "predicción de representación continua en lugar de reconstrucción"}
+{"n": 14, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "compara predecir latentes frente a predecir valores"}
+{"n": 15, "decision": "no", "codigo": "N3", "piezas": "", "nota": "estudia escala de modelos de lenguaje"}
+{"n": 16, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokenizador de movimiento latente"}
+{"n": 17, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "cuantización residual hiperbólica frente a euclidiana"}
+{"n": 18, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "parametrización de difusión en latentes de alta dimensión"}
+{"n": 19, "decision": "no", "codigo": "N3", "piezas": "", "nota": "mejoras de cabeza de proyección y aumentos"}
+{"n": 20, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "regularizador de entropía para VQ"}
+{"n": 21, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "memoria compartida con modelo de mundo latente"}
+{"n": 22, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "difusión como herramienta para generar pesos de políticas"}
+{"n": 23, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "predicción por escalas; aporte es eficiencia del contexto"}
+{"n": 24, "decision": "no", "codigo": "N3", "piezas": "", "nota": "aumentos fuertes en autocodificador enmascarado"}
+{"n": 25, "decision": "no", "codigo": "N1", "piezas": "", "nota": "conjunto de datos y benchmark"}
+{"n": 26, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "código latente VQ para prosodia; elige representación"}
+{"n": 27, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "claves continuas acotadas frente a VQ"}
+{"n": 28, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "cuello PCA reemplaza VQ"}
+{"n": 29, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "mezcla gaussiana preserva ramas multimodales"}
+{"n": 30, "decision": "no", "codigo": "N3", "piezas": "", "nota": "paralelización del muestreo autorregresivo"}
+{"n": 31, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "codebook semántico único frente a multinivel"}
+{"n": 32, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "limita información mutua de representaciones de tarea"}
+{"n": 33, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "CVAE para preentrenar representaciones de dinámica"}
+{"n": 34, "decision": "no", "codigo": "N3", "piezas": "", "nota": "modelo fundacional sísmico contrastivo"}
+{"n": 35, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "doble codebook polar contra colapso"}
+{"n": 36, "decision": "no", "codigo": "N3", "piezas": "", "nota": "predictores separados por tipo de vista"}
+{"n": 37, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen; título sobre representaciones cuantizadas"}
+{"n": 38, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "entropía KL contra colapso del latente"}
+{"n": 39, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "predicción del siguiente latente como objetivo"}
+{"n": 40, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "recompensa RND en latente de modelo de mundo"}
+{"n": 41, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "canales como tokens con descarte de cola"}
+{"n": 42, "decision": "no", "codigo": "N3", "piezas": "", "nota": "guía de muestreo en inferencia"}
+{"n": 43, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "cuantización esférica binaria para compresión"}
+{"n": 44, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "estado latente de tarea predicho con acciones"}
+{"n": 45, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "compara con dVAE y tamaños de codebook"}
+{"n": 46, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "añade tokens discretos frente a continuos"}
+{"n": 47, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo latente por bloques"}
+{"n": 48, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "cambio controlado a VQ frente a CLIP"}
+{"n": 49, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "diccionario discreto de contenido local"}
+{"n": 50, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "representación gaussiana dinámica para predecir acciones"}

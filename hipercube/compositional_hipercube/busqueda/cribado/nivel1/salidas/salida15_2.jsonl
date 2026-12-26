@@ -1,0 +1,50 @@
+{"n": 51, "decision": "si", "codigo": "S1", "piezas": "3;5", "nota": "Prototipos sin reconstrucción en modelo de mundo Dreamer"}
+{"n": 52, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Predice asignaciones de clustering en línea en voz"}
+{"n": 53, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Transformer predice dinámica de A* como secuencia de tokens"}
+{"n": 54, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Controlador amortizado en modelo de mundo latente"}
+{"n": 55, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia punto de vista de datos para adaptar modelo"}
+{"n": 56, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Compara difusión y AR en control espacial; piezas no claras"}
+{"n": 57, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Destilación de ensambles con objetivos blandos posibles"}
+{"n": 58, "decision": "duda", "codigo": "D3", "piezas": "1", "nota": "Compresión generativa como herramienta para transmisión submarina"}
+{"n": 59, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "vMF-VQVAE con codebook de conceptos visuales"}
+{"n": 60, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regularización predictiva de características visuales en MLLM"}
+{"n": 61, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Prototipos de conceptos para comparar conjuntos de datos"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador de movimiento aumentado con video"}
+{"n": 63, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Usa códec neuronal para marcas de agua en voz"}
+{"n": 64, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción secuencial JEPA en histopatología"}
+{"n": 65, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de lenguaje de doble secuencia para canciones"}
+{"n": 66, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Memoria perceptual ejecutable junto a dinámica latente"}
+{"n": 67, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 68, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Posición sobre modelo de mundo médico"}
+{"n": 69, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización sin búsqueda multiescala para detectar anomalías"}
+{"n": 70, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Dreamer con rasgos informados por recompensa"}
+{"n": 71, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Estudia escala de modelos de mundo"}
+{"n": 72, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Protocolo de medición de representaciones latentes vehiculares"}
+{"n": 73, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Regularizador SIGReg centrado temporalmente"}
+{"n": 74, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Estados latentes textuales discretos con cuello de botella"}
+{"n": 75, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Clasificación generativa AR; estudia orden de tokens"}
+{"n": 76, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Latentes continuos con flujo frente a tokens discretos"}
+{"n": 77, "decision": "si", "codigo": "S1", "piezas": "3;5", "nota": "Objetivo suave vecino frente a entropía cruzada dura"}
+{"n": 78, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Ajuste con RL de modelos AR de imagen"}
+{"n": 79, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "Contribución respecto a recompensas o representaciones aprendidas"}
+{"n": 80, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Control de contenido por ajuste fino en música"}
+{"n": 81, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "MAE eficiente con autoconsistencia"}
+{"n": 82, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Control de disposición por atención, sin entrenamiento"}
+{"n": 83, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Currículo adversarial sobre modelo de mundo de difusión"}
+{"n": 84, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización vectorial residual jerárquica de movimiento"}
+{"n": 85, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Infiere contexto latente dentro de Dreamer"}
+{"n": 86, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Extrae dinámica no observable hacia atrás y traduce"}
+{"n": 87, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "AR continuo en píxeles con estados intermedios y decodificador"}
+{"n": 88, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Aplicación de modelos base a geofísica"}
+{"n": 89, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Mejora de política en decisión con modelo aprendido"}
+{"n": 90, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Aprendizaje de codebook alineado con texto largo"}
+{"n": 91, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens visuales discretos recursivos por paso de difusión"}
+{"n": 92, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos de mundo en manipulación"}
+{"n": 93, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "EfficientZero V2; piezas no descritas en el resumen"}
+{"n": 94, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; título sugiere acciones latentes continuas"}
+{"n": 95, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa acciones latentes de otro trabajo como interfaz"}
+{"n": 96, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador de video 1D con alineación desacoplada"}
+{"n": 97, "decision": "si", "codigo": "S2", "piezas": "4;3", "nota": "Predicción del siguiente cuadro con decodificador de flow matching"}
+{"n": 98, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Tokeniza video en unidades modeladas con HMM"}
+{"n": 99, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenización visual ordenada por rango matricial"}
+{"n": 100, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Regulariza estructura espectral del latente de tokenizadores"}

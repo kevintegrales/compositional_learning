@@ -1,0 +1,50 @@
+{"n": 101, "decision": "si", "codigo": "S2", "piezas": "4;1", "nota": "representaciones aprendidas por difusión con ruido"}
+{"n": 102, "decision": "si", "codigo": "S2", "piezas": "5;2;3", "nota": "discretización suave y entropía cruzada conjunta"}
+{"n": 103, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "usa tokens VQ; aporte es transmisión"}
+{"n": 104, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "imagen convertida en secuencia de unidades semánticas"}
+{"n": 105, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "aplica DreamerV3 a navegación"}
+{"n": 106, "decision": "si", "codigo": "S2", "piezas": "4;1", "nota": "modelo de puntuación en espacio latente VAE"}
+{"n": 107, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "codebook de unidades de baile reutilizables"}
+{"n": 108, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predicción latente a largo salto"}
+{"n": 109, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "teoría; no queda claro si hay experimentos"}
+{"n": 110, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "usa VQ-VAE para primitivas de baile"}
+{"n": 111, "decision": "no", "codigo": "N3", "piezas": "", "nota": "preentrenamiento para modelos de varios tamaños"}
+{"n": 112, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "corrección adversarial sobre VAR preentrenado"}
+{"n": 113, "decision": "si", "codigo": "S2", "piezas": "5;2", "nota": "distribución evidencial sobre codebook contra colapso"}
+{"n": 114, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "codebooks anidados de tasa adaptativa"}
+{"n": 115, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "estabilidad del entrenamiento VQ"}
+{"n": 116, "decision": "no", "codigo": "N1", "piezas": "", "nota": "biblioteca de software"}
+{"n": 117, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "programas latentes composicionales reutilizables"}
+{"n": 118, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQ-VAE para descubrir fonemas"}
+{"n": 119, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "generación autorregresiva de texto estilizado"}
+{"n": 120, "decision": "duda", "codigo": "D2", "piezas": "5;1", "nota": "sin resumen; título sobre tokenización causal"}
+{"n": 121, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "objetivos suaves y tokenización de extremo a extremo"}
+{"n": 122, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "código discreto composicional frente a embeddings continuos"}
+{"n": 123, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "generación multivista autorregresiva"}
+{"n": 124, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tokens discretos para mapas BEV"}
+{"n": 125, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "cuantiza para reutilizar cálculos redundantes"}
+{"n": 126, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "compara cuantización escalar con VQ"}
+{"n": 127, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión"}
+{"n": 128, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo desde video para RL"}
+{"n": 129, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "acciones latentes reutilizadas para pose"}
+{"n": 130, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión y taxonomía"}
+{"n": 131, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "compara entropía cruzada con MSE en valor"}
+{"n": 132, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "tarea contrastiva sobre latentes cuantizados"}
+{"n": 133, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "tokens semánticos de longitud flexible"}
+{"n": 134, "decision": "no", "codigo": "N3", "piezas": "", "nota": "adaptación por denoising ante distractores"}
+{"n": 135, "decision": "no", "codigo": "N3", "piezas": "", "nota": "atención esparsa dinámica"}
+{"n": 136, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de LLM de voz"}
+{"n": 137, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "predice representaciones contextualizadas audiovisuales"}
+{"n": 138, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "generación jerárquica de música"}
+{"n": 139, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "JEPA para segmentación con máscaras"}
+{"n": 140, "decision": "no", "codigo": "N3", "piezas": "", "nota": "arquitectura para contexto largo"}
+{"n": 141, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "sin resumen; menciona VQ-VAE"}
+{"n": 142, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "tokenizador quadtree con capacidad dinámica"}
+{"n": 143, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "teoría de representaciones SSL validada"}
+{"n": 144, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de JEPA"}
+{"n": 145, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "codebook alineado con vocabulario del LLM"}
+{"n": 146, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "estado tipado aprendido en modelo de mundo"}
+{"n": 147, "decision": "si", "codigo": "S1", "piezas": "4", "nota": "compara prior autorregresivo y de difusión"}
+{"n": 148, "decision": "si", "codigo": "S1", "piezas": "3;4", "nota": "regresión por flujo frente a clasificación discreta"}
+{"n": 149, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "codebooks generativo y discriminativo"}
+{"n": 150, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "cuantización sin codebook por redondeo"}

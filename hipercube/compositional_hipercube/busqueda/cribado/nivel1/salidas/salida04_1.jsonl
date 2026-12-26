@@ -1,0 +1,50 @@
+{"n": 1, "decision": "si", "codigo": "S1", "piezas": "4;3", "nota": "compara representaciones visuales; token siguiente y difusión"}
+{"n": 2, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "códigos VQ jerárquicos frente a modelos de difusión"}
+{"n": 3, "decision": "si", "codigo": "S2", "piezas": "4;1", "nota": "flujo multimodal y latente de bajo rango"}
+{"n": 4, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "sin resumen; título sugiere cuantización sin lookup"}
+{"n": 5, "decision": "si", "codigo": "S1", "piezas": "4;3;5", "nota": "compara difusión, tokens enmascarados y token siguiente"}
+{"n": 6, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "control eficiente sobre modelo autorregresivo existente"}
+{"n": 7, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo aprendido como pérdida auxiliar, piezas no descritas"}
+{"n": 8, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "estados latentes complejos frente a clásicos"}
+{"n": 9, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "VQ-VAE y difusión discreta para movimiento"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "modula vectores cuantizados y cuantización multicanal"}
+{"n": 11, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "tokens continuos con modelado por flujo"}
+{"n": 12, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "embeddings de intención predichos, piezas no claras"}
+{"n": 13, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "copiar o generar tokens en modelo de mundo"}
+{"n": 14, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "acciones universales aprendidas, forma no especificada"}
+{"n": 15, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "regularización predictiva latente en chunks de acción"}
+{"n": 16, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "alineamiento de distribuciones en VQ"}
+{"n": 17, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "compara JEPA con reconstrucción generativa"}
+{"n": 18, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "pretexto de regresión continua en SSL"}
+{"n": 19, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "orden por frecuencias en generación autorregresiva"}
+{"n": 20, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "observación comprimida en un solo token"}
+{"n": 21, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "sin resumen y título no informativo"}
+{"n": 22, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión crítica"}
+{"n": 23, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo autorregresivo multimodal"}
+{"n": 24, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "VAEs modulares y expertos en dinámica latente"}
+{"n": 25, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "tokenización unificada en modelo autorregresivo"}
+{"n": 26, "decision": "no", "codigo": "N3", "piezas": "", "nota": "destilación geométrica a modelos visión-lenguaje"}
+{"n": 27, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "traducción entre espacios de tokens de voz"}
+{"n": 28, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "aporte es exploración con modelo tipo Genie"}
+{"n": 29, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "modelo de mundo composicional con valor"}
+{"n": 30, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "predicción de embeddings frente a reconstrucción"}
+{"n": 31, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "jerarquía binaria sobre codebook VQ"}
+{"n": 32, "decision": "duda", "codigo": "D2", "piezas": "5;1", "nota": "sin resumen; representaciones discretas de tasa variable"}
+{"n": 33, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "cuello de botella VQ para residuos táctiles"}
+{"n": 34, "decision": "no", "codigo": "N2", "piezas": "", "nota": "revisión de modelos autorregresivos"}
+{"n": 35, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "aporte es regla para aceptar pronósticos muestreados"}
+{"n": 36, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "tokenizador condicionado por texto, más compresión"}
+{"n": 37, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "supervisión de tokens discretos en códec"}
+{"n": 38, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "codebook online contra colapso"}
+{"n": 39, "decision": "no", "codigo": "N3", "piezas": "", "nota": "SSL en video con invarianza y equivarianza"}
+{"n": 40, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "usa VAR para generación guiada por sujeto"}
+{"n": 41, "decision": "si", "codigo": "S2", "piezas": "1;3", "nota": "predecir representaciones como tokens intermedios, sin VAE"}
+{"n": 42, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "error de cuantización para detectar imágenes falsas"}
+{"n": 43, "decision": "si", "codigo": "S1", "piezas": "1;5", "nota": "tasa de bits en VAE frente a códecs discretos"}
+{"n": 44, "decision": "no", "codigo": "N2", "piezas": "", "nota": "tutorial y revisión de JEPA"}
+{"n": 45, "decision": "duda", "codigo": "D3", "piezas": "2;5", "nota": "aporte es orden diagonal; usa codebook como embeddings"}
+{"n": 46, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "representación de dinámica intrínseca aprendida"}
+{"n": 47, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "estado recurrente factorizado en modelo de mundo"}
+{"n": 48, "decision": "si", "codigo": "S1", "piezas": "5;4;3", "nota": "códigos discretos muestreados frente a regresión"}
+{"n": 49, "decision": "si", "codigo": "S1", "piezas": "4", "nota": "dinámica de difusión frente a MLP determinista"}
+{"n": 50, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "espacio latente cuantizado para trayectorias"}

@@ -1,0 +1,12 @@
+{"n": 101, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "VQ residual multicabeza para transmitir imágenes"}
+{"n": 102, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Códec de voz que desenreda semántica y hablante"}
+{"n": 103, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo causalmente estructurado para seguimiento"}
+{"n": 104, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Aplicación clínica; compara tamaño de codificadores"}
+{"n": 105, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Autoencoder de representaciones discreto con alineación profunda"}
+{"n": 106, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Representación esparsa por construcción con tile coding"}
+{"n": 107, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Diagnóstico de transiciones latentes e identificabilidad de acciones"}
+{"n": 108, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Transiciones como distribuciones latentes para exploración"}
+{"n": 109, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización factorizada en varios sub-codebooks"}
+{"n": 110, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador 3D cuantizado para video enmascarado"}
+{"n": 111, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; teoría de modelo latente en MuZero"}
+{"n": 112, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}

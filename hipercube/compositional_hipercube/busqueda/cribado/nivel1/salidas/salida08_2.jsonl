@@ -1,0 +1,50 @@
+{"n": 51, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Discriminador multiclase condicionado en códigos VQ-VAE"}
+{"n": 52, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de mundo JEPA con acciones en lenguaje"}
+{"n": 53, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Modelo de mundo como base de política"}
+{"n": 54, "decision": "si", "codigo": "S2", "piezas": "3;4", "nota": "Aprende la distribución del retorno, no solo la media"}
+{"n": 55, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Optimizador"}
+{"n": 56, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara cuantizadores y tamaños de codebook"}
+{"n": 57, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; control continuo con operadores de Fourier"}
+{"n": 58, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de modelos generativos en decisión"}
+{"n": 59, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Nuevo método de cuantización vectorial"}
+{"n": 60, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Analiza tokenizador y difusión por flujo en latentes escalares"}
+{"n": 61, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "VQ para consistencia semántica en señales PPG"}
+{"n": 62, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Poda de tokens para eficiencia"}
+{"n": 63, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Códec vibrotáctil con VQ residual"}
+{"n": 64, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización progresiva jerárquica"}
+{"n": 65, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización residual para generación autorregresiva"}
+{"n": 66, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción en variedad de progreso compartida"}
+{"n": 67, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador con codebook enorme y factorización"}
+{"n": 68, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Analiza el modelo equivalente en valor de MuZero"}
+{"n": 69, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "Autoencoder de difusión que busca modos para tokenizar"}
+{"n": 70, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Artículo de posición sobre ecología"}
+{"n": 71, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Usa RSSM; aporte es el aprendizaje off-policy"}
+{"n": 72, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Benchmark de agentes que mejoran modelos de mundo"}
+{"n": 73, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Propone acciones latentes continuas como proxy"}
+{"n": 74, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Clasificación con histogramas frente a regresión"}
+{"n": 75, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Cambia objetivos de representación 3D autosupervisada"}
+{"n": 76, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Orden de generación y compresión de caché"}
+{"n": 77, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Especialización de preentrenamiento en datos veterinarios"}
+{"n": 78, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Discreto jerárquico frente a VQ-VAE y continuo"}
+{"n": 79, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Descomposición forma-ganancia antes de cuantizar"}
+{"n": 80, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 81, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Taxonomía sin experimentos propios"}
+{"n": 82, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Escalado de tamaño de modelo al decodificar"}
+{"n": 83, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "VQGAN como herramienta para aumentar datos"}
+{"n": 84, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura autorregresiva para densidad"}
+{"n": 85, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Ablaciones de componentes con IDs semánticos discretos"}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Cambia objetivo de predicción con codebook perceptual"}
+{"n": 87, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "DreamerV3; resumen no detalla la representación"}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códec de voz con VQ residual"}
+{"n": 89, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Acciones latentes multiescala con compresión"}
+{"n": 90, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Aprendizaje de función Q; pieza no mencionada"}
+{"n": 91, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Generación de vistas contrastivas"}
+{"n": 92, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Meta-aprendizaje para MAE"}
+{"n": 93, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 94, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Error de predicción relevante para decisiones"}
+{"n": 95, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Arquitectura de espacio de estados factorizado"}
+{"n": 96, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Difusión latente como herramienta para música"}
+{"n": 97, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Benchmark de riesgos en generadores de video"}
+{"n": 98, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "Modelado latente MRI con pérdida de frecuencia"}
+{"n": 99, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Atención dispersa para acelerar VAR"}
+{"n": 100, "decision": "duda", "codigo": "D1", "piezas": "3", "nota": "MAE reconstruye píxeles enmascarados"}

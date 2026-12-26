@@ -1,0 +1,50 @@
+{"n": 51, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Agrupa parches en palabras visuales para comprimir secuencia"}
+{"n": 52, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Compara objetivos de regresión contra MSE"}
+{"n": 53, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento autosupervisado de habla; método no detallado"}
+{"n": 54, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Tokenizador de eventos en tokens latentes"}
+{"n": 55, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Aporte es eficiencia de data2vec con objetivos latentes"}
+{"n": 56, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; world model para agarre"}
+{"n": 57, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Cuantización offline con codebooks implícitos"}
+{"n": 58, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Difusión de video preentrenada para política"}
+{"n": 59, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Representación dispersa de movimiento con keyframes"}
+{"n": 60, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Atención y codificación posicional para generación condicional"}
+{"n": 61, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Autodestilación de señales táctiles"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Propone cuantización residual adaptativa"}
+{"n": 63, "decision": "si", "codigo": "S1", "piezas": "3;5", "nota": "Analiza objetivos y pérdidas; predice clusters latentes"}
+{"n": 64, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo de habla largo con tokens; aporte es arquitectura"}
+{"n": 65, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "World model predice estados latentes para imitación"}
+{"n": 66, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Orden de decodificación autorregresiva por vecindad"}
+{"n": 67, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Planificación latente con world model existente"}
+{"n": 68, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Transformer autorregresivo en video; tokens no descritos"}
+{"n": 69, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Escala de datos y supervisión en world model"}
+{"n": 70, "decision": "duda", "codigo": "D3", "piezas": "", "nota": "Preentrenamiento enmascarado en latente VAE"}
+{"n": 71, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Tokenizador discreto ligado a pasos de difusión"}
+{"n": 72, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Representación gaussiana 4D con denoising de acciones"}
+{"n": 73, "decision": "si", "codigo": "S2", "piezas": "2;4", "nota": "Latente en esfera de probabilidades y actor multimodal"}
+{"n": 74, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Generación de vistas para contrastivo"}
+{"n": 75, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Cuantizador compartido para alinear series e imágenes"}
+{"n": 76, "decision": "si", "codigo": "S1", "piezas": "4", "nota": "Posterior flexible IAF contra gaussiano diagonal"}
+{"n": 77, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Artículo de posición sobre world models"}
+{"n": 78, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Posición y revisión sobre robótica"}
+{"n": 79, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Pérdida CE distribucional en crítico"}
+{"n": 80, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Arquitectura para estabilizar cuantización GFSQ"}
+{"n": 81, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "VQ para lenguaje emergente discreto"}
+{"n": 82, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Transformer para consistencia temporal en video"}
+{"n": 83, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "MAE para fMRI; compara representaciones de entrada"}
+{"n": 84, "decision": "si", "codigo": "S1", "piezas": "3;5", "nota": "Reconstruir características contra píxeles al tokenizar"}
+{"n": 85, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "World model gaussiano con VAE y difusión"}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "3", "nota": "Predicción de características como objetivo único"}
+{"n": 87, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Aceleración especulativa verificando subsecuencias de tokens"}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador unificado con latentes continuos y discretos"}
+{"n": 89, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Compara representaciones cuantizadas contra continuas"}
+{"n": 90, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Control de generador de video mediante lenguaje"}
+{"n": 91, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Evita colapso del codebook en VQ"}
+{"n": 92, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Orden de secuencia por árboles de expansión"}
+{"n": 93, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predice características futuras de modelos fundacionales"}
+{"n": 94, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Control condicional sobre modelo VAR preentrenado"}
+{"n": 95, "decision": "duda", "codigo": "D1", "piezas": "3;4", "nota": "Reconstrucción latente con denoising en LMM"}
+{"n": 96, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Atención híbrida para segmentación interactiva"}
+{"n": 97, "decision": "si", "codigo": "S1", "piezas": "1", "nota": "Compara slots contra representaciones de escena y objetos"}
+{"n": 98, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Objetivo contrastivo contra reconstrucción en Dreamer"}
+{"n": 99, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representación latente multi-LOD y predicción de tokens"}
+{"n": 100, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Máquina de estados para world model"}

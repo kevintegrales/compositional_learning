@@ -1,0 +1,50 @@
+{"n": 101, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Discretiza imágenes en vokens alineados con semántica"}
+{"n": 102, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Guía en inferencia para modelos VAR"}
+{"n": 103, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 104, "decision": "duda", "codigo": "D3", "piezas": "5;3", "nota": "Framework autorregresivo unificado de edición"}
+{"n": 105, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Título: tokenización por autoalineamiento; sin resumen"}
+{"n": 106, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador dual con número adaptativo de primitivas"}
+{"n": 107, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción latente afectiva en modelo multimodal"}
+{"n": 108, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Escala modelo sobre tokens ViT-VQGAN"}
+{"n": 109, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Título: VQ multiescala; sin resumen"}
+{"n": 110, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Representaciones espectrales del operador de transición"}
+{"n": 111, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo del mundo robusto a ruido de profundidad"}
+{"n": 112, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 113, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Verificación relajada en decodificación especulativa"}
+{"n": 114, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Acciones latentes factorizadas"}
+{"n": 115, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Reducción de datos con captioner de codebook"}
+{"n": 116, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Objetivo contrastivo contrafactual en modelo latente"}
+{"n": 117, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Flujo multimodal en píxeles sin códec"}
+{"n": 118, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Reduce error de cuantización y tamaño de codebook"}
+{"n": 119, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Redes de espigas con modelo del mundo"}
+{"n": 120, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Entrenamiento sin guía CFG"}
+{"n": 121, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Features jerárquicas que restringen granularidad"}
+{"n": 122, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Alineamiento texto-DINOv2"}
+{"n": 123, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Nueva cuantización por división de canales"}
+{"n": 124, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo latente sin decodificador, TD-MPC2"}
+{"n": 125, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Adapta encoders a latentes de baja dimensión"}
+{"n": 126, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Superred para VAR eficiente en memoria"}
+{"n": 127, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 128, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Evalúa tokenizador, modelo del mundo y decodificador"}
+{"n": 129, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de VQ en recomendadores"}
+{"n": 130, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Tokenizador 1D con residuos jerárquicos"}
+{"n": 131, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Poda de tokens para acelerar VAR"}
+{"n": 132, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Revisión de síntesis de cuadros futuros"}
+{"n": 133, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokenizador de voz en dos etapas"}
+{"n": 134, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Capacidad de tokens adaptativa al contenido"}
+{"n": 135, "decision": "si", "codigo": "S2", "piezas": "4", "nota": "Flow matching estocástico frente a media determinista"}
+{"n": 136, "decision": "si", "codigo": "S2", "piezas": "5;3", "nota": "Modelo del mundo sin representaciones discretas; ablaciones"}
+{"n": 137, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Taxonomía de posición sobre estados latentes"}
+{"n": 138, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "Consultas diversas de códigos VQ estocásticos"}
+{"n": 139, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Negativos sintéticos en contrastivo"}
+{"n": 140, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Modelo latente alineado con decisiones"}
+{"n": 141, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "Compara latentes continuos y discretos, difusión y AR"}
+{"n": 142, "decision": "si", "codigo": "S1", "piezas": "5;4;3", "nota": "Tokens continuos con difusión frente a discretos"}
+{"n": 143, "decision": "si", "codigo": "S1", "piezas": "3", "nota": "Pérdida distribucional frente a regresión"}
+{"n": 144, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Tokens suaves con flujo normalizante frente a VQ"}
+{"n": 145, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Preentrenamiento JEPA en espacio latente"}
+{"n": 146, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Representación compacta invertible y GAN"}
+{"n": 147, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Predicados binarios latentes y grafo abstracto finito"}
+{"n": 148, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Optimizador"}
+{"n": 149, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Detección de deepfakes por contrastivo"}
+{"n": 150, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Separación de voz sobre tokens discretos"}

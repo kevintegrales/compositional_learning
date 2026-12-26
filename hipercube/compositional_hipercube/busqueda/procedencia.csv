@@ -1,0 +1,177 @@
+paper_id,titulo,enlace,rol,corpus,grupo,clase,distancia,n_semillas,n_base,refs_disponibles
+abbas2020selective,Selective Dyna-Style Planning Under Limited Model Capacity,https://arxiv.org/abs/2007.02418,incluido,sueno_vigilia,sv_g8_dosis,conectado,1,1,8,sí
+agliari2019dreamrig,Dreaming neural networks: rigorous results,https://arxiv.org/abs/1812.09077 (J. Stat. Mech. 2019),incluido,sueno_vigilia,sv_g5_neuro,conectado,3,0,2,sí
+agliari2023unlearn,"Regularization, early-stopping and dreaming: a Hopfield-like setup to address generalization and overfitting",https://arxiv.org/abs/2308.01421,incluido,sueno_vigilia,sv_g5_neuro,conectado,3,0,3,sí
+alemi2017vib,Deep Variational Information Bottleneck,https://arxiv.org/abs/1612.00410,incluido,general,ampliacion20_cuant,conectado,2,0,2,sí
+alonso2024diamond,Diffusion for World Modeling: Visual Details Matter in Atari (DIAMOND),https://arxiv.org/abs/2405.12399,incluido,sueno_vigilia,sv_g3_imaginacion;g7_replay_rl,conectado,1,7,18,sí
+antonoglou2022stochmuzero,Planning in Stochastic Environments with a Learned Model,https://openreview.net/forum?id=X6D9bAHhBQ1,semilla,ninguno,semillas_a,semilla,0,3,6,no
+assran2023ijepa,Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture,https://arxiv.org/abs/2301.08243,semilla,general,semillas_a,semilla,0,5,6,sí
+atkinson2018pseudo,Pseudo-Rehearsal: Achieving Deep Reinforcement Learning without Catastrophic Forgetting,https://arxiv.org/abs/1812.02464,incluido,sueno_vigilia,sv_g4_continuo;g7_replay_rl,conectado,2,0,6,sí
+baek2025discretejepa,Discrete JEPA: Learning Discrete Token Representations without Reconstruction,https://arxiv.org/abs/2506.14373,semilla,general,semillas_a,semilla,0,7,7,sí
+baevski2019effectiveness,Effectiveness of Self-Supervised Pre-Training for Speech Recognition,https://arxiv.org/abs/1911.03912,incluido,general,ampliacion20_cuant,conectado,1,2,2,sí
+baevski2020wav2vec2,wav2vec 2.0,https://arxiv.org/abs/2006.11477,semilla,general,semillas_b,semilla,0,2,4,sí
+bazhenov2026src,Not Just After One: Sleep-Inspired Replay Prevents Catastrophic Forgetting After Sequential Tasks,https://arxiv.org/abs/2606.08447,semilla,sueno_vigilia,sv_g4_continuo;g5_neuro,semilla,0,0,3,sí
+behrouz2026llmsleep,Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories,https://arxiv.org/abs/2606.03979,semilla,sueno_vigilia,sv_g6_llm,semilla,0,0,8,sí
+benedetti2022unlearn,Supervised perceptron learning vs unsupervised Hebbian unlearning: approaching optimal memory retrieval in Hopfield-like networks,https://arxiv.org/abs/2201.00032,incluido,sueno_vigilia,sv_g5_neuro,conectado,3,0,3,sí
+boduljak2025vfmf,VFMF: World Modeling by Forecasting Vision Foundation Model Features,https://arxiv.org/abs/2512.11225,incluido,general,exp_modos,conectado,1,2,3,sí
+bruce2024genie,Genie: Generative Interactive Environments,https://arxiv.org/abs/2402.15391,semilla,general,semillas_b,semilla,0,3,17,sí
+bu2025laof,LAOF: Robust Latent Action Learning with Optical Flow Constraints,https://arxiv.org/abs/2511.16407,incluido,general,exp_modos,conectado,1,3,7,sí
+buckman2018steve,Sample-Efficient Reinforcement Learning with Stochastic Ensemble Value Expansion (STEVE),https://arxiv.org/abs/1807.01675,incluido,sueno_vigilia,sv_g3_imaginacion;g8_dosis,conectado,1,2,14,sí
+capone2022dream,Towards biologically plausible Dreaming and Planning in recurrent spiking networks,https://arxiv.org/abs/2205.10044,incluido,sueno_vigilia,sv_g5_neuro,conectado,1,3,7,sí
+caron2020swav,Unsupervised Learning of Visual Features by Contrasting Cluster Assignments,https://arxiv.org/abs/2006.09882,semilla,general,semillas_b,semilla,0,4,5,sí
+caron2021dino,Emerging Properties in Self-Supervised Vision Transformers,https://arxiv.org/abs/2104.14294,semilla,general,semillas_b,semilla,0,4,9,sí
+caselles2018continual,Continual State Representation Learning for RL using Generative Replay,https://arxiv.org/abs/1810.03880,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,1,1,6,sí
+caselles2019strigger,S-TRIGGER: Continual State Representation Learning via Self-Triggered Generative Replay,https://arxiv.org/abs/1902.09434,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,2,0,5,sí
+chen2025dreamgym,Scaling Agent Learning via Experience Synthesis (DreamGym),https://arxiv.org/abs/2511.03773,incluido,sueno_vigilia,sv_g6_llm,conectado,2,0,2,sí
+chen2025softvq,SoftVQ-VAE: Efficient 1-Dimensional Continuous Tokenizer,https://arxiv.org/abs/2412.10958,incluido,general,exp_tokenizadores,conectado,1,10,13,sí
+clavera2020maac,Model-Augmented Actor-Critic: Backpropagating through Paths,https://arxiv.org/abs/2005.08068,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,6,sí
+cohen2025simulus,Simulus: Combining Improvements in Sample-Efficient World Model Agents,https://arxiv.org/abs/2502.11537,incluido,general+sueno_vigilia,exp_modelos_mundo,conectado,1,6,12,sí
+cui2026jepaanything,JEPA-Anything: Learning Predictive Models across Different Worlds,https://arxiv.org/abs/2609.20800,semilla,ninguno,semillas_b,semilla,0,3,3,sí
+czech2021mcgs,Monte-Carlo Graph Search for AlphaZero,https://arxiv.org/abs/2012.11045,incluido,general,ampliacion20_cuant,huérfano,,0,0,sí
+daniels2022wakesleep,Model-Free Generative Replay for Lifelong Reinforcement Learning: Application to Starcraft-2,https://arxiv.org/abs/2208.05056,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,1,1,6,sí
+deperrois2022dreaming,Learning cortical representations through perturbed and adversarial dreaming,https://arxiv.org/abs/2109.04261,incluido,sueno_vigilia,sv_g1_wakesleep;g5_neuro,conectado,2,0,6,sí
+dhariwal2020jukebox,Jukebox: A Generative Model for Music,https://arxiv.org/abs/2005.00341,semilla,general,semillas_b,semilla,0,4,6,sí
+ding2026dynaweb,DynaWeb: Model-Based Reinforcement Learning of Web Agents,https://arxiv.org/abs/2601.22149,incluido,sueno_vigilia,sv_g6_llm,conectado,2,0,3,sí
+dream2learn2026,Dream2Learn: Structured Generative Dreaming for Continual Learning,https://arxiv.org/abs/2603.01935,incluido,sueno_vigilia,sv_g4_continuo,conectado,2,0,6,sí
+ellis2021dreamcoder,DreamCoder,https://arxiv.org/abs/2006.08381,semilla,sueno_vigilia,semillas_b,semilla,0,0,7,sí
+ellis2023codeit,CodeIt: Self-Improving Language Models with Prioritized Hindsight Replay,https://arxiv.org/abs/2402.04858,incluido,sueno_vigilia,sv_g2_programas,conectado,1,1,1,sí
+energymlip2025,From Regression to Classification: Exploring the Benefits of Categorical Representations of Energy in MLIPs,https://arxiv.org/abs/2512.01160,incluido,general,exp_perdida,conectado,1,4,4,sí
+esser2021vqgan,Taming Transformers for High-Resolution Image Synthesis,https://arxiv.org/abs/2012.09841,semilla,ninguno,semillas_b,semilla,0,10,18,sí
+fachechi2019dream,Dreaming neural networks: forgetting spurious memories and reinforcing pure ones,"https://arxiv.org/abs/1810.12217 (Neural Networks 112, doi 10.1016/j.neunet.2019.01.006)",incluido,sueno_vigilia,sv_g5_neuro,conectado,2,0,5,sí
+fan2024fluid,Fluid: Scaling Autoregressive Text-to-image Generative Models with Continuous Tokens,https://arxiv.org/abs/2410.13863,incluido,general,exp_tokenizadores,conectado,1,4,6,sí
+farebrother2024,Stop Regressing: Training Value Functions via Classification for Scalable Deep RL,https://arxiv.org/abs/2403.03950,semilla,general,semillas_a,semilla,0,4,12,sí
+feinberg2018mve,Model-Based Value Expansion for Efficient Model-Free Reinforcement Learning,https://arxiv.org/abs/1803.00101,incluido,sueno_vigilia,sv_g3_imaginacion;g8_dosis,conectado,2,0,12,sí
+fifty2025rotation,Restructuring Vector Quantization with the Rotation Trick,https://arxiv.org/abs/2410.06424,semilla,general,semillas_a,semilla,0,6,9,sí
+franceschelli2024dream,Do Agents Dream of Electric Sheep?: Improving Generalization in RL through Generative Learning,https://arxiv.org/abs/2403.07979,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,1,3,9,sí
+fu2018dorn,Deep Ordinal Regression Network for Monocular Depth Estimation,https://openaccess.thecvf.com/content_cvpr_2018/papers/Fu_Deep_Ordinal_Regression_CVPR_2018_paper.pdf,incluido,general,ampliacion20_perdida,huérfano,,0,1,sí
+garrido2026,Learning Latent Action World Models In The Wild,https://arxiv.org/abs/2601.05230,semilla,general,semillas_a,semilla,0,4,11,sí
+ghahremani2018age,End-to-End Deep Neural Network Age Estimation,https://www.isca-archive.org/interspeech_2018/ghahremani18b_interspeech.pdf,incluido,general,ampliacion20_perdida,huérfano,,0,0,no
+gilles2021home,HOME: Heatmap Output for future Motion Estimation,https://arxiv.org/abs/2105.10968,incluido,general,ampliacion20_modos,huérfano,,0,3,sí
+girase2021loki,LOKI: Long Term and Key Intentions for Trajectory Prediction,https://openaccess.thecvf.com/content/ICCV2021/papers/Girase_LOKI_Long_Term_and_Key_Intentions_for_Trajectory_Prediction_ICCV_2021_paper.pdf,incluido,general,ampliacion20_modos,huérfano,,0,1,sí
+golden2022sleep,Sleep prevents catastrophic forgetting in spiking neural networks by forming a joint synaptic weight representation,https://doi.org/10.1371/journal.pcbi.1010628 (PMC9674146),incluido,sueno_vigilia,sv_g4_continuo;g5_neuro,conectado,2,0,5,sí
+gonzalez2020sleep,Can sleep protect memories from catastrophic forgetting?,"https://pmc.ncbi.nlm.nih.gov/articles/PMC7440920 (eLife 9:e51005, doi 10.7554/eLife.51005)",incluido,sueno_vigilia,sv_g4_continuo;g5_neuro,conectado,1,2,12,sí
+guo2021softthenhard,Soft then Hard: Rethinking the Quantization in Neural Image Compression,https://arxiv.org/abs/2104.05168,incluido,general,ampliacion20_cuant,conectado,1,1,1,sí
+guzel2025imagined,Imagined Autocurricula,https://arxiv.org/abs/2509.13341,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,1,4,8,sí
+ha2018worldmodels,World Models,https://arxiv.org/abs/1803.10122,incluido,sueno_vigilia,sv_g3_imaginacion;g7_replay_rl,conectado,1,8,37,sí
+hafner2019planet,Learning Latent Dynamics for Planning from Pixels,https://arxiv.org/abs/1811.04551,semilla,ninguno,semillas_b,semilla,0,4,26,sí
+hafner2020dreamerv1,Dream to Control: Learning Behaviors by Latent Imagination,https://arxiv.org/abs/1912.01603,incluido,sueno_vigilia,sv_g3_imaginacion;g7_replay_rl,conectado,1,7,35,sí
+hafner2021dreamerv2,Mastering Atari with Discrete World Models,https://arxiv.org/abs/2010.02193,semilla,general+sueno_vigilia,semillas_a,semilla,0,7,30,sí
+hafner2025dreamerv3,Mastering Diverse Control Tasks through World Models,https://arxiv.org/abs/2301.04104,semilla,general+sueno_vigilia,semillas_a,semilla,0,10,31,sí
+hamrick2021planning,On the role of planning in model-based deep reinforcement learning,https://arxiv.org/abs/2011.04021,incluido,sueno_vigilia,sv_g3_imaginacion,conectado,2,0,9,sí
+hansen2024tdmpc2,TD-MPC2: Scalable Robust World Models for Continuous Control,https://arxiv.org/abs/2310.16828,semilla,general,semillas_b,semilla,0,6,13,sí
+hasselt2019parametric,When to use parametric models in reinforcement learning?,https://arxiv.org/abs/1906.05243,incluido,sueno_vigilia,sv_g8_dosis,conectado,1,1,9,sí
+hauri2021,Multi-Modal Trajectory Prediction of NBA Players,https://arxiv.org/abs/2008.07870,incluido,general,ampliacion20_modos,huérfano,,0,0,sí
+hewitt2020mws,Learning to learn generative programs with Memoised Wake-Sleep,https://arxiv.org/abs/2007.03132,incluido,sueno_vigilia,sv_g1_wakesleep,conectado,1,1,3,sí
+imani2018,Improving Regression Performance with Distributional Losses,https://arxiv.org/abs/1806.04613,semilla,general,semillas_a,semilla,0,2,8,sí
+imani2024histloss,Investigating the Histogram Loss in Regression,https://arxiv.org/abs/2402.13425,incluido,general,exp_perdida,conectado,1,2,4,sí
+jafferjee2020hallucinating,Hallucinating Value: A Pitfall of Dyna-style Planning with Imperfect Environment Models,https://arxiv.org/abs/2006.04363,incluido,sueno_vigilia,sv_g8_dosis,conectado,1,2,6,sí
+janner2019mbpo,When to Trust Your Model: Model-Based Policy Optimization (MBPO),https://arxiv.org/abs/1906.08253,incluido,sueno_vigilia,sv_g3_imaginacion;g7_replay_rl;g8_dosis,conectado,1,1,19,sí
+jayasinghe2026robots,When Robots Sleep: Offline Skill Consolidation for Shared-Policy Robot Learning,https://arxiv.org/abs/2606.17493,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,2,0,2,sí
+jones2021plad,PLAD: Learning to Infer Shape Programs with Pseudo-Labels and Approximate Distributions,https://arxiv.org/abs/2011.13045,incluido,sueno_vigilia,sv_g2_programas,conectado,1,1,3,sí
+jones2023shapecoder,ShapeCoder: Discovering Abstractions for Visual Programs from Unstructured Primitives,https://arxiv.org/abs/2305.05661,incluido,sueno_vigilia,sv_g2_programas,conectado,1,1,2,sí
+kaiser2020simple,Model-Based Reinforcement Learning for Atari (SimPLe),https://arxiv.org/abs/1903.00374,incluido,sueno_vigilia,sv_g3_imaginacion;g7_replay_rl,conectado,1,5,26,sí
+kemker2018fearnet,FearNet: Brain-Inspired Model for Incremental Learning,https://arxiv.org/abs/1711.10563,incluido,sueno_vigilia,sv_g4_continuo;g8_dosis,conectado,2,0,12,sí
+ketz2019world,Continual Learning Using World Models for Pseudo-Rehearsal,https://arxiv.org/abs/1903.02647,incluido,sueno_vigilia,sv_g4_continuo,conectado,1,1,6,sí
+kidambi2020morel,MOReL: Model-Based Offline Reinforcement Learning,https://arxiv.org/abs/2005.05951,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,5,sí
+kim2025birstudy,Teaching AI to Remember: Insights from Brain-Inspired Replay in Continual Learning,https://arxiv.org/abs/2509.00047,incluido,sueno_vigilia,sv_g4_continuo,conectado,3,0,1,sí
+krishnan2019sleep,Biologically inspired sleep algorithm for artificial neural networks,https://arxiv.org/abs/1908.02240,incluido,sueno_vigilia,sv_g4_continuo;g5_neuro,conectado,2,0,5,sí
+krishnan2024unsup,Unsupervised Replay Strategies for Continual Learning with Limited Data,https://arxiv.org/abs/2410.16154,incluido,sueno_vigilia,sv_g4_continuo,conectado,2,0,5,sí
+kubo2025eqprop,Toward Lifelong Learning in Equilibrium Propagation: Sleep-like and Awake Rehearsal for Enhanced Stability,https://arxiv.org/abs/2508.14081,incluido,sueno_vigilia,sv_g4_continuo;g5_neuro,conectado,1,1,5,sí
+kurutach2018metrpo,Model-Ensemble Trust-Region Policy Optimization (ME-TRPO),https://arxiv.org/abs/1802.10592,incluido,sueno_vigilia,sv_g3_imaginacion;g8_dosis,conectado,1,2,17,sí
+lai2020bmpo,Bidirectional Model-based Policy Optimization,https://arxiv.org/abs/2007.01995,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,5,sí
+le2019rws,Revisiting Reweighted Wake-Sleep for Models with Stochastic Control Flow,https://arxiv.org/abs/1805.10469,incluido,sueno_vigilia,sv_g1_wakesleep,conectado,1,1,2,sí
+lee2026sleep,Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference,https://arxiv.org/abs/2605.26099,incluido,sueno_vigilia,sv_g6_llm,conectado,1,1,4,sí
+lesort2019genmodels,Generative Models from the perspective of Continual Learning,https://arxiv.org/abs/1812.09111,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,5,sí
+li2024mar,Autoregressive Image Generation without Vector Quantization,https://arxiv.org/abs/2406.11838,semilla,general,semillas_a,semilla,0,4,8,sí
+li2026dreamersac,Dreamer-SAC: Off-Policy Learning in Latent World Models for Sample-Efficient Autonomous Driving,https://arxiv.org/abs/2608.10386,incluido,general+sueno_vigilia,exp_modelos_mundo,conectado,1,2,4,sí
+liang2025clam,CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations,https://arxiv.org/abs/2505.04999,incluido,general,exp_modos,conectado,1,4,7,sí
+lin2025sleeptime,Sleep-time Compute: Beyond Inference Scaling at Test-time,https://arxiv.org/abs/2504.13171,incluido,sueno_vigilia,sv_g6_llm,conectado,1,1,4,sí
+lin2026ifsq,iFSQ: Improving FSQ for Image Generation with 1 Line of Code,https://arxiv.org/abs/2601.17124,incluido,general,exp_tokenizadores,conectado,1,5,6,sí
+lin2026latentactionsupervision,From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models,https://arxiv.org/abs/2605.04678,incluido,general,exp_modos,conectado,1,2,5,sí
+liu2023etmvsnet,When Epipolar Constraint Meets Non-Local Operators in Multi-View Stereo,https://openaccess.thecvf.com/content/ICCV2023/papers/Liu_When_Epipolar_Constraint_Meets_Non-Local_Operators_in_Multi-View_Stereo_ICCV_2023_paper.pdf,incluido,general,ampliacion20_perdida,huérfano,,0,0,sí
+liu2024teach,A complementary learning systems model of how sleep moderates retrieval practice effects,"https://pmc.ncbi.nlm.nih.gov/articles/PMC11543715 (Psychon Bull Rev, doi 10.3758/s13423-024-02489-1)",incluido,sueno_vigilia,sv_g5_neuro,conectado,3,0,1,sí
+llmdream2026,Can an LLM dream? Testing the overfitted brain hypothesis on an agent with text memory,https://arxiv.org/abs/2611.21648,incluido,sueno_vigilia,sv_g5_neuro,conectado,1,1,2,sí
+lpwm2026,LpWM: A Case for Sparse Representations in World Models,https://arxiv.org/abs/2608.22764,incluido,general,exp_redondeo_identidad,conectado,1,2,2,sí
+lu2023synther,Synthetic Experience Replay,https://arxiv.org/abs/2303.06614,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,5,sí
+lu2026memdream,Remember Before You're Asked: MemDream for Self-Probing Memory Evolution,https://arxiv.org/abs/2609.34545,incluido,sueno_vigilia,sv_g6_llm,conectado,2,0,2,sí
+macfarlane2025lpn,Searching Latent Program Spaces,https://arxiv.org/abs/2411.08706,semilla,ninguno,semillas_a,semilla,0,1,1,no
+macfarlane2026nli,Gradient-Based Program Synthesis with Neurally Interpreted Languages,https://arxiv.org/abs/2604.18907,semilla,general,semillas_b,semilla,0,2,3,sí
+makhzani2013ksparse,k-Sparse Autoencoders,https://arxiv.org/abs/1312.5663,incluido,general,ampliacion20_cuant,conectado,1,1,1,sí
+mao2022,Discrete Representations Strengthen Vision Transformer Robustness,https://arxiv.org/abs/2111.10493,semilla,general,semillas_a,semilla,0,3,4,sí
+marinari2026dreaming,Dreaming improves memorization in a Hopfield model with bounded synaptic strength,https://arxiv.org/abs/2603.09384,incluido,sueno_vigilia,sv_g5_neuro,conectado,3,0,2,sí
+mentzer2024fsq,Finite Scalar Quantization: VQ-VAE Made Simple,https://arxiv.org/abs/2309.15505,semilla,general,semillas_a,semilla,0,9,14,sí
+meo2025gitstorm,Masked Generative Priors Improve World Models Sequence Modelling Capabilities (GIT-STORM),https://arxiv.org/abs/2410.07836,incluido,general+sueno_vigilia,exp_modelos_mundo,conectado,1,5,10,sí
+meyer2024,Harnessing Discrete Representations for Continual Reinforcement Learning,https://arxiv.org/abs/2312.01203,semilla,general,semillas_a,semilla,0,5,6,sí
+nakhaei2026temporal,Temporal Consistency Improves Generalization in Contextual Offline Meta Reinforcement Learning,https://arxiv.org/abs/2603.02935,incluido,general,exp_modelos_mundo,conectado,1,5,6,sí
+nijjer2026dreamrehearsal,"The World Model Remembers, the Actor Forgets: Dream Rehearsal for Continual Model-Based RL",https://arxiv.org/abs/2607.19749,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,1,1,2,sí
+nikulin2025lapdistractors,Latent Action Learning Requires Supervision in the Presence of Distractors,https://arxiv.org/abs/2502.00379,incluido,general,exp_modos,conectado,1,4,9,sí
+niu2016ordinalcnn,Ordinal Regression With Multiple Output CNN for Age Estimation,https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Niu_Ordinal_Regression_With_CVPR_2016_paper.pdf,incluido,general,ampliacion20_perdida,huérfano,,0,1,no
+okada2022dreamingv2,DreamingV2: Reinforcement Learning with Discrete World Models without Reconstruction,https://arxiv.org/abs/2203.00494,incluido,general+sueno_vigilia,exp_modelos_mundo,conectado,1,3,7,sí
+oord2017vqvae,Neural Discrete Representation Learning,https://arxiv.org/abs/1711.00937,semilla,general,semillas_b,semilla,0,19,45,sí
+orbis2025,Orbis: Overcoming Challenges of Long-Horizon Prediction in Driving World Models,https://arxiv.org/abs/2507.13162,incluido,general,exp_modelos_mundo,conectado,1,6,9,sí
+palenicek2022revisitingmve,Revisiting Model-based Value Expansion,https://arxiv.org/abs/2203.14660,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,5,sí
+pan2019hillclimb,Hill Climbing on Value Estimates for Search-control in Dyna,https://arxiv.org/abs/1906.07791,incluido,sueno_vigilia,sv_g8_dosis,conectado,1,1,2,sí
+pan2020m2ac,Trust the Model When It Is Confident: Masked Model-based Actor-Critic,https://arxiv.org/abs/2010.04893,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,5,sí
+pan2021fta,Fuzzy Tiling Activations,https://arxiv.org/abs/1911.08068,semilla,general,semillas_b,semilla,0,0,3,sí
+peng2018deepdynaq,Deep Dyna-Q: Integrating Planning for Task-Completion Dialogue Policy Learning,https://arxiv.org/abs/1801.06176,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,2,sí
+porcher2026flowwm,Flow Matching in Feature Space for Stochastic World Modeling,https://arxiv.org/abs/2606.29059,incluido,general,exp_modos,conectado,1,4,9,sí
+ramapuram2019gai,Generative Adversarial Imagination for Sample Efficient Deep RL,https://arxiv.org/abs/1904.13255,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,2,0,2,sí
+robine2023twm,Transformer-based World Models Are Happy With 100k Interactions,https://arxiv.org/abs/2303.07109,incluido,sueno_vigilia,exp_modelos_mundo,conectado,1,5,14,sí
+robinson2022sleep,"Continual learning benefits from multiple sleep mechanisms: NREM, REM, and Synaptic Downscaling",https://arxiv.org/abs/2209.05245,incluido,sueno_vigilia,sv_g4_continuo;g5_neuro,conectado,2,0,4,sí
+scannell2025dcwm,Discrete Codebook World Models for Continuous Control,https://arxiv.org/abs/2503.00653,semilla,general,semillas_a,semilla,0,8,14,sí
+schmidt2024lapo,Learning to Act without Actions,https://arxiv.org/abs/2312.10812,incluido,general,exp_modos,conectado,1,6,11,sí
+schrittwieser2020muzero,Mastering Atari Go Chess and Shogi by Planning with a Learned Model,https://arxiv.org/abs/1911.08265,incluido,sueno_vigilia,semilla,conectado,1,7,24,sí
+sekar2020plan2explore,Planning to Explore via Self-Supervised World Models (Plan2Explore),https://arxiv.org/abs/2005.05960,incluido,sueno_vigilia,sv_g3_imaginacion,conectado,1,2,9,sí
+seslr2025,Online Continual Learning via Spiking Neural Networks with Sleep Enhanced Latent Replay,https://arxiv.org/abs/2507.02901,incluido,sueno_vigilia,sv_g5_neuro,conectado,2,0,2,sí
+shin2017dgr,Continual Learning with Deep Generative Replay,https://arxiv.org/abs/1705.08690,incluido,sueno_vigilia,sv_g4_continuo,conectado,2,0,18,sí
+shinde2026scm,SCM: Sleep-Consolidated Memory with Algorithmic Forgetting for Large Language Models,https://arxiv.org/abs/2604.20943,incluido,sueno_vigilia,sv_g6_llm,huérfano,,0,0,sí
+singh2022cls,A model of autonomous interactions between hippocampus and neocortex driving sleep-dependent memory consolidation,"https://pmc.ncbi.nlm.nih.gov/articles/PMC9636926 (PNAS 119:e2123432119, doi 10.1073/pnas.2123432119)",incluido,sueno_vigilia,sv_g5_neuro,conectado,2,0,6,sí
+sleephomeo2026,Sleep-Based Homeostatic Regularization for Stabilizing Spike-Timing-Dependent Plasticity in Recurrent Spiking Neural Networks,https://arxiv.org/abs/2601.08447,incluido,sueno_vigilia,sv_g5_neuro,conectado,2,0,3,sí
+smap2026,Semantic-Aware Prefix Learning for Token-Efficient Image Generation,https://arxiv.org/abs/2603.25249,incluido,general,exp_tokenizadores,conectado,1,5,6,sí
+song2025decodingreg,Decoding-based Regression,https://arxiv.org/abs/2501.19383,incluido,general,exp_perdida,conectado,1,1,1,sí
+song2026mopjepa,MoP-JEPA: Hard-Assigned Predictor Mixtures for Stochastic JEPA World Models,https://arxiv.org/abs/2607.05238,semilla,general,semillas_a,semilla,0,3,3,sí
+sorrenti2023wscl,Wake-Sleep Consolidated Learning,https://arxiv.org/abs/2401.08623,incluido,sueno_vigilia,sv_g1_wakesleep;g2_programas;g4_continuo;g5_neuro,conectado,2,0,7,sí
+spens2025offline,Modelling the Control of Offline Processing with Reinforcement Learning,https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7e5870810331da5a8ac8bd16d42e074-Abstract-Conference.html,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,3,0,1,sí
+startclassifying2026,Start Classifying: Categorical Critics for LLM Reinforcement Learning,https://arxiv.org/abs/2608.02181,incluido,general,exp_perdida,conectado,1,2,3,sí
+sun2019lamol,LAMOL: LAnguage MOdeling for Lifelong Language Learning,https://arxiv.org/abs/1909.03329,incluido,sueno_vigilia,sv_g8_dosis,conectado,3,0,2,sí
+supports2026,Learning the Supports for Categorical Critic in Reinforcement Learning,https://arxiv.org/abs/2607.01880,incluido,general,exp_perdida,conectado,1,2,3,sí
+tadros2022src,Sleep-like unsupervised replay reduces catastrophic forgetting in artificial neural networks,https://doi.org/10.1038/s41467-022-34938-7 (PMC9755223),incluido,sueno_vigilia,sv_g4_continuo,conectado,1,2,18,sí
+tang2017simhash,#Exploration: A Study of Count-Based Exploration for Deep RL,https://arxiv.org/abs/1611.04717,incluido,general,exp_redondeo_identidad,huérfano,,0,0,sí
+tang2021socialcollapse,Exploring Social Posterior Collapse in Variational Autoencoder for Interaction Modeling,https://proceedings.neurips.cc/paper/2021/hash/47951a40efc0d2f7da8ff1ecbfde80f4-Abstract.html,incluido,general,ampliacion20_modos,huérfano,,0,2,sí
+thiele2017spikingws,"A wake-sleep algorithm for recurrent, spiking neural networks",https://arxiv.org/abs/1703.06290,incluido,sueno_vigilia,sv_g1_wakesleep,conectado,2,0,2,sí
+trappe2026phasor,Phasor Agents: Oscillatory Graphs with Three-Factor Plasticity and Sleep-Staged Learning,https://arxiv.org/abs/2601.04362,incluido,sueno_vigilia,sv_g7_replay_rl,conectado,2,0,2,sí
+tziafas2024lrll,Lifelong Robot Library Learning: Bootstrapping Composable and Generalizable Skills for Embodied Control with Language Models,https://arxiv.org/abs/2406.18746,incluido,sueno_vigilia,sv_g6_llm,conectado,1,1,1,sí
+vandeven2018rtf,Generative replay with feedback connections as a general strategy for continual learning,https://arxiv.org/abs/1809.10635,incluido,sueno_vigilia,sv_g4_continuo,conectado,2,0,6,sí
+vandeven2020bir,Brain-inspired replay for continual learning with artificial neural networks,https://doi.org/10.1038/s41467-020-17866-2 (PMC7426273),incluido,sueno_vigilia,sv_g4_continuo,conectado,2,0,13,sí
+wan2023socs,SOCS: Semantically-Aware Object Coordinate Space for Category-Level 6D Object Pose Estimation under Large Shape Variations,https://openaccess.thecvf.com/content/ICCV2023/papers/Wan_SOCS_Semantically-Aware_Object_Coordinate_Space_for_Category-Level_6D_Object_Pose_ICCV_2023_paper.pdf,incluido,general,ampliacion20_perdida,huérfano,,0,0,sí
+wang2018hcrnet,HCR-Net: A Hybrid of Classification and Regression Network for Object Pose Estimation,https://ijcai.org/Proceedings/2018/0141.pdf,incluido,general,ampliacion20_perdida,huérfano,,0,0,no
+wang2020dmve,Dynamic Horizon Value Estimation for Model-based Reinforcement Learning,https://arxiv.org/abs/2009.09593,incluido,sueno_vigilia,sv_g8_dosis,conectado,1,1,11,sí
+wang2024ad3,AD3: Implicit Action is the Key for World Models to Distinguish the Diverse Visual Distractors,https://arxiv.org/abs/2403.09976,incluido,general+sueno_vigilia,exp_modos,conectado,1,5,12,sí
+wang2024comparativestudyspeech,A Comparative Study of Discrete Speech Tokens for Semantic-Related Tasks with Large Language Models,https://arxiv.org/abs/2411.08742,incluido,general,ampliacion20_cuant,conectado,1,1,1,no
+wang2025speechdisc,Speech Discrete Tokens or Continuous Features? A Comparative Analysis for Spoken Language Understanding in SpeechLLMs,https://arxiv.org/abs/2508.17863,incluido,general,exp_tokenizadores,conectado,1,1,1,sí
+wang2026highfreqlatent,Learning High-Frequency Continuous Action Chunks in Latent Space,https://arxiv.org/abs/2605.24931,incluido,general,exp_modos,conectado,1,1,1,sí
+weber2017i2a,Imagination-Augmented Agents for Deep Reinforcement Learning,https://arxiv.org/abs/1707.06203,incluido,sueno_vigilia,sv_g3_imaginacion,conectado,1,2,14,sí
+wong2026probdream,Probabilistic Dreaming for World Models,https://arxiv.org/abs/2603.04715,incluido,general+sueno_vigilia,exp_modelos_mundo,conectado,1,3,7,sí
+wu2018memoryreplaygan,Memory Replay GANs: learning to generate images from new categories without forgetting,https://arxiv.org/abs/1809.02058,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,5,sí
+xie2026sleepgate,Learning to Forget: Sleep-Inspired Memory Consolidation for Resolving Proactive Interference in Large Language Models (SleepGate),https://arxiv.org/abs/2603.14517,incluido,sueno_vigilia,sv_g6_llm,conectado,2,0,2,sí
+xing2017diagnosing,Diagnosing deep learning models for high accuracy age estimation from a single image,https://kli-casia.github.io/static/report/Diagnosing.pdf,incluido,general,ampliacion20_perdida,huérfano,,0,0,no
+xu2025gaussianq,Training-Free Vector Quantization via Gaussian VAEs,https://arxiv.org/abs/2512.06609,incluido,general,exp_tokenizadores,conectado,1,6,7,sí
+ye2021efficientzero,Mastering Atari Games with Limited Data (EfficientZero),https://arxiv.org/abs/2111.00210,incluido,sueno_vigilia,sv_g3_imaginacion,conectado,1,4,11,sí
+ye2023misc,Bootstrap Motion Forecasting With Self-Consistent Constraints,https://openaccess.thecvf.com/content/ICCV2023/papers/Ye_Bootstrap_Motion_Forecasting_With_Self-Consistent_Constraints_ICCV_2023_paper.pdf,incluido,general,ampliacion20_modos,huérfano,,0,3,sí
+ye2026autodreamer,Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents,https://arxiv.org/abs/2605.20616,incluido,sueno_vigilia,sv_g6_llm,conectado,1,1,4,sí
+yu2020mopo,MOPO: Model-based Offline Policy Optimization,https://arxiv.org/abs/2005.13239,incluido,sueno_vigilia,sv_g8_dosis,conectado,1,1,11,sí
+yu2021combo,COMBO: Conservative Offline Model-Based Policy Optimization,https://arxiv.org/abs/2102.08363,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,4,sí
+yu2022vitvqgan,Vector-quantized Image Modeling with Improved VQGAN,https://arxiv.org/abs/2110.04627,semilla,general,semillas_b,semilla,0,8,14,sí
+yu2024magvit2,Language Model Beats Diffusion: Tokenizer is Key to Visual Generation,https://arxiv.org/abs/2310.05737,semilla,general,semillas_b,semilla,0,6,14,sí
+yu2024multitask,"Towards Multi-Task Multi-Modal Models: A Video Generative Perspective (tesis, cap. 5)",https://arxiv.org/abs/2405.16728,incluido,general,exp_tokenizadores,conectado,1,6,6,no
+zahn2026dreaming,Discovery by Dreaming: Cross-Domain Recombination in Artificial Memory,https://arxiv.org/abs/2607.16256,incluido,sueno_vigilia,sv_g6_llm,conectado,1,1,4,sí
+zeghidour2021soundstream,SoundStream: An End-to-End Neural Audio Codec,https://arxiv.org/abs/2107.03312,semilla,general,semillas_b,semilla,0,4,9,sí
+zeng2021lanercnn,LaneRCNN: Distributed Representations for Graph-Centric Motion Forecasting,https://arxiv.org/abs/2101.06653,incluido,general,ampliacion20_modos,huérfano,,0,4,sí
+zhang2022genGap,Generalization Gap in Amortized Inference,https://arxiv.org/abs/2205.11640,incluido,sueno_vigilia,sv_g1_wakesleep,conectado,1,1,1,sí
+zhang2024vfclass,Is Value Functions Estimation with Classification Plug-and-play for Offline Reinforcement Learning?,https://arxiv.org/abs/2406.06309,incluido,general,exp_perdida,conectado,1,4,6,sí
+zhang2026dreamprover,DreamProver: Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent,https://arxiv.org/abs/2604.26311,incluido,sueno_vigilia,sv_g6_llm,conectado,1,1,1,sí
+zhao2021tnt,TNT: Target-driven Trajectory Prediction,https://proceedings.mlr.press/v155/zhao21b.html,incluido,general,ampliacion20_modos,huérfano,,0,5,sí
+zhao2024ssr,Mitigating Catastrophic Forgetting in Large Language Models with Self-Synthesized Rehearsal,https://arxiv.org/abs/2403.01244,incluido,sueno_vigilia,sv_g8_dosis,huérfano,,0,0,sí
+zheng2023ensemble,Is Model Ensemble Necessary? Model-based RL via a Single Model with Lipschitz Regularized Value Function,https://arxiv.org/abs/2302.01244,incluido,sueno_vigilia,sv_g8_dosis,conectado,2,0,5,sí
+zhu2025contrec,Diffusion Generative Recommendation with Continuous Tokens (ContRec),https://arxiv.org/abs/2504.12007,incluido,general,exp_tokenizadores,conectado,1,3,5,sí
+zou2026lossless,Can Discrete Tokens Serve as Semantically Lossless Representations of Visual Signals?,https://arxiv.org/abs/2610.37662,incluido,general,exp_tokenizadores,conectado,1,3,3,sí
