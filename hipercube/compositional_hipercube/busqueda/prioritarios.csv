@@ -240,3 +240,217 @@ d49e734fcce949a834466a9a0dd3c03a034b3242,2607.27357,S2,5;2,Shared Semantic Codeb
 e7e575917a59cff8fb94307c5f085904a7ce2490,2506.13355,S2,5;2,Dirichlet-Constrained Variational Codebook Learning for Temporally Coherent Video Face Restoration,citas
 f2a2e8e70eef1d62d33d9f53523c54ae4b8744cc,2506.21022,S2,5;2;1,Instella-T2I: Pushing the Limits of 1D Discrete Latent Space Image Generation,citas
 f62efd36570dbbb6962c6fa1090e62d28c7c9b76,2605.16725,S2,6,Baba in Wonderland: Online Self-Supervised Dynamics Discovery for Executable World Models,citas
+03dc97fcc1032aefa0c7ff2fca65d5adcaaaa1b4,1507.02988,D1,6,"Programmatic and direct manipulation, together at last",dirigida
+2a858f8cc3b78df3c015ba2f46f2920799c8b442,,D1,2,"Optimizing formulation of raw materials, polymer type, filler size, and process temperature in wood polymer composites using deep learning-enhanced digital twin",dirigida
+32f68eace59112ba62b3be45589f4d2f241dd278,,D1,6,Tensor Program Superoptimization through Cost-Guided Symbolic Program Synthesis,dirigida
+37fe2a997bf07a972473abd079d175335940e6bd,2509.09675,D1,6,CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models,dirigida
+4e4cae6d93a1c2bdc2ac0fa2810a270052378fe2,1711.09576,D1,5;6,Extracting Automata from Recurrent Neural Networks Using Queries and Counterexamples,dirigida
+4eb38b3460606a4042b04fc52d0044ab948b4a17,1703.01260,D1,6,EX2: Exploration with Exemplar Models for Deep Reinforcement Learning,dirigida
+4f59f4ae335653b105adfe2fffec4cf77336e781,,D1,2,Prediction of CRISPR-Cas9 on-target activity based on a hybrid neural network,dirigida
+553fbd6a5e663f7800992b81704414f6bf0ae905,,D1,6,Adaptive exploration strategy in reinforcement learning based on Q-values and environmental cognition,dirigida
+5e7cc1e5c15142b7d6f3b3efcdb930e13792f302,2312.05531,D1,6,KEN: Kernel Extensions using Natural Language,dirigida
+6d0a1cc9c20f7df45e5285587ba1163c6e374ae6,2611.18485,D1,6;4,Interactive Program Induction with Language Model Priors,dirigida
+9ee8dd53066080a9c7c64f641259be05747012b9,,D1,2;1,Efficient Intrusion Detection System Data Preprocessing Using Deep Sparse Autoencoder with Differential Evolution,dirigida
+c92764a380b7cabeb879c3953d124bc93625abda,2606.26344,D1,6,Axon: A Synthesizing Superoptimizer for Tensor Programs,dirigida
+c9aa6726a38b29d043f3e2fd7d088a92c7a26988,2603.18477,D1,6,Leveraging Large Language Models for Generalizing Peephole Optimizations,dirigida
+dba05b3fbb312395c683df52f9ab5528c5daae9b,,D1,2,Integration of Random Forest Classifiers and Deep Convolutional Neural Networks for Classification and Biomolecular Modeling of Cancer Driver Mutations,dirigida
+e8b043ad476b62365ca0ce2cb12fc24b46f3f932,,D1,6,"æSIP: μArch-Aware ASIP-ISA Co-Design via Program Synthesis, Equality Saturation, and External Don't Cares",dirigida
+0503aea10be5711fde5ef21260ff6da7b96aa0ec,,D2,6,Tabu search exploration for on-policy reinforcement learning,dirigida
+059c6f5f41700418fcfc3561c76ec64045f6ccb2,,D2,6,Library learning for structured object concepts,dirigida
+29ce6382a3d42f05d2a52c30fad671b2745568db,,D2,5;6,Correction to: Extracting automata from recurrent neural networks using queries and counterexamples (extended version),dirigida
+34eea121bd7a0de9b4295201ff1b5c66b0451dff,,D2,6,Open-Ended Library Learning in Unsupervised Program Synthesis,dirigida
+48c094d98d8deebe73bb0e0b0910aa98cd35bace,,D2,6,Sample-based tree search with fixed and adaptive state abstractions,dirigida
+519fb3bef5351314c30a92fce6a457871577c063,,D2,6,Parallel Search of Strongly Ordered Game Trees Contents Introduction 1. Sequential Search Algorithms 2. Enhancements to Alpha-beta Searching 2.1 Aspiration Search 2.2 Transposition Table 2.3 Killer Heuristic 2.4 Iterative Deepening 2.5 Other Searching Techniques 3. Approaches to Parallel Tree Search,dirigida
+58d7e42313a4952b4899a8553b93298559b99caa,,D2,6,Monte Carlo Tree Search with State Merging for Reinforcement Learning in Regular Decision Processes (Short paper),dirigida
+62a02be4b7b2fec698c89dc06c151865a9a5b929,,D2,5;6,Extracting Context-Free Grammars from Recurrent Neural Networks using Tree-Automata Learning and A* Search,dirigida
+88c9abaedb1997b0b3cd52362d48289f4f04f8fd,,D2,6,Synthesizing Libraries of Programs with Auxiliary Functions,dirigida
+8b4f468f73afd2c1520670efd52286c77d3c4b89,,D2,6,P-MCGS: Parallel Monte Carlo Acyclic Graph Search,dirigida
+a4547bfff293c17396fd63d276aa5c67ba605624,,D2,6,Effective Use of Transposition Tables in Stochastic Game Tree Search,dirigida
+b0c7256025f847d2712c0f6a68f1899631713ebb,,D2,5;6,Extracting automata from recurrent neural networks using queries and counterexamples (extended version),dirigida
+bb6b0d8e3f75363f7fa55acf53b7bc716b23d71d,,D2,6,Towards Explainable Decision Making with Neural Program Synthesis and Library Learning,dirigida
+c27d2a0e6174a383144f835dc757971218930427,,D2,6,O PEN -E NDED D REAMER : A N U NSUPERVISED D IVERSITY - ORIENTED N EUROSYMBOLIC L EARNER,dirigida
+d728e1c8602b5546b9ea077b407d0193c7ed8aa7,,D2,6,Library learning for neurally-guided Bayesian program induction,dirigida
+f637a52411f17caab9dde8736193e9def515cbbb,,D2,6,Leveraging Episodic Memory to Improve World Models for Reinforcement Learning,dirigida
+179fb364b40591d8c23d8b5cb41db5400cc6e138,,D3,2;1,Deep Learning- based Network Intrusion Detection System,dirigida
+1f675e8ffb9b669b0f5aeb5ae5bcb292f49d90f0,,D3,2,Stacked Deep Learning Ensemble Framework for IoT Network Intrusion Detection,dirigida
+22c83f98c9d790b0b56f34d72bdac62ccc96febc,2404.03172,D3,6,SEPE-SQED: Symbolic Quick Error Detection by Semantically Equivalent Program Execution,dirigida
+636d66785fc7d73709c45536226a63bdca84b58e,,D3,6,Generative AI for CI/CD: Automating Terraform/Pipeline Generation,dirigida
+63e4257d37665ed5f0555617ad6223e11f2daa20,,D3,5;2,Drug-drug interaction prediction with Wasserstein Adversarial Autoencoder-based knowledge graph embeddings,dirigida
+798db15e5839b6ebf1f57c0dbf79aad8e27bf370,,D3,6,Kgent: Kernel Extensions Large Language Model Agent,dirigida
+8f329b4d67270ce8f5165bcd45879e2666cb6d91,,D3,2,Optimized Fertilizer Dispensing for Sustainable Agriculture Through Secured IoT-Blockchain Framework,dirigida
+9fe4656d4429167b1eeb9528b4210a035e698443,,D3,6,Empirical Comparison of Negamax with Alpha-Beta Pruning and Monte Carlo Tree Search for Mobile Chess AI on Flutter,dirigida
+df60206b51cc95dcf7c47ba1168cc7af508175a2,2010.14794,D3,2,Seen and Unseen Emotional Style Transfer for Voice Conversion with A New Emotional Speech Dataset,dirigida
+06977d818c40e670c72226f4a3872827acb8d2f0,,S1,2,Genome classification with deep learning using heuristic algorithms for hyper-parameter optimization,dirigida
+080c0901528609b3bb44155bc146deb2d2f8311c,2509.24716,S1,5;1;4,Discrete Variational Autoencoding via Policy Search,dirigida
+082545b27c7205bb2306c79fac3eb38fa7b6fecd,,S1,2;3,One-vs-One classification for deep neural networks,dirigida
+090517637edd8291d7839786375e8aae7a594ec2,,S1,2,Sadroid: A Deep Classification Model For Android Malware Detection Based On Semantic Analysis,dirigida
+0a1355e822c8305b5ad7fccfa262b363ae8ac962,,S1,5;2;1,Adaptive Bitrate Quantization Scheme Without Codebook for Learned Image Compression,dirigida
+0f4d6a16c2d8bae0af2be4c41044acbe55f95809,,S1,2;3,Improving Adversarial Robustness of DNNs via Margin-Based Label Encoding,dirigida
+158ee6b8c6c47a891f67d71eba1a19b7cdcdc790,2403.13761,S1,2;5,HierCode: A Lightweight Hierarchical Codebook for Zero-shot Chinese Text Recognition,dirigida
+17796493091a768845128656c58167d7a863f54b,,S1,6;3,SemRegex: A Semantics-Based Approach for Generating Regular Expressions from Natural Language Specifications,dirigida
+25b7fb36889d13360069f41a88195ae8d44f5366,,S1,2,Rethinking Sleep Staging: Tapping the Potential of Novel Label Encoding Beyond Network Designs,dirigida
+286e3a4337966eec7981b88c2d33bfacc11b7757,2203.11024,S1,4;5,Multi-view dreaming: multi-view world model with contrastive learning,dirigida
+359ee886d9e0ae49b92d1189158c10e9d1e5db96,1711.03067,S1,5;2;1,Learning K-way D-dimensional Discrete Code For Compact Embedding Representations,dirigida
+386c5f52555765fbcd4b3c96d8b672bc0331a4b6,,S1,6,Information Set MCTS for Hearts with Transposition Detection and Data-Driven Reward Estimation,dirigida
+3a3f3b27c44eda4c6a1f4971aecf75d6347e9937,,S1,2,The Impact of Internal Factors on Deep Neural Network Learning in Simple Data Tasks,dirigida
+3bbb736d74fc7c96ebbe7ebf5bf82060840bb7f4,2108.02658,S1,5;2;4;1,Sparse Communication via Mixed Distributions,dirigida
+3e12d756e93a163bed7d54ce1bebe57ac07c2267,2004.05462,S1,5;1,Depthwise Discrete Representation Learning,dirigida
+407e6010ddb1ab470b81cfd097902872e0bea516,,S1,2,Travel Mode Choice Prediction Using Deep Neural Networks With Entity Embeddings,dirigida
+42e8e3cb6b7038e162e7ae3d4c71841f7040894a,,S1,2,Optimize the Combination of Categorical Variable Encoding and Deep Learning Technique for the Problem of Prediction of Vietnamese Student Academic Performance,dirigida
+4418e6deeab55d59b6b4e9d71e176de76d81c329,,S1,2,Enhancing Model Checking in Markov Decision Processes Using Deep Q-Learning: A Comparative Analysis of State and Action Encoding Strategies,dirigida
+4c3b9fab5fcb92125fbdea9ca26f34b322ee6f85,2004.09764,S1,5;4;2,Discrete Variational Attention Models for Language Generation,dirigida
+5000e9fd21b43dfbbbed903682715871a40aa7b5,2308.05242,S1,5;1,Vector quantization loss analysis in VQGANs: a single-GPU ablation study for image-to-image synthesis,dirigida
+50970f392a76ced3054703a21d581377f1cc1086,1905.11449,S1,5;1,VQVAE Unsupervised Unit Discovery and Multi-scale Code2Spec Inverter for Zerospeech Challenge 2019,dirigida
+54cb726595cd8c03f59f49c9a97b76b4d3f932f2,,S1,6,Rethinking Exploration in Reinforcement Learning with Effective Metric-Based Exploration Bonus,dirigida
+55ca165fa6091973674b12ea8fa3f1a3a1e50a6d,,S1,6;1,Sample-Based Tree Search with Fixed and Adaptive State Abstractions,dirigida
+5e92e2413393d3f90a80c6e79581217d86b7a47d,1802.04920,S1,5;1,DVAE++: Discrete Variational Autoencoders with Overlapping Transformations,dirigida
+60b05c7dfc155084d5e43b0ba1ec6b4649e4e64b,,S1,2,Evaluation of Convolutionary Neural Networks Modeling of DNA Sequences using Ordinal versus one-hot Encoding Method,dirigida
+6363e06a6e3276e7df4dac2f12959a3f2c3874c6,,S1,6,Inductive Program Synthesis Guided by Observational Program Similarity,dirigida
+6c4dd8f4cc94b4ed56771df949fcd8ca290d90bb,2610.33340,S1,5;3;1,Compression of Vision Foundation Models for Retinal OCT via Growing-Neural-Gas Codebooks and Graph-Guided Masked Image Modeling,dirigida
+6c55fab6a0503fb911cf1a0c2a76b36afb1a1f60,1905.03658,S1,5,Improving Discrete Latent Representations With Differentiable Approximation Bridges,dirigida
+6df442bad70beecdb046ebf585d90cc638d03810,2611.18761,S1,3;4;5,"Frame First, Decode Once: Object-Centric Coordinates and Single-Pass Decoding for System-1 World Models",dirigida
+7430ef7606dcefc53d5ec4858e15ea50b20d782f,,S1,2,OPTIMIZING VIRAL DNA SEQUENCE CLASSIFICATION WITH DEEP LEARNING AND GENETIC ALGORITHMS,dirigida
+7681ff4444cf907506b662cc14a5ed5bd041abab,,S1,5;1,Unsupervised fabric defect detection algorithm based on vector quantization and feature distance,dirigida
+7acd1bc2a592f84d5c02421e3d66f54a101eeef2,,S1,2,Performance Evaluation of Feature Encoding Methods in Network Traffic Prediction Using Recurrent Neural Networks,dirigida
+80c30e8d65e2d8e371752443453130656451ec34,,S1,5,LG-H-PPO: offline hierarchical PPO for robot path planning on a latent graph,dirigida
+8ab96b075268c3ca190ab3e33ee44e3351f15c13,,S1,2,Classification of Dna-Protein Interactions Based on Protein Structure and Sequence Using Convolution Neural Networks and Encoding Techniques,dirigida
+a7bdba9e018a36c185cadace541e44da16b6e2cb,,S1,6,Detecting Duplicate States Is Worth It in Narrative Planning with Belief,dirigida
+a9573bb8d53dbfc4723d4169f973b5c4bb6cfb00,,S1,2,Survival prediction model for right-censored data based on improved composite quantile regression neural network.,dirigida
+ad243ad12117badbe96de6e819ba726c12a04e86,,S1,5;6,A Comparison of Different State Representations for Reinforcement Learning Based Variable Speed Limit Control,dirigida
+ae1be50966155e691eaeee37eb166b8716723b04,,S1,6,Improving AlphaZero Using Monte-Carlo Graph Search,dirigida
+b188055cc295ca845d18118413c65936a5a30605,,S1,5;1,Cyclic Spectral Modeling for Unsupervised Unit Discovery into Voice Conversion with Excitation and Waveform Modeling,dirigida
+b372b5228bd0b3742d1465645347f02330c05bb3,2205.15126,S1,6,Elastic Monte Carlo Tree Search with State Abstraction for Strategy Game Playing,dirigida
+b775548545162ea5e709e9818a6c211c3564b609,2606.11656,S1,5;2;3;4,MoGeFlow: Flowing Through Motion Codebook Geometry for Text-to-Motion Generation,dirigida
+bbbea39101e6a7f7693f8ea604ab0a384f24d0cd,,S1,2;5,Building a controllable expressive speech synthesis system with multiple emotion strengths,dirigida
+c020fe97b0b759701a6d75112a67327d327aa2e0,2410.14710,S1,4;5,G2D2: Gradient-Guided Discrete Diffusion for Inverse Problem Solving,dirigida
+c3a04fc87589aaf2f74bb61c26596603bd25b4b5,2508.10491,S1,2,Contrastive ECOC: Learning Output Codes for Adversarial Defense,dirigida
+c52be1323b63debe3fbbad042faa2cf3cfd382d2,2611.25378,S1,5;1,WiFo-D: Wireless Foundation Model Based on Discrete Representations,dirigida
+c60818afa470edde94dc9ef5c19a5f476a11ccbe,2205.04104,S1,5;2;4,ReCAB-VAE: Gumbel-Softmax Variational Inference Based on Analytic Divergence,dirigida
+cdd0f077d30048b058993aed0583ed5cccb2fea7,1909.08994,S1,5;4,Scalable Deep Unsupervised Clustering with Concrete GMVAEs,dirigida
+de7ebf37c6b4159e89899b1e742741cc6ec2eeac,2510.01940,S1,5;4,Clustering of acoustic environments with variational autoencoders,dirigida
+df41c2057ac6b51f00f03947e7e2bb461d25c92d,2310.10143,S1,2;5,An Empirical Study of Self-Supervised Learning with Wasserstein Distance,dirigida
+e2d8307159d1e65d8e32b6f8c1a2ba7567ebb505,2505.24595,S1,3;2,BinConv: A Neural Architecture for Ordinal Encoding in Time-Series Forecasting,dirigida
+e6df20fc683933a1bfd120476281ed32af3ef2c3,,S1,2,DDoS Attacks Detection and Classification based on Deep Learning Model,dirigida
+ec65e4992d5242d68ff9198832d8dff3c38815fc,1806.09464,S1,5;2;1,Learning K-way D-dimensional Discrete Codes for Compact Embedding Representations,dirigida
+eff35e8ea8eaefeafee91bbebe6fc367a365b20e,2606.05361,S1,2;3;4,TabSODA: Tabular Diffusion based Imputation with Skip Pattern Detection and Ordinal Awareness,dirigida
+f07daaeda72512d2c58c56e9f0d8080b9908528a,,S1,5;1,The Comparison of Some Version of Linear Vector Quantization (LVQ) for Vitamin and Mineral Deficiency Early Detection,dirigida
+f90cb69337f9f65eb50d7a22c1f1f377ca22fd2a,,S1,5,Integrating Discrete Word-Level Style Variations into Non-Autoregressive Acoustic Models for Speech Synthesis,dirigida
+f99f6f9d2c8793afa34eaf82787b375fa6a5f21f,,S1,2,A Deep Learning Approach for Viral DNA Sequence Classification using Genetic Algorithm,dirigida
+fd6e86648ebecaddb95260effae39a421735647e,2308.08577,S1,5;2;1,AffectEcho: Speaker Independent and Language-Agnostic Emotion and Affect Transfer for Speech Synthesis,dirigida
+011f1242fe3a794cfa1bed11364dda965d339a11,1911.10036,S2,5;4,Low-variance Black-box Gradient Estimates for the Plackett-Luce Distribution,dirigida
+01dc0b3f735caf8fe0a9d2160158e9aee7b83eae,,S2,2,Probabilistic Geometry-based Manifold Calibration for Robust Point-Cloud Representation Learning,dirigida
+0207c6c817368a933ec8b062d528a086e5d58d6b,2410.06438,S2,6,Leroy: Library Learning for Imperative Programming Languages,dirigida
+023b5ecdbbd3dbe147045effb4e41e96955ea32d,2603.10971,S2,6;5,ContactExplorer: Contact Coverage-Guided Exploration for General-Purpose Dexterous Manipulation,dirigida
+05c9d5c180521c59068093018b6876033568901c,,S2,5,Unsupervised learning of object affordances for planning in a mobile manipulation platform,dirigida
+09dd4dfa8d8e934746f20f887d3e19cb7f8ed0a2,,S2,6,Graphzero Agent: Monte Carlo Graph Search as Reasoning-As-A-Service for General Agentic Systems,dirigida
+0aab7f3a20423bbc984af0fb15cd5aee781d8c84,2107.14745,S2,6,Co-Optimization of Design and Fabrication Plans for Carpentry: Supplemental Material,dirigida
+0b8ef454e35c9fb6c3c6050d2d79e295ff2a7ac7,,S2,6;5;1,Count-Based Exploration via Embedded State Space for Deep Reinforcement Learning,dirigida
+0c095ec6160f48fb9d43d31e3a2e9621ff16909b,2411.17676,S2,5;1,Instance-Aware Graph Prompt Learning,dirigida
+0f810eb4777fd05317951ebaa7a3f5835ee84cf4,1706.08090,S2,6,Count-Based Exploration in Feature Space for Reinforcement Learning,dirigida
+0ffb27014230383f576ffa6b9c6c3a3f30b5fc8a,2208.14928,S2,6;5,Cell-Free Latent Go-Explore,dirigida
+10555df8f6126cec1da0013454f39e895c69d665,,S2,5;1,Parameter Adaptive Contrastive Hashing for multimedia retrieval,dirigida
+12f67fb182bc934fc95ce97acff553d83e2ca72e,1703.01310,S2,6;3,Count-Based Exploration with Neural Density Models,dirigida
+13f352f3ffcbeb0f0e21c072dd1d5ba11fdb2ce3,,S2,1,Efficient Sparse Representation for Learning With High-Dimensional Data,dirigida
+140788dc3c2e3d716fc6d8b3ec9ab04bccf7001d,2001.00119,S2,6,Long-Term Visitation Value for Deep Exploration in Sparse Reward Reinforcement Learning,dirigida
+1533e7bfc4342fb7d9bde3567d921f2b5b63d4c1,,S2,5;1,LCC-SL: Learning-Centric Compression for Communication-Efficient Split Learning,dirigida
+16ecddd722ea9ca7bdfded2cce46c840ae4a56e0,2405.06906,S2,6,Finding structure in logographic writing with library learning,dirigida
+18407f44a1fde9ab8ec2a101b9e7ae92585a60b1,2006.10720,S2,6,IReEn: Reverse-Engineering of Black-Box Functions via Iterative Neural Program Synthesis,dirigida
+19b1670c05b3a16b7dcf41785297b8b68032b9af,2212.05178,S2,5;1;4,State-Regularized Recurrent Neural Networks to Extract Automata and Explain Predictions,dirigida
+1db72c35bca512a382edc3e762c58649d74a04af,,S2,5;1,Learning An End-to-End Structure for Retrieval in Large-Scale Recommendations,dirigida
+200256055ab03a18e83a32bc5df087795f8d13b4,2605.16437,S2,2;5,One-Hot Coding-Based URA With RFFI-Enabled Message Authentication,dirigida
+23d29d67af61dfdad2a5708d1e5505b2bd542cef,,S2,6,VCSAP: Online reinforcement learning exploration method based on visitation count of state-action pairs,dirigida
+26af684432bbb9077496dfd49375fee14657b4fa,1901.08817,S2,5;1,State-Regularized Recurrent Neural Networks,dirigida
+26baaef8774fa1b5089825748ce802292053f7a9,2612.29959,S2,5;1,CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting,dirigida
+2a11954f2be12e6e87ea12b2b3cf0f8a7183952d,,S2,5;2;1,DiscHAR: A Discrete Approach to Enhance Human Activity Recognition in Cyber Physical Systems: Smart Homes,dirigida
+2bed04e018f839886ba52abe7a0e1e66ee67b877,,S2,5;1,ArchetypeTrader: Reinforcement Learning for Selecting and Refining Learnable Strategic Archetypes in Quantitative Trading,dirigida
+2d9c6e76152c54f787546524d90378884fd003bd,2612.40566,S2,3;5,Generalizable Generative Recommendation with Relationship-Aware Code Indices,dirigida
+2fae769324b1116938c6bc65e4ddcd5441c8b206,,S2,6,Scalable Distributed Monte-Carlo Tree Search,dirigida
+303be52fa32c2039b6faa373b98e4d7e539be104,2509.08401,S2,5;1,Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models,dirigida
+35210e2ba2b2b10361350278d934e3b2b9337725,2006.10680,S2,5,DisARM: An Antithetic Gradient Estimator for Binary Latent Variables,dirigida
+376355b4456fd220cbe1ae0f6348db5243d89f3c,,S2,5;1;4,Doc2hash: Learning Discrete Latent variables for Documents Retrieval,dirigida
+390c48b9faafb6c655e2da75e8b1673bfcad6a36,2310.06513,S2,6;1,Accelerating Monte Carlo Tree Search with Probability Tree State Abstraction,dirigida
+39260618b6726c2c82d37884616c2eb968885f22,2511.20297,S2,6,Improving Language Agents through BREW,dirigida
+39b0db91676f9fe5e43448df453ed0e449da28bb,2611.27570,S2,6,WEIR: Watershed Exploration and Drift-Aware Prefix Shrinkage for Multi-Turn Agent Reinforcement Learning,dirigida
+3d75ecbac9df3c3cb1dcb08bb77af949c4bb3d7a,,S2,6;1,State Aggregation in Monte Carlo Tree Search,dirigida
+3dbed469040a19fb934541c22e0630734e599d58,,S2,6,Upper confidence bound for efficient exploration in deep reinforcement learning,dirigida
+3f3009f1cf99ab4fc3f3f4f24112dedc4dfca1f4,,S2,6,Applying Importance Sampling to MCTS for Mahjong,dirigida
+3f3314633ffde46a5eb20069d2f6dd2d96c0642d,,S2,2;5,One-Hot Vector-Based Sparse Vector Transmission for Short Packet URLLC,dirigida
+3fa611d27986ba9983df8c4013114b995c1793cc,2201.12451,S2,5;6;1,Extracting Finite Automata from RNNs Using State Merging,dirigida
+43dae27a87bcf53ecaaff0cac6bd31a3fd17e95b,,S2,5,Leveraging Vector-Quantized Variational Autoencoder Inner Metrics for Anomaly Detection,dirigida
+462fc00c1f99596e17a08889d74b3ce9eeba7e50,,S2,5;6,Explaining Aha! moments in artificial agents through IKE-XAI: Implicit Knowledge Extraction for eXplainable AI,dirigida
+4672ebb8c0ee024051b61375f68c53062f89085d,2605.09985,S2,6,Prospective Compression in Human Abstraction Learning,dirigida
+4875b7cdb20e23c4ada3ef58d48389b0c76052e3,2301.11490,S2,6;5,Neural Episodic Control with State Abstraction,dirigida
+4b2afc0cddb0672478fc76c1f9cd50f5b1582d87,2010.08713,S2,5;4;1,CQ-VAE: Coordinate Quantized VAE for Uncertainty Estimation with Application to Disk Shape Analysis from Lumbar Spine MRI Images,dirigida
+4c992b85fa1de056c79f70fbf0132febc5cc176f,2603.23244,S2,6,Online library learning in human visual puzzle solving,dirigida
+4caa70a7768d4cd9712c57759b06c05501b890f0,,S2,5;1,Edge Computing-Based Vector Quantized Semantic Communication System for Wireless Image Transmission,dirigida
+4de42de8f5422b2e8ba362cd59f95be257623bfd,,S2,6,Search-Based Translations for Tensor Operations,dirigida
+50b05af74d787b8f15b74468833dcff631955a8a,1811.07531,S2,6,Feature selection as Monte-Carlo Search in Growing Single Rooted Directed Acyclic Graph by Best Leaf Identification,dirigida
+52749daa17359ea8be3c8c3e89567a5d20c1782b,,S2,6;5,Count-Based Curiosity for Robust Reinforcement Learning Control in Drift-Perturbed Photonic Systems,dirigida
+575ad5687004d54716f9b146e91024caa2ba3f9f,2603.06849,S2,6,Twitch: Learning Abstractions for Equational Theorem Proving,dirigida
+5c25893c0e3ed92a4114daa6d94213d6a830022e,1804.04152,S2,6,Learning Abstractions for Program Synthesis,dirigida
+5c4431cf4cf64101a4689f88ddb5a0b53dd816fc,,S2,5,Weighted Automata for Speech and Text Processing in NLP,dirigida
+5eea21aaa97a7a7361eb4a1150b61445736c7d98,2510.16614,S2,6,Count Counts: Motivating Exploration in LLM Reasoning with Count-based Intrinsic Rewards,dirigida
+61b337a04a575dae917288ad400b21c551cd1664,,S2,6,Projection Exploration for Multi-agent Reinforcement Learning,dirigida
+673c9cdd11395c1954340d583f2785721d3ad306,2605.11881,S2,1,Learning Subspace-Preserving Sparse Attention Graphs from Heterogeneous Multiview Data,dirigida
+6b71505aadb185a5a671e0a0003a56f1aaaad9a8,1707.00524,S2,6;5,Hashing Over Predicted Future Frames for Informed Exploration of Deep Reinforcement Learning,dirigida
+6c376b088ebb10c7a0d35c0b9fbbb9ddbec44255,2405.15143,S2,6,Intelligent Go-Explore: Standing on the Shoulders of Giant Foundation Models,dirigida
+6e90fd78e8a3b98af3954aae5209703aa966603e,1606.01868,S2,6,Unifying Count-Based Exploration and Intrinsic Motivation,dirigida
+6f2bcbd064d21777e985315c93cb68493a269242,,S2,5;1,Symbolic Reasoning in Latent Space: Classical Planning as an Example,dirigida
+7056e205e6829b3dc789ec35eac82f6e31923c2c,1710.02210,S2,6,Exploration in Feature Space for Reinforcement Learning,dirigida
+7080c639e108b82cd901b5546dbd177a9cfecdb0,2511.13988,S2,5;1;4,B2F: End-to-End Body-to-Face Motion Generation with Style Reference,dirigida
+711f8bab3a62d065625862e7b6de98755a016128,,S2,6;1,Elastic Monte Carlo Tree Search,dirigida
+71849fc8fee19777571d8c681359d11765b6d6d6,2604.22979,S2,5;1;2,Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction,dirigida
+73f5802be138d36af9bd8a9e892fd486378b3fd6,,S2,5;2;1,AN Approach Based on Contrastive Learning and Vector Quantization to the Unsupervised Land-Cover Segmentation of Multimodal Images,dirigida
+782d3b145b45020f82710e6da3b19080e4523095,,S2,6,Distributed game-tree search using transposition table driven work scheduling,dirigida
+7835b5a0cef05bf0782bc668f83a2e21aa546f10,2206.06164,S2,6,Metric Program Synthesis,dirigida
+786ee1eb62e61cf1c34683163e2634ebcf97f6b7,2610.39508,S2,6,Compile Away Uncertainty: Self-Evolving Agent Skills via Programmatic Compilation,dirigida
+7d6c52d87530bdd8306620de9748f7bfe7362e80,2509.10468,S2,5;1,Learning Decomposed Contextual Token Representations from Pretrained and Collaborative Signals for Generative Recommendation,dirigida
+7f9cde5c9eaf97d1a65b2f84a21955f1072fada6,,S2,6,Monte carlo tree search com detecção de transposições e inferência probabilística para o jogo de cartas copas,dirigida
+825a5cdded1dfcebb575947d4aba1216719447b3,,S2,6,Enhancing Monte Carlo Tree Search for Playing Hearthstone,dirigida
+8274799029bfac4402685e1efd995a8aeb9e7426,1904.03651,S2,5;1;4,SEQˆ3: Differentiable Sequence-to-Sequence-to-Sequence Autoencoder for Unsupervised Abstractive Sentence Compression,dirigida
+834c5812a51fa8dcad0ad7a581d6a568fe99f39d,1903.11277,S2,5;1,Towards Stable Symbol Grounding with Zero-Suppressed State AutoEncoder,dirigida
+86979d3d4568d7b42f9bac293d1aba84e879807b,1705.00154,S2,5;1;6,Classical Planning in Deep Latent Space: Bridging the Subsymbolic-Symbolic Boundary,dirigida
+8793fe225d7c0f1054990c36a2e76fd7e19999bb,,S2,5;1,Discrete Representation Learning for Multivariate Time Series,dirigida
+8a9cae9d690433c1cf2211d5cb803d8face4e7c6,,S2,6,End-to-End Autonomous Exploration with Deep Reinforcement Learning and Intrinsic Motivation,dirigida
+8c1cef162d3c6276c84deb22c08a2b6d7e2d38a1,,S2,5;3;2,ECO-3D: Equivariant Contrastive Learning for Pre-training on Perturbed 3D Point Cloud,dirigida
+8ddc28837d6711115288f9070ba333b8c24b635a,2304.00935,S2,1;5,Learning Sparsity of Representations with Discrete Latent Variables,dirigida
+8e1ffd3ab069e048fe782b253f1ca9026ac29ad7,2107.12265,S2,6,Co-Optimization of Design and Fabrication Plans for Carpentry,dirigida
+928b7aa25c4de5f697a576eff29cf45e14094a40,2106.08056,S2,5;4,Coupled Gradient Estimators for Discrete Latent Variables,dirigida
+9345e5f5631455b3a8a7dc86a42cb22ce22084e8,2012.08621,S2,6,BeBold: Exploration Beyond the Boundary of Explored Regions,dirigida
+9a46505e124d6470e82eb3cc38803bbf0209d512,,S2,6,Under review as a conference paper at ICLR 2017 # Exploration : A Study of Count-Based Exploration for Deep Reinforcement Learning,dirigida
+9f67b3edc67a35c884bd532a5e73fa3a7f3660d8,1807.11622,S2,6,Count-Based Exploration with the Successor Representation,dirigida
+a642bbbaf8822565f9b812ea279c596cc54ce4c3,1703.07370,S2,5,"REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models",dirigida
+a8ca1a776cfa4ee5da5f57eb11ef6d7890783a7f,,S2,5;1,Product code vector quantisation and hidden Markov modelling in isolated word recognition,dirigida
+aa9e125d964c61e08118403d0c0025a8fa10debd,2301.05635,S2,6;5,Time-Myopic Go-Explore: Learning A State Representation for the Go-Explore Paradigm,dirigida
+adea5bbc4fe1998105c803fb46d339b5afa23bf3,2006.15568,S2,4;5,Mixture of Discrete Normalizing Flows for Variational Inference,dirigida
+ae4ba0fce7231f483030b8e6ce48df8562aa5423,,S2,5,Addressing the Symbol Grounding Problem with Constraints in Neuro-Symbolic Planning (Short Paper),dirigida
+bf604ae3ddd5adec55554921b37f04035b7350a7,1811.01483,S2,6,Contingency-Aware Exploration in Reinforcement Learning,dirigida
+c7c603e4dfde4dac7bea5e62fb5755e54fe0859e,,S2,6,A Practical Solution to Handling Randomness and Imperfect Information in Monte Carlo Tree Search,dirigida
+c927d4c668339147fdee3353f110b6d254babe0f,2501.12735,S2,6,Online Preference Alignment for Language Models via Count-based Exploration,dirigida
+ca3632586355fafbdecec905795cb1c77f5869b8,2611.11057,S2,6,Symbolic Synthesis with Token-Level LLM Guidance,dirigida
+ccba6298127dd15a472196b3a157d1048c63514f,,S2,1;5,Game-Tree Search over High-Level Game States in RTS Games,dirigida
+d48d6920bba53cbf719a5e2a2e49a4d90120d5b4,2505.10202,S2,5;1;3,VQ-Logits: Compressing the Output Bottleneck of Large Language Models via Vector Quantized Logits,dirigida
+d59b2c442d924afd1dfd6040d328ec4c524df2cc,,S2,1;5,Self-organization of virtual odorant receptors inspired by insect olfaction,dirigida
+d6f65530f57155e2ddae3a40fe40160a11e2e119,2208.05482,S2,4;5;1,Modeling Diverse Chemical Reactions for Single-step Retrosynthesis via Discrete Latent Variables,dirigida
+d7f0ba90611b03a87b2a641f73ed4d131113a135,2506.07350,S2,5;1,FastMap: Real-Time Semantic Map Completion via Bitwise Masked Modeling,dirigida
+d91c2c94bb17625b4b44236575695d40bf2e761f,2402.16868,S2,5;1,Codebook-Enabled Generative End-to-End Semantic Communication Powered by Transformer,dirigida
+db5463470183203d89f35983bd56ff265344538c,2311.12569,S2,5;4,Differentiable Sampling of Categorical Distributions Using the CatLog-Derivative Trick,dirigida
+dba83e57fb824107501aa7cdd615fc9715b3a8a8,,S2,6,Effective Exploration via Intrinsic Motivation in Reinforcement Learning,dirigida
+df77e09a1dd9079cb03ceb4932f3f90c4a47bb85,,S2,6,"Redefining Grey-Box Deobfuscation through Context-Aware Program Synthesis, and Application to MBA",dirigida
+e3528e45f7aebf3763dbf2b78e4bb072165061bf,2602.00929,S2,6,Learning Abstractions for Hierarchical Planning in Program-Synthesis Agents,dirigida
+e571c9b03f9f18139fefe7c56245d2d8fd1a5bf0,,S2,6,Synthesizing structured CAD models with equality saturation and inverse transformations,dirigida
+e57662f757837885e24f5a96873b1fbdd99e7bde,2607.09971,S2,6,TopoExplore: Homology as an Exploration Signal,dirigida
+e61db54fe46bd13e1ef7a6ce293f4db202e3317e,2010.04838,S2,5,Rao-Blackwellizing the Straight-Through Gumbel-Softmax Gradient Estimator,dirigida
+e68f08a030c6d728b5a3f7d25ab17c466f82a411,2609.15865,S2,1;5;3;4,CoFi-CLM: A Coarse-to-Fine Channel Language Model for Finite-Bit CSI Feedback,dirigida
+e7279317242d5751e98fdab5cc716f66119e7777,,S2,6,Bottom-Up Synthesis of Memory Mutations with Separation Logic (Artifact),dirigida
+ea48c4ee9eab7da840ebaf32efc4d0e923fc72cd,2303.09032,S2,6,Conditionally Optimistic Exploration for Cooperative Deep Multi-Agent Reinforcement Learning,dirigida
+eb9e49e6e4c3ce04c511baae4d7475c3c56f2e11,2502.04296,S2,5;4,Learning Real-World Action-Video Dynamics with Heterogeneous Masked Autoregression,dirigida
+ebacaaaf6dbdc3ddcd767d7ec67893b1c1e85161,1902.08093,S2,5;1,Unsupervised Grounding of Plannable First-Order Logic Representation from Images,dirigida
+ec24cba023e59a11253c60a5516df0562c62d62c,2306.03186,S2,6,Flipping Coins to Estimate Pseudocounts for Exploration in Reinforcement Learning,dirigida
+ee4b02d49dc9a4238d68ef953ae00aa10eba17f6,2107.00110,S2,5;1;6,Classical Planning in Deep Latent Space,dirigida
+f54510f2d898ad988d61bfb1204d9db6e4f5847d,1801.09802,S2,6,Automatically Leveraging MapReduce Frameworks for Data-Intensive Applications,dirigida
+f9ccbdbe614ff7e320c999e81985d0459a59967d,2405.11535,S2,6,Proving Functional Program Equivalence via Directed Lemma Synthesis,dirigida
+fc17a89d0bfd259b4458660c6a286b5cb4ca5cc0,,S2,6,Control-Flow Deobfuscation using Trace-Informed Compositional Program Synthesis,dirigida
+fc8294a1b8243b90f79abe6c2939f778a2d609be,,S2,6,A study of count-based exploration and bonus for reinforcement learning,dirigida
+fd37d1df49a10563939ada900e408ea84a0d52c8,,S2,6,Monte Carlo Tree Search with State Merging for Reinforcement Learning in Regular Decision Processes,dirigida
+fd963ea665e7a6e49753652dc7efe5affba5feb0,,S2,6,DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning,dirigida

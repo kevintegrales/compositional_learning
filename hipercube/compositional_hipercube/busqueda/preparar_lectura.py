@@ -51,13 +51,15 @@ def main():
     for r in filas:
         k = r["arxiv"].replace("/", "_")
         ruta = BUS / "textos" / f"{k}.txt"
-        if k and ruta.exists():
+        if not k:
+            continue
+        claves.append(k)  # los lotes no dependen de cuántos textos se hayan bajado ya
+        if ruta.exists():
             (ent / f"{k}.txt").write_text(extracto(r, ruta.read_text(encoding="utf-8")), encoding="utf-8")
-            claves.append(k)
     lotes = [claves[i:i + TAM] for i in range(0, len(claves), TAM)]
     (BUS / "lectura" / f"lotes_{via}.json").write_text(json.dumps(lotes, indent=0), encoding="utf-8")
-    print(len(filas), "prioritarios;", len(claves), "con texto;", len(lotes), "lotes; caracteres:",
-          sum((ent / f"{k}.txt").stat().st_size for k in claves))
+    listos = [i for i, x in enumerate(lotes, 1) if all((ent / f"{k}.txt").exists() for k in x)]
+    print(len(filas), "prioritarios;", len(claves), "con arXiv;", len(lotes), "lotes; completos:", listos)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,100 @@
+{"n": 1, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Pseudoconteos en espacio de características para explorar"}
+{"n": 2, "decision": "si", "codigo": "S1", "piezas": "5;2;4", "nota": "Divergencia para categórica relajada; compara con muestreo estocástico"}
+{"n": 3, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Representación dispersa en símplex; estudia razón de esparsidad"}
+{"n": 4, "decision": "duda", "codigo": "D3", "piezas": "3;4;5", "nota": "Estados discretos de precio con posteriores; aporte aplicado"}
+{"n": 5, "decision": "duda", "codigo": "D2", "piezas": "6", "nota": "Sin resumen; aprendiz neurosimbólico no supervisado"}
+{"n": 6, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; modelos generativos profundos para lenguaje"}
+{"n": 7, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Representación distribuida frente a one-hot de características"}
+{"n": 8, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Planificación DAG con MCTS y poda, sin representación"}
+{"n": 9, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Aprende abstracciones reutilizables para síntesis de programas"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Resúmenes de programas sintetizados y verificados como equivalentes"}
+{"n": 11, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Actas de congreso"}
+{"n": 12, "decision": "duda", "codigo": "D3", "piezas": "6", "nota": "Síntesis de programas equivalentes para verificar chips"}
+{"n": 13, "decision": "duda", "codigo": "D2", "piezas": "6", "nota": "Sin resumen; síntesis de programas y biblioteca"}
+{"n": 14, "decision": "si", "codigo": "S2", "piezas": "6;5", "nota": "Bono de curiosidad por conteo en control"}
+{"n": 15, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Estimador de gradiente para variables categóricas"}
+{"n": 16, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "RL jerárquico con subgrafos en acciones topológicas"}
+{"n": 17, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; suplemento sobre muestreo en autorregresivos"}
+{"n": 18, "decision": "si", "codigo": "S2", "piezas": "1;5;3;4", "nota": "Códigos grueso-fino y distribuciones sobre tokens"}
+{"n": 19, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "MCTS con tabla de transposición multicapa"}
+{"n": 20, "decision": "si", "codigo": "S2", "piezas": "5;6;1", "nota": "Extrae autómatas de RNN fusionando estados"}
+{"n": 21, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Biblioteca de programas con ciclo wake-sleep"}
+{"n": 22, "decision": "duda", "codigo": "D2", "piezas": "5;6", "nota": "Sin resumen; corrección sobre extracción de autómatas"}
+{"n": 23, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Pseudoconteos desde modelos de densidad"}
+{"n": 24, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Marco tensorial con latentes binarios; experimentos poco claros"}
+{"n": 25, "decision": "si", "codigo": "S2", "piezas": "2", "nota": "Calibra variedades en el símplex de probabilidad"}
+{"n": 26, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "E-graphs comparten subestructuras de programas equivalentes"}
+{"n": 27, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Aprendizaje de biblioteca en humanos, con modelado"}
+{"n": 28, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Comunicación semántica con cuantización vectorial"}
+{"n": 29, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; compara discretizaciones de estado"}
+{"n": 30, "decision": "si", "codigo": "S1", "piezas": "5;2;4;1", "nota": "Variables mixtas; compara relajaciones y estrategias de muestreo"}
+{"n": 31, "decision": "si", "codigo": "S1", "piezas": "5;1;4", "nota": "VAE discreto frente a reparametrización y cuantización"}
+{"n": 32, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Compara one-hot con y sin variables dummy"}
+{"n": 33, "decision": "si", "codigo": "S2", "piezas": "6;3", "nota": "Pseudoconteos con PixelCNN; calidad del modelo de densidad"}
+{"n": 34, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Representación de contingencia para exploración por conteo"}
+{"n": 35, "decision": "si", "codigo": "S1", "piezas": "4;5", "nota": "Difusión discreta comparable con difusión continua"}
+{"n": 36, "decision": "si", "codigo": "S2", "piezas": "5;6", "nota": "Extrae autómata del conocimiento de un agente"}
+{"n": 37, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Actas de simposio"}
+{"n": 38, "decision": "si", "codigo": "S2", "piezas": "5;1;4", "nota": "Estilo como códigos discretos con Gumbel-Softmax"}
+{"n": 39, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Planificación de flujos con MCTS"}
+{"n": 40, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Búsqueda distribuida guiada por tabla de transposición"}
+{"n": 41, "decision": "duda", "codigo": "D2", "piezas": "6", "nota": "Solo índice; búsqueda de árboles con transposiciones"}
+{"n": 42, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Compara codificaciones label, one-hot y embedding"}
+{"n": 43, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Seminarios sobre calidad de software"}
+{"n": 44, "decision": "duda", "codigo": "D2", "piezas": "5;6", "nota": "Sin resumen; extrae gramáticas desde RNN"}
+{"n": 45, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Vectores de libro de códigos con SOM"}
+{"n": 46, "decision": "si", "codigo": "S2", "piezas": "5;1;6", "nota": "Representación proposicional discreta para planificar"}
+{"n": 47, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Codificación binaria de etiquetas frente a one-hot"}
+{"n": 48, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Arquetipos de acción cuantizados en libro de códigos"}
+{"n": 49, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Exploración por entropía máxima en RL"}
+{"n": 50, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Lenguajes de definición de requisitos"}
+{"n": 51, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; estabilidad de representaciones discretas"}
+{"n": 52, "decision": "si", "codigo": "S1", "piezas": "2;5", "nota": "Código multi-hot jerárquico frente a one-hot"}
+{"n": 53, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Compara codificaciones de secuencias genómicas"}
+{"n": 54, "decision": "si", "codigo": "S2", "piezas": "5;1;4", "nota": "Palabras como latentes discretas con relajación continua"}
+{"n": 55, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Estima conteos de visita con monedas Rademacher"}
+{"n": 56, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Cuantización vectorial producto con HMM discreto"}
+{"n": 57, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Fusiona transposiciones por similitud de embeddings"}
+{"n": 58, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Tokens cuantizados para mapas BEV"}
+{"n": 59, "decision": "si", "codigo": "S2", "piezas": "5;1;6", "nota": "Latplan: estado latente proposicional discreto"}
+{"n": 60, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Gradientes para latentes de permutaciones"}
+{"n": 61, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Crítica literaria sobre Chéjov"}
+{"n": 62, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Clasificador CNN de medusas"}
+{"n": 63, "decision": "si", "codigo": "S2", "piezas": "4;5;1", "nota": "Latentes discretas para reacciones diversas"}
+{"n": 64, "decision": "si", "codigo": "S1", "piezas": "2;5;1", "nota": "Latentes binarios frente a tokens one-hot"}
+{"n": 65, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compara clasificadores para ictus"}
+{"n": 66, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Autodestilación para planificación visual"}
+{"n": 67, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Síntesis de lemas para equivalencia de programas"}
+{"n": 68, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Actas de redes y algoritmos genéticos"}
+{"n": 69, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; decisión con incertidumbre de localización"}
+{"n": 70, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; minería de interacciones"}
+{"n": 71, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Discretiza latente continuo en grafo de subobjetivos"}
+{"n": 72, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Códigos de salida aprendidos frente a one-hot"}
+{"n": 73, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "VQ por eje de características, frente a modelos previos"}
+{"n": 74, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Transformer jerárquico para mallas cerebrales"}
+{"n": 75, "decision": "duda", "codigo": "D3", "piezas": "6", "nota": "Síntesis eBPF verificada con ejecución simbólica"}
+{"n": 76, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Detección de intrusiones comparando modelos"}
+{"n": 77, "decision": "no", "codigo": "N3", "piezas": "", "nota": "RL para diseño de red de alimentación"}
+{"n": 78, "decision": "si", "codigo": "S2", "piezas": "5;2;1", "nota": "Tokenizador VQ conjunto con lectura dura y suave"}
+{"n": 79, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Label encoding frente a one-hot en ADN"}
+{"n": 80, "decision": "si", "codigo": "S1", "piezas": "5;4;2", "nota": "Estimador Gumbel-Softmax comparado con otros"}
+{"n": 81, "decision": "duda", "codigo": "D3", "piezas": "6", "nota": "Compara ajedrez Negamax con transposiciones y MCTS"}
+{"n": 82, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Clasificación del clima; compara optimizadores y dropout"}
+{"n": 83, "decision": "duda", "codigo": "D2", "piezas": "6", "nota": "Sin resumen; aprendizaje de biblioteca de conceptos"}
+{"n": 84, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Representación sucesora que cuenta visitas implícitamente"}
+{"n": 85, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Aprendizaje de biblioteca en DreamCoder"}
+{"n": 86, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Actas de congreso"}
+{"n": 87, "decision": "duda", "codigo": "D2", "piezas": "6", "nota": "Sin resumen; búsqueda con abstracciones de estado"}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "MCTS que fusiona estados equivalentes"}
+{"n": 89, "decision": "si", "codigo": "S2", "piezas": "4;5", "nota": "Mezcla de flujos normalizantes discretos"}
+{"n": 90, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Aprende símbolos desde percepción continua"}
+{"n": 91, "decision": "duda", "codigo": "D2", "piezas": "5;4", "nota": "Sin resumen; gradientes para Plackett-Luce"}
+{"n": 92, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Descubrimiento causal con MCTS y gradiente"}
+{"n": 93, "decision": "si", "codigo": "S2", "piezas": "5", "nota": "Extrae autómatas ponderados de RNN por agrupamiento"}
+{"n": 94, "decision": "si", "codigo": "S2", "piezas": "5;1;2", "nota": "Cuantización con gradiente por one-hot categórico"}
+{"n": 95, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Latente contrastivo y memoria para planificar"}
+{"n": 96, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Compara one-hot y ordinal en estados"}
+{"n": 97, "decision": "si", "codigo": "S1", "piezas": "5;3;1", "nota": "Entropía cruzada suave por grafo frente a one-hot"}
+{"n": 98, "decision": "si", "codigo": "S2", "piezas": "1", "nota": "Atención dispersa con entmax"}
+{"n": 99, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "RNN con conjunto finito de estados"}
+{"n": 100, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Clasificación de imágenes con RNN"}

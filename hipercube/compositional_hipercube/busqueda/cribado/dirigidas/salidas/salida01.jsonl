@@ -1,0 +1,100 @@
+{"n": 1, "decision": "si", "codigo": "S1", "piezas": "3;2", "nota": "Bins con codificación acumulativa frente a one-hot en pronóstico"}
+{"n": 2, "decision": "duda", "codigo": "D3", "piezas": "5;2", "nota": "AAE con Gumbel-Softmax como herramienta para negativos en KG"}
+{"n": 3, "decision": "duda", "codigo": "D3", "piezas": "2;1", "nota": "IDS con autoencoder y one-hot como preprocesamiento"}
+{"n": 4, "decision": "duda", "codigo": "D2", "piezas": "5;4", "nota": "Teoría de representaciones híbridas; no queda claro si experimenta"}
+{"n": 5, "decision": "si", "codigo": "S2", "piezas": "5;1;2", "nota": "Latentes categóricos Gumbel con capacidad controlada, one-hot"}
+{"n": 6, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Abstracción del estado reduce ramificación en MCTS"}
+{"n": 7, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Equivalencia observacional para deduplicar programas en síntesis"}
+{"n": 8, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; actor-crítico difuso"}
+{"n": 9, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Estimadores de gradiente para latentes categóricas"}
+{"n": 10, "decision": "si", "codigo": "S2", "piezas": "2;5", "nota": "Mensajes mapeados a códigos one-hot ortogonales; comunicaciones"}
+{"n": 11, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Aprendizaje de biblioteca de recetas con MCTS para agentes"}
+{"n": 12, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Codebook semántico robusto a ruido de canal"}
+{"n": 13, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Orden en RNN y extracción de autómatas por agrupamiento"}
+{"n": 14, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; cuantizador de imágenes equivariante"}
+{"n": 15, "decision": "duda", "codigo": "D3", "piezas": "2", "nota": "Estilo emocional; one-hot como antecedente, propone VAW-GAN"}
+{"n": 16, "decision": "si", "codigo": "S2", "piezas": "1;5", "nota": "Esparsidad impuesta en latentes discretas con Gumbel-Softmax"}
+{"n": 17, "decision": "duda", "codigo": "D1", "piezas": "1", "nota": "Representación autoorganizada en clusters para RL con espigas"}
+{"n": 18, "decision": "si", "codigo": "S1", "piezas": "5;2;1", "nota": "Colapso de codebook: evidencial contra softmax en dVAE"}
+{"n": 19, "decision": "duda", "codigo": "D3", "piezas": "5;1", "nota": "SOM como herramienta exploratoria en radiómica"}
+{"n": 20, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Actas de taller de síntesis de programas"}
+{"n": 21, "decision": "no", "codigo": "N3", "piezas": "", "nota": "MCTS guiado por heatmap GNN; estudia planificación"}
+{"n": 22, "decision": "si", "codigo": "S2", "piezas": "2;5", "nota": "Mapeo disperso basado en vectores one-hot para transmisión"}
+{"n": 23, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Exploración por pseudoconteos en alineamiento de LLM"}
+{"n": 24, "decision": "si", "codigo": "S1", "piezas": "4;5", "nota": "Política categórica multimodal contra gaussiana"}
+{"n": 25, "decision": "duda", "codigo": "D2", "piezas": "6", "nota": "Sin resumen; MCGS paralelo sobre grafo acíclico"}
+{"n": 26, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "VAE categórico frente a otros para agrupar audio"}
+{"n": 27, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "MCTS distribuido basado en tabla de transposiciones"}
+{"n": 28, "decision": "si", "codigo": "S1", "piezas": "6", "nota": "Aprendizaje de biblioteca contra síntesis sin ella"}
+{"n": 29, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen; subrutinas de navegación desde video"}
+{"n": 30, "decision": "duda", "codigo": "D2", "piezas": "", "nota": "Sin resumen"}
+{"n": 31, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Predicción auxiliar y representaciones en RL profundo"}
+{"n": 32, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Pseudoconteo de trayectorias de razonamiento como recompensa"}
+{"n": 33, "decision": "duda", "codigo": "D1", "piezas": "6;4", "nota": "Inducción de programas con posterior y equivalencia aproximada"}
+{"n": 34, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Plantilla de arXiv sin contenido"}
+{"n": 35, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Compara one-hot, etiquetas y k-mer en ADN"}
+{"n": 36, "decision": "si", "codigo": "S2", "piezas": "5;1", "nota": "Códigos latentes discretos aprendidos para recuperación"}
+{"n": 37, "decision": "si", "codigo": "S1", "piezas": "5;1", "nota": "Representaciones discretas VQ contra continuas en CSI"}
+{"n": 38, "decision": "duda", "codigo": "D2", "piezas": "6", "nota": "Sin resumen; aprendizaje de bibliotecas en inducción de programas"}
+{"n": 39, "decision": "duda", "codigo": "D2", "piezas": "1", "nota": "Sin resumen; representación dispersa para cosegmentación"}
+{"n": 40, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Modelo de lenguaje genera partidas de Othello"}
+{"n": 41, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Planificación con creencia sobre estado latente discreto"}
+{"n": 42, "decision": "si", "codigo": "S1", "piezas": "5;2;1", "nota": "Códigos discretos K-way reemplazan one-hot en embeddings"}
+{"n": 43, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "Novedad por modelos ejemplares combinada con conteos"}
+{"n": 44, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "LVQ identifica patrones de conducción como herramienta"}
+{"n": 45, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; extracción de autómatas de RNN"}
+{"n": 46, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "One-hot contra codificación por etiquetas en RNN"}
+{"n": 47, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Mejora gradientes en funciones discretas contra Gumbel y ST"}
+{"n": 48, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Actas de taller sobre reescritura de programas"}
+{"n": 49, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Estudio de exploración basada en conteos; sin resumen"}
+{"n": 50, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; planificación en espacio latente a PDDL"}
+{"n": 51, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; compresión de color por agrupamiento"}
+{"n": 52, "decision": "duda", "codigo": "D3", "piezas": "2", "nota": "Ensamble para IDS con one-hot como preprocesamiento"}
+{"n": 53, "decision": "si", "codigo": "S1", "piezas": "6", "nota": "Bono métrico frente a escalado por conteos episódicos"}
+{"n": 54, "decision": "si", "codigo": "S2", "piezas": "6;1", "nota": "Abstracción automática agrupa nodos en MCTS"}
+{"n": 55, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Compresión de programas en biblioteca de abstracciones"}
+{"n": 56, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Compara codificación ordinal y one-hot en ADN"}
+{"n": 57, "decision": "si", "codigo": "S2", "piezas": "3;5", "nota": "Supervisión con vecindad sobre códigos en recomendación generativa"}
+{"n": 58, "decision": "no", "codigo": "N3", "piezas": "", "nota": "Compara MCTS con reinicios; no toca representaciones"}
+{"n": 59, "decision": "duda", "codigo": "D3", "piezas": "2", "nota": "Aplicación IoT con one-hot como preprocesamiento"}
+{"n": 60, "decision": "si", "codigo": "S1", "piezas": "3;5", "nota": "CE suave sobre vecinos del codebook contra one-hot"}
+{"n": 61, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Compara etiquetas y one-hot de clases en DDoS"}
+{"n": 62, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Detección de transposiciones en MCTS para Hearts"}
+{"n": 63, "decision": "si", "codigo": "S1", "piezas": "2", "nota": "Compara codificación entera y one-hot en supervivencia"}
+{"n": 64, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Bolsa de palabras visuales como herramienta de diagnóstico"}
+{"n": 65, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "LVQ con prototipos y distancias nominales para kNN"}
+{"n": 66, "decision": "si", "codigo": "S1", "piezas": "4;5", "nota": "Latente categórico frente a gaussiano en modelo del mundo"}
+{"n": 67, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Kernel para pesos cuantizados por codebook; aporta eficiencia"}
+{"n": 68, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "Superoptimizador con síntesis de programas y equivalencia SMT"}
+{"n": 69, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Estudio de exploración por conteos; sin resumen"}
+{"n": 70, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Pseudoconteos sobre características para exploración"}
+{"n": 71, "decision": "si", "codigo": "S1", "piezas": "5;4;2", "nota": "Latente categórico discreto contra gaussiano en lenguaje"}
+{"n": 72, "decision": "duda", "codigo": "D1", "piezas": "", "nota": "Destila autómata ponderado desde RNN"}
+{"n": 73, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Equivalencia observacional colapsa subexpresiones redundantes"}
+{"n": 74, "decision": "duda", "codigo": "D1", "piezas": "5", "nota": "Extracción de autómatas ponderados desde RNN"}
+{"n": 75, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Aprendizaje de bibliotecas guiado por lenguaje"}
+{"n": 76, "decision": "si", "codigo": "S1", "piezas": "2;3", "nota": "Codificación de etiquetas con margen contra one-hot"}
+{"n": 77, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Sistema de consultas de grafos en base de datos"}
+{"n": 78, "decision": "duda", "codigo": "D3", "piezas": "4", "nota": "Modelo del mundo con difusión; aporte es multiagente"}
+{"n": 79, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Hashing perceptual agrupa estados para exploración UCB"}
+{"n": 80, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "E-graphs y síntesis de programas para diseño ASIP"}
+{"n": 81, "decision": "duda", "codigo": "D2", "piezas": "5", "nota": "Sin resumen; extracción de autómatas de redes recurrentes"}
+{"n": 82, "decision": "si", "codigo": "S1", "piezas": "2;5", "nota": "Compara modelos de probabilidad, incluido simplicial embedding"}
+{"n": 83, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Abstracciones reutilizables para demostración de teoremas"}
+{"n": 84, "decision": "si", "codigo": "S2", "piezas": "5;1;4", "nota": "Estados finitos estocásticos regularizan RNN"}
+{"n": 85, "decision": "si", "codigo": "S1", "piezas": "5;4", "nota": "VQ-VAE y distribución categórica contra regresión determinista"}
+{"n": 86, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Exploración por conteos en espacio proyectado"}
+{"n": 87, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Conteo de visitas a largo plazo para exploración"}
+{"n": 88, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "E-graphs comparten subestructuras equivalentes en diseño"}
+{"n": 89, "decision": "si", "codigo": "S1", "piezas": "5", "nota": "Gumbel-Sigmoid contra Gumbel-Softmax en latentes discretas"}
+{"n": 90, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Síntesis evita respuestas semánticamente equivalentes"}
+{"n": 91, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Archivo de estados visitados y homología para exploración"}
+{"n": 92, "decision": "duda", "codigo": "D3", "piezas": "5", "nota": "Códec de voz ordena vectores del codebook"}
+{"n": 93, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "Exploración con bono de novedad y caché"}
+{"n": 94, "decision": "no", "codigo": "N2", "piezas": "", "nota": "Actas de congreso de lógica"}
+{"n": 95, "decision": "duda", "codigo": "D1", "piezas": "6", "nota": "Superoptimización por síntesis simbólica de programas"}
+{"n": 96, "decision": "no", "codigo": "N1", "piezas": "", "nota": "Carta médica sobre exantema"}
+{"n": 97, "decision": "si", "codigo": "S2", "piezas": "6", "nota": "Relaja equivalencia observacional a similitud por distancia"}
+{"n": 98, "decision": "no", "codigo": "N2", "piezas": "5", "nota": "Resultados de computabilidad sobre RNN y autómatas"}
+{"n": 99, "decision": "si", "codigo": "S2", "piezas": "5;4", "nota": "Reweighted wake-sleep para latentes discretas"}
+{"n": 100, "decision": "duda", "codigo": "D1", "piezas": "4", "nota": "Planificación con creencia sobre estado latente discreto"}
