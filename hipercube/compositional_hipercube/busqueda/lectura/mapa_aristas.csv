@@ -1,0 +1,9 @@
+arista,pieza,limpias_antes,limpias_nuevas,papers_nuevos,resultado_nuevas
+000000-000100,4,3,8,2503.22275;2602.18532;2604.04913;2612.07941,con la pieza: 3; empate o mixto: 3; sin la pieza: 2
+000000-001000,3,46,3,2502.02996;2502.08769,con la pieza: 3
+000000-100000,1,2,0,,
+001000-101000,1,0,1,2602.09764,empate o mixto: 1
+100000-100010,5,3,0,,
+100000-101000,3,0,1,2602.09764,con la pieza: 1
+100010-110010,2,0,3,2402.01203;2608.03127,sin la pieza: 2; empate o mixto: 1
+101110-111110,2,2,0,,
