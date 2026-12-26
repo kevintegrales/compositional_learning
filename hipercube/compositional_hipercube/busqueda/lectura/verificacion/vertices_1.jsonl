@@ -1,0 +1,29 @@
+{"clave": "2610.08085", "bits": "000001", "locus": "tokens_entrada", "descripcion": "Extremo a extremo: media de embeddings continuos del SFM por tramos de etiqueta CTC idéntica"}
+{"clave": "1703.01260", "bits": "000001", "locus": "estado", "descripcion": "Histograma por casillas para el bono"}
+{"clave": "1811.01483", "bits": "000001", "locus": "estado", "descripcion": "A2C+CoEX: conteo exacto sobre (x, y, contexto, recompensa)"}
+{"clave": "2607.09971", "bits": "000001", "locus": "estado", "descripcion": "Go-Explore: archivo de celdas con conteos"}
+{"clave": "2505.10562", "bits": "000010", "locus": "tokens_entrada", "descripcion": "Comprensión: vectores del diccionario del tokenizador congelado, proyectados con un MLP"}
+{"clave": "2503.07493", "bits": "000010", "locus": "tokens_imagen", "descripcion": "Open-MAGVIT2: cuantización sin lookup con 262 144 códigos"}
+{"clave": "2201.12451", "bits": "000010", "locus": "estado", "descripcion": "Fusión de estados del árbol de prefijos por similitud coseno con tolerancia κ"}
+{"clave": "2603.13389", "bits": "001100", "locus": "tokens_imagen", "descripcion": "DCDD: condicionado en el vector esperado bajo la distribución de logits"}
+{"clave": "2412.11449", "bits": "001100", "locus": "representación de entrada al GPT", "descripcion": "híbrido: embedding del token concatenado con features mel continuas (decoder Whisper); la salida sigue siendo token discreto"}
+{"clave": "2505.10562", "bits": "010010", "locus": "tokens_entrada", "descripcion": "Comprensión: índices VQ (IBQ, 131072 códigos) con embedding nuevo del LLM"}
+{"clave": "2508.11836", "bits": "100011", "locus": "observacion", "descripcion": "FAE: programas en un DSL que predicen la rejilla de clases de sprites"}
+{"clave": "2606.06832", "bits": "100011", "locus": "estado", "descripcion": "WM-BFS: mismo modelo de dinámica FSQ, búsqueda en anchura en el espacio de códigos hasta el código meta"}
+{"clave": "2307.14988", "bits": "100011", "locus": "estado", "descripcion": "VQ-OPT: salidas de autoatención cuantizadas; el cómputo incremental reutiliza por índices iguales"}
+{"clave": "2110.14363", "bits": "100011", "locus": "estado", "descripcion": "VQ-GNN: nodos fuera del minilote representados por 1024 vectores de código"}
+{"clave": "2512.18368", "bits": "100110", "locus": "accion", "descripcion": "AtomSkill: habilidades en diccionario VQ (256) muestreadas por difusión y cuantizadas"}
+{"clave": "2611.11057", "bits": "100111", "locus": "programa", "descripcion": "PBFS sin LLM, prior uniforme sobre la gramática"}
+{"clave": "2405.00420", "bits": "101010", "locus": "etiqueta objetivo", "descripcion": "masked label prediction con etiquetas VQ-VAE (codebook) y CE"}
+{"clave": "2212.09058", "bits": "101010", "locus": "etiqueta objetivo", "descripcion": "BEATs: predicción de etiquetas discretas de un tokenizador (codebook 1024) en parches enmascarados"}
+{"clave": "2607.23366", "bits": "101010", "locus": "estado", "descripcion": "MS-VQ-VAE jerárquico con prior AR de entropía"}
+{"clave": "2505.24595", "bits": "101010", "locus": "objetivo", "descripcion": "BinConv CBE, pronóstico por argmax/umbral"}
+{"clave": "2606.06832", "bits": "101011", "locus": "estado", "descripcion": "STRIPS-WM: predicados binarios predichos por un clasificador (BCE) y planificación simbólica BFS"}
+{"clave": "2508.13922", "bits": "110110", "locus": "modo de comportamiento intermedio", "descripcion": "política categórica (N variables de M clases) muestreada con STE o Gumbel duro, seguida de gaussiana"}
+{"clave": "2610.08085", "bits": "111011", "locus": "tokens_entrada", "descripcion": "Cascada: CTC (984 unidades BPE) produce texto que entra al LLM"}
+{"clave": "2604.22979", "bits": "111011", "locus": "estado", "descripcion": "VAE categórico d=6, K=4 con Gumbel-Softmax; códigos one-hot por argmax para descubrimiento causal y reglas LTL"}
+{"clave": "1705.00154", "bits": "111011", "locus": "estado", "descripcion": "SAE Gumbel-Softmax: estado proposicional binario usado por el planificador"}
+{"clave": "2301.08562", "bits": "111111", "locus": "tokens_imagen", "descripcion": "LASS: tokens VQ-VAE, transformer autorregresivo, verosimilitud por tabla de conteos P[K,K,K], muestreo top-k"}
+{"clave": "2612.27569", "bits": "111111", "locus": "programa", "descripcion": "IDs semánticos RQ-VAE generados por un LLM con beam search y resueltos a ítems"}
+{"clave": "2604.23522", "bits": "111111", "locus": "programa", "descripcion": "IDs semánticos RQ generados por TIGER"}
+{"clave": "2603.00632", "bits": "111111", "locus": "programa", "descripcion": "IDs semánticos RQ generados por TIGER"}
