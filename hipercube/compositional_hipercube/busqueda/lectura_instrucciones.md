@@ -1,6 +1,6 @@
 # Instrucciones de lectura (paso 5)
 
-Versión 1 (26-12-2026), fijada antes de leer. Lee antes `rubrica/rubrica.md` completa: define los seis bits, el *locus* y los casos
+Versión 2 (26-12-2026). La 1 se fijó antes de leer y se usó solo en el lote 7; esta aclara tres puntos que ahí resultaron ambiguos. Lee antes `rubrica/rubrica.md` completa: define los seis bits, el *locus* y los casos
 dudosos, y manda sobre tu intuición.
 
 ## Qué recibes
@@ -19,6 +19,13 @@ ablaciones y apéndices. **Que el extracto no muestre una comparación no basta 
 
 Comparar tamaños de diccionario, tamaños de modelo o estimadores del gradiente **no** cambia un bit. Comparar con otro método
 publicado casi siempre tiene confusores: es `confundida`. Si dudas entre `limpia` y `confundida`, elige `confundida`.
+
+**Aclaraciones de la versión 2**
+- *Confusor:* algo que cambia y **se podría haber dejado igual**. Lo indispensable para hacer el cambio (la capa de salida con una clase por
+  bin al pasar de MSE a CE, el diccionario al pasar a VQ) no es confusor. Otra arquitectura, receta, presupuesto o datos sí lo es.
+- *Locus:* la representación que la comparación manipula. Si lo que cambia es la salida de un decodificador, el locus es esa salida
+  (`tokens_imagen`, `observacion`, `accion`…). Si un token continuo recibe una guía discreta, codifica lo que se propaga y explica la guía.
+- *Métodos ajenos:* usa la regla de la rúbrica si el artículo describe el mecanismo (índice con tabla propia: bit 2 = 1). Si no, `?`.
 
 ## Salida
 Un JSON por línea, en el orden recibido, en el archivo que se te indique:

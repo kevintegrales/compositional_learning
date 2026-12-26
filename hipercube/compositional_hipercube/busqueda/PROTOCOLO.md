@@ -125,6 +125,9 @@ y 6, con pocos candidatos por citas. Se ajustaron 4 de las 16 consultas simulán
   parada de la sección 5 queda sin uso por ahora.
 - El paso de lectura tiene cuatro salidas. Preguntar solo si «compara» habría excluido los de «solo uso», y un vértice usado
   parecería vacío.
+- La pauta de lectura pasa a su versión 2 tras un lote piloto de 12 artículos. Toda comparación que cambie un solo bit la vuelve a juzgar
+  otro modelo (Opus), sin ver el veredicto del primero.
+- Resultados dirigidos sin arXiv: 108 de 214. Los que tienen copia abierta accesible se bajan aparte (`copias_abiertas.csv`).
 
 ## Resultados
 Ver `resumen_nivel1.md` y `procedencia.csv`.

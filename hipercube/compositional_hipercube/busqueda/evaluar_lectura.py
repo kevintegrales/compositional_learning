@@ -15,7 +15,7 @@ SALIDAS = {"limpia", "confundida", "solo_uso", "nada"}
 
 def main():
     with open(BUS / "prioritarios.csv", encoding="utf-8") as f:
-        meta = {r["arxiv"].replace("/", "_"): r for r in csv.DictReader(f)}
+        meta = {r["arxiv"].replace("/", "_") or "s2_" + r["s2"][:12]: r for r in csv.DictReader(f)}
     esperadas = {}
     for p in sorted(L.glob("lotes_*.json")):
         for i, lote in enumerate(json.loads(p.read_text()), 1):

@@ -1,6 +1,6 @@
 """Paso 5: arma los extractos y los lotes de lectura desde prioritarios.csv y busqueda/textos. Determinista.
 Orden de lectura: 1) pieza 2 o 6; 2) S1 con pieza 3 o 4; 3) el resto. Desempate: menos piezas y luego identificador.
-Uso: python busqueda/preparar_lectura.py [--via citas|dirigida]   ->  lectura/entrada/*.txt y lectura/lotes_<via>.json"""
+Uso: python busqueda/preparar_lectura.py [--via citas|dirigida|abiertas]   ->  lectura/entrada/*.txt y lectura/lotes_<via>.json"""
 import argparse
 import csv
 import json
@@ -44,14 +44,14 @@ def main():
     via.add_argument("--via", default="citas")
     via = via.parse_args().via
     with open(BUS / "prioritarios.csv", encoding="utf-8") as f:
-        filas = sorted((r for r in csv.DictReader(f) if r["via"] == via), key=turno)
+        filas = sorted((r for r in csv.DictReader(f) if r["via"] == via or via == "abiertas" and not r["arxiv"]), key=turno)
     ent = BUS / "lectura" / "entrada"
     ent.mkdir(parents=True, exist_ok=True)
     claves = []
     for r in filas:
-        k = r["arxiv"].replace("/", "_")
+        k = r["arxiv"].replace("/", "_") or ("s2_" + r["s2"][:12] if via == "abiertas" else "")
         ruta = BUS / "textos" / f"{k}.txt"
-        if not k:
+        if not k or via == "abiertas" and not ruta.exists():
             continue
         claves.append(k)  # los lotes no dependen de cuántos textos se hayan bajado ya
         if ruta.exists():

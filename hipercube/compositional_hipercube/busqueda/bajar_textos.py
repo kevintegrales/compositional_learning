@@ -2,7 +2,7 @@
 pdftotext y borra el PDF. Una sola conexión y 3 s entre pedidos, como pide arXiv. Se puede cortar y reanudar.
 No elude bloqueos: lo que no se puede bajar queda anotado en textos.csv.
 
-Uso: python busqueda/bajar_textos.py [--max N]
+Uso: python busqueda/bajar_textos.py [--max N | --abiertas]
 Los textos quedan en busqueda/textos/<arxiv>.txt (no van en git)."""
 import argparse
 import csv
@@ -28,8 +28,8 @@ def ruta(ax):
     return TXT / (ax.replace("/", "_") + ".txt")
 
 
-def bajar(ax, tmp):
-    req = urllib.request.Request(f"https://export.arxiv.org/pdf/{ax}", headers={"User-Agent": "literature-review-script/1.0"})
+def bajar(ax, tmp, url=None):
+    req = urllib.request.Request(url or f"https://export.arxiv.org/pdf/{ax}", headers={"User-Agent": "literature-review-script/1.0"})
     for intento in range(4):
         try:
             datos = urllib.request.urlopen(req, timeout=60).read()
@@ -58,11 +58,24 @@ def bajar(ax, tmp):
     return "ok"
 
 
+def abiertas():
+    """Artículos sin versión en arXiv con copia abierta según Semantic Scholar (copias_abiertas.csv)."""
+    with open(BUS / "copias_abiertas.csv", encoding="utf-8") as f, tempfile.TemporaryDirectory() as tmp:
+        for r in csv.DictReader(f):
+            k = "s2_" + r["s2"][:12]
+            if not ruta(k).exists():
+                print(bajar(k, tmp, r["url"]), r["titulo"][:80], flush=True)
+                time.sleep(PAUSA)
+
+
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--abiertas", action="store_true")
     ap.add_argument("--max", type=int, default=10 ** 9)
     a = ap.parse_args()
     TXT.mkdir(exist_ok=True)
+    if a.abiertas:
+        return abiertas()
     reg = BUS / "textos.csv"
     est = {}
     if reg.exists():
