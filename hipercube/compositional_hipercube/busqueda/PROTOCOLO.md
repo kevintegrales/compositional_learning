@@ -33,7 +33,10 @@ Es un *snowballing* por niveles (BFS), hacia atrás y hacia adelante, más búsq
 5. **Cribado por título y resumen:** según `cribado/instrucciones_cribado.md`. Pasan `si` y `duda`.
 6. **Texto completo:** `terminos.py` extrae los fragmentos relevantes y un modelo decide la categoría. Una exclusión
    requiere un motivo. Si ningún término aparece, se revisa que el texto se haya extraído bien antes de excluir.
-7. **Búsquedas dirigidas** a los vértices sin evidencia, con consultas fijas que se anotan en `logs/busquedas.md`.
+7. **Búsquedas dirigidas** (prioridad, porque los huecos están donde las citas no llegan): condiciones booleanas fijas en
+   `consultas_dirigidas.csv`, ejecutadas con `dirigidas.py` sobre título y resumen, con fecha de corte 26-12-2026. Se guarda la lista
+   completa; el orden se calcula con una regla propia y se criban los primeros 30 artículos nuevos de cada consulta. No se exige el
+   umbral de enlaces. Una consulta cambiada recibe otro número.
 8. **Nivel siguiente:** se repite desde los artículos recién incluidos.
 
 Cada artículo conserva su **vía de entrada**: semilla, referencia, citante o búsqueda dirigida.
@@ -108,6 +111,9 @@ El lote 1 se sorteó con la versión 1. Sus archivos se conservan, pero `candida
 - La pauta de cribado pasa a su versión 2 (se precisa `S2` y se agrega `D3`). No cambió durante los 15 lotes.
 - La revisión humana pasa de 100 a 10 artículos, y se agrega la segunda revisión con otro modelo.
 - Los resúmenes de los artículos no van en git; se regeneran con los scripts.
+
+**Búsquedas dirigidas (26-12-2026), antes de ejecutarlas.** Se adelantan a la lectura de textos completos y empiezan por las piezas 2
+y 6, con pocos candidatos por citas. Se ajustaron 4 de las 16 consultas simulándolas sobre los artículos ya descargados.
 
 ## Resultados
 Ver `resumen_nivel1.md` y `procedencia.csv`.

@@ -108,7 +108,8 @@ Se sorteó con la lista anterior de candidatos, antes de cambiar las semillas.
 1. **Tu revisión de 10 papers** en `revision_10_papers.md`: 7 son casos en que Sonnet y Opus no coincidieron.
 2. **Texto completo de los 2.252:** un script, sin gastar tokens, busca cuáles comparan alguna pieza. Un modelo lee solo los
    fragmentos de esos.
-3. **Búsquedas dirigidas** a los vértices vacíos, con consultas que apruebas antes de ejecutarlas.
+3. **Búsquedas dirigidas, ahora la prioridad:** 16 consultas para las piezas 2 y 6 en `consultas_dirigidas.md`. Están
+   propuestas y no se han ejecutado.
 4. Agregar al corpus los que cumplan y calcular cuánta información nueva aportan.
 
 ## Dónde está todo
