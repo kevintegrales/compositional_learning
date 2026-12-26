@@ -1,0 +1,329 @@
+% =====================================================================
+% chapters/estructura.tex — Estructura resumida del Informe Final
+% (borrador para revisar el hilo conductor con el profesor)
+% Extensión objetivo: >= 2000 palabras, <= 10 páginas de cuerpo
+% (sin contar portada, índice ni referencias).
+% =====================================================================
+
+\section*{Tesis del informe}
+
+Varios algoritmos que buscan aprender de forma composicional, como
+DreamCoder, Dreamer o los espacios latentes de programas, dependen de una
+\emph{representación latente aprendida}, construida en general con
+autoencoders variacionales (VAEs). En esa familia se repite una afirmación:
+\emph{discretizar} la representación mejora el aprendizaje. Este informe
+sostiene que la afirmación está mal planteada. Discretizar no es una
+intervención única, sino un \emph{paquete} de seis cambios simultáneos
+(capacidad, geometría, pérdida, modos, redondeo e identidad exacta), y la
+literatura casi nunca aísla cuál de ellos produce la mejora. Para medir
+cuánto se ha aislado realmente, el experimento del \emph{hipercubo del
+paquete} organiza la evidencia publicada en un grafo de $2^6$
+configuraciones. La misma lente se aplica a los algoritmos de sueño-vigilia,
+cuya ventaja reportada también suele venir acompañada de cambios que no se
+controlan.
+
+\newpage
+% ---------------------------------------------------------------------
+\section{Introducción: aprendizaje composicional y sueño-vigilia}
+\label{sec:intro}
+\emph{(aprox.\ 1 página)}
+
+\subsection{¿Qué es el aprendizaje composicional?}
+Un sistema aprende de forma composicional cuando adquiere piezas
+reutilizables, como primitivas, conceptos o subrutinas, y las combina para
+resolver problemas que nunca vio. La diferencia con la generalización usual
+es que lo que se pide generalizar son \emph{combinaciones nuevas de piezas
+conocidas}, no puntos nuevos de la misma distribución. Esta capacidad es
+característica del razonamiento humano y es una de las debilidades más
+documentadas de las redes neuronales.
+
+\subsection{¿Qué son los algoritmos de sueño-vigilia?}
+Son algoritmos que alternan dos fases. En la \emph{vigilia}, el sistema
+aprende de datos externos. En el \emph{sueño}, entrena algún componente con
+datos generados internamente, como ejemplos imaginados o trayectorias
+soñadas, o con experiencias guardadas que reutiliza para consolidar lo
+aprendido. La inspiración es biológica, pero en la práctica el sueño es una
+forma de aumentar los datos y de reorganizar el conocimiento, por ejemplo al
+comprimir soluciones en una biblioteca reutilizable.
+
+\subsection{Pregunta guía}
+Ambas líneas convergen en una misma pregunta de diseño: \emph{¿qué
+propiedades de la representación interna favorecen realmente la
+composición?} El resto del informe recorre esta pregunta desde los ejemplos
+concretos hasta el experimento.
+
+% ---------------------------------------------------------------------
+\section{¿Cómo se mide la composicionalidad?}
+\label{sec:medicion}
+\emph{(aprox.\ 1 página)}
+
+Antes de comparar algoritmos conviene saber contra qué se comparan. Se
+describen brevemente las pruebas de referencia más usadas y qué aspecto de
+la composicionalidad mide cada una:
+
+\begin{itemize}
+  \item \headstyle{ARC-AGI.} Cada tarea entrega unos pocos pares de
+        entrada y salida en grillas de colores, y la regla que los relaciona
+        es nueva en la prueba. Resolverla exige inducir un programa
+        combinando transformaciones conocidas, como rotar, rellenar o
+        copiar. Es la referencia de LPN y de la síntesis de programas con
+        gradiente, y probablemente la prueba más directa de
+        composicionalidad en esta línea.
+  \item \headstyle{Dominios de DreamCoder.} Procesamiento de listas,
+        gráficos LOGO, expresiones regulares y física simbólica, entre
+        otros. Miden si una biblioteca de primitivas aprendidas se reutiliza
+        y se combina para resolver más tareas con programas más cortos.
+  \item \headstyle{Generalización sistemática (SCAN, COGS).} Se entrena con
+        ciertas combinaciones de instrucciones y se prueba con otras que
+        nunca aparecieron juntas, por ejemplo aprender \emph{saltar} por
+        separado y probar con \emph{saltar dos veces}. Aíslan la
+        composicionalidad mejor que cualquier otra prueba.
+  \item \headstyle{Imágenes y control.} VQ-VAE se evalúa en ImageNet o
+        CIFAR y Dreamer en Atari o DMC. Estas pruebas \emph{no} miden la
+        composicionalidad directamente: evalúan reconstrucción,
+        verosimilitud o recompensa. Su relación con el tema es indirecta.
+        Los códigos discretos de un VQ-VAE forman un \emph{vocabulario}
+        finito que un prior autorregresivo aprende a combinar, y un modelo
+        de mundo debe recombinar estados conocidos para predecir situaciones
+        nuevas.
+\end{itemize}
+
+\textbf{Idea a transmitir:} una mejora en estas pruebas dice \emph{que} un
+modelo funciona mejor, pero rara vez dice \emph{por qué}. Esa brecha entre
+el resultado y su causa motiva el resto del informe.
+
+% ---------------------------------------------------------------------
+\section{Ejemplos de algoritmos composicionales}
+\label{sec:ejemplos}
+\emph{(aprox.\ 1,5 páginas)}
+
+\subsection{DreamCoder: composición explícita con sueño-vigilia}
+DreamCoder aprende a resolver tareas escribiendo programas en un lenguaje
+específico de dominio que va ampliando. Su ciclo tiene tres fases:
+\begin{itemize}
+  \item En la \emph{vigilia}, busca programas que resuelvan las tareas,
+        guiado por una red de reconocimiento.
+  \item En el \emph{sueño de abstracción}, extrae subprogramas repetidos y
+        los agrega a la biblioteca como nuevas primitivas.
+  \item En el \emph{sueño de ensoñación}, entrena la red de reconocimiento
+        con programas imaginados y con los de la vigilia.
+\end{itemize}
+El criterio para aceptar una abstracción es de \emph{longitud mínima de
+descripción} (MDL): se acepta si comprime el conjunto de soluciones. Es el
+ejemplo más claro de composición explícita, porque las piezas son símbolos
+discretos y la composición es literal.
+
+\subsection{Dreamer: imaginar para aprender}
+Dreamer aprende un modelo del mundo y entrena al agente dentro de
+trayectorias \emph{imaginadas} por ese modelo, lo que constituye otra forma
+de sueño. Desde DreamerV2, el estado latente es un conjunto de variables
+categóricas en vez de un vector gaussiano. Ese cambio mejoró el rendimiento
+en 42 de 55 juegos de Atari, y de ahí nació en buena parte la creencia de
+que discretizar ayuda. Pero la ablación cambia varias cosas a la vez.
+
+\subsection{Puente a los espacios latentes de programas}
+Dos trabajos recientes trasladan la síntesis de programas a espacios
+latentes. \emph{Searching Latent Program Spaces} (LPN) codifica cada tarea
+en un vector \emph{continuo} entrenado como un VAE y busca en ese espacio
+con gradiente durante la prueba. La síntesis de programas con lenguajes
+interpretados neuronalmente usa en cambio una secuencia \emph{discreta} de
+instrucciones que un intérprete neuronal ejecuta. Ambos atacan ARC-AGI y
+muestran que la elección entre latente continuo y discreto es una decisión
+central.
+
+\textbf{Conexión:} los tres casos comparten una pieza común, la
+representación latente aprendida, típicamente mediante un VAE. Hacia allá
+avanza el informe.
+
+% ---------------------------------------------------------------------
+\section{Una estructura común: los VAEs}
+\label{sec:vae}
+\emph{(aprox.\ 1,5 páginas)}
+
+\subsection{VAE gaussiano}
+Un VAE aprende un codificador $q_\phi(z\mid x)$ y un decodificador
+$p_\theta(x\mid z)$ maximizando la cota inferior de la evidencia (ELBO):
+\begin{equation}
+  \mathcal{L}(x) = \mathbb{E}_{q_\phi(z\mid x)}\bigl[\log p_\theta(x\mid z)\bigr]
+  - \KL\bigl(q_\phi(z\mid x)\,\|\,p(z)\bigr).
+\end{equation}
+El primer término pide reconstruir bien y el segundo mantiene la
+representación cerca de un prior simple. El \emph{truco de
+reparametrización} permite derivar a través del muestreo de $z$. Se
+explicará solo lo necesario para entender los problemas de la
+Sección~\ref{sec:problemas}.
+
+\subsection{VQ-VAE}
+El codificador produce un vector que se reemplaza por el código más cercano
+de un diccionario aprendido $\{e_1,\dots,e_K\}$. Como esa proyección no es
+diferenciable, el gradiente se copia directamente a través de ella con el
+estimador \emph{straight-through}. Con el prior uniforme sobre los códigos,
+el término KL se vuelve constante. Luego se entrena un prior autorregresivo
+sobre los códigos para generar.
+
+\subsection{Gumbel-Softmax}
+Es una relajación continua del muestreo categórico que permite derivar a
+través de variables discretas, controlada por una temperatura. Ofrece una
+segunda forma de discretizar, con una geometría distinta a la de VQ-VAE:
+códigos \emph{one-hot} en lugar de vectores del diccionario.
+
+% ---------------------------------------------------------------------
+\section{Problemas: colapso posterior y colapso de codebook}
+\label{sec:problemas}
+\emph{(aprox.\ 1 página)}
+
+\begin{itemize}
+  \item \headstyle{Colapso posterior.} Si el decodificador es lo bastante
+        potente, puede modelar los datos sin usar $z$. El término KL empuja
+        entonces el codificador hacia el prior y el latente deja de
+        informar. Se presentan dos lecturas: una \emph{transición de fase},
+        que ocurre a partir de cierto peso del KL o de cierta varianza de los
+        datos, y un problema de \emph{no identificabilidad}, en que el
+        latente no queda determinado por los datos.
+  \item \headstyle{Colapso de codebook.} En VQ-VAE, solo una fracción del
+        diccionario recibe actualizaciones y el resto de los códigos queda
+        sin usar, lo que desperdicia capacidad.
+  \item \textbf{Observación clave:} VQ-VAE evita el primer problema, porque
+        su KL es constante y el decodificador no puede ignorar los códigos,
+        pero introduce el segundo. Discretizar no es una solución gratuita.
+        Además, un VQ-VAE cambia muchas cosas a la vez respecto a un VAE
+        gaussiano, lo que lleva a la pregunta de la siguiente sección.
+\end{itemize}
+
+% ---------------------------------------------------------------------
+\section{¿Ayuda realmente discretizar? El paquete de seis piezas}
+\label{sec:paquete}
+\emph{(aprox.\ 1,5 páginas)}
+
+Cuando una representación pasa de continua a discreta, cambian seis cosas a
+la vez. Cada pieza se justifica brevemente con los contenidos del semestre:
+
+\begin{enumerate}
+  \item \headstyle{Capacidad.} Un código de $K$ entradas lleva como máximo
+        $\log_2 K$ bits y actúa como cuello de botella de información. Se
+        \emph{justifica con MDL}: entre las explicaciones que ajustan los
+        datos, la más corta tiende a generalizar mejor. Esto conecta con el
+        término KL del VAE, que es justamente un costo de descripción del
+        latente.
+  \item \headstyle{Geometría.} El código puede entregarse como vector
+        \emph{one-hot}, con todos los códigos equidistantes como en
+        Gumbel-Softmax, o como vector del diccionario $e_k$, con códigos
+        cercanos y lejanos como en VQ-VAE. La geometría decide qué códigos
+        el resto de la red trata como parecidos.
+  \item \headstyle{Pérdida.} Predecir un código lleva a clasificar con
+        entropía cruzada en vez de regresionar con error cuadrático. Ese
+        cambio solo puede mejorar la optimización, sin que la discreción en
+        sí tenga mérito.
+  \item \headstyle{Modos.} Una distribución sobre códigos puede repartir
+        probabilidad entre varios futuros posibles, mientras que un
+        predictor de vectores tiende a entregar su promedio, que puede no
+        ser ninguno de ellos. Ejemplos: Dreamer, Stochastic MuZero y
+        MoP-JEPA.
+  \item \headstyle{Redondeo.} Proyectar al código más cercano borra los
+        errores pequeños, como en los códigos correctores de errores de
+        Shannon y Hamming. Un modelo mínimo de acumulación de error muestra
+        cuándo esto evita que el error crezca en predicciones de muchos
+        pasos.
+  \item \headstyle{Identidad exacta.} Dos estados son el mismo código o no
+        lo son, sin tolerancias arbitrarias. Esto permite enumerar,
+        reutilizar, comparar y componer, como hace la biblioteca de
+        DreamCoder. Es la pieza más ligada a la composicionalidad.
+\end{enumerate}
+
+\textbf{Tesis de la sección:} cuando un artículo reporta que
+``discretizar mejoró'', casi nunca dice qué pieza fue la responsable. Los
+experimentos más limpios muestran ventajas \emph{condicionales}: modelos
+pequeños, entornos estocásticos o geometría adecuada. Lo continuo gana en
+otros casos, como la generación de imágenes con tokens continuos.
+
+% ---------------------------------------------------------------------
+\section{Experimento: el hipercubo del paquete}
+\label{sec:hipercubo}
+\emph{(aprox.\ 2,5 páginas)}
+
+\subsection{Planteamiento}
+Cada configuración posible del paquete es un vértice de $\{0,1\}^6$, lo que
+da 64 vértices y 192 aristas. Dos vértices son vecinos si difieren en una
+sola pieza, de modo que una comparación ubicada en una arista aísla el
+efecto de esa pieza. El objetivo es medir qué parte del hipercubo cubre la
+literatura y qué parte sigue vacía.
+
+\subsection{Procedimiento}
+\begin{itemize}
+  \item \headstyle{Corpus.} Se partió de artículos semilla y se amplió por
+        citas y ablaciones, hasta reunir 59 artículos y 484 comparaciones.
+  \item \headstyle{Extracción.} Modelos de lenguaje codificaron cada
+        condición experimental según una rúbrica explícita y registraron la
+        métrica, el resultado y su ubicación en el artículo.
+  \item \headstyle{Grafo.} Scripts deterministas cruzaron las extracciones
+        para ubicar cada contraste en el hipercubo. Los bits indeterminados
+        (\texttt{?}) generan aristas candidatas.
+  \item \headstyle{Verificación.} Se cotejaron 191 comparaciones con los
+        textos originales.
+\end{itemize}
+
+\subsection{Resultados}
+Solo 14 de los 64 vértices quedaron identificados sin ambigüedad (17 al
+sumar la extensión de sueño-vigilia), y solo \textbf{5 de las 192 aristas}
+cuentan con una comparación limpia. Un ejemplo: MoP-JEPA reduce el
+\emph{Energy Score} de 2,8426 a 2,0766 al pasar de una a seis cabezas de
+predicción con el mismo número de parámetros, lo que aísla la pieza de
+modos. El efecto de la identidad exacta sigue sin aislarse.
+
+\subsection{Extensión a sueño-vigilia}
+El mismo método se aplicó a los algoritmos de sueño-vigilia. De 341
+contrastes entre entrenar con y sin sueño, 272 favorecen al sueño, pero
+solo 26 aíslan el cambio. En muchos casos la variante con sueño también
+recibe más actualizaciones. El patrón es el mismo que con la
+discretización: un efecto que parece robusto, pero con muy pocas
+comparaciones que lo aíslen.
+
+\subsection{Combinaciones improbables: conjetura frente a evidencia}
+Se marcaron 40 vértices como improbables o excesivamente improbables por
+razones de diseño. Se revisarán las aristas donde esa conjetura choca con
+comparaciones existentes. Si la comparación en realidad no cae en el
+vértice, por ejemplo porque se ubicó ahí solo por un bit indeterminado, la
+conjetura sale reforzada. Si cae, la conjetura se corrige y se explica qué
+la hacía parecer imposible.
+
+\subsection{Combinaciones sin evidencia que valdría la pena probar}
+Se identifican los vértices factibles que el corpus no cubre y se conjetura
+un diseño experimental para ellos, en especial una ablación factorial que
+mantenga fija la capacidad y varíe solo la identidad exacta.
+\textbf{Pendiente:} profundizar la búsqueda del corpus en esos vértices
+antes de afirmar que la literatura no los ha tratado.
+
+\subsection{Limitaciones}
+La asignación de bits no tuvo una revisión independiente sistemática.
+Además, una arista bien ubicada puede tener confusores, como un mayor número
+de pasos de entrenamiento, y los 20 artículos agregados el 22 de noviembre
+aún no están incorporados a los grafos.
+
+% ---------------------------------------------------------------------
+\section{Conclusiones y trabajo futuro}
+\label{sec:conclusiones}
+\emph{(aprox.\ 0,5 páginas)}
+
+\begin{itemize}
+  \item La pregunta correcta no es si discretizar ayuda, sino \emph{qué
+        pieza} ayuda y \emph{en qué condiciones}.
+  \item La identidad exacta, la pieza más ligada a la composición, es
+        justamente la que menos evidencia tiene.
+  \item El sueño-vigilia muestra el mismo patrón: muchos resultados
+        favorables y pocos contrastes que aíslen el cambio.
+  \item Trabajo futuro: ablaciones factoriales que aíslen las piezas,
+        evaluadas en las pruebas de composicionalidad de la
+        Sección~\ref{sec:medicion}.
+\end{itemize}
+
+\subsection{Pendientes}
+\begin{itemize}
+  \item Preguntar al profesor si la extensión de sueño-vigilia entra como
+        resultado o solo como mención.
+  \item Revisar una por una las aristas donde una conjetura de
+        improbabilidad choca con comparaciones existentes.
+  \item Ampliar la búsqueda del corpus en los vértices sin evidencia que
+        parecen prometedores, y solo después proponer un diseño experimental.
+  \item Incorporar a los grafos los 20 artículos agregados el 22 de
+        noviembre.
+\end{itemize}

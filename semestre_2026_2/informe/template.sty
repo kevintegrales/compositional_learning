@@ -1,0 +1,271 @@
+% =====================================================================
+% template.sty — Plantilla LaTeX monocromática inspirada en Notes/template.typ
+% =====================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{template}[2026/11/24 Plantilla LaTeX para Informe Final]
+
+% --- Detección de motor y configuración de fuentes ---
+\RequirePackage{iftex}
+\ifPDFTeX
+  \RequirePackage[utf8]{inputenc}
+  \RequirePackage[T1]{fontenc}
+  \IfFileExists{libertinus.sty}{\RequirePackage{libertinus}}{\RequirePackage{lmodern}}
+\else
+  % [no-math] preserva Computer Modern Math (misma familia que New Computer Modern Math)
+  \RequirePackage[no-math]{fontspec}
+  \defaultfontfeatures{Ligatures=TeX}
+\fi
+
+% --- Idioma español ---
+\IfFileExists{spanish.ldf}
+  {\RequirePackage[spanish,es-noshorthands,es-tabla]{babel}}
+  {\RequirePackage{babel}\babelprovide[import,main]{spanish}}
+
+% --- Paquetes base ---
+\RequirePackage{xcolor}
+\RequirePackage{geometry}
+\RequirePackage{fancyhdr}
+\RequirePackage{titlesec}
+\RequirePackage{titletoc}
+\RequirePackage{caption}
+\RequirePackage{enumitem}
+\RequirePackage{graphicx}
+\RequirePackage{booktabs}
+\RequirePackage{array}
+\RequirePackage{tabularx}
+\RequirePackage{microtype}
+\RequirePackage{amsmath,amssymb,mathtools}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{hyperref}
+
+% --- Carga de configuración del usuario ---
+\InputIfFileExists{config.tex}{}{%
+  \PackageError{template}{No se encontró config.tex}{Crea config.tex en la carpeta del informe.}%
+}
+
+% --- Aplicación de fuentes en XeLaTeX / LuaLaTeX ---
+\ifPDFTeX
+  \newcommand{\titlefont}{\sffamily}
+\else
+  % Cuerpo: Libertinus Serif -> respaldo Linux Libertine -> respaldo Latin Modern
+  \IfFontExistsTF{\reportBodyFont}{%
+    \setmainfont{\reportBodyFont}%
+  }{%
+    \IfFontExistsTF{\reportBodyFontFallback}{%
+      \setmainfont{\reportBodyFontFallback}%
+    }{%
+      \IfFontExistsTF{Linux Libertine O}{%
+        \setmainfont{Linux Libertine O}%
+      }{}%
+    }%
+  }
+
+  % Títulos y sans-serif: PT Sans
+  \IfFontExistsTF{\reportTitleFont}{%
+    \setsansfont{\reportTitleFont}%
+    \newfontfamily\titlefont{\reportTitleFont}%
+  }{%
+    \newcommand{\titlefont}{\sffamily}%
+  }
+\fi
+
+% --- Geometría de páginas de contenido (igual a Notes/template.typ) ---
+% Letter (us-letter), márgenes horizontales 120pt, verticales 90pt
+\geometry{
+  letterpaper,
+  left=120pt,
+  right=120pt,
+  top=90pt,
+  bottom=90pt,
+  marginparwidth=85pt,
+  marginparsep=14pt,
+  footskip=36pt
+}
+
+% --- Color del texto principal y tipografía de párrafo ---
+\AtBeginDocument{\color{inkblack}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.85em}
+\renewcommand{\baselinestretch}{1.12}
+
+% --- Enlaces monocromáticos (sin recuadros ni colores llamativos) ---
+\hypersetup{
+  colorlinks=true,
+  linkcolor=titleblack,
+  citecolor=darkgray,
+  urlcolor=darkgray,
+  filecolor=darkgray,
+  pdfauthor={\reportAuthor},
+  pdftitle={\reportTitle}
+}
+
+% --- Encabezado y pie de página ---
+% Pie centrado en 8pt, PT Sans, gris medio; sin línea de encabezado.
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{{\titlefont\fontsize{8}{10}\selectfont\color{midgray}\thepage}}
+
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+  \fancyfoot[C]{{\titlefont\fontsize{8}{10}\selectfont\color{midgray}\thepage}}%
+}
+
+% --- Jerarquía y numeración de encabezados (fiel a Notes/template.typ) ---
+% Nivel 1 (\section):       I   Título (18pt, PT Sans Bold)
+% Nivel 2 (\subsection):    1.1. Título (16pt, PT Sans Bold)
+% Nivel 3 (\subsubsection): Sin número, pero entra en el índice (14pt, PT Sans Bold)
+% Nivel 4 (\paragraph):     Sin número, bloque en cursiva (12pt, PT Sans Bold Italic, gris)
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{3}
+
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}.}
+
+% --- PARÁMETRO AJUSTABLE: distancia entre un título y el párrafo siguiente ---
+% Es la distancia TOTAL: ya descuenta el \parskip que LaTeX agrega antes
+% de cada párrafo. Valores sugeridos: 0pt (pegado) a 0.8em (holgado).
+% Puedes cambiarlo aquí o en main.tex con \setlength{\titletextsep}{...}.
+\newlength{\titletextsep}
+\setlength{\titletextsep}{0.1em}
+% Uso interno: se recalcula al iniciar el documento para respetar cambios en main.tex.
+\newlength{\titleafter}
+\AtBeginDocument{\setlength{\titleafter}{\dimexpr\titletextsep-\parskip\relax}}
+
+\titleformat{\section}[hang]
+  {\titlefont\bfseries\fontsize{18}{22}\selectfont\color{titleblack}}
+  {\thesection}
+  {0.6em}
+  {}
+\titlespacing*{\section}{0pt}{1.6em}{\titleafter}
+
+\titleformat{\subsection}[hang]
+  {\titlefont\bfseries\fontsize{16}{20}\selectfont\color{titleblack}}
+  {\thesubsection}
+  {0.5em}
+  {}
+\titlespacing*{\subsection}{0pt}{1.3em}{\titleafter}
+
+\titleformat{\subsubsection}[hang]
+  {\titlefont\bfseries\fontsize{14}{18}\selectfont\color{titleblack}}
+  {}
+  {0pt}
+  {}
+\titlespacing*{\subsubsection}{0pt}{1.1em}{\titleafter}
+
+\titleformat{\paragraph}[block]
+  {\titlefont\bfseries\itshape\fontsize{12}{15}\selectfont\color{midgray}}
+  {}
+  {0pt}
+  {}
+\titlespacing*{\paragraph}{0pt}{0.9em}{\titleafter}
+
+% --- Tabla de contenidos ("Contenidos") ---
+\addto\captionsspanish{\renewcommand{\contentsname}{Contenidos}}
+
+\titlecontents{section}[0pt]
+  {\addvspace{14pt}\titlefont\bfseries\fontsize{12}{15}\selectfont\color{titleblack}}
+  {\makebox[2.6em][l]{\thecontentslabel}}
+  {}
+  {\titlerule*[0.45em]{.}\contentspage}
+
+% Sangría: el número del subtítulo queda alineado con el texto del título
+% de la sección (2.6em) y su texto empieza 2.4em más a la derecha.
+\titlecontents{subsection}[5em]
+  {\addvspace{5pt}\titlefont\fontsize{11}{14}\selectfont\color{darkgray}}
+  {\contentslabel{2.4em}}
+  {\hspace*{-2.4em}}
+  {\titlerule*[0.45em]{.}\contentspage}
+
+\titlecontents{subsubsection}[5em]
+  {\addvspace{3pt}\titlefont\fontsize{10}{13}\selectfont\color{midgray}}
+  {}
+  {}
+  {\titlerule*[0.45em]{.}\contentspage}
+
+\newcommand{\makeInformeTOC}{%
+  \begingroup
+    \setlength{\parskip}{0pt}%
+    \tableofcontents
+  \endgroup
+  \clearpage
+}
+
+% --- Portada (réplica monocromática de Notes/template.typ) ---
+\newcommand{\makeInformeCover}{%
+  \begin{titlepage}%
+    \newgeometry{margin=90pt}%
+    \pagecolor{coverbg}%
+    \thispagestyle{empty}%
+    \raggedright
+    \vspace*{\fill}%
+    {\titlefont\bfseries\fontsize{36}{42}\selectfont\color{titleblack}\reportTitle\par}%
+    \vspace{6pt}%
+    {\titlefont\itshape\fontsize{19}{24}\selectfont\color{darkgray}\reportSubtitle\par}%
+    \vspace{20pt}%
+    {\titlefont\fontsize{11}{15}\selectfont\color{titleblack}%
+      \textbf{\reportAuthor}\\
+      \color{darkgray}\reportEmail\\
+      \vspace{4pt}%
+      \fontsize{9.5}{13}\selectfont\color{midgray}\reportCourseName\ (\reportCourseCode) \textbar\ \reportSemester\par}%
+    \vspace{1.2cm}%
+  \end{titlepage}%
+  \nopagecolor
+  \restoregeometry
+  \setcounter{page}{2}%
+}
+
+% --- Figuras y tablas (pie de figura estilo Notes/template.typ) ---
+\DeclareCaptionLabelSeparator{emdash}{ --- }
+\captionsetup{
+  format=plain,
+  justification=raggedright,
+  singlelinecheck=false,
+  labelsep=emdash,
+  labelfont={bf,color=midgray},
+  textfont={color=inkblack},
+  margin=1em,
+  skip=0.8em
+}
+\setlength{\intextsep}{1.5em}
+\setlength{\textfloatsep}{1.5em}
+
+% --- Listas y enumeraciones ---
+\setlist[itemize]{
+  label={\raisebox{0.12ex}{\scriptsize\textbullet}},
+  leftmargin=1.8em,
+  labelsep=0.7em,
+  itemsep=0.45em,
+  topsep=0.45em,
+  parsep=0pt
+}
+\setlist[enumerate]{
+  leftmargin=1.8em,
+  labelsep=0.7em,
+  itemsep=0.45em,
+  topsep=0.45em,
+  parsep=0pt
+}
+
+% --- Notas al margen (equivalente a notalmar.typ) ---
+\newcommand{\notalmarr}[1]{%
+  \marginpar{\raggedright\fontsize{8}{10}\selectfont\color{midgray}#1}%
+}
+\newcommand{\notalmarl}[1]{%
+  \strut\vadjust{%
+    \vbox to 0pt{%
+      \kern-\baselineskip
+      \llap{\parbox[t]{\marginparwidth}{\raggedleft\fontsize{8}{10}\selectfont\color{midgray}#1}\hspace{\marginparsep}}%
+      \vss
+    }%
+  }%
+}
+
+% --- Estilo auxiliar inline ---
+\newcommand{\headstyle}[1]{{\titlefont\bfseries\color{titleblack}#1}}
+\newcommand{\fuentelink}[2]{{\color{midgray}\href{#1}{[#2]}}}
+
+\endinput

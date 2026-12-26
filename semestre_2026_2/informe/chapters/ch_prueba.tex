@@ -1,0 +1,128 @@
+% =====================================================================
+% chapters/ch_prueba.tex — Contenido exclusivamente de prueba
+% =====================================================================
+
+\section{Sección de Prueba de Tipografía y Estructura}
+\label{sec:prueba-uno}
+
+Este párrafo sirve únicamente para verificar la legibilidad del texto principal, el espaciado entre párrafos, la justificación y el contraste de color sobre fondo blanco. Se incluyen palabras en \textbf{negrita}, en \textit{cursiva} y con \headstyle{estilo de encabezado en línea}, una cita bibliográfica de prueba~\cite{ejemplo2026} y un enlace de fuente de prueba~\fuentelink{https://example.com}{Fuente 2026}.\notalmarr{Nota de prueba en el margen derecho para verificar el ancho y tamaño de fuente.}
+
+\subsection{Subsección de Prueba}
+\label{sec:sub-prueba}
+
+El presente bloque verifica la jerarquía visual entre niveles de encabezado, la numeración romana para secciones y la numeración arábiga para subsecciones, replicando la estructura del apunte original pero en escala de grises.
+
+\subsubsection{Encabezado de Tercer Nivel Sin Numeración}
+
+Este nivel aparece sin número tanto en el cuerpo como en el índice de contenidos. A continuación se prueba una nota en el margen izquierdo.\notalmarl{Nota de prueba en el margen izquierdo.}
+
+\paragraph{Encabezado de cuarto nivel en cursiva}
+
+Este párrafo verifica el cuarto nivel de encabezado, renderizado en cursiva y tono gris medio, junto con listas de prueba:
+
+\begin{itemize}
+  \item Primer elemento de una lista no numerada con viñeta compacta.
+  \item Segundo elemento con matemática en línea: $x \in \Rbb^d$, $S_t \in \SSS$ y $\phia(x) \proport \exp(-x^2)$.
+  \item Tercer elemento para verificar el salto de línea cuando el texto ocupa más de un renglón dentro del ancho de columna.
+\end{itemize}
+
+\begin{enumerate}
+  \item Primer elemento de una lista numerada de prueba.
+  \item Segundo elemento con referencia a la ecuación~\eqref{eq:prueba} y al Teorema~\ref{thm:prueba}.
+\end{enumerate}
+
+\clearpage
+\section{Sección de Prueba de Bloques Matemáticos}
+\label{sec:prueba-dos}
+
+\subsection{Entornos Numerados y Sin Numerar}
+
+Esta subsección muestra todos los entornos de bloque disponibles en \texttt{math\_blocks.sty}, con numeración consecutiva dentro de la subsección actual.
+
+\begin{definicion}[Objeto de Prueba]
+\label{def:prueba}
+Sea $\SSS$ un conjunto no vacío y $f : \SSS \to \Rbb$ una función de prueba. Decimos que $x \in \SSS$ satisface la propiedad de ejemplo si
+\begin{equation}
+  \label{eq:prueba}
+  \int_a^b f(x)\dx = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}
+  \quad\text{o bien}\quad
+  \KL\bigl(q(z \mid x) \,\|\, p(z)\bigr) \ge 0.
+\end{equation}
+\end{definicion}
+
+\begin{teorema}[Resultado Principal de Prueba]
+\label{thm:prueba}
+Bajo las hipótesis de la Definición~\ref{def:prueba}, existe una constante $C > 0$ tal que para todo $n \in \Nbb$ se cumple una cota de prueba.
+\end{teorema}
+
+\begin{demostracion}
+Esta demostración de prueba verifica el estilo visual del entorno sin numeración y la alineación del símbolo de fin de demostración a la derecha.
+\begin{itemize}
+  \item Paso de prueba 1: verificación de listas dentro de bloques.
+  \item Paso de prueba 2: cierre del argumento sin dejar espacio sobrante.
+\end{itemize}
+\end{demostracion}
+
+\begin{proposicion}[Proposición de Prueba]
+Texto breve de prueba para el entorno \texttt{proposicion}.
+\end{proposicion}
+
+\begin{lema}[Lema Auxiliar de Prueba]
+Texto breve de prueba para el entorno \texttt{lema}.
+\end{lema}
+
+\begin{corolario}
+Texto breve de prueba para el entorno \texttt{corolario} sin subtítulo opcional.
+\end{corolario}
+
+\begin{ejemplo}[Caso Concreto de Prueba]
+Texto breve de prueba para el entorno \texttt{ejemplo}.
+\end{ejemplo}
+
+\begin{algoritmo}[Procedimiento de Prueba]
+\begin{enumerate}
+  \item Inicializar parámetros de prueba $\theta_0$.
+  \item Repetir hasta convergencia una actualización de ejemplo.
+\end{enumerate}
+\end{algoritmo}
+
+\begin{nota}
+Texto breve de prueba para el entorno \texttt{nota}, con contraste más suave en borde y fondo.
+\end{nota}
+
+\begin{recomendacion}
+Texto breve de prueba para el entorno \texttt{recomendacion} sin numeración.
+\end{recomendacion}
+
+\begin{relevante}{Bloque Destacado de Prueba}
+Texto breve de prueba para el entorno \texttt{relevante}, cuyo título reemplaza completamente el nombre del bloque.
+\end{relevante}
+
+\subsection{Figura y Tabla de Prueba}
+
+A continuación se verifican el formato de pies de figura (Figura~\ref{fig:prueba}) y de tablas (Tabla~\ref{tab:prueba}).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[>=stealth, node distance=2.6cm]
+    \node[draw=titleblack, fill=bglight, rounded corners=2pt, minimum width=2.2cm, minimum height=0.9cm, font=\titlefont\small] (a) {Bloque A};
+    \node[draw=darkgray, fill=white, rounded corners=2pt, minimum width=2.2cm, minimum height=0.9cm, right of=a, xshift=1.4cm, font=\titlefont\small] (b) {Bloque B};
+    \draw[->, thick, darkgray] (a) -- node[above, font=\titlefont\scriptsize, text=midgray] {flujo de prueba} (b);
+  \end{tikzpicture}
+  \caption{Diagrama geométrico de prueba para verificar el estilo monocromático del pie de figura y la separación con el texto.}
+  \label{fig:prueba}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{@{}lcc@{}}
+    \toprule
+    \textbf{Elemento de prueba} & \textbf{Columna A} & \textbf{Columna B} \\
+    \midrule
+    Caso 1 & $0.85$ & $1.20$ \\
+    Caso 2 & $0.91$ & $0.97$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Tabla de prueba con \texttt{booktabs} para comprobar tipografía y espaciado.}
+  \label{tab:prueba}
+\end{table}

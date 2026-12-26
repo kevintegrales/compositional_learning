@@ -1,0 +1,157 @@
+% =====================================================================
+% math_blocks.sty — Entornos matemáticos monocromáticos y macros
+% =====================================================================
+% Equivalente en LaTeX de Notes/math_functions.typ en escala de grises.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{math_blocks}[2026/11/24 Entornos y macros matemáticas monocromáticas]
+
+\RequirePackage{amsmath,amssymb,mathtools}
+\RequirePackage{xcolor}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{enumitem}
+
+% --- Contador compartido de bloques numerados ---
+% Se reinicia automáticamente en cada \section y \subsection.
+\newcounter{bloque}
+\@addtoreset{bloque}{section}
+\@addtoreset{bloque}{subsection}
+\renewcommand{\thebloque}{%
+  \ifnum\value{subsection}>0
+    \arabic{section}.\arabic{subsection}.\arabic{bloque}%
+  \else
+    \arabic{section}.\arabic{bloque}%
+  \fi
+}
+
+% --- Estilo base de bloque (título separado arriba + caja con borde izquierdo) ---
+% Replica bloque_matematico de Notes/math_functions.typ:
+%   - Título en PT Sans fuera de la caja, con sticky (attach boxed title)
+%   - Cuerpo en Libertinus/Linux Libertine con fondo gris muy suave y barra izquierda
+\tcbset{
+  bloque base/.style={
+    enhanced,
+    breakable,
+    sharp corners,
+    frame hidden,
+    boxrule=0pt,
+    borderline west={1.2pt}{0pt}{#1},
+    colback=bglight,
+    coltext=inkblack,
+    left=8pt,
+    right=6pt,
+    top=6pt,
+    bottom=6pt,
+    before skip=1.2em,
+    after skip=1.2em,
+    attach boxed title to top left={xshift=0pt, yshift=3pt},
+    boxed title style={
+      empty,
+      left=0pt,
+      right=0pt,
+      top=0pt,
+      bottom=2pt,
+    },
+    coltitle=#1,
+    fonttitle=\titlefont\normalsize,
+    before upper={%
+      \setlength{\parskip}{0.75em}%
+      \setlist[itemize]{label={\raisebox{0.12ex}{\scriptsize\textbullet}}, leftmargin=1.2em, labelsep=0.6em, itemsep=0.35em, topsep=0.25em, parsep=0pt}%
+      \setlist[enumerate]{leftmargin=1.35em, labelsep=0.6em, itemsep=0.35em, topsep=0.25em, parsep=0pt}%
+    },
+  }
+}
+
+% Macro auxiliar para construir el título (Nombre + Número + Subtítulo opcional)
+\newcommand{\@bloqueTitleNum}[3]{%
+  \textbf{#1 #2}\if\relax\detokenize{#3}\relax\else\hspace{0.8em}{\normalfont\titlefont #3}\fi
+}
+\newcommand{\@bloqueTitlePlain}[2]{%
+  \textbf{#1}\if\relax\detokenize{#2}\relax\else\hspace{0.8em}{\normalfont\titlefont #2}\fi
+}
+
+% --- Entornos numerados ---
+% Uso: \begin{teorema} ... \end{teorema}  o  \begin{teorema}[Título opcional] ... \end{teorema}
+
+% Resultados principales (negro/carbón)
+\newenvironment{teorema}[1][]{%
+  \refstepcounter{bloque}%
+  \begin{tcolorbox}[bloque base=titleblack, title={\@bloqueTitleNum{Teorema}{\thebloque}{#1}}]%
+}{\end{tcolorbox}}
+
+\newenvironment{proposicion}[1][]{%
+  \refstepcounter{bloque}%
+  \begin{tcolorbox}[bloque base=titleblack, title={\@bloqueTitleNum{Proposición}{\thebloque}{#1}}]%
+}{\end{tcolorbox}}
+
+\newenvironment{corolario}[1][]{%
+  \refstepcounter{bloque}%
+  \begin{tcolorbox}[bloque base=titleblack, title={\@bloqueTitleNum{Corolario}{\thebloque}{#1}}]%
+}{\end{tcolorbox}}
+
+\newenvironment{lema}[1][]{%
+  \refstepcounter{bloque}%
+  \begin{tcolorbox}[bloque base=titleblack, title={\@bloqueTitleNum{Lema}{\thebloque}{#1}}]%
+}{\end{tcolorbox}}
+
+% Definiciones, ejemplos y algoritmos (gris oscuro)
+\newenvironment{definicion}[1][]{%
+  \refstepcounter{bloque}%
+  \begin{tcolorbox}[bloque base=darkgray, title={\@bloqueTitleNum{Definición}{\thebloque}{#1}}]%
+}{\end{tcolorbox}}
+
+\newenvironment{ejemplo}[1][]{%
+  \refstepcounter{bloque}%
+  \begin{tcolorbox}[bloque base=darkgray, colback=bgsubtle, title={\@bloqueTitleNum{Ejemplo}{\thebloque}{#1}}]%
+}{\end{tcolorbox}}
+
+\newenvironment{algoritmo}[1][]{%
+  \refstepcounter{bloque}%
+  \begin{tcolorbox}[bloque base=darkgray, title={\@bloqueTitleNum{Algoritmo}{\thebloque}{#1}}]%
+}{\end{tcolorbox}}
+
+% Notas (gris medio, fondo casi blanco)
+\newenvironment{nota}[1][]{%
+  \refstepcounter{bloque}%
+  \begin{tcolorbox}[bloque base=midgray, colback=bgsubtle, borderline west={1pt}{0pt}{bordergray}, title={\@bloqueTitleNum{Nota}{\thebloque}{#1}}]%
+}{\end{tcolorbox}}
+
+% --- Entornos sin numeración ---
+\newenvironment{recomendacion}[1][]{%
+  \begin{tcolorbox}[bloque base=midgray, colback=bgsubtle, borderline west={1pt}{0pt}{bordergray}, title={\@bloqueTitlePlain{Recomendación}{#1}}]%
+}{\end{tcolorbox}}
+
+% Relevante: título personalizado obligatorio
+% Uso: \begin{relevante}{Mi título} ... \end{relevante}
+\newenvironment{relevante}[1]{%
+  \begin{tcolorbox}[bloque base=titleblack, borderline west={1.5pt}{0pt}{titleblack}, title={\textbf{#1}}]%
+}{\end{tcolorbox}}
+
+% Marca Q.E.D. (cuadrado sólido en gris oscuro, equivalente a qep en math_functions.typ)
+\newcommand{\qep}{\hfill{\color{darkgray}\rule{5pt}{5pt}}}
+
+% Demostración (sin numerar, con marca Q.E.D. al final)
+% Uso: \begin{demostracion} ... \end{demostracion}  o  \begin{demostracion}[Demostración alternativa]
+\newenvironment{demostracion}[1][Demostración]{%
+  \begin{tcolorbox}[bloque base=darkgray, colback=bgsubtle, borderline west={1pt}{0pt}{darkgray}, title={\textbf{#1}}]%
+}{\par\nobreak\vspace{-0.2em}\qep\end{tcolorbox}}
+
+% --- Macros matemáticas frecuentes (de Notes/math_functions.typ) ---
+\newcommand{\dif}{\mathrm{d}}
+\newcommand{\dx}{\,\dif x}
+\newcommand{\dy}{\,\dif y}
+\newcommand{\dt}{\,\dif t}
+\newcommand{\proport}{\propto}
+
+\newcommand{\SSS}{\mathcal{S}}
+\newcommand{\AAA}{\mathcal{A}}
+\newcommand{\RRR}{\mathcal{R}}
+\newcommand{\BBB}{\mathcal{B}}
+\newcommand{\NNN}{\mathcal{N}}
+\newcommand{\EEE}{\mathbb{E}}
+\newcommand{\Rbb}{\mathbb{R}}
+\newcommand{\Nbb}{\mathbb{N}}
+\newcommand{\KL}{D_{\mathrm{KL}}}
+\newcommand{\sg}{\operatorname{sg}}
+\newcommand{\phia}{\varphi}
+
+\endinput

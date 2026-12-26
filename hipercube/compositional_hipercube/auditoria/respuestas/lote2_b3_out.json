@@ -1,0 +1,529 @@
+[
+ {
+  "paper_id": "robine2023twm",
+  "condiciones": [
+   {
+    "id": "robine2023twm_twm",
+    "bits_revisor": "111110",
+    "evidencia_breve": "32x32 categóricas, KL/CE, muestreo del valor que se propaga (Sec.2.1-2.2)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "robinson2022sleep",
+  "condiciones": [
+   {
+    "id": "robinson2022sleep_vae_latente",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE con z gaussiana 100-d, generador muestrea z; sin cuello discreto"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "schrittwieser2020muzero",
+  "condiciones": [
+   {
+    "id": "schrittwieser2020muzero_estado_oculto",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Estado oculto continuo determinista, valor-equivalente"
+   },
+   {
+    "id": "schrittwieser2020muzero_valor_recompensa",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Soporte 601 con CE; se usa la esperanza (Apéndice F), no el bin"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "sekar2020plan2explore",
+  "condiciones": [
+   {
+    "id": "sekar2020plan2explore_estado",
+    "bits_revisor": "000000",
+    "evidencia_breve": "RSSM gaussiano diagonal ELBO, continuo"
+   },
+   {
+    "id": "sekar2020plan2explore_accion",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Actor Dreamer en control continuo (parametrización no descrita en el texto); continuo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "seslr2025",
+  "condiciones": [
+   {
+    "id": "seslr2025_er_raw",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Muestras de entrada crudas continuas"
+   },
+   {
+    "id": "seslr2025_spikes",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Rasgos de espigas binarios almacenados en 1 bit"
+   },
+   {
+    "id": "seslr2025_spikes_ruido",
+    "bits_revisor": "100000",
+    "evidencia_breve": "Binarios + ruido gaussiano controlado; el clasificador recibe vector real (sin redondeo)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "shin2017dgr",
+  "condiciones": [
+   {
+    "id": "shin2017dgr_gr_GAN",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Generador WGAN-GP desde ruido, imágenes continuas, muestreo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "shinde2026scm",
+  "condiciones": [
+   {
+    "id": "shinde2026scm_grafo",
+    "bits_revisor": "100011",
+    "evidencia_breve": "Nodos con etiqueta de taxonomía fija y 6 predicados; discreto por construcción, fusión por etiqueta exacta"
+   },
+   {
+    "id": "shinde2026scm_embedding",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Embedding denso 384-d, similitud coseno"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "singh2022cls",
+  "condiciones": [
+   {
+    "id": "singh2022cls_sueno_atractor",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Leabra con inhibición kWTA, dinámica de atractor; CHL no es CE"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "sleephomeo2026",
+  "condiciones": [
+   {
+    "id": "sleephomeo2026_stdp",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Espigas LIF 0/1 por construcción"
+   },
+   {
+    "id": "sleephomeo2026_sg",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Espigas Heaviside 0/1"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "sorrenti2023wscl",
+  "condiciones": [
+   {
+    "id": "sorrenti2023wscl_clasificador",
+    "bits_revisor": "111010",
+    "evidencia_breve": "Etiquetas de clase con CE, argmax final"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "spens2025offline",
+  "condiciones": [
+   {
+    "id": "spens2025offline_gmm_imagen",
+    "bits_revisor": "000100",
+    "evidencia_breve": "GMM por clase muestreada, píxeles continuos"
+   },
+   {
+    "id": "spens2025offline_mundo_laberinto",
+    "bits_revisor": "11?010",
+    "evidencia_breve": "Estados de laberinto 6x6 one-hot, entorno determinista; el texto no da la pérdida del modelo (red simple)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "sun2019lamol",
+  "condiciones": [
+   {
+    "id": "sun2019lamol_tokens_gen",
+    "bits_revisor": "111110",
+    "evidencia_breve": "GPT-2 (vocab ~15.6 bits), embeddings, CE LM, top-k=20 muestreo"
+   },
+   {
+    "id": "sun2019lamol_tokens_real",
+    "bits_revisor": "111010",
+    "evidencia_breve": "Mismos tokens reales entrenados con CE, sin muestreo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "tadros2022src",
+  "condiciones": [
+   {
+    "id": "tadros2022src_ann",
+    "bits_revisor": "000000",
+    "evidencia_breve": "ReLU continuo"
+   },
+   {
+    "id": "tadros2022src_snn",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Heaviside/espigas binarias en sueño"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "thiele2017spikingws",
+  "condiciones": [
+   {
+    "id": "thiele2017spikingws_espigas",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Espigas LIF 0/1, atractores en sueño, decodificación poblacional"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "trappe2026phasor",
+  "condiciones": [
+   {
+    "id": "trappe2026phasor_vigilia",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Estado complejo continuo"
+   },
+   {
+    "id": "trappe2026phasor_sueno",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Sigue continuo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "tziafas2024lrll",
+  "condiciones": [
+   {
+    "id": "tziafas2024lrll_lrll",
+    "bits_revisor": "010111",
+    "evidencia_breve": "Código Python por LLM (vocab >16 bits), muestreo, ejecución; clustering por AST exacto y funciones de biblioteca; LLM sin entrenar"
+   },
+   {
+    "id": "tziafas2024lrll_no_sleep",
+    "bits_revisor": "010110",
+    "evidencia_breve": "Sin abstracción por AST; recuperación por embeddings"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "vandeven2018rtf",
+  "condiciones": [
+   {
+    "id": "vandeven2018rtf_sin_replay",
+    "bits_revisor": "000000",
+    "evidencia_breve": "No hay objetivo de replay: locus trivial"
+   },
+   {
+    "id": "vandeven2018rtf_objetivo_duro",
+    "bits_revisor": "111010",
+    "evidencia_breve": "Etiqueta argmax one-hot, CE"
+   },
+   {
+    "id": "vandeven2018rtf_objetivo_blando",
+    "bits_revisor": "011100",
+    "evidencia_breve": "Probabilidades blandas T=2, CE contra soft target, distribución completa"
+   },
+   {
+    "id": "vandeven2018rtf_rtf_objetivo",
+    "bits_revisor": "011100",
+    "evidencia_breve": "Mismos soft targets"
+   },
+   {
+    "id": "vandeven2018rtf_generador_vae",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano 100-d con KL estándar"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "vandeven2018rtf_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Solo cambia hard vs soft target; 20 semillas"
+   },
+   {
+    "id": "vandeven2018rtf_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Solo cambia hard vs soft target; 20 semillas"
+   },
+   {
+    "id": "vandeven2018rtf_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Solo cambia hard vs soft target; 20 semillas"
+   },
+   {
+    "id": "vandeven2018rtf_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Solo cambia hard vs soft target; 20 semillas"
+   },
+   {
+    "id": "vandeven2018rtf_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Solo cambia hard vs soft target; 20 semillas"
+   },
+   {
+    "id": "vandeven2018rtf_c6",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Solo cambia hard vs soft target; 20 semillas"
+   }
+  ]
+ },
+ {
+  "paper_id": "vandeven2020bir",
+  "condiciones": [
+   {
+    "id": "vandeven2020bir_gr_pixel",
+    "bits_revisor": "000100",
+    "evidencia_breve": "VAE gaussiano muestreado y decodificado a píxeles continuos"
+   },
+   {
+    "id": "vandeven2020bir_bir_interno",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Prior mezcla gaussiana por clase muestreada, MSE sobre activaciones continuas"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "wang2020dmve",
+  "condiciones": [
+   {
+    "id": "wang2020dmve_estado",
+    "bits_revisor": "000000",
+    "evidencia_breve": "RSSM latente continuo (PlaNet/Dreamer)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "weber2017i2a",
+  "condiciones": [
+   {
+    "id": "weber2017i2a_modelo_entorno",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Distribución Bernoulli por píxel con CE; no se evidencia muestreo ni redondeo, entrada continua"
+   },
+   {
+    "id": "weber2017i2a_copy",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Identidad: observación continua sin predicción"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "wu2018memoryreplaygan",
+  "condiciones": [
+   {
+    "id": "wu2018memoryreplaygan_gan_cond",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Generador GAN desde ruido, píxeles continuos"
+   },
+   {
+    "id": "wu2018memoryreplaygan_gan_incond",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Generador GAN desde ruido"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "xie2026sleepgate",
+  "condiciones": [
+   {
+    "id": "xie2026sleepgate_sleepgate_soft",
+    "bits_revisor": "00?000",
+    "evidencia_breve": "Retención en [0,1] como sesgo suave (continuo); pérdida de la compuerta no verificada"
+   },
+   {
+    "id": "xie2026sleepgate_decay_only",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Decaimiento exponencial continuo, sin compuerta"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "ye2021efficientzero",
+  "condiciones": [
+   {
+    "id": "ye2021efficientzero_estado_oculto",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Estado oculto continuo, consistencia coseno"
+   },
+   {
+    "id": "ye2021efficientzero_valor_objetivo",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Cabeza 601 con CE; se usa la esperanza del valor"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "ye2026autodreamer",
+  "condiciones": [
+   {
+    "id": "ye2026autodreamer_consolidador",
+    "bits_revisor": "010110",
+    "evidencia_breve": "Texto Qwen3 (vocab >16 bits), embeddings, muestreo, GRPO (no CE)"
+   },
+   {
+    "id": "ye2026autodreamer_escritor",
+    "bits_revisor": "010110",
+    "evidencia_breve": "LLM congelado con prompt, texto muestreado"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "yu2020mopo",
+  "condiciones": [
+   {
+    "id": "yu2020mopo_estado",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Ensamble gaussiano, miembro al azar, estado continuo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "yu2021combo",
+  "condiciones": [
+   {
+    "id": "yu2021combo_estado",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Ensamble gaussiano MLE; estado continuo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "zahn2026dreaming",
+  "condiciones": [
+   {
+    "id": "zahn2026dreaming_dreams_lora",
+    "bits_revisor": "011110",
+    "evidencia_breve": "Texto Llama (vocab >16 bits), embeddings, CE LoRA, datos sintéticos generados por muestreo"
+   },
+   {
+    "id": "zahn2026dreaming_sapience_ko",
+    "bits_revisor": "000010",
+    "evidencia_breve": "Objetos de conocimiento simbólicos discretos por construcción; recuperación híbrida embeddings+FTS"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "zhang2022genGap",
+  "condiciones": [
+   {
+    "id": "zhang2022genGap_wake",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano continuo"
+   },
+   {
+    "id": "zhang2022genGap_sleep_fwd",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano continuo"
+   },
+   {
+    "id": "zhang2022genGap_rev_sleep",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano continuo"
+   },
+   {
+    "id": "zhang2022genGap_rev_half",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano continuo"
+   },
+   {
+    "id": "zhang2022genGap_denoise",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano continuo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "zhang2026dreamprover",
+  "condiciones": [
+   {
+    "id": "zhang2026dreamprover_full",
+    "bits_revisor": "010111",
+    "evidencia_breve": "Lemas Lean generados por LLM (vocab >16 bits), muestreo, verificación formal exacta y dedup de lemas"
+   },
+   {
+    "id": "zhang2026dreamprover_no_library",
+    "bits_revisor": "010111",
+    "evidencia_breve": "Misma generación y verificación formal exacta sin biblioteca"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "zhao2024ssr",
+  "condiciones": [
+   {
+    "id": "zhao2024ssr_sintetico",
+    "bits_revisor": "111110",
+    "evidencia_breve": "Llama-2 (32k, 15 bits), embeddings, CE, instancias generadas por muestreo"
+   },
+   {
+    "id": "zhao2024ssr_real",
+    "bits_revisor": "111010",
+    "evidencia_breve": "Tokens reales con CE, sin muestreo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "zheng2023ensemble",
+  "condiciones": [
+   {
+    "id": "zheng2023ensemble_single_det",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Punto determinista continuo"
+   },
+   {
+    "id": "zheng2023ensemble_single_prob",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Gaussiana unimodal continua"
+   },
+   {
+    "id": "zheng2023ensemble_det_ensemble",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Ensamble determinista continuo"
+   },
+   {
+    "id": "zheng2023ensemble_prob_ensemble",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Ensamble gaussiano, miembro al azar, unimodal"
+   }
+  ],
+  "comparaciones_piezas": []
+ }
+]

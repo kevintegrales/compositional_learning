@@ -1,0 +1,34 @@
+% !TEX program = xelatex
+% =====================================================================
+% main.tex — Documento principal del Informe Final (archivo de prueba)
+% =====================================================================
+% Compilar con XeLaTeX o LuaLaTeX (recomendado para PT Sans + Libertinus/Libertine):
+%   xelatex main.tex
+%   xelatex main.tex
+% (Para bibliografía con BibTeX: xelatex -> bibtex -> xelatex -> xelatex)
+
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{template}
+\usepackage{math_blocks}
+\usepackage{tikz} % Solo para el diagrama geométrico de prueba
+
+\begin{document}
+
+% --- Portada ---
+\makeInformeCover
+
+% --- Índice de contenidos ---
+\makeInformeTOC
+
+% --- Capítulos de prueba ---
+\input{chapters/estructura}
+
+% --- Referencias de prueba ---
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{Referencias}
+\bibliographystyle{plain}
+\bibliography{refs}
+
+\end{document}

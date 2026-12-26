@@ -1,0 +1,521 @@
+[
+ {
+  "paper_id": "abbas2020selective",
+  "condiciones": [
+   {
+    "id": "abbas2020selective_modelo_mse",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión MSE, estado continuo, sin discretización"
+   },
+   {
+    "id": "abbas2020selective_modelo_hetero",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Gaussiana heterocedástica (Ec.1), unimodal, continua"
+   },
+   {
+    "id": "abbas2020selective_q_dqn",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Valor Q continuo; nada discretizado"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "agliari2019dreamrig",
+  "condiciones": [
+   {
+    "id": "agliari2019dreamrig_rr",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Neuronas Ising ±1 (K=2), dinámica de signo/atractor; sin CE ni muestreo de modos; entregado como número"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "agliari2023unlearn",
+  "condiciones": [
+   {
+    "id": "agliari2023unlearn_hebb_dreaming",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Neuronas binarias; convergencia a atractor; pérdida regularizada tipo MSE"
+   },
+   {
+    "id": "agliari2023unlearn_early_stop",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Igual, sin regularización; neuronas binarias de signo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "alonso2024diamond",
+  "condiciones": [
+   {
+    "id": "alonso2024diamond_edm_n3",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Píxeles continuos, pérdida L2 de difusión (Ec.5-7), muestreo 3 pasos"
+   },
+   {
+    "id": "alonso2024diamond_edm_n1",
+    "bits_revisor": "000000",
+    "evidencia_breve": "1 paso: salida ~ media condicional, sin muestreo multimodal (Sec.5.2)"
+   },
+   {
+    "id": "alonso2024diamond_ddpm",
+    "bits_revisor": "000100",
+    "evidencia_breve": "DDPM predice ruido, muestreo iterativo multimodal"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "alonso2024diamond_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "n pasos 3 vs 1 en 10 juegos, pocas semillas (una sola semilla para n=1); cambia también calidad/estabilidad"
+   },
+   {
+    "id": "alonso2024diamond_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "EDM vs DDPM cambian formulación completa (preacondicionamiento, etc.), solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "atkinson2018pseudo",
+  "condiciones": [
+   {
+    "id": "atkinson2018pseudo_gan",
+    "bits_revisor": "000100",
+    "evidencia_breve": "WGAN-GP con z continuo muestreado; píxeles continuos"
+   },
+   {
+    "id": "atkinson2018pseudo_real",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Tensores continuos reales"
+   },
+   {
+    "id": "atkinson2018pseudo_objQ",
+    "bits_revisor": "000000",
+    "evidencia_breve": "18 Q-valores con MSE, continuo"
+   },
+   {
+    "id": "atkinson2018pseudo_objPolitica",
+    "bits_revisor": "111010",
+    "evidencia_breve": "Objetivo one-hot de argmax Q (18 clases), CE (App. B.4)"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "atkinson2018pseudo_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Una semilla, solo figura; cambian también salida/objetivo de retención y política vs Q"
+   }
+  ]
+ },
+ {
+  "paper_id": "bazhenov2026src",
+  "condiciones": [
+   {
+    "id": "bazhenov2026src_ann",
+    "bits_revisor": "000000",
+    "evidencia_breve": "ReLU continuo"
+   },
+   {
+    "id": "bazhenov2026src_snn",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Heaviside binario + Poisson en sueño; activación valores 0/1"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "behrouz2026llmsleep",
+  "condiciones": [
+   {
+    "id": "tokens_dream_KS",
+    "bits_revisor": "011110",
+    "evidencia_breve": "Tokens LLM (vocab >16 bits), embeddings, CE/logits del maestro, muestreo"
+   },
+   {
+    "id": "tokens_dream_Dreaming",
+    "bits_revisor": "011110",
+    "evidencia_breve": "Tokens muestreados de LM, SFT con CE"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "benedetti2022unlearn",
+  "condiciones": [
+   {
+    "id": "benedetti2022unlearn_hopfield",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Hopfield Hebb, neuronas ±1, atractores"
+   },
+   {
+    "id": "benedetti2022unlearn_hu",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Hebb+desaprendizaje, neuronas binarias, atractores"
+   },
+   {
+    "id": "benedetti2022unlearn_sp",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Perceptrón simétrico, neuronas binarias"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "bornschein2015rws",
+  "condiciones": [
+   {
+    "id": "bornschein2015rws_rws_both",
+    "bits_revisor": "101110",
+    "evidencia_breve": "SBN binaria estocástica, log-lik de q (CE), K=5 muestras, muestreo"
+   },
+   {
+    "id": "bornschein2015rws_rws_sleep",
+    "bits_revisor": "101110",
+    "evidencia_breve": "q entrenada en sleep con log-loss Bernoulli; muestreo"
+   },
+   {
+    "id": "bornschein2015rws_rws_wake",
+    "bits_revisor": "101110",
+    "evidencia_breve": "q entrenada en wake con pesos de importancia"
+   },
+   {
+    "id": "bornschein2015rws_rws_noq",
+    "bits_revisor": "100110",
+    "evidencia_breve": "q sin entrenar: bit3 sin pérdida sobre q; sigue muestreando"
+   },
+   {
+    "id": "bornschein2015rws_wakesleep_k1",
+    "bits_revisor": "101110",
+    "evidencia_breve": "K=1 muestra de q; q log-loss en sleep"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "buckman2018steve",
+  "condiciones": [
+   {
+    "id": "buckman2018steve_estado",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Transición determinista MSE, estado continuo"
+   },
+   {
+    "id": "buckman2018steve_objetivo_td",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Escalar continuo MSE"
+   },
+   {
+    "id": "buckman2018steve_terminacion",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Bernoulli CE (Ec.4), usado como probabilidad (no se muestrea)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "capone2022dream",
+  "condiciones": [
+   {
+    "id": "capone2022dream_modelo",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Lecturas lineales continuas entrenadas con MSE (Ec.4-5)"
+   },
+   {
+    "id": "capone2022dream_politica",
+    "bits_revisor": "110110",
+    "evidencia_breve": "Softmax sobre pocas acciones, acción muestreada entra one-hot al modelo; gradiente de política (no CE)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "caselles2018continual",
+  "condiciones": [
+   {
+    "id": "caselles2018continual_vae",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano 64-d, KL estándar (annealing no como control de capacidad)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "caselles2019strigger",
+  "condiciones": [
+   {
+    "id": "caselles2019strigger_ccivae",
+    "bits_revisor": "100000",
+    "evidencia_breve": "CCI-VAE: objetivo de capacidad de KL (control de tasa); latente gaussiano continuo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "chen2025dreamgym",
+  "condiciones": [
+   {
+    "id": "chen2025dreamgym_dreamgym",
+    "bits_revisor": "011110",
+    "evidencia_breve": "Estados en texto generados por LLM: tokens vocab>16 bits, embeddings, SFT CE, muestreo"
+   },
+   {
+    "id": "chen2025dreamgym_sin_razonamiento",
+    "bits_revisor": "011110",
+    "evidencia_breve": "Igual sin CoT; mismos bits en el locus"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "clavera2020maac",
+  "condiciones": [
+   {
+    "id": "clavera2020maac_dinamica",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Ensamble gaussiano, máxima verosimilitud, continuo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "daniels2022wakesleep",
+  "condiciones": [
+   {
+    "id": "daniels2022wakesleep_hidden",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano continuo sobre rasgos (latente 128), sin discretización"
+   },
+   {
+    "id": "daniels2022wakesleep_veridico",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano continuo sobre observaciones"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "deperrois2022dreaming",
+  "condiciones": [
+   {
+    "id": "deperrois2022dreaming_z",
+    "bits_revisor": "000000",
+    "evidencia_breve": "z continuo 256-d con KL gaussiano estándar"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "ding2026dynaweb",
+  "condiciones": [
+   {
+    "id": "ding2026dynaweb_wm_ajustado",
+    "bits_revisor": "011110",
+    "evidencia_breve": "Texto LLM muestreado T=0.7; vocab>16 bits, embeddings, CE (SFT)"
+   },
+   {
+    "id": "ding2026dynaweb_wm_congelado",
+    "bits_revisor": "011110",
+    "evidencia_breve": "Igual con modelo congelado; mismos bits en el locus"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "dream2learn2026",
+  "condiciones": [
+   {
+    "id": "dream2learn2026_clasificador_CE",
+    "bits_revisor": "111010",
+    "evidencia_breve": "Etiquetas de clase one-hot con CE, argmax final (Sec.3,4.2)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "ellis2021dreamcoder",
+  "condiciones": [
+   {
+    "id": "ellis2021dreamcoder_full",
+    "bits_revisor": "10111?",
+    "evidencia_breve": "Programa simbólico; Q con log Q (CE), búsqueda conserva muchos programas; verificación exacta solo en algunos dominios"
+   },
+   {
+    "id": "ellis2021dreamcoder_full_exacto",
+    "bits_revisor": "101111",
+    "evidencia_breve": "Verosimilitud 0/1 por ejemplos exactos (p.9)"
+   },
+   {
+    "id": "ellis2021dreamcoder_nodream",
+    "bits_revisor": "10011?",
+    "evidencia_breve": "Sin Q: sin pérdida CE; enumeración desde prior de biblioteca"
+   },
+   {
+    "id": "ellis2021dreamcoder_noabstraction",
+    "bits_revisor": "10111?",
+    "evidencia_breve": "Q entrenada con fantasías/replays; biblioteca fija"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "ellis2021dreamcoder_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Quita todo el modelo de reconocimiento (no solo la pérdida); solo figura, 5 corridas"
+   },
+   {
+    "id": "ellis2021dreamcoder_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Bits iguales; cambia la capacidad de la biblioteca; solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "ellis2023codeit",
+  "condiciones": [
+   {
+    "id": "ellis2023codeit_codeit",
+    "bits_revisor": "111111",
+    "evidencia_breve": "Tokens de programa (CodeT5+ vocab ~32k, 15 bits), embeddings, NLL, muestreo, ejecución y coincidencia exacta de salida/dedup en buffer"
+   },
+   {
+    "id": "ellis2023codeit_mutacion",
+    "bits_revisor": "100111",
+    "evidencia_breve": "Mutación aleatoria de programas del DSL, sin red ni pérdida; ejecución y verificación exacta"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "fachechi2019dream",
+  "condiciones": [
+   {
+    "id": "fachechi2019dream_hopfield",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Neuronas ±1, atractores, sin CE"
+   },
+   {
+    "id": "fachechi2019dream_dream",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Igual; el sueño cambia J, no el locus"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "feinberg2018mve",
+  "condiciones": [
+   {
+    "id": "feinberg2018mve_estado_aprendido",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión MSE determinista, estado continuo"
+   },
+   {
+    "id": "feinberg2018mve_estado_oraculo",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Simulador continuo determinista"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "franceschelli2024dream",
+  "condiciones": [
+   {
+    "id": "franceschelli2024dream_rssm_cat",
+    "bits_revisor": "111110",
+    "evidencia_breve": "32x32 categóricas, KL categórico, muestreo en imaginación (apéndice)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "golden2022sleep",
+  "condiciones": [
+   {
+    "id": "golden2022sleep_spikes",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Espigas 0/1 por construcción, sin CE ni modos"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "gonzalez2020sleep",
+  "condiciones": [
+   {
+    "id": "gonzalez2020sleep_tcx",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Espigas discretas por construcción, STDP"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "guzel2025imagined",
+  "condiciones": [
+   {
+    "id": "guzel2025imagined_wm_difusion",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Difusión EDM sobre píxeles continuos, muestreo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "ha2018worldmodels",
+  "condiciones": [
+   {
+    "id": "ha2018worldmodels_estado",
+    "bits_revisor": "000100",
+    "evidencia_breve": "z continuo (VAE), MDN-RNN 5 gaussianas muestreadas con temperatura; controlador recibe vector continuo"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "hafner2020dreamerv1",
+  "condiciones": [
+   {
+    "id": "dreamer_estado",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Gaussiana diagonal 30-d, continuo"
+   },
+   {
+    "id": "dreamer_accion_continua",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Gaussiana tanh reparametrizada, unimodal"
+   },
+   {
+    "id": "dreamer_accion_discreta",
+    "bits_revisor": "110110",
+    "evidencia_breve": "Acción categórica muestreada, one-hot con ST; actor entrenado por valor (no CE)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "hamrick2021planning",
+  "condiciones": [
+   {
+    "id": "hamrick2021planning_estado_oculto",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Estado oculto continuo determinista valor-equivalente; CE solo en cabezas"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "hasselt2019parametric",
+  "condiciones": [
+   {
+    "id": "hasselt2019parametric_estado_tabular",
+    "bits_revisor": "111111",
+    "evidencia_breve": "Tabular (pocas habitaciones): conteos Dirichlet/CE, muestreo de siguiente estado, tablas por identidad exacta"
+   }
+  ],
+  "comparaciones_piezas": []
+ }
+]

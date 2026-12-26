@@ -1,0 +1,1036 @@
+[
+ {
+  "paper_id": "alemi2017vib",
+  "condiciones": [
+   {
+    "id": "alemi2017vib_vib",
+    "bits_revisor": "100000",
+    "evidencia_breve": "Sec.3: KL con beta explícito controla tasa; clasificación, locus no se predice con CE"
+   },
+   {
+    "id": "alemi2017vib_det",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Baseline determinista MLP"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "alemi2017vib_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: una corrida, diferencia pequeña; además ruido gaussiano/estocástico, K=256"
+   }
+  ]
+ },
+ {
+  "paper_id": "assran2023ijepa",
+  "condiciones": [
+   {
+    "id": "assran2023ijepa_repr",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión L2 sobre vectores continuos del target encoder"
+   },
+   {
+    "id": "assran2023ijepa_pixeles",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Pérdida en píxeles, continua; sin discretización"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "assran2023ijepa_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 7: ambas distancia 0; cambian épocas (500 vs 800), objetivo y target encoder"
+   }
+  ]
+ },
+ {
+  "paper_id": "baek2025discretejepa",
+  "condiciones": [
+   {
+    "id": "baek2025discretejepa_djepa_bb",
+    "bits_revisor": "111?10",
+    "evidencia_breve": "App. B.1.1: I2I, índices re-embebidos, CE, VQ 1024 códigos; muestreo/argmax del rollout no explícito"
+   },
+   {
+    "id": "baek2025discretejepa_djepa_ds",
+    "bits_revisor": "1?1?10",
+    "evidencia_breve": "VQ 1024 códigos, CE; R2I (vectores cuantizados→0) o I2I (embedding→1) no dicho; modo no dicho"
+   },
+   {
+    "id": "baek2025discretejepa_ijepa_bb",
+    "bits_revisor": "000000",
+    "evidencia_breve": "R2R sobre tokens-parche continuos, MSE"
+   },
+   {
+    "id": "baek2025discretejepa_ijepa_ds_concat",
+    "bits_revisor": "000000",
+    "evidencia_breve": "R2R-Concat, MSE continuo"
+   },
+   {
+    "id": "baek2025discretejepa_ijepa_ds_avgpool",
+    "bits_revisor": "000000",
+    "evidencia_breve": "R2R-AvgPool, MSE continuo"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "baek2025discretejepa_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Distintos tokenizador/arquitectura de mundo/dim; una corrida"
+   },
+   {
+    "id": "baek2025discretejepa_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1"
+   },
+   {
+    "id": "baek2025discretejepa_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem; resultado opuesto a corto plazo"
+   },
+   {
+    "id": "baek2025discretejepa_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem"
+   },
+   {
+    "id": "baek2025discretejepa_c7",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Solo figura; I-JEPA con 64 tokens vs 8 tokens, arquitecturas distintas"
+   },
+   {
+    "id": "baek2025discretejepa_c8",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Solo figura; mismos confusores de tamaño/arquitectura"
+   }
+  ]
+ },
+ {
+  "paper_id": "baevski2019effectiveness",
+  "condiciones": [
+   {
+    "id": "baevski2019effectiveness_vq",
+    "bits_revisor": "110010",
+    "evidencia_breve": "3.1: vq-wav2vec 13.5k códigos (~13.7 bits), índices con embedding aprendido (aleatorio), argmax/gumbel duro; locus no predicho (sin BERT): bits 3,4 na"
+   },
+   {
+    "id": "baevski2019effectiveness_cont",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Features continuas wav2vec"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "baevski2019effectiveness_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 3: distintos extractores/pretraining (vq-wav2vec vs wav2vec), embeddings aleatorios; entrenamiento falla"
+   },
+   {
+    "id": "baevski2019effectiveness_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1"
+   }
+  ]
+ },
+ {
+  "paper_id": "baevski2020wav2vec2",
+  "condiciones": [
+   {
+    "id": "baevski2020wav2vec2_obj_cuant",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Sec.2: PQ G=2,V=320 (~8.3 bits/libro), Gumbel duro/argmax, q_t vector de libro, InfoNCE (0)"
+   },
+   {
+    "id": "baevski2020wav2vec2_obj_cont",
+    "bits_revisor": "000000",
+    "evidencia_breve": "z continuo como objetivo, InfoNCE"
+   },
+   {
+    "id": "baevski2020wav2vec2_in_cuant",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Entrada cuantizada: q_t vector de libro, argmax hacia delante; locus no predicho (na)"
+   },
+   {
+    "id": "baevski2020wav2vec2_in_cont",
+    "bits_revisor": "000000",
+    "evidencia_breve": "z continuo como entrada"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "baevski2020wav2vec2_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4, 3 semillas, mismo setup salvo cuantización de objetivos"
+   },
+   {
+    "id": "baevski2020wav2vec2_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4, solo cuantización de objetivos con entradas cuantizadas"
+   },
+   {
+    "id": "baevski2020wav2vec2_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4, solo cuantización de entrada (objetivos cuantizados)"
+   },
+   {
+    "id": "baevski2020wav2vec2_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4, solo cuantización de entrada (objetivos continuos)"
+   }
+  ]
+ },
+ {
+  "paper_id": "boduljak2025vfmf",
+  "condiciones": [
+   {
+    "id": "boduljak2025vfmf_df",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión l2 determinista sobre features continuos"
+   },
+   {
+    "id": "boduljak2025vfmf_vfmf_best",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Flow matching muestreado sobre latentes VAE continuos; modos=1; Best-of-k"
+   },
+   {
+    "id": "boduljak2025vfmf_vfmf_mean",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Promedio de k muestras: reduce a la media condicional"
+   },
+   {
+    "id": "boduljak2025vfmf_direct_best",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Flow matching directo 3072 canales, Best-of-k"
+   },
+   {
+    "id": "boduljak2025vfmf_direct_mean",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Mean-of-k, reducción a media"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "boduljak2025vfmf_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Distancia 0 con flow matching vs regresión; otro entrenamiento/arquitectura"
+   },
+   {
+    "id": "boduljak2025vfmf_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Cambian modelo (flow matching vs regresión), protocolo Best-of-k con oráculo GT, k muestras"
+   },
+   {
+    "id": "boduljak2025vfmf_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Distancia 0; modelos distintos"
+   },
+   {
+    "id": "boduljak2025vfmf_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Best-of-k con GT múltiple; modelo y entrenamiento distintos"
+   },
+   {
+    "id": "boduljak2025vfmf_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Distancia 0; modelo distinto"
+   },
+   {
+    "id": "boduljak2025vfmf_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Modelo y protocolo distintos, k muestras"
+   },
+   {
+    "id": "boduljak2025vfmf_c7",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Modelo y protocolo Best-of-k distintos"
+   },
+   {
+    "id": "boduljak2025vfmf_c8",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Modelo y protocolo distintos"
+   },
+   {
+    "id": "boduljak2025vfmf_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Mismo modelo; solo agregación Mean vs Best-of-k (Best usa GT como oráculo)"
+   },
+   {
+    "id": "boduljak2025vfmf_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Mismo modelo; solo agregación; Best usa GT"
+   },
+   {
+    "id": "boduljak2025vfmf_c11",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Modelo y protocolo distintos"
+   },
+   {
+    "id": "boduljak2025vfmf_c12",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Mismo modelo; solo agregación; Best usa GT"
+   }
+  ]
+ },
+ {
+  "paper_id": "bruce2024genie",
+  "condiciones": [
+   {
+    "id": "bruce2024genie_lam_pixeles",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Entrada en píxeles continuos"
+   },
+   {
+    "id": "bruce2024genie_lam_tokens",
+    "bits_revisor": "110010",
+    "evidencia_breve": "Tokens VQ-VAE 1024 códigos; embedding de entrada supuesto aprendido; locus no predicho (na bits 3,4)"
+   },
+   {
+    "id": "bruce2024genie_accion_vq",
+    "bits_revisor": "100010",
+    "evidencia_breve": "LAM VQ |A|=8; dinámica recibe vector del libro (embedding aditivo); sin CE sobre la acción"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "bruce2024genie_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: tamaños distintos (2.5B vs 2.3B), una corrida"
+   },
+   {
+    "id": "bruce2024genie_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: una corrida"
+   },
+   {
+    "id": "bruce2024genie_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: tamaños distintos, resultado opuesto"
+   },
+   {
+    "id": "bruce2024genie_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: una corrida"
+   }
+  ]
+ },
+ {
+  "paper_id": "bu2025laof",
+  "condiciones": [
+   {
+    "id": "bu2025laof_continua",
+    "bits_revisor": "000000",
+    "evidencia_breve": "B.2: VAE estándar KL 1e-6, continuo"
+   },
+   {
+    "id": "bu2025laof_discreta",
+    "bits_revisor": "?00010",
+    "evidencia_breve": "B.2: VQ-VAE; tamaño de codebook no hallado; vector del libro; sin CE"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "bu2025laof_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Solo figura; varios métodos base; VAE vs VQ-VAE con otros detalles"
+   },
+   {
+    "id": "bu2025laof_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Solo figura; idem"
+   }
+  ]
+ },
+ {
+  "paper_id": "caron2020swav",
+  "condiciones": [
+   {
+    "id": "caron2020swav_soft",
+    "bits_revisor": "011000",
+    "evidencia_breve": "Códigos blandos Sinkhorn K=3000, CE, sin redondeo; no se limita bits (softmax sin redondeo)"
+   },
+   {
+    "id": "caron2020swav_hard",
+    "bits_revisor": "111010",
+    "evidencia_breve": "Apéndice C.3: Q* redondeado a one-hot (K=3000 ~11.5 bits), CE"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "caron2020swav_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 13 derecha: una corrida, diferencia 0.6 pts"
+   }
+  ]
+ },
+ {
+  "paper_id": "caron2021dino",
+  "condiciones": [
+   {
+    "id": "caron2021dino_ce",
+    "bits_revisor": "011000",
+    "evidencia_breve": "K=65536 softmax con centrado y sharpening, CE; sin redondeo"
+   },
+   {
+    "id": "caron2021dino_mse",
+    "bits_revisor": "000000",
+    "evidencia_breve": "MSE sobre salidas l2 sin softmax"
+   },
+   {
+    "id": "caron2021dino_argmax",
+    "bits_revisor": "111010",
+    "evidencia_breve": "tau_t=0 = argmax, objetivo one-hot duro, K=65536 (16 bits), CE"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "caron2021dino_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 7 filas 1 y 5: ablación de pérdida; también quita sharpening/softmax"
+   },
+   {
+    "id": "caron2021dino_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Idem c1 (Tabla 7/14)"
+   },
+   {
+    "id": "caron2021dino_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 14 filas 4 y 9 sin multi-crop"
+   },
+   {
+    "id": "caron2021dino_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Apéndice D: tau=0 posible colapso de entrenamiento más que efecto de argmax"
+   }
+  ]
+ },
+ {
+  "paper_id": "chen2025softvq",
+  "condiciones": [
+   {
+    "id": "chen2025softvq_vq",
+    "bits_revisor": "100110",
+    "evidencia_breve": "VQ vecino más cercano; SiT-L flow matching sobre latentes (modos=1); K del diccionario no verificado ≤16 bits"
+   },
+   {
+    "id": "chen2025softvq_ae",
+    "bits_revisor": "000100",
+    "evidencia_breve": "AE continuo, SiT-L flow matching"
+   },
+   {
+    "id": "chen2025softvq_soft",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Softmax blando sin redondeo, mezcla continua de codewords; KL; SiT-L flow matching"
+   },
+   {
+    "id": "chen2025softvq_tau0001",
+    "bits_revisor": "100110",
+    "evidencia_breve": "tau=0.001 casi duro aproxima vecino más cercano"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "chen2025softvq_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 3: posible alineación/KL propios de SoftVQ además de la cuantización"
+   },
+   {
+    "id": "chen2025softvq_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1"
+   },
+   {
+    "id": "chen2025softvq_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1"
+   },
+   {
+    "id": "chen2025softvq_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1"
+   },
+   {
+    "id": "chen2025softvq_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Distancia 0 (ambos continuos); cambian KL, alineación y código de aggregación"
+   },
+   {
+    "id": "chen2025softvq_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c5"
+   },
+   {
+    "id": "chen2025softvq_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 3, misma receta; solo cuantización VQ vs continuo"
+   },
+   {
+    "id": "chen2025softvq_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 6: solo cambia tau; una corrida"
+   }
+  ]
+ },
+ {
+  "paper_id": "cohen2025simulus",
+  "condiciones": [
+   {
+    "id": "cohen2025simulus_rac",
+    "bits_revisor": "001000",
+    "evidencia_breve": "HL-Gauss 128 bins, se usa la esperanza"
+   },
+   {
+    "id": "cohen2025simulus_mse",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión MSE"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "cohen2025simulus_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Figura 6: ablación de un componente; solo figura, 8 juegos"
+   },
+   {
+    "id": "cohen2025simulus_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Figura 6: ablación de un componente; solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "czech2021mcgs",
+  "condiciones": [
+   {
+    "id": "czech2021mcgs_mcgs",
+    "bits_revisor": "000011",
+    "evidencia_breve": "Sec.4: hash de transposición = igualdad exacta de estados; estados de ajedrez discretos por construcción; sin pérdida/modos del locus (na)"
+   },
+   {
+    "id": "czech2021mcgs_mcts",
+    "bits_revisor": "000010",
+    "evidencia_breve": "Árbol sin igualdad; estados discretos por construcción"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "czech2021mcgs_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Sec.4.3: reducción 30–70% como rango, sin tabla controlada; MCGS incluye otros cambios de backpropagation"
+   }
+  ]
+ },
+ {
+  "paper_id": "dhariwal2020jukebox",
+  "condiciones": [
+   {
+    "id": "dhariwal2020jukebox_vq2048",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Sec.5.4: VQ-VAE K=2048 (11 bits), decoder recibe vectores del libro; reconstrucción, locus no predicho aquí (na 3,4)"
+   },
+   {
+    "id": "dhariwal2020jukebox_vq256",
+    "bits_revisor": "100010",
+    "evidencia_breve": "K=256 (8 bits), igual"
+   },
+   {
+    "id": "dhariwal2020jukebox_continuo",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Sin cuantización, Tabla 2"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "dhariwal2020jukebox_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: mismo autoencoder, solo se quita cuantización"
+   },
+   {
+    "id": "dhariwal2020jukebox_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: mismo autoencoder, solo se quita cuantización (vs K=256)"
+   }
+  ]
+ },
+ {
+  "paper_id": "energymlip2025",
+  "condiciones": [
+   {
+    "id": "energymlip2025_base",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión L1 escalar"
+   },
+   {
+    "id": "energymlip2025_hl256",
+    "bits_revisor": "001000",
+    "evidencia_breve": "HL-Gauss 256 bins, CE; se usa la esperanza (energía escalar)"
+   },
+   {
+    "id": "energymlip2025_hl128_s025",
+    "bits_revisor": "001000",
+    "evidencia_breve": "HL-Gauss 128 bins"
+   },
+   {
+    "id": "energymlip2025_hl128_s075",
+    "bits_revisor": "001000",
+    "evidencia_breve": "HL-Gauss 128 bins"
+   },
+   {
+    "id": "energymlip2025_hl128_s200",
+    "bits_revisor": "001000",
+    "evidencia_breve": "HL-Gauss 128 bins"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "energymlip2025_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: cambia también ponderación de pérdida 0.7/0.3, temperatura softmax, σ no indicado; una corrida"
+   },
+   {
+    "id": "energymlip2025_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1 (fuerzas)"
+   },
+   {
+    "id": "energymlip2025_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1; ponderación de pérdida"
+   },
+   {
+    "id": "energymlip2025_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c3"
+   },
+   {
+    "id": "energymlip2025_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1; Neutral Organics, resultado opuesto"
+   }
+  ]
+ },
+ {
+  "paper_id": "fan2024fluid",
+  "condiciones": [
+   {
+    "id": "fan2024fluid_disc_random",
+    "bits_revisor": "111110",
+    "evidencia_breve": "VQGAN 8192 (13 bits), embedding reusado, CE, muestreo categórico"
+   },
+   {
+    "id": "fan2024fluid_disc_raster",
+    "bits_revisor": "111110",
+    "evidencia_breve": "Igual con orden raster"
+   },
+   {
+    "id": "fan2024fluid_cont_random",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Tokens continuos VAE, cabeza de difusión (modos=1)"
+   },
+   {
+    "id": "fan2024fluid_cont_raster",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Igual con orden raster"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "fan2024fluid_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.6: tokenizadores distintos (VQGAN vs SD-VAE), cabeza distinta, tamaños; solo figura"
+   },
+   {
+    "id": "fan2024fluid_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Idem c1"
+   },
+   {
+    "id": "fan2024fluid_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.9 cualitativa; tokenizadores distintos"
+   },
+   {
+    "id": "fan2024fluid_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.4: tokenizadores distintos, reconstrucción sin predictor"
+   }
+  ]
+ },
+ {
+  "paper_id": "farebrother2024",
+  "condiciones": [
+   {
+    "id": "farebrother2024_mse",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión MSE sobre Q escalar"
+   },
+   {
+    "id": "farebrother2024_hlgauss",
+    "bits_revisor": "001000",
+    "evidencia_breve": "HL-Gauss CE; Q=esperanza"
+   },
+   {
+    "id": "farebrother2024_twohot",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Two-hot CE; Q=esperanza"
+   },
+   {
+    "id": "farebrother2024_c51",
+    "bits_revisor": "001000",
+    "evidencia_breve": "C51 CE; Q=esperanza"
+   },
+   {
+    "id": "farebrother2024_mse_softmax",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Softmax sobre bins con MSE, Q=esperanza"
+   },
+   {
+    "id": "farebrother2024_onehot",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Objetivo one-hot CE sobre bins; se asume valor por esperanza (dudoso: redondeo del objetivo)"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "farebrother2024_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: solo cambia la pérdida, 5 semillas"
+   },
+   {
+    "id": "farebrother2024_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: solo pérdida"
+   },
+   {
+    "id": "farebrother2024_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: solo pérdida"
+   },
+   {
+    "id": "farebrother2024_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: C51 vs MSE; C51 además cambia Bellman distribucional"
+   },
+   {
+    "id": "farebrother2024_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Distancia 0; C51 difiere en operador de Bellman/proyección"
+   },
+   {
+    "id": "farebrother2024_c6",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.5: solo pérdida, con MoE"
+   },
+   {
+    "id": "farebrother2024_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.6: solo pérdida; escalado de redes"
+   },
+   {
+    "id": "farebrother2024_c8",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Valor de C51 tomado de Kumar et al. 2023, otro setup"
+   },
+   {
+    "id": "farebrother2024_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.8: solo pérdida"
+   },
+   {
+    "id": "farebrother2024_c10",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Comparación con resultado de Ruoss et al. 2024 y distancia 0"
+   },
+   {
+    "id": "farebrother2024_c11",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.10: solo pérdida"
+   },
+   {
+    "id": "farebrother2024_c12",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Figs.11-12: solo cambia pérdida en misma parametrización; distancia 0 en mis bits"
+   },
+   {
+    "id": "farebrother2024_c13",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Figs.11-12: solo pérdida"
+   },
+   {
+    "id": "farebrother2024_c14",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.15: solo pérdida"
+   },
+   {
+    "id": "farebrother2024_c15",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.18: solo pérdida"
+   }
+  ]
+ },
+ {
+  "paper_id": "fifty2025rotation",
+  "condiciones": [
+   {
+    "id": "fifty2025rotation_ste",
+    "bits_revisor": "100010",
+    "evidencia_breve": "VQ vecino más cercano, K 1024-16384; decoder recibe vectores del libro; locus no predicho"
+   },
+   {
+    "id": "fifty2025rotation_rot",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Forward idéntico al STE; solo cambia el gradiente"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "fu2018dorn",
+  "condiciones": [
+   {
+    "id": "fu2018dorn_mccud",
+    "bits_revisor": "101010",
+    "evidencia_breve": "Tabla 5: CE sobre bins de profundidad, salida = bin argmax (redondeo); locus final, no entregado (geometría na)"
+   },
+   {
+    "id": "fu2018dorn_mse",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión MSE en espacio log"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "fu2018dorn_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 5: misma arquitectura base; cambia solo regresión vs clasificación MCC-UD"
+   },
+   {
+    "id": "fu2018dorn_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 5: idem"
+   }
+  ]
+ },
+ {
+  "paper_id": "garrido2026",
+  "condiciones": [
+   {
+    "id": "garrido2026_sparse",
+    "bits_revisor": "100000",
+    "evidencia_breve": "Acción continua con esparsidad L1+VCM, varía λ1 (control de capacidad)"
+   },
+   {
+    "id": "garrido2026_noisy",
+    "bits_revisor": "100000",
+    "evidencia_breve": "Ruido VAE con KL con β barrido para regular capacidad"
+   },
+   {
+    "id": "garrido2026_vq",
+    "bits_revisor": "100010",
+    "evidencia_breve": "VQ |C| 16-32768 (≤15 bits), vector del libro, sin CE; redondeo duro"
+   },
+   {
+    "id": "garrido2026_sin_restriccion",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Acción continua sin regularización"
+   },
+   {
+    "id": "garrido2026_sin_condicionamiento",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Sin acción latente (versión trivial)"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "garrido2026_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: mismo setup, solo regularización de información; solo figura"
+   },
+   {
+    "id": "garrido2026_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.4: capacidades no igualadas, VQ difiere en arquitectura/entrenamiento; solo figura"
+   },
+   {
+    "id": "garrido2026_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.4: idem"
+   },
+   {
+    "id": "garrido2026_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: capacidad no emparejada exactamente; una corrida"
+   },
+   {
+    "id": "garrido2026_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: idem"
+   },
+   {
+    "id": "garrido2026_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: idem"
+   },
+   {
+    "id": "garrido2026_c7",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla S1: diferencias pequeñas, una corrida"
+   },
+   {
+    "id": "garrido2026_c8",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla S1: una corrida"
+   },
+   {
+    "id": "garrido2026_c9",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla S1: una corrida"
+   },
+   {
+    "id": "garrido2026_c10",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla S2: una corrida"
+   },
+   {
+    "id": "garrido2026_c11",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla S1: una corrida"
+   }
+  ]
+ },
+ {
+  "paper_id": "ghahremani2018age",
+  "condiciones": [
+   {
+    "id": "ghahremani2018age_cls",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Sec.2.1: softmax sobre bins de edad, CE; estimador asumido por esperanza (no explícito)"
+   },
+   {
+    "id": "ghahremani2018age_reg",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión MSE"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "ghahremani2018age_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: misma red, solo cambian pesos de pérdida; escala del MSE distinta"
+   }
+  ]
+ },
+ {
+  "paper_id": "gilles2021home",
+  "condiciones": [
+   {
+    "id": "gilles2021home_heatmap",
+    "bits_revisor": "001110",
+    "evidencia_breve": "Sec.III: heatmap con pixel-wise focal loss, se muestrean K ubicaciones finitas (multimodal)"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "girase2021loki",
+  "condiciones": [
+   {
+    "id": "girase2021loki_ours",
+    "bits_revisor": "000100",
+    "evidencia_breve": "CVAE gaussiano (MSE+KL) con muestreo best-of-N; intención con CE aparte; locus objetivo/meta"
+   }
+  ],
+  "comparaciones_piezas": []
+ },
+ {
+  "paper_id": "guo2021softthenhard",
+  "condiciones": [
+   {
+    "id": "guo2021softthenhard_hard",
+    "bits_revisor": "000010",
+    "evidencia_breve": "Redondeo duro entero (no acotado) de latentes; sin cuello explícito"
+   },
+   {
+    "id": "guo2021softthenhard_soft",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Cuantización suave (ruido uniforme aditivo) también en prueba (Fig.6 diagnóstico)"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "guo2021softthenhard_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Apéndice Tabla 2: mismo modelo, solo suave vs duro en test; brecha"
+   },
+   {
+    "id": "guo2021softthenhard_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Apéndice Tabla 2: idem baseline 2"
+   }
+  ]
+ },
+ {
+  "paper_id": "hafner2021dreamerv2",
+  "condiciones": [
+   {
+    "id": "hafner2021dreamerv2_cat",
+    "bits_revisor": "111110",
+    "evidencia_breve": "32x32 categóricas (5 bits c/u), multi-one-hot, KL categórico, muestreo"
+   },
+   {
+    "id": "hafner2021dreamerv2_gauss",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Gaussiana diagonal, KL gaussiano"
+   },
+   {
+    "id": "hafner2021dreamerv2_cat_nokl",
+    "bits_revisor": "111110",
+    "evidencia_breve": "Categórica sin KL balancing; sigue KL categórico"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "hafner2021dreamerv2_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: cambia también estimador (ST vs reparam.); versión anterior; ablación única"
+   },
+   {
+    "id": "hafner2021dreamerv2_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: idem"
+   },
+   {
+    "id": "hafner2021dreamerv2_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.G.1: idem; estimador de gradiente confuso"
+   }
+  ]
+ },
+ {
+  "paper_id": "hafner2025dreamerv3",
+  "condiciones": [
+   {
+    "id": "hafner2025dreamerv3_twohot",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Symexp two-hot CE; lectura por esperanza"
+   },
+   {
+    "id": "hafner2025dreamerv3_huber",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión Huber"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "hafner2025dreamerv3_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.6a: ablación de un componente, mismas demás configuraciones; solo figura"
+   },
+   {
+    "id": "hafner2025dreamerv3_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.17: idem por tarea"
+   }
+  ]
+ }
+]

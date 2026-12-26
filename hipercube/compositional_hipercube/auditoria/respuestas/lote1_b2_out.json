@@ -1,0 +1,1901 @@
+[
+ {
+  "paper_id": "hansen2024tdmpc2",
+  "condiciones": [
+   {
+    "id": "hansen2024tdmpc2_regr_discreta",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Sec.3: soft CE 101 bins, valor decodificado como esperanza"
+   },
+   {
+    "id": "hansen2024tdmpc2_regr_continua",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión continua"
+   },
+   {
+    "id": "hansen2024tdmpc2_estado_sinnorm",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Latente sin normalización, continuo"
+   },
+   {
+    "id": "hansen2024tdmpc2_estado_simnorm",
+    "bits_revisor": "010000",
+    "evidencia_breve": "SimNorm: softmax por grupos V=8 (símplex), sin redondeo, MSE latente"
+   },
+   {
+    "id": "hansen2024tdmpc2_estado_ln_simnorm",
+    "bits_revisor": "010000",
+    "evidencia_breve": "LN+SimNorm: símplex sin redondeo"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "hansen2024tdmpc2_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: ablación de un componente; 80 tareas"
+   },
+   {
+    "id": "hansen2024tdmpc2_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: curvas 3 semillas, solo figura"
+   },
+   {
+    "id": "hansen2024tdmpc2_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: SimNorm vs sin norm, mismo resto"
+   },
+   {
+    "id": "hansen2024tdmpc2_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.9: LN+SimNorm vs sin norm: cambia también LayerNorm"
+   }
+  ]
+ },
+ {
+  "paper_id": "hauri2021",
+  "condiciones": [
+   {
+    "id": "hauri2021_mbt4l",
+    "bits_revisor": "000100",
+    "evidencia_breve": "3.2: M=4 trayectorias con probabilidades y pérdida multimodal best-of (asignación dura); regresión de la trayectoria"
+   },
+   {
+    "id": "hauri2021_mbt1",
+    "bits_revisor": "000000",
+    "evidencia_breve": "M=1 unimodal"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "hauri2021_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: cambia también función de distancia l; una corrida"
+   },
+   {
+    "id": "hauri2021_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: idem"
+   }
+  ]
+ },
+ {
+  "paper_id": "imani2018",
+  "condiciones": [
+   {
+    "id": "imani2018_l2",
+    "bits_revisor": "000000",
+    "evidencia_breve": "L2 escalar"
+   },
+   {
+    "id": "imani2018_hlgauss",
+    "bits_revisor": "001000",
+    "evidencia_breve": "HL-Gauss 100 bins CE, predicción = esperanza"
+   },
+   {
+    "id": "imani2018_onebin",
+    "bits_revisor": "001000",
+    "evidencia_breve": "CE objetivo Dirac sobre 100 bins, predicción = esperanza"
+   },
+   {
+    "id": "imani2018_hluniform",
+    "bits_revisor": "001000",
+    "evidencia_breve": "CE objetivo mezcla delta/uniforme, esperanza"
+   },
+   {
+    "id": "imani2018_l2softmax",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Softmax sobre bins con L2 sobre esperanza"
+   },
+   {
+    "id": "imani2018_mdn",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Mezcla gaussiana, predicción = media, NLL gaussiano"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "imani2018_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: misma red, solo pérdida; 5 corridas"
+   },
+   {
+    "id": "imani2018_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: solo pérdida"
+   },
+   {
+    "id": "imani2018_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 6: solo pérdida"
+   },
+   {
+    "id": "imani2018_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo pérdida/objetivo"
+   },
+   {
+    "id": "imani2018_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo objetivo (Gauss vs Dirac); distancia 0"
+   },
+   {
+    "id": "imani2018_c6",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: idem c5"
+   },
+   {
+    "id": "imani2018_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 6: idem c5"
+   },
+   {
+    "id": "imani2018_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo objetivo"
+   },
+   {
+    "id": "imani2018_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo pérdida CE vs L2 con misma parametrización softmax"
+   },
+   {
+    "id": "imani2018_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo parametrización softmax; distancia 0"
+   },
+   {
+    "id": "imani2018_c11",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: representación fija; solo pérdida"
+   },
+   {
+    "id": "imani2018_c12",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: MDN cambia familia de salida y número de componentes; distancia 0"
+   },
+   {
+    "id": "imani2018_c13",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.1: barrido de bins y σ; solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "imani2024histloss",
+  "condiciones": [
+   {
+    "id": "imani2024histloss_l2",
+    "bits_revisor": "000000",
+    "evidencia_breve": "L2 escalar"
+   },
+   {
+    "id": "imani2024histloss_hlgauss",
+    "bits_revisor": "001000",
+    "evidencia_breve": "HL-Gauss 100 bins CE, predicción = esperanza"
+   },
+   {
+    "id": "imani2024histloss_hlonebin",
+    "bits_revisor": "001000",
+    "evidencia_breve": "CE objetivo Dirac sobre 100 bins, esperanza"
+   },
+   {
+    "id": "imani2024histloss_hlprojected",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Objetivo two-hot proyectado, CE"
+   },
+   {
+    "id": "imani2024histloss_l2softmax",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Softmax sobre bins con L2 sobre esperanza"
+   },
+   {
+    "id": "imani2024histloss_mdn",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Mezcla gaussiana, predicción = media, NLL gaussiano"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "imani2024histloss_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo pérdida; 5 corridas"
+   },
+   {
+    "id": "imani2024histloss_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 7: solo pérdida"
+   },
+   {
+    "id": "imani2024histloss_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 7: solo pérdida"
+   },
+   {
+    "id": "imani2024histloss_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 7: solo pérdida"
+   },
+   {
+    "id": "imani2024histloss_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo pérdida (L2 vs CE) con misma parametrización"
+   },
+   {
+    "id": "imani2024histloss_c6",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 7: idem"
+   },
+   {
+    "id": "imani2024histloss_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 7: idem"
+   },
+   {
+    "id": "imani2024histloss_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 7: idem"
+   },
+   {
+    "id": "imani2024histloss_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1/2: solo objetivo (Dirac vs Gauss); distancia 0"
+   },
+   {
+    "id": "imani2024histloss_c10",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: MDN distinto; distancia 0"
+   },
+   {
+    "id": "imani2024histloss_c11",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: solo pérdida, series temporales"
+   },
+   {
+    "id": "imani2024histloss_c12",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: solo pérdida; IC amplios"
+   },
+   {
+    "id": "imani2024histloss_c13",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: solo pérdida"
+   },
+   {
+    "id": "imani2024histloss_c14",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: solo pérdida; el resultado favorece a L2"
+   },
+   {
+    "id": "imani2024histloss_c15",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.11: solo pérdida; solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "li2024mar",
+  "condiciones": [
+   {
+    "id": "li2024mar_vq_ce",
+    "bits_revisor": "111110",
+    "evidencia_breve": "Sec.3.1: VQ-16 K=16384 (14 bits), clasificador K-vías, CE, muestreo con temperatura"
+   },
+   {
+    "id": "li2024mar_vq_diff",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Sec.5.1: latente continuo previo a VQ, pérdida de difusión (modos=1)"
+   },
+   {
+    "id": "li2024mar_kl_diff",
+    "bits_revisor": "000100",
+    "evidencia_breve": "KL-16 continuo con pérdida de difusión"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "li2024mar_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: tokenizadores distintos (VQ-16 vs KL-16) además de pérdida"
+   },
+   {
+    "id": "li2024mar_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2/1: mismo tokenizador VQ-16, solo pérdida CE vs difusión"
+   },
+   {
+    "id": "li2024mar_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: cambia tokenizador (rFID 5.87 vs 1.43); distancia 0"
+   },
+   {
+    "id": "li2024mar_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: tokenizadores distintos; diferencia mínima"
+   },
+   {
+    "id": "li2024mar_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: tokenizadores distintos"
+   },
+   {
+    "id": "li2024mar_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: tokenizadores distintos"
+   }
+  ]
+ },
+ {
+  "paper_id": "li2026dreamersac",
+  "condiciones": [
+   {
+    "id": "li2026dreamersac_categorico",
+    "bits_revisor": "111110",
+    "evidencia_breve": "32x32 categóricas, KL categórico, prior muestreada en rollouts"
+   },
+   {
+    "id": "li2026dreamersac_gaussiano",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Latente gaussiano continuo (A8)"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "li2026dreamersac_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: A3 vs A8; estimador de gradiente (ST vs reparam.) cambia; una corrida"
+   }
+  ]
+ },
+ {
+  "paper_id": "liang2025clam",
+  "condiciones": [
+   {
+    "id": "liang2025clam_disc",
+    "bits_revisor": "100010",
+    "evidencia_breve": "VQ estilo LAPO (K pequeño no verificado); vector del libro; sin CE"
+   },
+   {
+    "id": "liang2025clam_disc_jt",
+    "bits_revisor": "100010",
+    "evidencia_breve": "VQ con decodificador conjunto"
+   },
+   {
+    "id": "liang2025clam_cont",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Continua dim 16 sin cuello explícito"
+   },
+   {
+    "id": "liang2025clam_cont_jt",
+    "bits_revisor": "000000",
+    "evidencia_breve": "CLAM continuo con decodificador conjunto"
+   },
+   {
+    "id": "liang2025clam_lapo",
+    "bits_revisor": "100010",
+    "evidencia_breve": "LAPO: VQ"
+   },
+   {
+    "id": "liang2025clam_mlpclam",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Continua con MLP"
+   },
+   {
+    "id": "liang2025clam_stvivit",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Continua espacio-temporal"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "liang2025clam_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla II: mismo marco, solo latente continuo vs discreto, sin JT"
+   },
+   {
+    "id": "liang2025clam_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla II: solo latente, con JT"
+   },
+   {
+    "id": "liang2025clam_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla II col. Shelf Place"
+   },
+   {
+    "id": "liang2025clam_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla II col. Bin Pick"
+   },
+   {
+    "id": "liang2025clam_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.2: método distinto (ST-ViViT-CLAM vs LAPO), arquitecturas y entrenamiento distintos"
+   },
+   {
+    "id": "liang2025clam_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: métodos distintos"
+   }
+  ]
+ },
+ {
+  "paper_id": "lin2026ifsq",
+  "condiciones": [
+   {
+    "id": "lin2026ifsq_ae_dit",
+    "bits_revisor": "000100",
+    "evidencia_breve": "AE continuo + DiT (modos=1 por difusión)"
+   },
+   {
+    "id": "lin2026ifsq_fsq4_dit",
+    "bits_revisor": "100110",
+    "evidencia_breve": "FSQ 4 bits/dim, retícula redondeada, DiT sobre niveles"
+   },
+   {
+    "id": "lin2026ifsq_ifsq4_dit",
+    "bits_revisor": "100110",
+    "evidencia_breve": "iFSQ 4 bits/dim"
+   },
+   {
+    "id": "lin2026ifsq_ifsq2_dit",
+    "bits_revisor": "100110",
+    "evidencia_breve": "iFSQ 2 bits/dim"
+   },
+   {
+    "id": "lin2026ifsq_ifsq3_dit",
+    "bits_revisor": "100110",
+    "evidencia_breve": "iFSQ 3 bits/dim"
+   },
+   {
+    "id": "lin2026ifsq_ifsq5_dit",
+    "bits_revisor": "100110",
+    "evidencia_breve": "iFSQ 5 bits/dim"
+   },
+   {
+    "id": "lin2026ifsq_ifsq8_dit",
+    "bits_revisor": "100110",
+    "evidencia_breve": "iFSQ 8 bits/dim (≤16 por canal)"
+   },
+   {
+    "id": "lin2026ifsq_vq14_d4_llamagen",
+    "bits_revisor": "111110",
+    "evidencia_breve": "VQ 16384 (14 bits), AR CE sobre índices, muestreo"
+   },
+   {
+    "id": "lin2026ifsq_vq14_d8_llamagen",
+    "bits_revisor": "111110",
+    "evidencia_breve": "VQ 16384, dim 8"
+   },
+   {
+    "id": "lin2026ifsq_fsq2_d4_llamagen",
+    "bits_revisor": "111110",
+    "evidencia_breve": "FSQ 2 bits x4 = 8 bits por token, AR sobre índice"
+   },
+   {
+    "id": "lin2026ifsq_ifsq2_d4_llamagen",
+    "bits_revisor": "111110",
+    "evidencia_breve": "iFSQ 8 bits/token"
+   },
+   {
+    "id": "lin2026ifsq_ifsq3_d4_llamagen",
+    "bits_revisor": "111110",
+    "evidencia_breve": "iFSQ 12 bits/token"
+   },
+   {
+    "id": "lin2026ifsq_ifsq4_d4_llamagen",
+    "bits_revisor": "111110",
+    "evidencia_breve": "iFSQ 16 bits/token"
+   },
+   {
+    "id": "lin2026ifsq_ifsq5_d4_llamagen",
+    "bits_revisor": "011110",
+    "evidencia_breve": "iFSQ 20 bits/token >16"
+   },
+   {
+    "id": "lin2026ifsq_ifsq6_d4_llamagen",
+    "bits_revisor": "011110",
+    "evidencia_breve": "iFSQ 24 bits/token >16"
+   },
+   {
+    "id": "lin2026ifsq_ifsq2_d8_llamagen",
+    "bits_revisor": "111110",
+    "evidencia_breve": "iFSQ 16 bits/token"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "lin2026ifsq_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: mismo DiT-L/2, solo tokenizador AE vs iFSQ"
+   },
+   {
+    "id": "lin2026ifsq_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo AE vs FSQ"
+   },
+   {
+    "id": "lin2026ifsq_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo activación FSQ vs iFSQ; distancia 0"
+   },
+   {
+    "id": "lin2026ifsq_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: solo nº de bits; distancia 0"
+   },
+   {
+    "id": "lin2026ifsq_c6",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: AE vs iFSQ 8 bits"
+   },
+   {
+    "id": "lin2026ifsq_c7",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: VQ 14 bits vs iFSQ 8 bits; tokenizadores entrenados aparte, bits no igualados"
+   },
+   {
+    "id": "lin2026ifsq_c8",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: idem con dim 8"
+   },
+   {
+    "id": "lin2026ifsq_c9",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: VQ vs FSQ; bits/token no igualados"
+   },
+   {
+    "id": "lin2026ifsq_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: solo activación; distancia 0"
+   },
+   {
+    "id": "lin2026ifsq_c12",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: solo bits (12 vs 20 por token)"
+   },
+   {
+    "id": "lin2026ifsq_c13",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: solo bits (8 vs 24)"
+   },
+   {
+    "id": "lin2026ifsq_c14",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: solo dimensión; bits por token 8 vs 16, ambos ≤16"
+   },
+   {
+    "id": "lin2026ifsq_c15",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.4: modelos generativos distintos (DiT vs LlamaGen), solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "lin2026latentactionsupervision",
+  "condiciones": [
+   {
+    "id": "lin2026latentactionsupervision_direct_disc",
+    "bits_revisor": "101000",
+    "evidencia_breve": "VQ K=16, CE auxiliar; el token no se propaga en inferencia (geometría y redondeo na)"
+   },
+   {
+    "id": "lin2026latentactionsupervision_direct_cont",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión MSE del embedding"
+   },
+   {
+    "id": "lin2026latentactionsupervision_tok_disc",
+    "bits_revisor": "101000",
+    "evidencia_breve": "VQ K=256, CE auxiliar; no se propaga"
+   },
+   {
+    "id": "lin2026latentactionsupervision_tok_cont",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión MSE"
+   },
+   {
+    "id": "lin2026latentactionsupervision_align",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Coseno sobre el embedding continuo"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "lin2026latentactionsupervision_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: solo cambia discreto vs continuo; una corrida"
+   },
+   {
+    "id": "lin2026latentactionsupervision_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: idem"
+   },
+   {
+    "id": "lin2026latentactionsupervision_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1/5: arquitectura distinta (supervisión explícita vs alineación implícita en capa 17); diferencia 0.1"
+   }
+  ]
+ },
+ {
+  "paper_id": "liu2023etmvsnet",
+  "condiciones": [
+   {
+    "id": "liu2023etmvsnet_ce",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Sec.4.3: CE sobre hipótesis de profundidad; lectura por esperanza no verificada"
+   },
+   {
+    "id": "liu2023etmvsnet_l1",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión L1"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "liu2023etmvsnet_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla A5: una corrida, diferencia 0.015 mm"
+   }
+  ]
+ },
+ {
+  "paper_id": "lpwm2026",
+  "condiciones": [
+   {
+    "id": "lpwm2026_lpwm",
+    "bits_revisor": "100000",
+    "evidencia_breve": "RDMReg Laplace + (Rep)ReLU: esparsidad impuesta (28-63% activas); regresión"
+   },
+   {
+    "id": "lpwm2026_lpwm_tj",
+    "bits_revisor": "100000",
+    "evidencia_breve": "LpWM + TJ, igual"
+   },
+   {
+    "id": "lpwm2026_lewm",
+    "bits_revisor": "000000",
+    "evidencia_breve": "SIGReg gaussiano, denso"
+   },
+   {
+    "id": "lpwm2026_vicreg",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VICReg denso"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "lpwm2026_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.1b: barrido de predictor y D; regularizador y activación cambian juntos"
+   },
+   {
+    "id": "lpwm2026_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.1b: idem"
+   },
+   {
+    "id": "lpwm2026_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.1b: idem"
+   },
+   {
+    "id": "lpwm2026_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.1b: idem"
+   },
+   {
+    "id": "lpwm2026_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.1b: idem"
+   },
+   {
+    "id": "lpwm2026_c6",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3a: idem"
+   },
+   {
+    "id": "lpwm2026_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3b: idem vs VICReg"
+   },
+   {
+    "id": "lpwm2026_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: 3 semillas, mismo setup"
+   },
+   {
+    "id": "lpwm2026_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4"
+   },
+   {
+    "id": "lpwm2026_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4"
+   },
+   {
+    "id": "lpwm2026_c11",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4"
+   },
+   {
+    "id": "lpwm2026_c12",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 4: valores idénticos; sin diferencia"
+   },
+   {
+    "id": "lpwm2026_c13",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.2c: solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "macfarlane2026nli",
+  "condiciones": [
+   {
+    "id": "macfarlane2026nli_nli",
+    "bits_revisor": "110100",
+    "evidencia_breve": "Tabla 4: K=512 (9 bits), Gumbel-Softmax sin ST re-embebido con E_v, ruido Gumbel (muestreo); soft sin redondeo; locus no predicho (bit 3 na)"
+   },
+   {
+    "id": "macfarlane2026nli_lpn",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Latente continuo VAE beta=1e-3"
+   },
+   {
+    "id": "macfarlane2026nli_dlpn",
+    "bits_revisor": "110100",
+    "evidencia_breve": "Tokens Gumbel-Softmax con codebook compartido, antepuestos al decoder; K supuesto igual"
+   },
+   {
+    "id": "macfarlane2026nli_sin_gumbel_inductor",
+    "bits_revisor": "110000",
+    "evidencia_breve": "Distribución sobre código sin ruido Gumbel (sec.4.3)"
+   },
+   {
+    "id": "macfarlane2026nli_sin_programa_discreto",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Ablación no definida; se asume representación continua"
+   },
+   {
+    "id": "macfarlane2026nli_sin_recurrencia",
+    "bits_revisor": "110100",
+    "evidencia_breve": "Programa igual que base; cambia la ejecución"
+   },
+   {
+    "id": "macfarlane2026nli_sin_skip",
+    "bits_revisor": "110100",
+    "evidencia_breve": "Programa igual; sin token skip"
+   },
+   {
+    "id": "macfarlane2026nli_sin_perdida_encoder",
+    "bits_revisor": "110100",
+    "evidencia_breve": "Programa igual; sin L_reg"
+   },
+   {
+    "id": "macfarlane2026nli_interp",
+    "bits_revisor": "111100",
+    "evidencia_breve": "Alg.1: distribución sobre tokens de salida, Gumbel, re-embebida E_io; vocabulario IO pequeño supuesto; CE final"
+   },
+   {
+    "id": "macfarlane2026nli_interp_sin_gumbel",
+    "bits_revisor": "111000",
+    "evidencia_breve": "Sin ruido Gumbel"
+   },
+   {
+    "id": "macfarlane2026nli_interp_sin_capa_discreta",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Ablación no definida; se asume continuo"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "macfarlane2026nli_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: arquitecturas distintas (intérprete recurrente vs monolítico)"
+   },
+   {
+    "id": "macfarlane2026nli_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: D-LPN sin intérprete recurrente; cambian ejecución y arquitectura"
+   },
+   {
+    "id": "macfarlane2026nli_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: sin búsqueda; arquitecturas distintas"
+   },
+   {
+    "id": "macfarlane2026nli_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: arquitecturas distintas; resultados ≈0"
+   },
+   {
+    "id": "macfarlane2026nli_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: ablación de ruido Gumbel del inductor; 3 semillas"
+   },
+   {
+    "id": "macfarlane2026nli_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.3: ablación no definida en el paper"
+   },
+   {
+    "id": "macfarlane2026nli_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: quitar recurrencia; distancia 0 en mis bits"
+   },
+   {
+    "id": "macfarlane2026nli_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: quitar token skip; distancia 0"
+   },
+   {
+    "id": "macfarlane2026nli_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: quitar L_reg; distancia 0"
+   },
+   {
+    "id": "macfarlane2026nli_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: ablación Gumbel del intérprete"
+   },
+   {
+    "id": "macfarlane2026nli_c11",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.3: ablación no definida en el paper"
+   }
+  ]
+ },
+ {
+  "paper_id": "makhzani2013ksparse",
+  "condiciones": [
+   {
+    "id": "makhzani2013ksparse_ksparse",
+    "bits_revisor": "100000",
+    "evidencia_breve": "Top-k impone esparsidad explícita; reconstrucción MSE"
+   },
+   {
+    "id": "makhzani2013ksparse_dae",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Denoising AE denso"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "makhzani2013ksparse_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 3: regularización distinta (top-k vs ruido de entrada), una corrida, diferencia pequeña"
+   },
+   {
+    "id": "makhzani2013ksparse_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 4: idem; 7.8 vs 7.9"
+   }
+  ]
+ },
+ {
+  "paper_id": "mao2022",
+  "condiciones": [
+   {
+    "id": "mao2022_pixel",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Tokens de parche continuos"
+   },
+   {
+    "id": "mao2022_discrete_only",
+    "bits_revisor": "100010",
+    "evidencia_breve": "VQGAN K=1024, embedding = vector del codebook congelado (geometría 0); locus no predicho (na 3,4)"
+   },
+   {
+    "id": "mao2022_discrete_pixel",
+    "bits_revisor": "?00010",
+    "evidencia_breve": "Discreto + píxel continuo 32 dim: capacidad dudosa por la vía continua"
+   },
+   {
+    "id": "mao2022_gc_cnn",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Vector continuo global CNN + píxel"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "mao2022_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: el token discreto viene de un VQGAN preentrenado (parámetros/datos extra)"
+   },
+   {
+    "id": "mao2022_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "mao2022_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "mao2022_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: idem; resultado opuesto"
+   },
+   {
+    "id": "mao2022_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "mao2022_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: idem; diferencia mínima"
+   },
+   {
+    "id": "mao2022_c7",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "mao2022_c8",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "mao2022_c9",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: idem, ImageNet-21K"
+   },
+   {
+    "id": "mao2022_c10",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: idem"
+   },
+   {
+    "id": "mao2022_c11",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 8: control con misma arquitectura CNN, solo token discreto vs vector continuo"
+   },
+   {
+    "id": "mao2022_c12",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 8: idem"
+   },
+   {
+    "id": "mao2022_c13",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 8: dimensión de píxel varía"
+   },
+   {
+    "id": "mao2022_c14",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: solo dimensión de píxel 0 vs 32"
+   }
+  ]
+ },
+ {
+  "paper_id": "mentzer2024fsq",
+  "condiciones": [
+   {
+    "id": "mentzer2024fsq_maskgit_vq",
+    "bits_revisor": "111110",
+    "evidencia_breve": "VQ K≤2^16, Stage II masked transformer sobre índices (embedding, CE, muestreo)"
+   },
+   {
+    "id": "mentzer2024fsq_maskgit_fsq",
+    "bits_revisor": "111110",
+    "evidencia_breve": "FSQ round(f(z)) con STE; índices a Stage II igual"
+   },
+   {
+    "id": "mentzer2024fsq_uvim_vq",
+    "bits_revisor": "111110",
+    "evidencia_breve": "VQ 4096 códigos, Stage II AR sobre índices"
+   },
+   {
+    "id": "mentzer2024fsq_uvim_fsq",
+    "bits_revisor": "111110",
+    "evidencia_breve": "FSQ L=[7,5,5,5,5]=4375 códigos, Stage II igual"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "mentzer2024fsq_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3a: solo cambia cuantizador VQ vs FSQ (barrido |C|); distancia 0 en mis bits"
+   },
+   {
+    "id": "mentzer2024fsq_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3b: idem"
+   },
+   {
+    "id": "mentzer2024fsq_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3c: uso del diccionario; idem"
+   },
+   {
+    "id": "mentzer2024fsq_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3d: idem"
+   },
+   {
+    "id": "mentzer2024fsq_c7",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.4: CFG distinto por modelo (0.1 vs 0.2); diferencia mínima, una corrida"
+   },
+   {
+    "id": "mentzer2024fsq_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: uso de código 81% vs 100%; |C| 1024 vs 1000"
+   },
+   {
+    "id": "mentzer2024fsq_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: solo cuantizador; 3 entrenamientos Stage II"
+   },
+   {
+    "id": "mentzer2024fsq_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: idem"
+   },
+   {
+    "id": "mentzer2024fsq_c11",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 2: idem"
+   },
+   {
+    "id": "mentzer2024fsq_c12",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: VQ sin code splitting/contexto distinto; trucos del VQ"
+   },
+   {
+    "id": "mentzer2024fsq_c13",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: VQ con uso 0.78% (colapso, sin splitting)"
+   }
+  ]
+ },
+ {
+  "paper_id": "meo2025gitstorm",
+  "condiciones": [
+   {
+    "id": "meo2025gitstorm_onehot32x32",
+    "bits_revisor": "111110",
+    "evidencia_breve": "Apéndice E.3: 32x32 categóricas one-hot, KL categórico, muestreo"
+   },
+   {
+    "id": "meo2025gitstorm_vqvae32x32",
+    "bits_revisor": "1???10",
+    "evidencia_breve": "VQ de 32 entradas (5 bits), vecino más cercano; entrega, pérdida del prior y muestreo no descritos"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "meo2025gitstorm_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 7: sin semillas ni métrica nombrada; VQ obtiene 0 (posible fallo de entrenamiento)"
+   },
+   {
+    "id": "meo2025gitstorm_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 7: idem"
+   },
+   {
+    "id": "meo2025gitstorm_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 7: idem"
+   }
+  ]
+ },
+ {
+  "paper_id": "meyer2024",
+  "condiciones": [
+   {
+    "id": "meyer2024_wm_onehot",
+    "bits_revisor": "111010",
+    "evidencia_breve": "Fig.11/§3.2.3: multi-one-hot VQ, CE, argmax y one-hot en cada paso del rollout"
+   },
+   {
+    "id": "meyer2024_wm_quantizado",
+    "bits_revisor": "1000?0",
+    "evidencia_breve": "Vectores del diccionario con MSE; si los rollouts proyectan al libro no se dice"
+   },
+   {
+    "id": "meyer2024_wm_denso",
+    "bits_revisor": "000000",
+    "evidencia_breve": "AE denso, MSE"
+   },
+   {
+    "id": "meyer2024_wm_fta",
+    "bits_revisor": "100000",
+    "evidencia_breve": "FTA: esparsidad impuesta continua, MSE"
+   },
+   {
+    "id": "meyer2024_rl_vq",
+    "bits_revisor": "110010",
+    "evidencia_breve": "PPO sobre multi-one-hot de VQ-VAE; locus no predicho (na 3,4)"
+   },
+   {
+    "id": "meyer2024_rl_fta",
+    "bits_revisor": "100000",
+    "evidencia_breve": "Esparso FTA continuo"
+   },
+   {
+    "id": "meyer2024_rl_denso",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Latente denso"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "meyer2024_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: mismo VQ-VAE; cambian geometría y pérdida (distancia 2-3)"
+   },
+   {
+    "id": "meyer2024_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.2: AE de misma arquitectura salvo capa latente; varias piezas cambian a la vez"
+   },
+   {
+    "id": "meyer2024_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.2: solo capa latente (FTA vs denso)"
+   },
+   {
+    "id": "meyer2024_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: mismo PPO, solo representación; 30 corridas"
+   },
+   {
+    "id": "meyer2024_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "meyer2024_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: FTA vs denso"
+   },
+   {
+    "id": "meyer2024_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "meyer2024_c11",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: VQ vs FTA, cambian varias piezas"
+   },
+   {
+    "id": "meyer2024_c12",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "meyer2024_c13",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.5c-d: mismo PPO con retraso hasta pérdida similar; magnitud solo en texto"
+   }
+  ]
+ },
+ {
+  "paper_id": "nakhaei2026temporal",
+  "condiciones": [
+   {
+    "id": "nakhaei2026temporal_cont_mse",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Latente continuo sin acotar, MSE"
+   },
+   {
+    "id": "nakhaei2026temporal_cont_cos",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Continuo, coseno"
+   },
+   {
+    "id": "nakhaei2026temporal_simnorm_mse",
+    "bits_revisor": "010000",
+    "evidencia_breve": "SimNorm: softmax por grupos sin redondeo, MSE"
+   },
+   {
+    "id": "nakhaei2026temporal_simnorm_cos",
+    "bits_revisor": "010000",
+    "evidencia_breve": "SimNorm, coseno"
+   },
+   {
+    "id": "nakhaei2026temporal_dis_mse",
+    "bits_revisor": "??0010",
+    "evidencia_breve": "Latente discretizado (método y K no hallados), MSE"
+   },
+   {
+    "id": "nakhaei2026temporal_dis_cos",
+    "bits_revisor": "??0010",
+    "evidencia_breve": "Discretizado, coseno"
+   },
+   {
+    "id": "nakhaei2026temporal_dis_ce",
+    "bits_revisor": "??1?10",
+    "evidencia_breve": "Discretizado, clasificación del siguiente código con CE; muestreo/argmax no dicho"
+   },
+   {
+    "id": "nakhaei2026temporal_z_identity",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Representación de tarea sin acotar"
+   },
+   {
+    "id": "nakhaei2026temporal_z_l2",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Normalizada l2, continua"
+   },
+   {
+    "id": "nakhaei2026temporal_z_tanh",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Tanh acotado, sin redondeo"
+   },
+   {
+    "id": "nakhaei2026temporal_z_fsq",
+    "bits_revisor": "100010",
+    "evidencia_breve": "FSQ: retícula acotada redondeada"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "nakhaei2026temporal_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: misma discretización, solo pérdida CE vs MSE"
+   },
+   {
+    "id": "nakhaei2026temporal_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: idem, Hopper-mass"
+   },
+   {
+    "id": "nakhaei2026temporal_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: idem"
+   },
+   {
+    "id": "nakhaei2026temporal_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: idem"
+   },
+   {
+    "id": "nakhaei2026temporal_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: idem; resultado opuesto"
+   },
+   {
+    "id": "nakhaei2026temporal_c6",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: CE vs coseno"
+   },
+   {
+    "id": "nakhaei2026temporal_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: idem"
+   },
+   {
+    "id": "nakhaei2026temporal_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: continuo vs discretizado con MSE; método de discretización no descrito"
+   },
+   {
+    "id": "nakhaei2026temporal_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: idem"
+   },
+   {
+    "id": "nakhaei2026temporal_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: continuo vs SimNorm"
+   },
+   {
+    "id": "nakhaei2026temporal_c11",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: idem"
+   },
+   {
+    "id": "nakhaei2026temporal_c12",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: SimNorm vs discretizado"
+   },
+   {
+    "id": "nakhaei2026temporal_c13",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 13: MSE vs coseno; distancia 0"
+   },
+   {
+    "id": "nakhaei2026temporal_c14",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 17: FSQ vs Tanh en z"
+   },
+   {
+    "id": "nakhaei2026temporal_c15",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 17: idem"
+   }
+  ]
+ },
+ {
+  "paper_id": "nikulin2025lapdistractors",
+  "condiciones": [
+   {
+    "id": "nikulin2025lapdistractors_lapo_fsq",
+    "bits_revisor": "100010",
+    "evidencia_breve": "LAPO con FSQ en la acción latente; MSE de reconstrucción"
+   },
+   {
+    "id": "nikulin2025lapdistractors_lapo_sinfsq",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Acción continua 128 dim"
+   },
+   {
+    "id": "nikulin2025lapdistractors_laom_fsq",
+    "bits_revisor": "100010",
+    "evidencia_breve": "LAOM con FSQ"
+   },
+   {
+    "id": "nikulin2025lapdistractors_laom",
+    "bits_revisor": "000000",
+    "evidencia_breve": "LAOM continuo 8192 dim"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "nikulin2025lapdistractors_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.5: solo FSQ on/off, 3 semillas"
+   },
+   {
+    "id": "nikulin2025lapdistractors_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.5: idem con distractores"
+   },
+   {
+    "id": "nikulin2025lapdistractors_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.12c: solo FSQ on/off; solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "niu2016ordinalcnn",
+  "condiciones": [
+   {
+    "id": "niu2016ordinalcnn_or",
+    "bits_revisor": "001000",
+    "evidencia_breve": "Sec.3: subproblemas binarios con CE sobre rangos de edad; edad = conteo (valor escalar entregado)"
+   },
+   {
+    "id": "niu2016ordinalcnn_mr",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión L2"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "niu2016ordinalcnn_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: una corrida, diferencia 0.15 años; mismo backbone"
+   },
+   {
+    "id": "niu2016ordinalcnn_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: idem"
+   }
+  ]
+ },
+ {
+  "paper_id": "okada2022dreamingv2",
+  "condiciones": [
+   {
+    "id": "okada2022dreamingv2_dreamingv2",
+    "bits_revisor": "111110",
+    "evidencia_breve": "32x32 categóricas one-hot, ST, KL categórico + InfoNCE, muestreo"
+   },
+   {
+    "id": "okada2022dreamingv2_dreamerv2",
+    "bits_revisor": "111110",
+    "evidencia_breve": "32x32 categóricas, KL categórico"
+   },
+   {
+    "id": "okada2022dreamingv2_dreaming",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Gaussiano continuo/hiperesfera, InfoNCE+KL"
+   },
+   {
+    "id": "okada2022dreamingv2_dreamer",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Gaussiano continuo"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "okada2022dreamingv2_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: Dreaming reimplementado, varianza alta (σ=1178), distintos objetivos"
+   },
+   {
+    "id": "okada2022dreamingv2_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: idem"
+   },
+   {
+    "id": "okada2022dreamingv2_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: idem; resultado opuesto"
+   },
+   {
+    "id": "okada2022dreamingv2_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: idem"
+   },
+   {
+    "id": "okada2022dreamingv2_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: Dreamer reimplementado; 8 semillas con varianza alta"
+   },
+   {
+    "id": "okada2022dreamingv2_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: idem"
+   },
+   {
+    "id": "okada2022dreamingv2_c7",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: idem; resultado opuesto"
+   },
+   {
+    "id": "okada2022dreamingv2_c8",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: idem"
+   },
+   {
+    "id": "okada2022dreamingv2_c9",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: distancia 0; cambia el objetivo (sin reconstrucción)"
+   },
+   {
+    "id": "okada2022dreamingv2_c10",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla I: idem; resultado opuesto"
+   }
+  ]
+ },
+ {
+  "paper_id": "oord2017vqvae",
+  "condiciones": [
+   {
+    "id": "oord2017vqvae_vae",
+    "bits_revisor": "000000",
+    "evidencia_breve": "VAE gaussiano continuo"
+   },
+   {
+    "id": "oord2017vqvae_vqvae",
+    "bits_revisor": "100010",
+    "evidencia_breve": "Sec.3: K vectores, vecino más cercano, decoder recibe e_k, prior uniforme constante (locus no predicho)"
+   },
+   {
+    "id": "oord2017vqvae_vimco",
+    "bits_revisor": "1?1110",
+    "evidencia_breve": "VIMCO latentes categóricos muestreados, prior categórico independiente; forma de entrega no vista"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "oord2017vqvae_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Sec.4.1: sin tabla ni repeticiones; una corrida"
+   },
+   {
+    "id": "oord2017vqvae_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Sec.4.1: sin tabla; estimador del gradiente distinto (VIMCO vs ST)"
+   },
+   {
+    "id": "oord2017vqvae_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Sec.4.1: sin tabla; estimador distinto"
+   }
+  ]
+ },
+ {
+  "paper_id": "orbis2025",
+  "condiciones": [
+   {
+    "id": "orbis2025_mg",
+    "bits_revisor": "111110",
+    "evidencia_breve": "VQ 16384 (14 bits), MaskGIT CE sobre índices, desenmascarado iterativo muestreado, tokens reinyectados"
+   },
+   {
+    "id": "orbis2025_fm",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Latentes continuos, flow matching (modos=1)"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "orbis2025_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 6: mismo tokenizador y arquitectura ST, solo MaskGIT vs flow matching; una corrida"
+   },
+   {
+    "id": "orbis2025_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 6: idem 12 pasos"
+   },
+   {
+    "id": "orbis2025_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 6: idem DiT"
+   },
+   {
+    "id": "orbis2025_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 6: idem CDiT"
+   },
+   {
+    "id": "orbis2025_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 4: mismo tokenizador, FVD Orbis-MG vs Orbis"
+   }
+  ]
+ },
+ {
+  "paper_id": "pan2021fta",
+  "condiciones": [
+   {
+    "id": "pan2021fta_relu",
+    "bits_revisor": "000000",
+    "evidencia_breve": "ReLU/tanh densos"
+   },
+   {
+    "id": "pan2021fta_fta",
+    "bits_revisor": "100000",
+    "evidencia_breve": "FTA: esparsidad por construcción en última capa; regresión TD"
+   },
+   {
+    "id": "pan2021fta_large",
+    "bits_revisor": "000000",
+    "evidencia_breve": "ReLU de capa grande, denso"
+   },
+   {
+    "id": "pan2021fta_rbf",
+    "bits_revisor": "000000",
+    "evidencia_breve": "RBF local denso (99% no nulo)"
+   },
+   {
+    "id": "pan2021fta_obs_raw",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Observación cruda"
+   },
+   {
+    "id": "pan2021fta_tcnn",
+    "bits_revisor": "110010",
+    "evidencia_breve": "Binning duro a 20 variables binarias (tile coding), entrada; locus no predicho (na 3,4)"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "pan2021fta_c1",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.4: FTA expande k=20 unidades (más parámetros) frente a ReLU"
+   },
+   {
+    "id": "pan2021fta_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: control de igual tamaño (DQN-Large)"
+   },
+   {
+    "id": "pan2021fta_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.5: tamaño de capa distinto"
+   },
+   {
+    "id": "pan2021fta_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.3c: tamaño distinto; regresión sintética"
+   },
+   {
+    "id": "pan2021fta_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.6: mismos centros, solo esparsidad vs RBF denso"
+   },
+   {
+    "id": "pan2021fta_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "App.A.5.2: la entrada pasa de n a 20n variables; solo figura"
+   }
+  ]
+ },
+ {
+  "paper_id": "porcher2026flowwm",
+  "condiciones": [
+   {
+    "id": "porcher2026flowwm_det",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Regresión puntual l1/l2 sobre rasgos continuos"
+   },
+   {
+    "id": "porcher2026flowwm_dinowm",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Predictor determinista autorregresivo"
+   },
+   {
+    "id": "porcher2026flowwm_flowwm",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Flow matching en rasgos, muestreo Euler 50 pasos"
+   },
+   {
+    "id": "porcher2026flowwm_flowwm_notc",
+    "bits_revisor": "000100",
+    "evidencia_breve": "FlowWM sin TC"
+   },
+   {
+    "id": "porcher2026flowwm_flowwm_l1",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Flow matching con l1"
+   },
+   {
+    "id": "porcher2026flowwm_walker",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Flow matching reimplementado"
+   },
+   {
+    "id": "porcher2026flowwm_wanvae",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Flow matching en latentes VAE"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "porcher2026flowwm_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: misma arquitectura, determinista vs flow matching; una corrida"
+   },
+   {
+    "id": "porcher2026flowwm_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Tabla 1: idem"
+   },
+   {
+    "id": "porcher2026flowwm_c3",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: DINO-WM autorregresivo vs predicción conjunta; difieren varios factores"
+   },
+   {
+    "id": "porcher2026flowwm_c4",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 1: Walker reimplementado"
+   },
+   {
+    "id": "porcher2026flowwm_c5",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: APL best-of-N para flow matching; confusor de protocolo"
+   },
+   {
+    "id": "porcher2026flowwm_c6",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: método reimplementado, best-of-N"
+   },
+   {
+    "id": "porcher2026flowwm_c7",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: protocolo de muestras no aclarado"
+   },
+   {
+    "id": "porcher2026flowwm_c8",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Sec.5.3: FVD con decodificador ligero; una cifra"
+   },
+   {
+    "id": "porcher2026flowwm_c9",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Tabla 2: distancia 0; cambia espacio latente (VAE vs DINO)"
+   },
+   {
+    "id": "porcher2026flowwm_c10",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Apéndice E: sin cifra"
+   }
+  ]
+ },
+ {
+  "paper_id": "scannell2025dcwm",
+  "condiciones": [
+   {
+    "id": "scannell2025dcwm_dcwm",
+    "bits_revisor": "101110",
+    "evidencia_breve": "FSQ 15 códigos/símbolo, CE, muestreo ST Gumbel; geometría de niveles FSQ"
+   },
+   {
+    "id": "scannell2025dcwm_cont_mse",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Continuo determinista MSE"
+   },
+   {
+    "id": "scannell2025dcwm_simnorm_mse",
+    "bits_revisor": "010000",
+    "evidencia_breve": "SimNorm símplex sin redondeo, MSE"
+   },
+   {
+    "id": "scannell2025dcwm_fsq_mse",
+    "bits_revisor": "100010",
+    "evidencia_breve": "FSQ determinista MSE"
+   },
+   {
+    "id": "scannell2025dcwm_ce_det",
+    "bits_revisor": "101010",
+    "evidencia_breve": "FSQ CE determinista (argmax/valor)"
+   },
+   {
+    "id": "scannell2025dcwm_gauss",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Gaussiana unimodal muestreada"
+   },
+   {
+    "id": "scannell2025dcwm_gmm",
+    "bits_revisor": "000100",
+    "evidencia_breve": "Mezcla de 3 gaussianas muestreada"
+   },
+   {
+    "id": "scannell2025dcwm_onehot",
+    "bits_revisor": "111110",
+    "evidencia_breve": "Códigos con one-hot a reward/crítico/política"
+   },
+   {
+    "id": "scannell2025dcwm_label",
+    "bits_revisor": "101110",
+    "evidencia_breve": "Etiqueta entera usada como número (geometría 0)"
+   },
+   {
+    "id": "scannell2025dcwm_vq_sample",
+    "bits_revisor": "101110",
+    "evidencia_breve": "VQ 256 códigos, CE, muestreo en planificación"
+   },
+   {
+    "id": "scannell2025dcwm_vq_wa",
+    "bits_revisor": "101110",
+    "evidencia_breve": "VQ con planificación por suma ponderada (entrenamiento igual)"
+   },
+   {
+    "id": "scannell2025dcwm_dreamer_onehot",
+    "bits_revisor": "111110",
+    "evidencia_breve": "DreamerV3 one-hot"
+   },
+   {
+    "id": "scannell2025dcwm_dreamer_fsq",
+    "bits_revisor": "101110",
+    "evidencia_breve": "DreamerV3 con código FSQ"
+   },
+   {
+    "id": "scannell2025dcwm_tdmpc2",
+    "bits_revisor": "010000",
+    "evidencia_breve": "SimNorm, MSE determinista"
+   },
+   {
+    "id": "scannell2025dcwm_tdmpc2_dcwm",
+    "bits_revisor": "101110",
+    "evidencia_breve": "TD-MPC2 con latente DCWM"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "scannell2025dcwm_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: continuo vs discreto con MSE determinista; solo figura"
+   },
+   {
+    "id": "scannell2025dcwm_c2",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: MSE vs CE determinista"
+   },
+   {
+    "id": "scannell2025dcwm_c3",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: det vs estocástico con CE"
+   },
+   {
+    "id": "scannell2025dcwm_c4",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3/9: cambian pérdida y modos"
+   },
+   {
+    "id": "scannell2025dcwm_c5",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: det vs gaussiana"
+   },
+   {
+    "id": "scannell2025dcwm_c6",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: det vs GMM"
+   },
+   {
+    "id": "scannell2025dcwm_c7",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.9: GMM continua vs FSQ+CE; cambian varias piezas"
+   },
+   {
+    "id": "scannell2025dcwm_c8",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: solo codificación hacia reward/crítico"
+   },
+   {
+    "id": "scannell2025dcwm_c9",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: idem"
+   },
+   {
+    "id": "scannell2025dcwm_c10",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.4: etiqueta entera"
+   },
+   {
+    "id": "scannell2025dcwm_c11",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.10: VQ requiere pérdidas extra, 256 códigos, canales distintos"
+   },
+   {
+    "id": "scannell2025dcwm_c12",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "Fig.10: idem; resultado similar"
+   },
+   {
+    "id": "scannell2025dcwm_c13",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.19: solo codificación en DreamerV3"
+   },
+   {
+    "id": "scannell2025dcwm_c14",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.6: TD-MPC2 con latente DCWM; cambian varias piezas por diseño"
+   }
+  ]
+ },
+ {
+  "paper_id": "schmidt2024lapo",
+  "condiciones": [
+   {
+    "id": "schmidt2024lapo_vq",
+    "bits_revisor": "100010",
+    "evidencia_breve": "2 codebooks x 4 latentes, 64 embeddings (6 bits), FDM recibe vectores del libro"
+   },
+   {
+    "id": "schmidt2024lapo_novq",
+    "bits_revisor": "000000",
+    "evidencia_breve": "Acción continua 128 dim"
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "schmidt2024lapo_c1",
+    "certeza_revisor": "establecido",
+    "confusores_revisor": "Fig.3: ablación no-VQ con mismo decodificador RL; 3 semillas; solo figura"
+   },
+   {
+    "id": "schmidt2024lapo_c2",
+    "certeza_revisor": "sugerido",
+    "confusores_revisor": "A.2: texto cualitativo sin cifra"
+   }
+  ]
+ }
+]

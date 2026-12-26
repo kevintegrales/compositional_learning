@@ -1,0 +1,2882 @@
+[
+ {
+  "paper_id": "alemi2017vib",
+  "titulo": "Deep Variational Information Bottleneck",
+  "ruta_txt_completo": "auditoria/papers/alemi2017vib.txt",
+  "condiciones": [
+   {
+    "id": "alemi2017vib_vib",
+    "locus": "representacion",
+    "descripcion_neutra": "VIB (β=10⁻³): encoder gaussiano con término KL ponderado que controla explícitamente tasa/capacidad del locus latente",
+    "contextos_en_comparaciones": [
+     "β=10⁻³"
+    ]
+   },
+   {
+    "id": "alemi2017vib_det",
+    "locus": "representacion",
+    "descripcion_neutra": "Baseline determinista sin cuello de botella variacional",
+    "contextos_en_comparaciones": [
+     "baseline determinista"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "alemi2017vib_c1",
+    "a": "alemi2017vib_vib",
+    "b": "alemi2017vib_det",
+    "tarea": "Clasificación en MNIST permutación invariante",
+    "metrica": "tasa de error (%, menos es mejor)",
+    "ubicacion": "Tabla 1",
+    "valor_a": "1.13%",
+    "valor_b": "1.38%"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "ABSTRACT ¦ We present a variational approximation to the information bottleneck of Tishby ¦ et al. (1999). This variational approach allows us to parameterize the informa-",
+   "tion bottleneck model using a neural network and leverage the reparameterization ¦ trick for efﬁcient training. We call this method “Deep Variational Information",
+   "Bottleneck”, or Deep VIB. We show that models trained with the VIB objective ¦ outperform those that are trained with other forms of regularization, in terms of",
+   "generalization performance and robustness to adversarial attack. ¦ 1 ¦ INTRODUCTION",
+   "We adopt an information theoretic view of deep networks. We regard the internal representation of",
+   "some intermediate layer as a stochastic encoding Z of the input source X, deﬁned by a parametric",
+   "encoder p(z|x; θ).1 Our goal is to learn an encoding that is maximally informative about our target",
+   "Y , measured by the mutual information between our encoding and the target I(Z, Y ; θ), where ¦ I(Z, Y ; θ) = ¦ Z ¦ dx dy p(z, y|θ) log ¦ p(z, y|θ) ¦ p(z|θ)p(y|θ).2 ¦ (1)",
+   "Given the data processing inequality, and the invariance of the mutual informat",
+   "",
+   "[UBICACIÓN «Table 1: Test set misclassiﬁcation rate on permutation-invar» ±25 líneas]",
+   "- 1024 ¦ - 10, and ReLu activations. (Since we are not exploiting spatial information, this correpsonds to",
+   "the “permutation invariant” version of MNIST.) The performance of this baseline is 1.38% error.",
+   "4 Even if our choice of encoding distribution and variational prior do not admit an analytic KL, we could",
+   "similarly reparameterize through a sample of the divergence (Kingma & Welling, 2014; Blundell et al., 2015). ¦ 4 ¦ Published as a conference paper at ICLR 2017 ¦ Model",
+   "error ¦ Baseline ¦ 1.38% ¦ Dropout ¦ 1.34% ¦ Dropout (Pereyra et al., 2017) ¦ 1.40% ¦ Conﬁdence Penalty ¦ 1.36% ¦ Conﬁdence Penalty (Pereyra et al., 2017) ¦ 1.17%",
+   "Label Smoothing ¦ 1.40% ¦ Label Smoothing (Pereyra et al., 2017) ¦ 1.23% ¦ VIB (β = 10−3) ¦ 1.13%",
+   "Table 1: Test set misclassiﬁcation rate on permutation-invariant MNIST using K = 256. We com-",
+   "pare our method (VIB) to an equivalent deterministic model using various forms of regularization.",
+   "The discrepancy between our results for conﬁdence penalty and label smoothing and the numbers",
+   "reported in (Pereyra et al., 2017) are due to slightly different hyperparameters.",
+   "(Pereyra et al., 2017) were able to improve this to 1.17% using their regularization technique. We",
+   "were able to improve this to 1.13% using our technique, as we explain below. ¦ In our method, the stochastic encoder has the form p(z|x) = N(z|f µ ¦ e (x), f Σ",
+   "e (x)), where fe is an ¦ MLP of the form 784 −1024 −1024 −2K, where K is the s",
+   "",
+   "[SECCIÓN «METHOD»]",
+   "METHOD ¦ Following standard practice in the IB literature, we assume that the joint distribution p(X, Y, Z) ¦ factors as follows:",
+   "p(X, Y, Z) = p(Z|X, Y )p(Y |X)p(X) = p(Z|X)p(Y |X)p(X) ¦ (5) ¦ i.e., we assume p(Z|X, Y ) = p(Z|X), corresponding to the Markov chain Y ↔X ↔Z. This",
+   "restriction means that our representation Z cannot depend directly on the labels Y . (This opens",
+   "the door to unsupervised representation learning, which we will discuss in Appendix B.) Besides",
+   "the structure in the joint data distribution p(X, Y ), the only content at this point is our model for",
+   "the stochastic encoder p(Z|X), all other distributions are fully determined by these and the Markov ¦ chain constraint.",
+   "Recall that the IB objective has the form I(Z, Y ) −βI(Z, X). We will examine each of these",
+   "expressions in turn. Let us start with I(Z, Y ). Writing it out in full, this becomes ¦ I(Z, Y ) = ¦ Z ¦ dy dz p(y, z) log p(y, z)",
+   "",
+   "[SECCIÓN «Architecture»]",
+   "Architecture ¦ 9 We chose this pair of labels since intuitively zeros and ones are the digits that are least similar in terms of",
+   "human perception, so if the adversary can change a zero into a one without much human-noticeable perturba-",
+   "tion, it is unlikely that the model has learned a representation similar to what humans learn. ¦ 9 ¦ Published as a conference paper at ICLR 2017 ¦ Orig. ¦ Det.",
+   "Dropout β = 0 β = 10−10 β = 10−8 β = 10−6 β = 10−4 β = 10−3 β = 10−2",
+   "Figure 3: The adversary is trying to force each 0 to be classiﬁed as a 1. Successful attacks have a red",
+   "background. Unsuccessful attacks have a green background. In the case that the label is changed",
+   "to an incorrect label different from the target label (i.e., the classiﬁer outputs something other than",
+   "0 or 1), the background is purple. The ﬁrst column is the original image. The second column is ¦ adversarial examples targeting our determinis"
+  ]
+ },
+ {
+  "paper_id": "assran2023ijepa",
+  "titulo": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+  "ruta_txt_completo": "auditoria/papers/assran2023ijepa.txt",
+  "condiciones": [
+   {
+    "id": "assran2023ijepa_repr",
+    "locus": "representacion",
+    "descripcion_neutra": "I-JEPA: el predictor regresa las representaciones del target-encoder (vectores continuos) con distancia L2 promedio",
+    "contextos_en_comparaciones": [
+     "predictor de ancho 384 (cuello de botella; el encoder ViT-L tiene 1024 canales)",
+     "predictor de ancho 1024",
+     "predictor de 12 capas",
+     "predictor de 6 capas"
+    ]
+   },
+   {
+    "id": "assran2023ijepa_pixeles",
+    "locus": "representacion",
+    "descripcion_neutra": "Variante de la ablación: la pérdida se calcula en espacio de píxeles en vez de sobre la salida del target-encoder",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "assran2023ijepa_c3",
+    "a": "assran2023ijepa_repr",
+    "b": "assran2023ijepa_pixeles",
+    "tarea": "ImageNet-1K 1% de etiquetas, sonda lineal",
+    "metrica": "Top-1 (más es mejor)",
+    "ubicacion": "Tabla 7, Sección 9 ('Predicting in representation space')",
+    "valor_a": "66.9 (Target-Encoder Output, ViT-L/16, 500 épocas)",
+    "valor_b": "40.7 (Pixels, ViT-L/16, 800 épocas)"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ This paper demonstrates an approach for learning ¦ highly semantic image representations without relying on",
+   "hand-crafted data-augmentations. We introduce the Image- ¦ based Joint-Embedding Predictive Architecture (I-JEPA), a",
+   "non-generative approach for self-supervised learning from ¦ images. The idea behind I-JEPA is simple: from a single",
+   "context block, predict the representations of various target ¦ blocks in the same image. A core design choice to guide",
+   "I-JEPA towards producing semantic representations is the ¦ masking strategy; specifically, it is crucial to (a) sample tar-",
+   "get blocks with sufficiently large scale (semantic), and to (b) ¦ use a sufficiently informative (spatially distributed) context",
+   "block. Empirically, when combined with Vision Transform- ¦ ers, we find I-JEPA to be highly scalable. For instance, we",
+   "train a ViT-Huge/14 on ImageNet using 16 A100 GPUs in ¦ under 72 hours to achieve strong downstream performance",
+   "across a wide range of tasks, from linear classification to ¦ object counting and depth prediction. ¦ 1. Introduction ¦ In computer vision, there are two common families",
+   "",
+   "[UBICACIÓN «Table 7. Ablating targets. Linear evaluation on ImageNet-1K» ±25 líneas]",
+   "abels after I-JEPA pretraining of ¦ a ViT-B/16 for 300 epochs. Comparison of proposed multi-block masking strategy. In rasterized masking the image is split into",
+   "four large quadrants; one quadrant is used as a context to predict the other three quadrants. In block masking, the target is a single image",
+   "block and the context is the image complement. In random masking, the target is a set of random image patches and the context is the",
+   "image complement. The proposed multi-block masking strategy is helpful for guiding I-JEPA to learn semantic representations. ¦ Targets ¦ Arch. ¦ Epochs ¦ Top-1",
+   "Target-Encoder Output ¦ ViT-L/16 ¦ 500 ¦ 66.9 ¦ Pixels ¦ ViT-L/16 ¦ 800 ¦ 40.7 ¦ Table 7. Ablating targets. Linear evaluation on ImageNet-1K",
+   "using only 1% of the available labels. The semantic level of the ¦ I-JEPA representations degrades significantly when the loss is ap-",
+   "plied in pixel space, rather than representation space, highlighting ¦ the importance of the target-encoder during pretraining. ¦ image complement.",
+   "In random masking, the target is ¦ a set of random patches and the context is the image ¦ complement. ¦ Note that there is no overlap between the",
+   "context and target blocks in all considered strategies. We ¦ find multi-block masking helpful for guiding I-JEPA",
+   "to learning semantic representations. Additional ablations ¦ on",
+   "",
+   "[UBICACIÓN «9. Ablations» ±25 líneas]",
+   "isualization approach to enable the research community to ¦ independently reproduce our findings. After pretraining, we",
+   "freeze the context-encoder and predictor weights, and train ¦ a decoder following the RCDM framework [13] to map the",
+   "average-pool of the predictor outputs back to pixel space. ¦ Figure 6 shows decoder outputs for various random seeds.",
+   "Qualities that are common across samples represent infor- ¦ mation that is contained in the average-pooled predictor rep-",
+   "resentation. The I-JEPA predictor correctly captures posi- ¦ tional uncertainty and produces high-level object parts with",
+   "the correct pose (e.g., back of the bird and top of the car). ¦ 9. Ablations ¦ Predicting in representation space. ¦ Table 7 compares",
+   "low-shot performance on 1% ImageNet-1K using a linear ¦ probe when the loss is computed in pixel-space versus rep-",
+   "resentation space. We conjecture that a crucial component ¦ of I-JEPA is that the loss is computed entirely in represen-",
+   "tation space, thereby giving the target encoder the ability ¦ to produce abstract prediction targets, for which irrelevant",
+   "pixel-level details are eliminated. From Table 7, it is clear ¦ that predicting in pixel-space leads to a significant degrada- ¦ tion in the linear probing performance.",
+   "Masking strategy. ¦ Table 6 compare our multi-block ¦ masking ¦ with ¦ ot",
+   "",
+   "[SECCIÓN «3. Method»]",
+   "3. Method ¦ We now describe the proposed Image-based Joint- ¦ Embedding Predictive Architecture (I-JEPA), illustrated in",
+   "Figure 3. The overall objective is as follows: given a context ¦ block, predict the representations of various target blocks ¦ fθ ¦ gφ ¦ gφ ¦ gφ ¦ f ¯θ ¦ L2 ¦ context",
+   "encoder ¦ predictor ¦ target ¦ encoder ¦ target ¦ context ¦ Figure 3. I-JEPA. The Image-based Joint-Embedding Predictive",
+   "Architecture uses a single context block to predict the represen- ¦ tations of various target blocks originating from the same image.",
+   "The context encoder is a Vision Transformer (ViT), which only ¦ processes the visible context patches. The predictor is a narrow",
+   "ViT that takes the context encoder output and, conditioned on po- ¦ sitional tokens (shown in color), predicts the representations o"
+  ]
+ },
+ {
+  "paper_id": "baek2025discretejepa",
+  "titulo": "Discrete JEPA: Learning Discrete Token Representations without Reconstruction",
+  "ruta_txt_completo": "auditoria/papers/baek2025discretejepa.txt",
+  "condiciones": [
+   {
+    "id": "baek2025discretejepa_djepa_bb",
+    "locus": "representacion",
+    "descripcion_neutra": "Discrete-JEPA en Blinking-Ball: tokens semánticos cuantizados por VQ (SVQ, codebook 1024, 32 tokens por imagen, dim. 96); modelo de mundo I2I (índices re-embebidos con embedding aprendido, predice índices con entropía cruzada), rollout autoregresivo",
+    "contextos_en_comparaciones": [
+     "1000 pasos de rollout",
+     "10 pasos de rollout",
+     "10 pasos",
+     "1000 pasos"
+    ]
+   },
+   {
+    "id": "baek2025discretejepa_djepa_ds",
+    "locus": "representacion",
+    "descripcion_neutra": "Discrete-JEPA en Dancing-Sprites-Pattern: igual tokenizador (8 tokens por imagen, dim. 96, codebook 1024); el paper no dice si el modelo de mundo es R2I o I2I",
+    "contextos_en_comparaciones": [
+     "200 pasos de rollout",
+     "primeros pasos frente a 200 pasos"
+    ]
+   },
+   {
+    "id": "baek2025discretejepa_ijepa_bb",
+    "locus": "representacion",
+    "descripcion_neutra": "I-JEPA continuo en Blinking-Ball: modelo de mundo R2R sobre tokens-parche continuos (dim. 768), pérdida MSE, rollout autoregresivo",
+    "contextos_en_comparaciones": [
+     "1000 pasos de rollout",
+     "10 pasos de rollout",
+     "10 pasos",
+     "1000 pasos"
+    ]
+   },
+   {
+    "id": "baek2025discretejepa_ijepa_ds_concat",
+    "locus": "representacion",
+    "descripcion_neutra": "I-JEPA continuo en Dancing-Sprites: R2R-Concat, 64 tokens-parche como entrada, MSE",
+    "contextos_en_comparaciones": [
+     "200 pasos de rollout",
+     "primeros pasos frente a 200 pasos"
+    ]
+   },
+   {
+    "id": "baek2025discretejepa_ijepa_ds_avgpool",
+    "locus": "representacion",
+    "descripcion_neutra": "I-JEPA continuo en Dancing-Sprites: R2R-AvgPool, un token promedio, MSE",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "baek2025discretejepa_c1",
+    "a": "baek2025discretejepa_djepa_bb",
+    "b": "baek2025discretejepa_ijepa_bb",
+    "tarea": "Blinking-Ball, predicción a largo plazo (1000 pasos), imágenes decodificadas",
+    "metrica": "LPIPS (menos es mejor)",
+    "ubicacion": "Tabla 1, columna 1000 pasos; Figura 4; sección 5.1.1",
+    "valor_a": "0.0242",
+    "valor_b": "0.1554"
+   },
+   {
+    "id": "baek2025discretejepa_c2",
+    "a": "baek2025discretejepa_djepa_bb",
+    "b": "baek2025discretejepa_ijepa_bb",
+    "tarea": "Blinking-Ball, predicción a largo plazo (1000 pasos)",
+    "metrica": "MSE (x10^-2) (menos es mejor)",
+    "ubicacion": "Tabla 1, columna 1000 pasos",
+    "valor_a": "0.289",
+    "valor_b": "1.461"
+   },
+   {
+    "id": "baek2025discretejepa_c3",
+    "a": "baek2025discretejepa_djepa_bb",
+    "b": "baek2025discretejepa_ijepa_bb",
+    "tarea": "Blinking-Ball, rollout corto (10 pasos)",
+    "metrica": "LPIPS (menos es mejor)",
+    "ubicacion": "Tabla 1, columna 10 pasos; pie de la Tabla 1 ('I-JEPA shows better initial performance')",
+    "valor_a": "0.0028",
+    "valor_b": "0.0001"
+   },
+   {
+    "id": "baek2025discretejepa_c4",
+    "a": "baek2025discretejepa_djepa_bb",
+    "b": "baek2025discretejepa_ijepa_bb",
+    "tarea": "Blinking-Ball, rollout corto (10 pasos)",
+    "metrica": "MSE (x10^-2) (menos es mejor)",
+    "ubicacion": "Tabla 1, columna 10 pasos",
+    "valor_a": "0.046",
+    "valor_b": "0.003"
+   },
+   {
+    "id": "baek2025discretejepa_c7",
+    "a": "baek2025discretejepa_djepa_ds",
+    "b": "baek2025discretejepa_ijepa_ds_concat",
+    "tarea": "Dancing-Sprites-Pattern, predicción del color, 200 pasos de rollout",
+    "metrica": "exactitud de clasificación de color con sonda lineal (más es mejor)",
+    "ubicacion": "Figura 3 (panel Color); texto sección 5.1.1 ('Discrete-JEPA maintains perfect accuracy (1.0) across 200 timesteps while I-JEPA variants show substantial degradation')",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "baek2025discretejepa_c8",
+    "a": "baek2025discretejepa_djepa_ds",
+    "b": "baek2025discretejepa_ijepa_ds_concat",
+    "tarea": "Dancing-Sprites-Pattern, predicción de la posición",
+    "metrica": "exactitud de clasificación de posición con sonda lineal (más es mejor)",
+    "ubicacion": "Figura 3 (panel Position); texto sección 5.1.1 ('Trade-off Between Abstraction and Spatial Precision') y sección 6, limitación (1)",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ The cornerstone of cognitive intelligence lies in ¦ extracting hidden patterns from observations and ¦ leveraging these principles to systematically pre-",
+   "dict future outcomes. However, current image ¦ tokenization methods demonstrate significant lim- ¦ itations in tasks requiring symbolic abstraction",
+   "and logical reasoning capabilities essential for ¦ systematic inference. To address this challenge, ¦ we propose Discrete-JEPA, extending the latent",
+   "predictive coding framework with semantic to- ¦ kenization and novel complementary objectives ¦ to create robust tokenization for symbolic rea-",
+   "soning tasks. Discrete-JEPA dramatically out- ¦ performs baselines on visual symbolic prediction ¦ tasks, while striking visual evidence reveals the",
+   "spontaneous emergence of deliberate systematic ¦ patterns within the learned semantic token space. ¦ Though an initial model, our approach promises a",
+   "significant impact for advancing Symbolic world ¦ modeling and planning capabilities in artificial ¦ intelligence systems. ¦ 1. Introduction",
+   "The ability to extract meaningful patterns from visual ob- ¦ servations and systematical",
+   "",
+   "[UBICACIÓN «Table 1. Blinking-Ball long-horizon prediction metrics. I-JE» ±25 líneas]",
+   "ontrolled synthetic datasets that, while enabling ¦ precise assessment of symbolic reasoning, may not capture ¦ real-world complexity. (3) Baseline Coverage: Compar-",
+   "isons primarily involve I-JEPA, limiting our understanding ¦ 6 ¦ Discrete JEPA: Learning Discrete Token Representations without Reconstruction",
+   "Table 1. Blinking-Ball long-horizon prediction metrics. I-JEPA shows better initial performance but continuous degradation, while",
+   "Discrete-JEPA stabilizes after step 50 with superior long-horizon results (6× better LPIPS, 5× better MSE at 1000 steps). ¦ Rollout Steps ¦ Metric ¦ Method ¦ 10 ¦ 20 ¦ 50",
+   "100 ¦ 200 ¦ 40",
+   "",
+   "[UBICACIÓN «Figure 4. Long-horizon prediction on Blinking-Ball task.» ±25 líneas]",
+   "PA maintains perfect accuracy (1.0) across 200 ¦ timesteps while I-JEPA variants show substantial degrada- ¦ 5",
+   "Discrete JEPA: Learning Discrete Token Representations without Reconstruction ¦ 0 ¦ 200 ¦ 400 ¦ 600 ¦ 800 ¦ 1000 ¦ Rollout Steps ¦ 0.65 ¦ 0.70 ¦ 0.75 ¦ 0.80 ¦ 0.85 ¦ 0.90",
+   "0.95 ¦ 1.00 ¦ Accuracy ¦ I-JEPA (Concat) ¦ Discrete JEPA ¦ Figure 4. Long-horizon prediction on Blinking-Ball task.",
+   "Discrete-JEPA maintains stable performance while I-JEPA de- ¦ grades due to accumulated prediction errors, illustrating the ben-",
+   "efits of discrete semantic tokenization for long-horizon sequence ¦ modeling. ¦ tion (Figure 3), and in Blinking-Ball,",
+   "",
+   "[UBICACIÓN «5.1.1. LONG-HORIZON SYMBOLIC PREDICTION TASKS» ±25 líneas]",
+   "ion objectives. We train autoregressive ¦ world models using standard Vision Transformer architec- ¦ ture (Dosovitskiy et al., 2020) for long-horizon sequence",
+   "prediction tasks. Complete implementation details, hyper- ¦ parameters, and training configurations are provided in Ap- ¦ pendix B. ¦ 5.1. Main Results",
+   "5.1.1. LONG-HORIZON SYMBOLIC PREDICTION TASKS ¦ Discrete Tokenization Mitigates Accumulated Predic- ¦ tion Errors. A fundamental advantage of Discrete-JEPA",
+   "emerges in its ability to prevent error accumulation over ¦ extended prediction horizons. By operating in a constrained ¦ discrete index space rather t",
+   "",
+   "[UBICACIÓN «Figure 3. Long-horizon prediction performance on Dancing-Spr» ±25 líneas]",
+   "50 ¦ 100 ¦ 150 ¦ 200 ¦ Rollout Steps ¦ 0.0 ¦ 0.2 ¦ 0.4 ¦ 0.6 ¦ 0.8 ¦ 1.0 ¦ Shape ¦ 0 ¦ 50 ¦ 100 ¦ 150 ¦ 200 ¦ Rollout Steps ¦ 0.0 ¦ 0.2 ¦ 0.4 ¦ 0.6 ¦ 0.8 ¦ 1.0 ¦ Position",
+   "Figure 3. Long-horizon prediction performance on Dancing-Sprites-Pattern dataset. Performance comparison across color (left),",
+   "shape (center), and position (right) prediction tasks over 200 rollout steps. Discrete-JEPA maintains stable performance while I-JEPA",
+   "variants degrade over time due to accumulated errors in continuous space. D-JEPA achieves perfect color prediction stability, highlighting",
+   "the benefits of discrete semantic tokenization for symbolic reasoning tasks. ¦ o",
+   "",
+   "[UBICACIÓN «6. Limitations and Future Work» ±25 líneas]",
+   "stained ¦ adherence to underlying symbolic rules demonstrates that ¦ semantic tokenization enables the model to internalize and",
+   "execute systematic reasoning processes, moving beyond ¦ immediate sensory-motor responses toward planned, rule- ¦ based behavior characteristic of deliberate cognitive pro-",
+   "cesses. ¦ 6. Limitations and Future Work ¦ Our approach presents several key limitations that open av- ¦ enues for future research. (1) Abstraction-Precision Trade-",
+   "off: Discrete semantic tokens excel at capturing high-level ¦ patterns but sacrifice fine-grained spatial information, ev- ¦ ident in position predictio"
+  ]
+ },
+ {
+  "paper_id": "baevski2019effectiveness",
+  "titulo": "Effectiveness of Self-Supervised Pre-Training for Speech Recognition",
+  "ruta_txt_completo": "auditoria/papers/baevski2019effectiveness.txt",
+  "condiciones": [
+   {
+    "id": "baevski2019effectiveness_vq",
+    "locus": "tokens_entrada",
+    "descripcion_neutra": "Entrada discreta vq-wav2vec (vocabulario acotado y redondeo duro), sin BERT",
+    "contextos_en_comparaciones": [
+     "sin BERT"
+    ]
+   },
+   {
+    "id": "baevski2019effectiveness_cont",
+    "locus": "tokens_entrada",
+    "descripcion_neutra": "Entrada continua wav2vec, sin BERT",
+    "contextos_en_comparaciones": [
+     "sin BERT"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "baevski2019effectiveness_c1",
+    "a": "baevski2019effectiveness_vq",
+    "b": "baevski2019effectiveness_cont",
+    "tarea": "Reconocimiento de habla LibriSpeech test-clean (sin BERT)",
+    "metrica": "WER (%, menos es mejor)",
+    "ubicacion": "Tabla 3",
+    "valor_a": "99.3",
+    "valor_b": "28.4"
+   },
+   {
+    "id": "baevski2019effectiveness_c2",
+    "a": "baevski2019effectiveness_vq",
+    "b": "baevski2019effectiveness_cont",
+    "tarea": "Reconocimiento de habla LibriSpeech test-other (sin BERT)",
+    "metrica": "WER (%, menos es mejor)",
+    "ubicacion": "Tabla 3",
+    "valor_a": "99.4",
+    "valor_b": "48.5"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "ABSTRACT ¦ We compare self-supervised representation learning algo- ¦ rithms which either explicitly quantize the audio data or learn",
+   "representations without quantization. We ﬁnd the former to ¦ be more accurate since it builds a good vocabulary of the data",
+   "through vq-wav2vec [1] to enable learning of effective repre- ¦ sentations in subsequent BERT training. Different to previous",
+   "work, we directly ﬁne-tune the pre-trained BERT models on ¦ transcribed speech using a Connectionist Temporal Classiﬁ-",
+   "cation (CTC) loss instead of feeding the representations into ¦ a task-speciﬁc model. We also propose a BERT-style model",
+   "learning directly from the continuous audio data and compare ¦ pre-training on raw audio to spectral features. Fine-tuning a",
+   "BERT model on 10 hour of labeled Librispeech data with a ¦ vq-wav2vec vocabulary is almost as good as the best known",
+   "reported system trained on 100 hours of labeled data on test- ¦ clean, while achieving a 25% WER reduction on test-other.",
+   "When using only 10 minutes of labeled data, WER is 25.2 ¦ on test-other and 16.3 on test-clean. This demonstrates that ¦ self-supervis",
+   "",
+   "[UBICACIÓN «Table 3: WER on Librispeech with no pre-training for con-» ±25 líneas]",
+   "clean ¦ other ¦ clean ¦ other ¦ Discrete input (no BERT pre-training) ¦ vq-wav2vec ¦ 99.7 ¦ 99.3 ¦ 99.3 ¦ 99.4 ¦ MFCC ¦ 100.0 100.0 ¦ 99.9 ¦ 100.0 ¦ FBANK ¦ 98.8 ¦ 99.6",
+   "98.9 ¦ 99.0 ¦ Continuous input (no BERT pre-training) ¦ wav2vec ¦ 27.5 ¦ 47.2 ¦ 28.4 ¦ 48.5 ¦ MFCC ¦ 30.6 ¦ 56.7 ¦ 32.2 ¦ 58.2 ¦ FBANK ¦ 20.2 ¦ 47.6 ¦ 21.3 ¦ 49.2",
+   "Table 3: WER on Librispeech with no pre-training for con- ¦ tinuous and discrete input features on 100 hours of labeled ¦ data. ¦ Pre-training ¦ dev ¦ test ¦ clean other",
+   "clean other ¦ wav2vec ¦ 51.1 ¦ 71.4 ¦ 52.6 ¦ 71.9 ¦ + Continuous BERT ¦ 13.3 ¦ 31.9 ¦ 14.0 ¦ 35.0 ¦ Table 4: Comparison of single-step pre-training (wav2vec) to",
+   "two-step pre-training (wav2vec + Continuous BERT). wav2vec ¦ is ﬁne-tuned on 10 hours of labeled data and so is the Continu- ¦ ous BERT model with wav2vec inputs. ¦ 4.5",
+   "Ablations ¦ To better understand the impact of BERT pre-training in our ¦ representation learning approach, we remove the BERT pre-",
+   "training step and only perform unit discovery through vq- ¦ wav2vec, for discrete inputs, and ﬁne-tuning, for both discrete",
+   "and continuous inputs on the 10 hour labeled setup. The ¦ vocabulary for discrete inputs is still built on the unlabeled",
+   "data. Table 3 shows that training with discrete inputs fails. This ¦ is likely because the representations of the input discrete units",
+   "are random and training on the labeled data is not sufﬁcient. ¦ Continuous inputs do not suffer from this issue. ¦ Next, we shed some light on how a two-step pre-training",
+   "appro",
+   "",
+   "[SECCIÓN «Methodology»]",
+   "Methodology ¦ For quantized inputs, we compute token indices using the ¦ gumbel-softmax based vq-wav2vec model. For MFCC and",
+   "FBANK features we take the index of the closest centroid, as ¦ measured by ﬁnding the minimum Euclidean distance, to each",
+   "corresponding feature in the Librispeech dataset. We then train ¦ a BERT model as descirbed in §4.2.1. ¦ For wav2vec continuous inputs, we use features extracted",
+   "by the publicly available wav2vec [12] model which contains ¦ 6 convolutional blocks in the feature extractor and 11 convo-",
+   "lutional blocks in the aggregator module. We use the outputs ¦ of the aggregator as features. For MFCC and FBANK, we use",
+   "those features directly after applying a single linear projection ¦ to upsample them to the model dimensionality. ¦ We ﬁne-tune our pre-trained models on either 100 hours",
+   "of Librispeech train-clean-100 subset, 10 hours, 1 hour, or 10 ¦ minutes of labelled data follo",
+   "",
+   "[SECCIÓN «Approach»]",
+   "Approach ¦ 3.1 ¦ Discrete BERT ¦ Our work builds on the recently proposed work in [1] where au- ¦ dio is quantized using a contrastive loss, then features learned",
+   "on top by a BERT model [19]. For the vq-wav2vec quantiza- ¦ tion, we use the gumbel-softmax variant with the same setup as",
+   "described in [1]. This model quantizes the Librispeech dataset ¦ into 13.5k unique codes. ¦ To understand the impact of discrete acoustic representa-",
+   "tions of vq-wav2vec [1], as alternatives, we explore quantizing ¦ the standard mel-frequency cepstral coefﬁcients (MFCC) and",
+   "log-mel ﬁlterbanks coefﬁcients (FBANK), choosing a subset ¦ small enough to ﬁt into GPU memory and running k-means",
+   "with 13.5k centroids (to match the vq-wav2vec setup) to con- ¦ vergence. We then assign the index of the closest centroid to ¦ represent each time-step.",
+   "We train a standard BERT model [19, 25] with only the ¦ masked language modeling task on each s"
+  ]
+ },
+ {
+  "paper_id": "baevski2020wav2vec2",
+  "titulo": "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations",
+  "ruta_txt_completo": "auditoria/papers/baevski2020wav2vec2.txt",
+  "condiciones": [
+   {
+    "id": "baevski2020wav2vec2_obj_cuant",
+    "locus": "objetivo",
+    "descripcion_neutra": "Objetivo contrastivo cuantizado: salida del codificador z pasa por cuantización de producto (G=2 libros, V=320 entradas, Gumbel softmax duro con straight-through; hacia delante se toma argmax), q_t = concatenación lineal de entradas; la pérdida InfoNCE (cos. similitud) identifica q_t entre K=100 distractores. Entrada del Transformer continua (Baseline de la Tabla 4) o cuantizada según contexto.",
+    "contextos_en_comparaciones": [
+     "entradas continuas (Baseline)",
+     "entradas cuantizadas"
+    ]
+   },
+   {
+    "id": "baevski2020wav2vec2_obj_cont",
+    "locus": "objetivo",
+    "descripcion_neutra": "Objetivo contrastivo continuo: se usan directamente las representaciones latentes z (continuas) como objetivos de la pérdida contrastiva, sin módulo de cuantización. Entrada del Transformer continua o cuantizada según contexto.",
+    "contextos_en_comparaciones": [
+     "entradas continuas",
+     "entradas cuantizadas"
+    ]
+   },
+   {
+    "id": "baevski2020wav2vec2_in_cuant",
+    "locus": "entrada_contexto",
+    "descripcion_neutra": "Entrada del Transformer (red de contexto) cuantizada: el q_t discretizado por cuantización de producto sustituye a z como entrada de la red de contexto (como en vq-wav2vec). Objetivos cuantizados o continuos según contexto.",
+    "contextos_en_comparaciones": [
+     "objetivos cuantizados",
+     "objetivos continuos"
+    ]
+   },
+   {
+    "id": "baevski2020wav2vec2_in_cont",
+    "locus": "entrada_contexto",
+    "descripcion_neutra": "Entrada del Transformer continua: z (salida del codificador de características) entra directamente a la red de contexto (Baseline de wav2vec 2.0). Objetivos cuantizados o continuos según contexto.",
+    "contextos_en_comparaciones": [
+     "objetivos cuantizados (Baseline)",
+     "objetivos continuos"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "baevski2020wav2vec2_c1",
+    "a": "baevski2020wav2vec2_obj_cuant",
+    "b": "baevski2020wav2vec2_obj_cont",
+    "tarea": "Preentrenamiento BASE en LS-960 (250k actualizaciones, p=0.075) y ajuste fino en train-10h; WER en dev-clean+dev-other, 3 semillas",
+    "metrica": "WER medio (menos es mejor) y desviación estándar",
+    "ubicacion": "Tabla 4, sección 5.4 (repetida en Tabla 13, Apéndice F)",
+    "valor_a": "7.97 (std 0.02)",
+    "valor_b": "8.58 (std 0.08)"
+   },
+   {
+    "id": "baevski2020wav2vec2_c2",
+    "a": "baevski2020wav2vec2_obj_cuant",
+    "b": "baevski2020wav2vec2_obj_cont",
+    "tarea": "Igual que c1",
+    "metrica": "WER medio (menos es mejor) y desviación estándar",
+    "ubicacion": "Tabla 4, sección 5.4",
+    "valor_a": "12.18 (std 0.41)",
+    "valor_b": "11.18 (std 0.16)"
+   },
+   {
+    "id": "baevski2020wav2vec2_c3",
+    "a": "baevski2020wav2vec2_in_cont",
+    "b": "baevski2020wav2vec2_in_cuant",
+    "tarea": "Igual que c1",
+    "metrica": "WER medio (menos es mejor) y desviación estándar",
+    "ubicacion": "Tabla 4, sección 5.4",
+    "valor_a": "7.97 (std 0.02)",
+    "valor_b": "12.18 (std 0.41)"
+   },
+   {
+    "id": "baevski2020wav2vec2_c4",
+    "a": "baevski2020wav2vec2_in_cont",
+    "b": "baevski2020wav2vec2_in_cuant",
+    "tarea": "Igual que c1",
+    "metrica": "WER medio (menos es mejor) y desviación estándar",
+    "ubicacion": "Tabla 4, sección 5.4",
+    "valor_a": "8.58 (std 0.08)",
+    "valor_b": "11.18 (std 0.16)"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ We show for the ﬁrst time that learning powerful representations from speech ¦ audio alone followed by ﬁne-tuning on transcribed speech can outperform the best",
+   "semi-supervised methods while being conceptually simpler. wav2vec 2.0 masks ¦ the speech input in the latent space and solves a contrastive task deﬁned over a",
+   "quantization of the latent representations which are jointly learned. Experiments ¦ using all labeled data of Librispeech achieve 1.8/3.3 WER on the clean/other",
+   "test sets. When lowering the amount of labeled data to one hour, wav2vec 2.0 ¦ outperforms the previous state of the art on the 100 hour subset while using 100",
+   "times less labeled data. Using just ten minutes of labeled data and pre-training ¦ on 53k hours of unlabeled data still achieves 4.8/8.2 WER. This demonstrates the",
+   "feasibility of speech recognition with limited amounts of labeled data.1 ¦ 1 ¦ Introduction",
+   "Neural networks beneﬁt from large quantities of labeled training data. However, in many settings",
+   "labeled data is much harder to come by than unlabeled data: current speech recognition systems ¦ require thousands",
+   "",
+   "[UBICACIÓN «Table 4: Average WER and standard deviation on combined dev-» ±25 líneas]",
+   "multiple tasks to learn good ¦ representations of speech. ¦ 7 ¦ Table 3: TIMIT phoneme recognition accuracy in terms of phoneme error rate (PER). ¦ dev PER ¦ test PER",
+   "CNN + TD-ﬁlterbanks [59] ¦ 15.6 ¦ 18.0 ¦ PASE+ [47] ¦ - ¦ 17.2 ¦ Li-GRU + fMLLR [46] ¦ – ¦ 14.9 ¦ wav2vec [49] ¦ 12.9 ¦ 14.7 ¦ vq-wav2vec [5] ¦ 9.6 ¦ 11.6",
+   "This work (no LM) ¦ LARGE (LS-960) ¦ 7.4 ¦ 8.3 ¦ Table 4: Average WER and standard deviation on combined dev-clean/other of Librispeech for three",
+   "training seeds. We ablate quantizing the context network input and the targets in the contrastive loss. ¦ avg. WER ¦ std. ¦ Continuous inputs, quantized targets (Baseline)",
+   "7.97 ¦ 0.02 ¦ Quantized inputs, quantized targets ¦ 12.18 ¦ 0.41 ¦ Quan",
+   "",
+   "[UBICACIÓN «Table 13: Ablation of various hyper-parmeter choices. We rep» ±25 líneas]",
+   "hurt performance, likely because candidates from other ¦ utterances are easy to distinguish. Sampling negatives from any time step in the utterance, masked",
+   "or unmasked, does not help and is more computationally expensive. Gumbel noise is important and ¦ increasing the number of codebooks did not result in better performance.",
+   "18 ¦ Table 13: Ablation of various hyper-parmeter choices. We report average WER and standard deviation",
+   "on combined dev-clean/other of Librispeech for three seeds of training. ¦ avg. WER ¦ std. ¦ Baseline (p = 0.075, α = 0.1) ¦ 7.97 ¦ 0.02",
+   "Continuous inputs, continuous targets ¦ 8.58 ¦ 0.08 ¦ + MLP on targets ¦ 8.51 ¦ 0.05 ¦ + Separate encoders ¦ 8.90",
+   "",
+   "[SECCIÓN «Latent speech»]",
+   "Latent speech ¦ representations ¦ Transformer ¦ Figure 1: Illustration of our framework which jointly learns contextualized speech representations",
+   "and an inventory of discretized speech units. ¦ on labeled data with a Connectionist Temporal Classiﬁcation (CTC) loss [14, 4] to be used for",
+   "downstream speech recognition tasks (§ 3) ¦ Previous work learned a quantization of the data followed by a contextualized representations with a",
+   "self-attention model [5, 4], whereas our approach solves both problems end-to-end. Masking parts",
+   "of the input with Transformer networks for speech has been explored [4, 26], but prior work relies",
+   "either on a two-step pipeline or their model is trained by reconstructing the ﬁlter bank input features.",
+   "Other related work includes learning representations from auto-encoding the input data [52, 11] or ¦ directly predicting future timesteps [8].",
+   "Our results show that jointly lear",
+   "",
+   "[SECCIÓN «Objective»]",
+   "Objective ¦ During pre-training, we learn representations of speech audio by solving a contrastive task Lm which",
+   "requires to identify the true quantized latent speech representation for a masked time step within a set",
+   "of distractors. This is augmented by a codebook diversity loss Ld to encourage the model to use the ¦ codebook entries equally often. ¦ L = Lm + αLd ¦ (2)",
+   "where α is a tuned hyperparameter. ¦ Contrastive Loss. ¦ Given context network output ct centered over masked time step t, the model",
+   "needs to identify the true quantized latent speech representation qt in a set of K + 1 quantized",
+   "candidate representations ˜q ∈Qt which includes qt and K distractors [23, 54]. Distractors are",
+   "uniformly sampled from other masked time steps of the same utterance. The loss is deﬁned as ¦ Lm = −log ¦ exp(sim(ct, qt)/κ) ¦ P ¦ ˜q∼Qt exp(sim(ct, ˜q)/κ) ¦ (3)",
+   "where we compute the cosine similarity sim(a, b) = aT b/∥a∥∥b∥"
+  ]
+ },
+ {
+  "paper_id": "boduljak2025vfmf",
+  "titulo": "VFMF: World Modeling by Forecasting Vision Foundation Model Features",
+  "ruta_txt_completo": "auditoria/papers/boduljak2025vfmf.txt",
+  "condiciones": [
+   {
+    "id": "boduljak2025vfmf_df",
+    "locus": "estado",
+    "descripcion_neutra": "DINO-Foresight (reentrenado por los autores con contexto de longitud variable y QKNorm): regresión determinista ℓ2 sobre features DINOv2 multi-capa; predice la media condicional",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "boduljak2025vfmf_vfmf_best",
+    "locus": "estado",
+    "descripcion_neutra": "VFMF: flow matching rectificado condicional (muestreo Euler 10 NFE) sobre latentes de un VAE de 16 canales de los features DINOv2; protocolo Best-of-k (k=32 Cityscapes, k=64 Kubric): se decodifica cada muestra y se reporta la mejor métrica contra el GT",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "boduljak2025vfmf_vfmf_mean",
+    "locus": "estado",
+    "descripcion_neutra": "VFMF con el mismo modelo entrenado y el protocolo Mean-of-k: se promedian k muestras en el espacio de features y se decodifica una vez (estimador de la media condicional, 'matches the ℓ2 regression target')",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "boduljak2025vfmf_direct_best",
+    "locus": "estado",
+    "descripcion_neutra": "VFMF con flow matching directamente en el espacio de features DINOv2 concatenados (3072 canales, 'Direct'), sin VAE ni PCA; Best-of-k",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "boduljak2025vfmf_direct_mean",
+    "locus": "estado",
+    "descripcion_neutra": "VFMF con flow matching en el espacio directo de 3072 canales; Mean-of-k",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "boduljak2025vfmf_c1",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_direct_mean",
+    "tarea": "Cityscapes, contexto |C|=1, rollout de 9 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 6 (|C|=1, Direct 3072 canales, Mean); Sec. 4.2",
+    "valor_a": "31.672 (DINO-Foresight)",
+    "valor_b": "35.044 (VFMF Direct, Mean)"
+   },
+   {
+    "id": "boduljak2025vfmf_c2",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_direct_best",
+    "tarea": "Cityscapes, contexto |C|=1, rollout de 9 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 6 (|C|=1, Direct 3072 canales, Best); Sec. 4.2",
+    "valor_a": "31.672 (DINO-Foresight)",
+    "valor_b": "33.722 (VFMF Direct, Best)"
+   },
+   {
+    "id": "boduljak2025vfmf_c3",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_direct_mean",
+    "tarea": "Kubric MOVi-A, contexto |C|=1, rollout de 11 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 7 (|C|=1, Direct 3072 canales, Mean)",
+    "valor_a": "46.729 (DINO-Foresight)",
+    "valor_b": "48.476 (VFMF Direct, Mean)"
+   },
+   {
+    "id": "boduljak2025vfmf_c4",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_direct_best",
+    "tarea": "Kubric MOVi-A, contexto |C|=1, rollout de 11 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 7 (|C|=1, Direct 3072 canales, Best)",
+    "valor_a": "46.729 (DINO-Foresight)",
+    "valor_b": "69.448 (VFMF Direct, Best)"
+   },
+   {
+    "id": "boduljak2025vfmf_c5",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_vfmf_mean",
+    "tarea": "Cityscapes, contexto |C|=1, rollout de 9 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 1 (CityScapes, |C|=1)",
+    "valor_a": "31.67 (DINO-Foresight)",
+    "valor_b": "34.05 (VFMF, Mean)"
+   },
+   {
+    "id": "boduljak2025vfmf_c6",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_vfmf_best",
+    "tarea": "Cityscapes, contexto |C|=1, rollout de 9 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 1 (CityScapes, |C|=1)",
+    "valor_a": "31.67 (DINO-Foresight)",
+    "valor_b": "31.74 (VFMF, Best)"
+   },
+   {
+    "id": "boduljak2025vfmf_c7",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_vfmf_best",
+    "tarea": "Kubric MOVi-A, contexto |C|=1, rollout de 11 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 1 (Kubric, |C|=1)",
+    "valor_a": "46.73 (DINO-Foresight)",
+    "valor_b": "70.55 (VFMF, Best)"
+   },
+   {
+    "id": "boduljak2025vfmf_c8",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_vfmf_best",
+    "tarea": "Cityscapes, contexto |C|=4, rollout de 6 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 1 (CityScapes, |C|=4); texto de Resultados, Sec. 4.1",
+    "valor_a": "44.75 (DINO-Foresight)",
+    "valor_b": "44.49 (VFMF, Best)"
+   },
+   {
+    "id": "boduljak2025vfmf_c9",
+    "a": "boduljak2025vfmf_vfmf_mean",
+    "b": "boduljak2025vfmf_vfmf_best",
+    "tarea": "Kubric MOVi-A, contexto |C|=1, rollout de 11 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 1 (Kubric, |C|=1)",
+    "valor_a": "48.29 (VFMF, Mean)",
+    "valor_b": "70.55 (VFMF, Best)"
+   },
+   {
+    "id": "boduljak2025vfmf_c10",
+    "a": "boduljak2025vfmf_vfmf_mean",
+    "b": "boduljak2025vfmf_vfmf_best",
+    "tarea": "Cityscapes, contexto |C|=1, rollout de 9 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 1 (CityScapes, |C|=1); texto Sec. 4.1",
+    "valor_a": "34.05 (VFMF, Mean)",
+    "valor_b": "31.74 (VFMF, Best)"
+   },
+   {
+    "id": "boduljak2025vfmf_c11",
+    "a": "boduljak2025vfmf_df",
+    "b": "boduljak2025vfmf_vfmf_best",
+    "tarea": "Kubric MOVi-A, contexto |C|=4, rollout de 8 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 1 (Kubric, |C|=4)",
+    "valor_a": "57.62 (DINO-Foresight)",
+    "valor_b": "69.86 (VFMF, Best)"
+   },
+   {
+    "id": "boduljak2025vfmf_c12",
+    "a": "boduljak2025vfmf_vfmf_mean",
+    "b": "boduljak2025vfmf_vfmf_best",
+    "tarea": "Kubric MOVi-A, contexto |C|=4, rollout de 8 frames",
+    "metrica": "mIoU-All de segmentación (más es mejor)",
+    "ubicacion": "Tabla 1 (Kubric, |C|=4)",
+    "valor_a": "61.74 (VFMF, Mean)",
+    "valor_b": "69.86 (VFMF, Best)"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Forecasting from partial observations is central to world ¦ modeling. ¦ Many recent methods represent the world",
+   "through images, and reduce forecasting to stochastic video ¦ generation. Although such methods excel at realism and vi-",
+   "sual fidelity, predicting pixels is computationally intensive ¦ and not directly useful in many applications, as it requires",
+   "translating RGB into signals useful for decision making. An ¦ alternative approach uses features from vision foundation",
+   "models (VFMs) as world representations, performing deter- ¦ ministic regression to predict future world states. These fea-",
+   "tures can be directly translated into actionable signals such ¦ as semantic segmentation and depth, while remaining com-",
+   "putationally efficient. However, deterministic regression av- ¦ erages over multiple plausible futures, undermining fore-",
+   "cast accuracy by failing to capture uncertainty. To address ¦ this crucial limitation, we introduce a generative forecaster",
+   "that performs autoregressive flow matching in VFM feature ¦ space. Our key insight is that generative modeling in this ¦ space requires encoding V",
+   "",
+   "[UBICACIÓN «Table 6. Dense Forecasting Accuracy with different diffusion» ±25 líneas]",
+   "ric VFMs’ ¦ VAEs [2, 12] paired with lightweight RGB decoders, to ¦ improve computational efficiency and long-range stability;",
+   "(ii) integrating DiffusionForcing[14] to sustain high-fidelity ¦ predictions over extended sequences and (iii) designing a",
+   "domain-specific causal diffusion architecture like [73].",
+   "Table 6. Dense Forecasting Accuracy with different diffusion spaces on CityScapes. The VAE latent diffusion consistently delivers the",
+   "best overall performance for dense forecasting. ¦ Model ¦ Segmentation (mIoU) ¦ Depth ¦ Normals ¦ All (↑) ¦ Mov. (↑) ¦ d1 (↑) ¦ AbsRel (↓) ¦ a3 (↑) ¦ MeanAE (↓)",
+   "Initial Context Length |",
+   "",
+   "[UBICACIÓN «4.2. How (Not) to Diffuse DINO Features?» ±25 líneas]",
+   "82.41 ¦ 0.15 ¦ 92.95 ¦ 3.71 ¦ Kubric (roll out future 8 frames) ¦ DINO-Foresight 57.62 ¦ 25.78 ¦ 69.31 ¦ 0.22 ¦ 89.82 ¦ 3.11 ¦ VFMF (Mean) ¦ 61.74 ¦ 31.86 ¦ 71.88 ¦ 0.21",
+   "92.66 ¦ 2.25 ¦ VFMF (Best) ¦ 69.86 ¦ 46.56 ¦ 80.50 ¦ 0.14 ¦ 92.62 ¦ 2.31 ¦ 4.2. How (Not) to Diffuse DINO Features?",
+   "Once we frame future forecasting as conditional generation, ¦ a straightforward approach is to attempt to diffuse DINO",
+   "features directly. However, as shown in Fig. 4, this produces ¦ unsatisfactory results even on the simple Kubric dataset.",
+   "Specifically, direct diffusion of DINO features leads to un- ¦ Figure 2. Qualitative comparison of future predictions translate",
+   "",
+   "[UBICACIÓN «Table 7. Dense Forecasting Accuracy with different diffusion» ±25 líneas]",
+   "0.194 ¦ 89.005 ¦ 4.491 ¦ VFMF (Best) ¦ 40.970 ¦ 38.185 ¦ 79.902 ¦ 0.180 ¦ 89.670 ¦ 4.377 ¦ Direct (3072 channels) ¦ VFMF (Mean) ¦ 44.479 ¦ 41.845 ¦ 80.092 ¦ 0.178 ¦ 90.345",
+   "4.236 ¦ VFMF (Best) ¦ 42.803 ¦ 40.095 ¦ 81.894 ¦ 0.169 ¦ 90.979 ¦ 4.175",
+   "Table 7. Dense Forecasting Accuracy with different diffusion spaces on Kubric. The VAE latent diffusion consistently delivers the best",
+   "overall performance for dense forecasting. ¦ Model ¦ Segmentation ¦ Depth ¦ Normals ¦ All (↑) ¦ Mov. (↑) ¦ d1 (↑) ¦ AbsRel (↓) ¦ a3 (↑) ¦ MeanAE (↓)",
+   "Initial Context Length |C| = 1, roll out 11 frames ¦ DINO-Foresight ¦ 46.729 ¦ 5.107 ¦ 64.370 ¦ 0.244 ¦ 90.618 ¦ 2.938 ¦ VAE (B, 16 channels) ¦ VFMF (Mean)",
+   "",
+   "[UBICACIÓN «Table 1. Dense Future Forecasting Accuracy. Our generative» ±25 líneas]",
+   "This reflects the limitation of evaluating against ¦ a single ground truth with a limited number of samples ¦ (k ∈{32, 64}). Supporting this interpretation, Kubric, with",
+   "64 available ground truths, reveals a much larger gap be- ¦ tween best and average performance, particularly at sparse ¦ context lengths.",
+   "Table 1. Dense Future Forecasting Accuracy. Our generative ¦ VFMF considerably outperforms deterministic DINO-Foresight",
+   "on both CityScapes and Kubric, highlighting benefits of explicit ¦ modeling of uncertainty in future. ¦ Model ¦ Segmentation ¦ Depth ¦ Normals",
+   "All (↑) Mov. (↑) d1 (↑) AbsRel (↓) a3 (↑) MeanAE",
+   "",
+   "[UBICACIÓN «4.1. Future Forecasting» ±25 líneas]",
+   "ample ¦ quality, justifying the importance of optimal autoencoding ¦ of VFM features. Finally, in Sec. 4.3, we show that VFM",
+   "auto-encoding is preferable to PCA compression not only in ¦ forecasting, but also in image generation. Specifically, we",
+   "use it to improve the state-of-the-art image generator [42]. ¦ 4.1. Future Forecasting ¦ VFMF forecasts future VFM features, which we then de-",
+   "code into various modalities such as semantic segmentation, ¦ depth, and surface normals. We assess the quality of these ¦ predictions.",
+   "We consider DINO [60] as a representative VFM, which ¦ allows a direct comparison to DINO-F"
+  ]
+ },
+ {
+  "paper_id": "bruce2024genie",
+  "titulo": "Genie: Generative Interactive Environments",
+  "ruta_txt_completo": "auditoria/papers/bruce2024genie.txt",
+  "condiciones": [
+   {
+    "id": "bruce2024genie_lam_pixeles",
+    "locus": "tokens_entrada",
+    "descripcion_neutra": "Entrada del modelo de acciones latentes (LAM): fotogramas originales en píxeles (continuos, normalizados a [0,1]); Genie final",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "bruce2024genie_lam_tokens",
+    "locus": "tokens_entrada",
+    "descripcion_neutra": "Entrada del LAM: tokens discretos del tokenizador de vídeo VQ-VAE (z en lugar de x en la Figura 5), 1024 códigos",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "bruce2024genie_accion_vq",
+    "locus": "accion",
+    "descripcion_neutra": "Acción latente de Genie: salida continua del codificador del LAM cuantizada con VQ a |A| = 8 códigos; la dinámica recibe el vector del libro de códigos indexado por la acción discreta, sumado como embedding aditivo",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "bruce2024genie_c1",
+    "a": "bruce2024genie_lam_pixeles",
+    "b": "bruce2024genie_lam_tokens",
+    "tarea": "Generación de vídeo controlable, Platformers; controlabilidad medida con Δt PSNR",
+    "metrica": "Δt PSNR (más es mejor)",
+    "ubicacion": "Tabla 2, sección 3.4 (Design choices for latent action model)",
+    "valor_a": "1.91 (Pixel-input (Genie), 2.5B parámetros)",
+    "valor_b": "1.33 (Token-input, 2.3B parámetros)"
+   },
+   {
+    "id": "bruce2024genie_c2",
+    "a": "bruce2024genie_lam_pixeles",
+    "b": "bruce2024genie_lam_tokens",
+    "tarea": "Generación de vídeo controlable, Robotics; controlabilidad medida con Δt PSNR",
+    "metrica": "Δt PSNR (más es mejor)",
+    "ubicacion": "Tabla 2, sección 3.4 (Design choices for latent action model)",
+    "valor_a": "2.07 (Pixel-input (Genie), 1B parámetros)",
+    "valor_b": "1.65 (Token-input, 1B parámetros)"
+   },
+   {
+    "id": "bruce2024genie_c3",
+    "a": "bruce2024genie_lam_pixeles",
+    "b": "bruce2024genie_lam_tokens",
+    "tarea": "Calidad de vídeo, Platformers; FVD",
+    "metrica": "FVD (menos es mejor)",
+    "ubicacion": "Tabla 2, sección 3.4",
+    "valor_a": "40.1 (Pixel-input (Genie), 2.5B parámetros)",
+    "valor_b": "38.8 (Token-input, 2.3B parámetros)"
+   },
+   {
+    "id": "bruce2024genie_c4",
+    "a": "bruce2024genie_lam_pixeles",
+    "b": "bruce2024genie_lam_tokens",
+    "tarea": "Calidad de vídeo, Robotics; FVD",
+    "metrica": "FVD (menos es mejor)",
+    "ubicacion": "Tabla 2, sección 3.4",
+    "valor_a": "136.4 (Pixel-input (Genie), 1B parámetros)",
+    "valor_b": "257.8 (Token-input, 1B parámetros)"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "2024-2-26 ¦ Genie: Generative Interactive Environments ¦ Jake Bruce*,1, Michael Dennis*,1, Ashley Edwards*,1, Jack Parker-Holder*,1, Yuge (Jimmy) Shi*,1, Edward",
+   "Hughes1, Matthew Lai1, Aditi Mavalankar1, Richie Steigerwald1, Chris Apps1, Yusuf Aytar1, Sarah Bechtle1,",
+   "Feryal Behbahani1, Stephanie Chan1, Nicolas Heess1, Lucy Gonzalez1, Simon Osindero1, Sherjil Ozair1, Scott",
+   "Reed1, Jingwei Zhang1, Konrad Zolna1, Jeff Clune1,2, Nando de Freitas1, Satinder Singh1 and Tim ¦ Rocktäschel*,1",
+   "*Equal contributions, 1Google DeepMind, 2University of British Columbia ¦ = A ¦ = B ¦ = A ¦ = B ¦ = A ¦ = A ¦ = B ¦ = A ¦ = B ¦ Text-to- ¦ image ¦ Hand-drawn ¦ sketch",
+   "Real-world ¦ photo ¦ Figure 1 | A whole new world: Genie is capable of converting a variety of different prompts into",
+   "interactive, playable environments that can be easily created, stepped into, and explored. This is",
+   "made possible via a latent action interface, learned fully unsupervised from Internet videos. On the",
+   "right we see a few generated steps for taking two latent actions. See more examples on our website. ¦ We introduce Genie, the first generative interactive en",
+   "",
+   "[UBICACIÓN «Table 2 | Latent action model input ablation.» ±25 líneas]",
+   "e approach ¦ as the “token-input\" model (see Table 2). ¦ While this model achieved a slightly lower FVD ¦ Figure 15 | BC results. Mean percentage of levels",
+   "solved out of 100 samples, averaged over 5 seeds ¦ with 95% confidence intervals. ¦ score on the Platformers dataset, it did not main-",
+   "tain this advantage on the Robotics dataset. More ¦ importantly, in both environments, the token- ¦ input model exhibited worse controllability (as",
+   "measured by Δ𝑡PSNR). This suggests that some ¦ information about video dynamics and movement ¦ might have been lost during tokenization, and as",
+   "a result it is beneficial for the latent action model ¦ to take in raw videos as input. ¦ Table 2 | Latent action model input ablation.",
+   "We see that Genie achieves higher controllability. ¦ Dataset ¦ #Params ¦ FVD (↓) ¦ Δ𝑡PSNR(↑) ¦ Token-input ¦ Platformers ¦ 2.3B ¦ 38.8 ¦ 1.33 ¦ Pixel-input (Genie)",
+   "Platformers ¦ 2.5B ¦ 40.1 ¦ 1.91 ¦ Token-input ¦ Robotics ¦ 1B ¦ 257.8 ¦ 1.65 ¦ Pixel-input (Genie) ¦ Robotics ¦ 1B ¦ 136.4 ¦ 2.07",
+   "",
+   "[UBICACIÓN «3.4. Ablation Studies» ±25 líneas]",
+   "ent. ¦ We evaluate in both hard and easy settings of ¦ a procedurally generated 2D-platformer environ- ¦ ment, CoinRun (Cobbe et al., 2020), and com-",
+   "pare against an oracle behavioral cloning (BC) ¦ model that has access to expert actions as an up- ¦ per bound, and a random agent as a lower bound",
+   "(Figure 15). The LAM-based policy achieves the ¦ same score as the oracle given as few as 200 ex- ¦ pert samples to adapt, despite almost certainly",
+   "never seeing CoinRun before. This provides evi- ¦ dence that the learnt latent actions are consistent ¦ and meaningful for transfer, as the mapping from",
+   "latent to real contains no information about the ¦ current observation. ¦ 3.4. Ablation Studies ¦ Design choices for latent action model In de-",
+   "signing our latent action model, we carefully con- ¦ sidered the type of input to use. While we ulti- ¦ mately chose to use the original images (pixels),",
+   "we evaluated this choice against the alternative ¦ of using tokenized images (replacing x with z in ¦ Figure 5). We refer to this alternative approach",
+   "as the “token-input\" model (see Table 2). ¦ While this model achieved a slightly lower FVD ¦ Figure 15 | BC results. Mean percentage of levels",
+   "solved out of 100 samples, averaged over 5 seeds ¦ with 95% confidence intervals. ¦ score on the Platformers dataset, it did not main- ¦ tain this adva",
+   "",
+   "[SECCIÓN «2. Methodology»]",
+   "2. Methodology ¦ Genie is a generative interactive environment ¦ trained from video-only data. In this section we ¦ begin with preliminaries before explaining the",
+   "main components of our model. ¦ Several components in the Genie architecture ¦ are based on the Vision Transformer (ViT) (Doso-",
+   "vitskiy et al., 2021; Vaswani et al., 2017). No- ¦ tably, the quadratic memory cost of transformers ¦ poses challenges for videos, which can contain",
+   "up to 𝑂(104) tokens. We thus adopt a memory ¦ efficient ST-transformer architecture (inspired by ¦ Xu et al. (2020), see Figure 4) across all model",
+   "components, balancing model capacity with com- ¦ putational constraints. ¦ Unlike a traditional transformer where every ¦ token attends to all others, an ST-transformer",
+   "contains 𝐿spatiotemporal blocks with interleaved ¦ spatial and temporal attention layers, followed ¦ by a feed-forward layer (FFW) as standard at-",
+   "tention blocks. The self"
+  ]
+ },
+ {
+  "paper_id": "bu2025laof",
+  "titulo": "LAOF: Robust Latent Action Learning with Optical Flow Constraints",
+  "ruta_txt_completo": "auditoria/papers/bu2025laof.txt",
+  "condiciones": [
+   {
+    "id": "bu2025laof_continua",
+    "locus": "accion",
+    "descripcion_neutra": "Acción latente continua (dim. 128): VAE estándar con término KL ponderado 1e-6; la consume el FDM y el decodificador de acciones. Se aplica a los métodos base (LAPO, CoMo, LAOM-Action) y a LAOF.",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "bu2025laof_discreta",
+    "locus": "accion",
+    "descripcion_neutra": "Acción latente discreta: VQ-VAE (dim. 128 según el ajuste general); mismos métodos base y LAOF; evaluada con exactitud de clasificación.",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "bu2025laof_c1",
+    "a": "bu2025laof_continua",
+    "b": "bu2025laof_discreta",
+    "tarea": "Rendimiento downstream sin etiquetas de acción (action-free): éxito en LIBERO (imitación) y retorno normalizado en PROCGEN (RL)",
+    "metrica": "tasa de éxito (LIBERO) y retorno episódico normalizado (PROCGEN); más es mejor",
+    "ubicacion": "Figura 3(a), sección 5.2; arquitectura en Apéndice B.2",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "bu2025laof_c2",
+    "a": "bu2025laof_continua",
+    "b": "bu2025laof_discreta",
+    "tarea": "Rendimiento downstream con 1% de etiquetas de acción: éxito en LIBERO y retorno normalizado en PROCGEN",
+    "metrica": "tasa de éxito (LIBERO) y retorno episódico normalizado (PROCGEN); más es mejor",
+    "ubicacion": "Figura 3(b), sección 5.2; arquitectura en Apéndice B.2",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Learning latent actions from large-scale videos is crucial ¦ for the pre-training of scalable embodied foundation mod-",
+   "els, yet existing methods often struggle with action-irrelevant ¦ distractors. Although incorporating action supervision can",
+   "alleviate these distractions, its effectiveness is restricted by ¦ the scarcity of available action labels. Optical flow rep-",
+   "resents pixel-level motion between consecutive frames, nat- ¦ urally suppressing background elements and emphasizing",
+   "moving objects. Motivated by this, we propose robust Latent ¦ Action learning with Optical Flow constraints (LAOF), a",
+   "pseudo-supervised framework that leverages the agent’s op- ¦ tical flow as an action-driven signal to learn latent action",
+   "representations robust to distractors. Experimental results ¦ show that the latent representations learned by LAOF out-",
+   "perform existing methods on downstream imitation learning ¦ and reinforcement learning tasks. ¦ This superior perfor-",
+   "mance arises from optical flow constraints, which substan- ¦ tially stabilize training and improve the quality of latent rep- ¦ resentations under e",
+   "",
+   "[UBICACIÓN «Figure 3. Subfigures (a) and (b) compare downstream task per» ±25 líneas]",
+   "0.108 ¦ 86.0 ± 2.3 ¦ 0.090 ¦ 91.1 ± 1.5 ¦ 0.127 ¦ 86.3 ± 1.7 ¦ 0.086 ¦ 61.6 ± 2.3 ¦ -0.066 ¦ +8.7 ¦ LAOF-Action ¦ 0.076 ¦ 88.2 ± 1.5 ¦ 0.064 ¦ 95.9 ± 1.3 ¦ 0.081",
+   "88.6 ± 1.6 ¦ 0.068 ¦ 63.7 ± 1.9 ¦ −0.096 ¦ +11.5 ¦ (a) Action-Free ¦ (b) 1% Action Ratio ¦ (c) LIBERO ¦ (d) PROCGEN",
+   "Figure 3. Subfigures (a) and (b) compare downstream task performance between continuous (solid lines) and discrete (dashed lines) latent",
+   "action representations, using normalized episodic return for PROCGEN and success rate for LIBERO. The larger area under the solid",
+   "lines compared to the dashed lines indicates that continuous representations outperform discrete ones across all downstream tasks (Q1).",
+   "Subfigures (c) and (d) illustrate that our latent action evaluation metric is highly correlated with downstream task performance, with the",
+   "mean Pearson correlation coefficient averaged across all tasks being 0.8288 for PROCGEN and",
+   "",
+   "[UBICACIÓN «5.2. Conclusion» ±25 líneas]",
+   "For discrete latent ac- ¦ tions, the evaluation metric is classification accuracy (top- ¦ 1): Acc = ¦ 1 ¦ 𝑀 ¦ Í𝑀 ¦ 𝑖=1 1[ ˆ𝑎𝑖= 𝑎𝑖], where 𝑎𝑖is the ground-truth",
+   "action, ˆ𝑎𝑖is the predicted action, and 1[·] is the indicator ¦ function, which equals 1 if the condition inside is true and",
+   "0 otherwise. For continuous latent actions, the metric is ¦ the mean squared error (MSE) between the predicted and ¦ ground-truth actions: MSE = ¦ 1 ¦ 𝑀 ¦ Í𝑀",
+   "𝑖=1 ∥ˆ𝑎𝑖−𝑎𝑖∥2. ¦ 5.2. Conclusion ¦ The results shown in Fig. 3 validate that our proposed eval- ¦ uation metric effectively assesses the quality of latent action",
+   "representations. ¦ Combined with Tables 1 and 2, optical ¦ flow constraints improve success rates by 4.2% for unsu-",
+   "pervised methods and 11.5% for action-supervised methods ¦ on the LIBERO benchmark. On the PROCGEN benchmark, ¦ they increase normalized episodic rewards by 16% and 22%,",
+   "respectively.",
+   "",
+   "[UBICACIÓN «B.2. Model Setup» ±25 líneas]",
+   "urthermore, to obtain high-quality optical flow, the initial data are collected at",
+   "a resolution of 512×512, and the corresponding optical flow is extracted using RAFT [40]. For data from the PROCGEN",
+   "benchmark, additional processing with LangSAM [19] is applied to obtain object-centric optical flow. Finally, for LIBERO",
+   "and PROCGEN datasets, both the original images and the generated optical flow are resized to 256×256 for storage. ¦ B.2. Model Setup",
+   "We use a frozen DINOv2 [33] encoder (ViT-B/14) to extract images features from normalized input frames. Task instructions",
+   "are encoded using a frozen T5 [35] text encoder, which provides language embeddings that condition the downstream model",
+   "components. The action decoder is implemented as a lightweight multilayer perceptron. For LIBERO tasks, the IDM is",
+   "implemented as a spatio-temporal transformer [44], while b",
+   "",
+   "[SECCIÓN «These methods are typically»]",
+   "These methods are typically ¦ trained by alternating between labeled and unlabeled data",
+   "[26, 32, 49]. Nonetheless, in real-world scenarios where ac-",
+   "tion labels are extremely scarce compared to readily avail- ¦ able large-scale videos, this alternating training often be-",
+   "comes unstable and prone to overfitting. Under such sparse ¦ supervision, the model easily drifts toward spurious corre-",
+   "lations in visual features [32], hindering the anchoring of ¦ latent actions in a physically meaningful action space. ¦ In this work, we propose LAOF, a pseudo-supervised",
+   "framework that leverages the agent’s optical flow as an auxil- ¦ iary action signal to constrain latent action learning. LAOF ¦ is founded on the key insights that (1) the"
+  ]
+ },
+ {
+  "paper_id": "caron2020swav",
+  "titulo": "Unsupervised Learning of Visual Features by Contrasting Cluster Assignments (SwAV)",
+  "ruta_txt_completo": "auditoria/papers/caron2020swav.txt",
+  "condiciones": [
+   {
+    "id": "caron2020swav_soft",
+    "locus": "objetivo",
+    "descripcion_neutra": "SwAV por defecto: los codigos q (asignacion a K=3000 prototipos entrenables) se calculan por Sinkhorn-Knopp con equiparticion en el minibatch y se conservan blandos (Q* continuo, Eq. 5); el codigo de una vista es el objetivo de la otra y la perdida es entropia cruzada con el softmax de z^T C / tau (Eq. 1-2, Secc. 3.1).",
+    "contextos_en_comparaciones": [
+     "K = 300 prototipos",
+     "K = 3000 prototipos",
+     "K = prototipos"
+    ]
+   },
+   {
+    "id": "caron2020swav_hard",
+    "locus": "objetivo",
+    "descripcion_neutra": "SwAV con asignaciones duras: el codigo continuo Q* se redondea a un codigo discreto (un prototipo por vector) antes de usarlo como objetivo (Apendice C.3; Secc. 3.1 'rounding procedure [2]'). Mismo entrenamiento de ablacion: 400 epocas, 2x160+4x96 recortes.",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "caron2020swav_c1",
+    "a": "caron2020swav_soft",
+    "b": "caron2020swav_hard",
+    "tarea": "Preentrenamiento SwAV ResNet-50 en ImageNet, 400 epocas, 2x160+4x96 recortes; evaluacion con clasificador lineal sobre rasgos congelados",
+    "metrica": "top-1 ImageNet, clasificador lineal (mas es mejor)",
+    "ubicacion": "Tabla 13 (derecha), Apendice C.3; Figura 7 (perdida de entrenamiento); Secc. 3.1",
+    "valor_a": "73.9",
+    "valor_b": "73.3"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Unsupervised image representations have signiﬁcantly reduced the gap with su-",
+   "pervised pretraining, notably with the recent achievements of contrastive learning ¦ methods. These contrastive methods typically work online and rely on a large num-",
+   "ber of explicit pairwise feature comparisons, which is computationally challenging. ¦ In this paper, we propose an online algorithm, SwAV, that takes advantage of con-",
+   "trastive methods without requiring to compute pairwise comparisons. Speciﬁcally, ¦ our method simultaneously clusters the data while enforcing consistency between",
+   "cluster assignments produced for different augmentations (or “views”) of the same ¦ image, instead of comparing features directly as in contrastive learning. Simply put,",
+   "we use a “swapped” prediction mechanism where we predict the code of a view ¦ from the representation of another view. Our method can be trained with large and",
+   "small batches and can scale to unlimited amounts of data. Compared to previous ¦ contrastive methods, our method is more memory efﬁcient since it does not require",
+   "a large memory bank or a special m",
+   "",
+   "[UBICACIÓN «Table 13: Ablation studies on clustering. Top-1 ImageNet acc» ±25 líneas]",
+   "poch ¦ during the assignment phase. ¦ Training phase in DeepCluster-v2. ¦ In the original DeepCluster work, both the classiﬁcation head",
+   "c and the convnet weights are trained to classify the images into their corresponding pseudo-label ¦ 21",
+   "Table 12: Impact of number of prototypes. Top-1 ImageNet accuracy for linear models trained on ¦ frozen features. ¦ Number of prototypes ¦ 300 ¦ 1000 ¦ 3000 ¦ 10000 ¦ 30000",
+   "100000 ¦ Top-1 ¦ 72.8 ¦ 73.6 ¦ 73.9 ¦ 74.1 ¦ 73.8 ¦ 73.8 ¦ Table 13: Ablation studies on clustering. Top-1 ImageNet accuracy for linear models trained on",
+   "frozen features. (left) Impact of learning the prototypes. (right) Hard versus soft assignments. ¦ Prototypes ¦ Learned ¦ Fixed ¦ Top-1 ¦ 73.9 ¦ 73.1 ¦ Assignment ¦ Soft",
+   "Hard ¦ Top-1 ¦ 73.9 ¦ 73.3 ¦ between two assignments. Intuitively, this classiﬁcation head is optimized to represent prototypes",
+   "for the different pseudo-classes. However, since there is no ma",
+   "",
+   "[UBICACIÓN «Figure 7: Hard versus soft assignments. We» ±25 líneas]",
+   "s (like DeepCluster [7] for example). Indeed, the prototypes in SwAV are not",
+   "strongly encouraged to be categorical and random ﬁxed prototypes work almost as well. Rather, they",
+   "help contrasting different image views without relying on pairwise comparison with many negatives",
+   "samples. This might explain why the number of prototypes does not impact the performance ¦ signiﬁcantly. ¦ 0 ¦ 100 ¦ 200 ¦ 300 ¦ 400 ¦ epochs ¦ 3 ¦ 4 ¦ 5 ¦ 6 ¦ 7 ¦ 8",
+   "SwAV loss ¦ Soft ¦ Hard ¦ Figure 7: Hard versus soft assignments. We ¦ report the training loss for SwAV models trained ¦ with either soft or hard assignments. The models",
+   "are trained during 400 epochs with 2 × 160 + ¦ 4 × 96 crops. ¦ 20 ¦ Table 10: Low-shot learning on ImageNet. Top-1 and top-5 accuracies when training with 13 or",
+   "128 examples per category. ¦ # examples per class ¦ 13 ¦ 128 ¦ top1 ¦ top5 ¦ top1 ¦ top5 ¦ No pretraining ¦ 25.4 ¦ 48.4 ¦ 56.4 ¦ 80.4 ¦ SwAV IG-1B ¦ 38.2 ¦ 67.1 ¦ 64.7",
+   "",
+   "[SECCIÓN «Method»]",
+   "Method ¦ Our goal is to learn visual features in an online fashion without supervision. To that effect, we",
+   "propose an online clustering-based self-supervised method. Typical clustering-based methods [2, 7]",
+   "are ofﬂine in the sense that they alternate between a cluster assignment step where image features of",
+   "the entire dataset are clustered, and a training step where the cluster assignments, i.e., “codes” are",
+   "predicted for different image views. Unfortunately, these methods are not suitable for online learning",
+   "as they require multiple passes over the dataset to compute the image features necessary for clustering.",
+   "In this section, we describe an alternative where we enforce consistency between codes from different",
+   "augmentations of the same image. This solution is inspired by contrastive instance learning [58] as",
+   "we do not consider the codes as a target, but only enforce consistent mapping bet",
+   "",
+   "[SECCIÓN «Contrastive-instance approaches»]",
+   "Contrastive-instance approaches ¦ SimCLR ¦ 68.2 ¦ 70.6 ¦ +2.4 ¦ Clustering-based approaches ¦ SeLa-v2 ¦ 67.2 ¦ 71.8 ¦ +4.6 ¦ DeepCluster-v2 ¦ 70.2 ¦ 74.3 ¦ +4.1 ¦ SwAV",
+   "70.1 ¦ 74.1 ¦ +4.0 ¦ 100 ¦ 400 ¦ 800 ¦ number of epochs ¦ 70 ¦ 72 ¦ 74 ¦ 76 ¦ top-1 accucary ¦ 72.1 ¦ (6h15) ¦ 73.9 ¦ (12h30) ¦ 74.6 ¦ (25h) ¦ 75.3 ¦ (50h) ¦ 64 V-100",
+   "16Gb GPUs ¦ Figure 3: Top-1 accuracy on ImageNet with a linear classiﬁer trained on top of frozen features from a",
+   "ResNet-50. (left) Comparison between clustering-based and contrastive instance methods and",
+   "impact of multi-crop. Self-supervised methods are trained for 400 epochs and supervised models"
+  ]
+ },
+ {
+  "paper_id": "caron2021dino",
+  "titulo": "Emerging Properties in Self-Supervised Vision Transformers (DINO)",
+  "ruta_txt_completo": "auditoria/papers/caron2021dino.txt",
+  "condiciones": [
+   {
+    "id": "caron2021dino_ce",
+    "locus": "representacion",
+    "descripcion_neutra": "DINO por defecto: la cabeza de proyeccion (MLP + l2 + capa lineal con weight norm) produce K=65536 dimensiones ('prototipos'); el profesor aplica centrado + softmax con temperatura baja (sharpening) y el estudiante softmax; perdida = entropia cruzada H(Pt,Ps) entre ambas distribuciones sobre las K dimensiones (Eq. 2, Algoritmo 1, Secc. 3.1).",
+    "contextos_en_comparaciones": [
+     "sin multi-crop",
+     "tau_t = 0.04",
+     "K = 1024 (log2 K = 10)",
+     "K = 65536 (log2 K = 16, valor por defecto)"
+    ]
+   },
+   {
+    "id": "caron2021dino_mse",
+    "locus": "representacion",
+    "descripcion_neutra": "Variante de DINO con perdida MSE sobre salidas del profesor y del estudiante normalizadas l2 (estilo BYOL), sin sharpening ni softmax; se mantiene centrado, momentum y multi-crop (Tabla 7 fila 5; Tabla 14 fila 2; texto Apendice B: 'No sharpening is applied with the MSE criterion').",
+    "contextos_en_comparaciones": [
+     "sin multi-crop"
+    ]
+   },
+   {
+    "id": "caron2021dino_argmax",
+    "locus": "representacion",
+    "descripcion_neutra": "DINO con tau_t = 0 en el softmax del profesor (sharpening extremo = argmax, objetivo one-hot duro), fila tau_t=0 de la tabla de sharpening del Apendice D.",
+    "contextos_en_comparaciones": [
+     "tau_t = 0 (argmax)"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "caron2021dino_c1",
+    "a": "caron2021dino_ce",
+    "b": "caron2021dino_mse",
+    "tarea": "Pre-entrenamiento SSL de ViT-S/16, 300 epocas, ImageNet; evaluacion k-NN",
+    "metrica": "ImageNet top-1 con k-NN (mas es mejor)",
+    "ubicacion": "Tabla 7, filas 1 y 5, Secc. 5.1",
+    "valor_a": "72.8",
+    "valor_b": "52.6"
+   },
+   {
+    "id": "caron2021dino_c2",
+    "a": "caron2021dino_ce",
+    "b": "caron2021dino_mse",
+    "tarea": "Pre-entrenamiento SSL de ViT-S/16, 300 epocas, ImageNet; evaluacion lineal",
+    "metrica": "ImageNet top-1 con clasificador lineal (mas es mejor)",
+    "ubicacion": "Tabla 7, filas 1 y 5, Secc. 5.1; mismas cifras en Tabla 14, filas 1 y 2 (Apendice B)",
+    "valor_a": "76.1",
+    "valor_b": "62.4"
+   },
+   {
+    "id": "caron2021dino_c3",
+    "a": "caron2021dino_ce",
+    "b": "caron2021dino_mse",
+    "tarea": "Pre-entrenamiento SSL de ViT-S/16 sin multi-crop, 300 epocas, ImageNet; evaluacion lineal",
+    "metrica": "ImageNet top-1 con clasificador lineal (mas es mejor)",
+    "ubicacion": "Tabla 14, filas 4 y 9, Apendice B (texto: 'see rows (1, 2) and (4, 9)')",
+    "valor_a": "72.5",
+    "valor_b": "52.6"
+   },
+   {
+    "id": "caron2021dino_c4",
+    "a": "caron2021dino_ce",
+    "b": "caron2021dino_argmax",
+    "tarea": "Pre-entrenamiento SSL de ViT-S, ablacion de la temperatura del profesor; evaluacion k-NN",
+    "metrica": "ImageNet top-1 con k-NN (mas es mejor)",
+    "ubicacion": "Apendice D, tabla 'Sharpening' (tau_t: 0, 0.02, 0.04, 0.06, 0.08, 0.04->0.07 con k-NN 43.9, 66.7, 69.6, 68.7, 0.1, 69.7); texto: 'tau -> 0 corresponds to the argmax operation'",
+    "valor_a": "69.6",
+    "valor_b": "43.9"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ In this paper, we question if self-supervised learning pro- ¦ vides new properties to Vision Transformer (ViT) [19] that",
+   "stand out compared to convolutional networks (convnets). ¦ Beyond the fact that adapting self-supervised methods to this",
+   "architecture works particularly well, we make the follow- ¦ ing observations: ﬁrst, self-supervised ViT features contain",
+   "explicit information about the semantic segmentation of an ¦ image, which does not emerge as clearly with supervised",
+   "ViTs, nor with convnets. Second, these features are also ex- ¦ cellent k-NN classiﬁers, reaching 78.3% top-1 on ImageNet",
+   "with a small ViT. Our study also underlines the importance of ¦ momentum encoder [33], multi-crop training [10], and the",
+   "use of small patches with ViTs. We implement our ﬁndings ¦ into a simple self-supervised method, called DINO, which",
+   "we interpret as a form of self-distillation with no labels. ¦ We show the synergy between DINO and ViTs by achieving",
+   "80.1% top-1 on ImageNet in linear evaluation with ViT-Base. ¦ ∗Univ. Grenoble Alpes, Inria, CNRS, Grenoble INP, LJK, 38000 ¦ Grenoble, France. ¦ Correspondenc",
+   "",
+   "[UBICACIÓN «Table 7: Important component for self-supervised ViT pre-» ±25 líneas]",
+   "dding a predictor to the student network has little ¦ impact (row 6) while it is critical in BYOL to prevent col-",
+   "lapse [16, 30]. For completeness, we propose in Appendix B ¦ an extended version of this ablation study. ¦ Importance of the patch size. ¦ In Fig. 5, we compare the",
+   "k-NN classiﬁcation performance of ViT-S models trained ¦ Table 7: Important component for self-supervised ViT pre-",
+   "training. Models are trained for 300 epochs with ViT-S/16. We ¦ study the different components that matter for the k-NN and linear",
+   "(“Lin.”) evaluations. For the different variants, we highlight the ¦ differences from the default DINO setting. The best combination ¦ is the",
+   "",
+   "[UBICACIÓN «Table 14: Relation to MoCo-v2 and BYOL. We ablate the com-» ±25 líneas]",
+   "tum encoder also avoids ¦ collapse when using only centering (row 1). In the absence",
+   "Figure 8: Self-attention for a set of reference points. We visualize the self-attention module from the last block of a ViT-S/8 trained with",
+   "DINO. The network is able to separate objects, though it has been trained with no supervision at all. ¦ Table 14: Relation to MoCo-v2 and BYOL. We ablate the com-",
+   "ponents that differ between DINO, MoCo-v2 and BYOL: the loss ¦ function (cross-entropy, CE, versus InfoNCE, INCE, versus mean-",
+   "square error, MSE), the multi-crop training, the centering operator, ¦ the batch normalization in the projection heads and the student ¦ predict",
+   "",
+   "[UBICACIÓN «B. Methodology Comparison» ±25 líneas]",
+   "library [45]. When comparing mod- ¦ els with a similar number of parameters and image/sec, we ¦ observe that our features are on par with state-of-the-art",
+   "semi-supervised models. Interestingly, this performance ¦ is obtained by training a multi-class logistic regression on",
+   "frozen features, without data augmentation nor ﬁnetuning. ¦ B. Methodology Comparison ¦ We compare the performance of different self-supervised",
+   "frameworks, MoCo-v2 [15], SwAV [10] and BYOL [30] ¦ when using convnet or ViT. In Tab. 13, we see that when ¦ trained with ResNet-50 (convnet), DINO performs on par",
+   "with SwAV and BYOL. However, DINO unravels its poten- ¦ tial with ViT, outperformin",
+   "",
+   "[UBICACIÓN «D. Additional Ablations» ±25 líneas]",
+   "). Therefore, for consis- ¦ ViT-S, 100 epochs ¦ heads w/ GELU ¦ heads w/ ReLU ¦ k-NN top-1 ¦ 69.7 ¦ 68.9 ¦ tency within the architecture, we choose to use GELU also",
+   "in the projection head. We evaluate the effect of using ReLU ¦ instead of GELU in this table and observe that changing the",
+   "activation unit to ReLU has relatively little impact. ¦ D. Additional Ablations ¦ We have detailed in the main paper that the combination",
+   "of centering and sharpening is important to avoid collapse in ¦ DINO. We ablate the hyperparameters for these two opera-",
+   "tions in the following. We also study the impact of training ¦ length and some design choices for the ViT networks. ¦ Online cent",
+   "",
+   "[SECCIÓN «Method»]",
+   "Method ¦ Arch. ¦ Param. ¦ im/s ¦ Linear ¦ k-NN ¦ Supervised ¦ RN50 ¦ 23 ¦ 1237 ¦ 79.3 ¦ 79.3 ¦ SCLR [12] ¦ RN50 ¦ 23 ¦ 1237 ¦ 69.1 ¦ 60.7 ¦ MoCov2 [15] ¦ RN50 ¦ 23 ¦ 1237",
+   "71.1 ¦ 61.9 ¦ InfoMin [67] ¦ RN50 ¦ 23 ¦ 1237 ¦ 73.0 ¦ 65.3 ¦ BarlowT [81] ¦ RN50 ¦ 23 ¦ 1237 ¦ 73.2 ¦ 66.0 ¦ OBoW [27] ¦ RN50 ¦ 23 ¦ 1237"
+  ]
+ },
+ {
+  "paper_id": "chen2025softvq",
+  "titulo": "SoftVQ-VAE: Efficient 1-Dimensional Continuous Tokenizer",
+  "ruta_txt_completo": "auditoria/papers/chen2025softvq.txt",
+  "condiciones": [
+   {
+    "id": "chen2025softvq_vq",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "VQ-S (46M): tokenizador 1D con cuantización VQ clásica (vecino más cercano, straight-through), misma receta de entrenamiento que SoftVQ-S; SiT-L entrenado sobre sus latentes (flow matching, MSE sobre velocidad)",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "chen2025softvq_ae",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "AE-S (46M): autoencoder 1D continuo sin cuantización, misma receta y mismo SiT-L",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "chen2025softvq_soft",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "SoftVQ-S (46M), tau = 0.07: asignación blanda sobre el diccionario, z = Softmax(-||z_hat - C||^2 / tau) C (Ec. 4), sin redondeo; término KL H(q) - H(E q) con prior uniforme; SiT-L sobre z",
+    "contextos_en_comparaciones": [
+     "tau = 0.07"
+    ]
+   },
+   {
+    "id": "chen2025softvq_tau0001",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "SoftVQ-S con temperatura tau = 0.001 (asignación casi dura, aproxima vecino más cercano)",
+    "contextos_en_comparaciones": [
+     "tau = 0.001"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "chen2025softvq_c1",
+    "a": "chen2025softvq_vq",
+    "b": "chen2025softvq_soft",
+    "tarea": "ImageNet 256x256, 64 tokens (dim 32), gFID de SiT-L 400K pasos sin CFG",
+    "metrica": "gFID (menos es mejor)",
+    "ubicacion": "Tabla 3, sección 4.3",
+    "valor_a": "20.07",
+    "valor_b": "11.24"
+   },
+   {
+    "id": "chen2025softvq_c2",
+    "a": "chen2025softvq_vq",
+    "b": "chen2025softvq_soft",
+    "tarea": "ImageNet 256x256, 64 tokens (dim 32), reconstrucción",
+    "metrica": "rFID (menos es mejor)",
+    "ubicacion": "Tabla 3, sección 4.3",
+    "valor_a": "4.04",
+    "valor_b": "1.03"
+   },
+   {
+    "id": "chen2025softvq_c3",
+    "a": "chen2025softvq_vq",
+    "b": "chen2025softvq_soft",
+    "tarea": "ImageNet 256x256, 32 tokens (dim 64), gFID de SiT-L sin CFG",
+    "metrica": "gFID (menos es mejor)",
+    "ubicacion": "Tabla 3, sección 4.3",
+    "valor_a": "21.57",
+    "valor_b": "12.89"
+   },
+   {
+    "id": "chen2025softvq_c4",
+    "a": "chen2025softvq_vq",
+    "b": "chen2025softvq_soft",
+    "tarea": "ImageNet 256x256, 256 tokens (dim 8), gFID de SiT-L sin CFG",
+    "metrica": "gFID (menos es mejor)",
+    "ubicacion": "Tabla 3, sección 4.3",
+    "valor_a": "19.02",
+    "valor_b": "9.21"
+   },
+   {
+    "id": "chen2025softvq_c5",
+    "a": "chen2025softvq_ae",
+    "b": "chen2025softvq_soft",
+    "tarea": "ImageNet 256x256, 64 tokens, gFID de SiT-L sin CFG",
+    "metrica": "gFID (menos es mejor)",
+    "ubicacion": "Tabla 3, sección 4.3",
+    "valor_a": "25.53",
+    "valor_b": "11.24"
+   },
+   {
+    "id": "chen2025softvq_c6",
+    "a": "chen2025softvq_ae",
+    "b": "chen2025softvq_soft",
+    "tarea": "ImageNet 256x256, 64 tokens, reconstrucción",
+    "metrica": "rFID (menos es mejor)",
+    "ubicacion": "Tabla 3, sección 4.3",
+    "valor_a": "1.64",
+    "valor_b": "1.03"
+   },
+   {
+    "id": "chen2025softvq_c7",
+    "a": "chen2025softvq_vq",
+    "b": "chen2025softvq_ae",
+    "tarea": "ImageNet 256x256, 64 tokens, reconstrucción (rFID) y generación (gFID SiT-L sin CFG)",
+    "metrica": "rFID / gFID (menos es mejor)",
+    "ubicacion": "Tabla 3, sección 4.3",
+    "valor_a": "rFID 4.04; gFID 20.07",
+    "valor_b": "rFID 1.64; gFID 25.53"
+   },
+   {
+    "id": "chen2025softvq_c8",
+    "a": "chen2025softvq_soft",
+    "b": "chen2025softvq_tau0001",
+    "tarea": "SoftVQ-S, ablación de temperatura del softmax, reconstrucción",
+    "metrica": "rFID (menos es mejor)",
+    "ubicacion": "Tabla 6 (fila Softmax Temp.), apéndice D.1",
+    "valor_a": "1.03",
+    "valor_b": "2.03"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Efficient image tokenization with high compression ratios ¦ remains a critical challenge for training generative models.",
+   "We present SoftVQ-VAE, a continuous image tokenizer that ¦ leverages soft categorical posteriors to aggregate multiple",
+   "codewords into each latent token, substantially increasing ¦ the representation capacity of the latent space. When ap-",
+   "plied to Transformer-based architectures, our approach com- ¦ presses 256×256 and 512×512 images using as few as 32 or",
+   "64 1-dimensional tokens. Not only does SoftVQ-VAE show ¦ consistent and high-quality reconstruction, more importantly,",
+   "it also achieves state-of-the-art and significantly faster image ¦ generation results across different denoising-based genera-",
+   "tive models. Remarkably, SoftVQ-VAE improves inference ¦ throughput by up to 18x for generating 256×256 images ¦ and 55x for 512×512 images while achieving competitive",
+   "FID scores of 1.78 and 2.21 for SiT-XL. It also improves the ¦ training efficiency of the generative models by reducing the",
+   "number of training iterations by 2.3x while maintaining com- ¦ parable performance. With its fu",
+   "",
+   "[UBICACIÓN «Table 3. Comparison of tokenizers on class-conditional 256×2» ±25 líneas]",
+   "ios and a ¦ better latent space for generative models. ¦ 4.4. Discussions on the Latent Space ¦ We perform more analysis on the latent of SoftVQ here.",
+   "Alignment with different initialization and target models. ¦ As shown in Tab. 4, our results demonstrate the effectiveness",
+   "of alignment across various pre-trained models. The encoder ¦ Table 3. Comparison of tokenizers on class-conditional 256×256",
+   "ImageNet. We report rFID, and gFID and IS of SiT-L without CFG. ¦ Tokenizer ¦ # Params ¦ # Tokens ¦ Dim. ¦ rFID ↓ ¦ SiT-L ¦ gFID ↓ ¦ IS ↑ ¦ KL [96] ¦ 676M ¦ 1024 ¦ 4 ¦ 0.62",
+   "18.79 ¦ 72.0 ¦ TiTok-BL-KL [115] ¦ 389M ¦ 64 ¦ 16 ¦ 1.25 ¦ 23.35 ¦ 54.7 ¦ TiTok-BL-VQ [115] ¦ 390M",
+   "",
+   "[UBICACIÓN «4.3. Comparison of Tokenizers» ±25 líneas]",
+   "ll configurations. Not only do ¦ we require fewer training iterations to achieve a comparable ¦ performance to leading systems, i.e., 2.5M vs 7M steps of",
+   "SiT-XL and DiT-XL, the high compression ratio of SoftVQ ¦ also improves the training throughput, reducing the time to",
+   "train SiT-XL for 400K steps from 72 to 20 hours on 8 MI250. ¦ 4.3. Comparison of Tokenizers ¦ We compare the proposed SoftVQ-VAE with the concurrent",
+   "efficient image tokenizers, i.e., TiTok [115] and DC-AE",
+   "[11]. To show the superiority of SoftVQ-VAE in achieving a",
+   "Table 2. System-level comparison on ImageNet 512×512 conditional generation. We compare with both diffusion-based models and",
+   "",
+   "[UBICACIÓN «Table 6. Ablation study of SoftVQ-VAE» ±25 líneas]",
+   "t quantization approaches. ¦ Adding product quantization (PQ) with group size G=2 and ¦ G=4 both improve the performance, reducing rFID from 1.33",
+   "to 1.19 and 1.03 respectively. Although residual quantization ¦ (RQ) alone increases rFID to 1.55, combining it with product",
+   "quantization (R-PQ) yields better results with rFID of 1.17. ¦ Table 6. Ablation study of SoftVQ-VAE ¦ Variants ¦ Tokenizer ¦ SoftVQ-S ¦ + PQ (G=2) ¦ + PQ (G=4) ¦ + RQ",
+   "+ R-PQ (G=4) ¦ GMMVQ-S ¦ rFID ¦ 1.33 ¦ 1.19 ¦ 1.03 ¦ 1.55 ¦ 1.17 ¦ 1.12 ¦ Codebook Size ¦ K ¦ 512 ¦ 1024 ¦ 2048 ¦ 4096 ¦ 8192 ¦ 16384 ¦ rFID ¦ 1.82",
+   "",
+   "[UBICACIÓN «D.1. Ablation Study» ±25 líneas]",
+   "initial ¦ learning rate is set to 0.003. ¦ D. Additional Results ¦ In this section, we present our ablation study on the SoftVQ-",
+   "VAE tokenizer, more results of the trained generative models ¦ including results from longer training, and more visualiza-",
+   "tion of the reconstruction results from the tokenizer and the ¦ generative models. ¦ D.1. Ablation Study ¦ The full ablation results are shown in Tab. 6.",
+   "SoftVQ variants. We compare our baseline SoftVQ-S with ¦ several variants, including different quantization approaches.",
+   "Adding product quantization (PQ) with group size G=2 and ¦ G=4 both improve the performance, reducing rFID from 1.33 ¦ to 1.19 and 1.03 respect",
+   "",
+   "[SECCIÓN «3. Method»]",
+   "3. Method ¦ In this section, we present SoftVQ-VAE, a novel 1D continu- ¦ ous tokenizer with a high compression ratio and a semantic-",
+   "rich latent space. We first introduce the architecture and the ¦ formulation of SoftVQ-VAE. Then, we show that SoftVQ-",
+   "VAE can learn semantics easily by aligning its latent tokens ¦ with pre-trained features via its fully-differentiable property. ¦ 3.1. Architecture",
+   "We leverage Vision Transformer (ViT) [21, 111] as the ar- ¦ chitecture for the encoder E and decoder D of SoftVQ-VAE. ¦ … ¦ … ¦ 𝑁 ¦ Image Tokens ¦ 𝐿 ¦ Latent Tokens ¦ … ¦ …",
+   "… ¦ … ¦ 𝑁 ¦ Mask Tokens ¦ … ¦ 𝐾 ¦ Codewords ¦ Reconstructed Image Tokens ¦ Vision Transformer Encoder ℇ ¦ Vision Transformer Decoder 𝒟 ¦ Distance ¦ Softmax ¦ Mat. Mul ¦ …",
+   "Pre-trained Image Tokens ¦ … ¦ Architecture ¦ Representation Alignment ¦ SoftVQ ¦ Figure 2. Illustration of SoftV"
+  ]
+ },
+ {
+  "paper_id": "cohen2025simulus",
+  "titulo": "Simulus: Combining Improvements in Sample-Efficient World Model Agents",
+  "ruta_txt_completo": "auditoria/papers/cohen2025simulus.txt",
+  "condiciones": [
+   {
+    "id": "cohen2025simulus_rac",
+    "locus": "objetivo",
+    "descripcion_neutra": "Simulus completo: critico (y predictor de recompensa) con cabeza de m=128 bins exponenciales (symexp), entrenada con perdida HL-Gauss (CE); el valor usado es la esperanza symexp(softmax(Wh)^T b)",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "cohen2025simulus_mse",
+    "locus": "objetivo",
+    "descripcion_neutra": "Simulus con la regresion-como-clasificacion desactivada: prediccion de recompensa y valor por regresion MSE (rotulo 'MSE Regression' en Figura 6)",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "cohen2025simulus_c1",
+    "a": "cohen2025simulus_rac",
+    "b": "cohen2025simulus_mse",
+    "tarea": "Atari 100K, subconjunto de 8 juegos (nombres en Apendice C)",
+    "metrica": "IQM de puntaje normalizado a humano (mas es mejor); P(Simulus > Y)",
+    "ubicacion": "Figura 6 (panel Atari 100K), Sec. 3.3",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "cohen2025simulus_c2",
+    "a": "cohen2025simulus_rac",
+    "b": "cohen2025simulus_mse",
+    "tarea": "DeepMind Control Suite Proprioception 500K, subconjunto de 8 tareas (nombres en Apendice C)",
+    "metrica": "IQM de retorno (mas es mejor); P(Simulus > Y)",
+    "ubicacion": "Figura 6 (panel DMC Proprioception 500K), Sec. 3.3",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ World models (WMs) represent the frontier of sample-efficient reinforcement learn-",
+   "ing, but their complexity leaves many promising improvements unrealized due to ¦ the significant expertise and effort required to identify and integrate them. Inspired",
+   "by Rainbow, which showed that individually known improvements to DQN com- ¦ plement each other and can be effectively combined, we take on this challenge and",
+   "ask whether the same principle applies to world model agents. We introduce Simu- ¦ lus, a modular token-based WM agent that integrates: (1) a flexible tokenization",
+   "framework supporting arbitrary combinations of observation and action modalities; ¦ (2) intrinsic motivation for epistemic uncertainty reduction; (3) prioritized world",
+   "model replay; and (4) regression-as-classification for reward and return prediction. ¦ Simulus achieves state-of-the-art sample efficiency for planning-free WMs across",
+   "three diverse benchmarks: visual Atari 100K, continuous-control DMC Propri- ¦ oception 500K, and symbolic Craftax-1M. Notably, intrinsic motivation proves",
+   "beneficial even under the tight interac",
+   "",
+   "[UBICACIÓN «Figure 6: Ablations results on the Atari-100K and DeepMind C» ±25 líneas]",
+   "0.9 ¦ P(Simulus > Y ) ¦ Simulus ¦ REM ¦ No Intrinsic Rewards ¦ No Prioritized Replay ¦ MSE Regression ¦ Ablation Y ¦ 1.2 ¦ 1.6 ¦ 2.0 ¦ 2.4 ¦ IQM Human",
+   "Normalized Score (↑) ¦ Atari 100K ¦ 0.5 ¦ 0.7 ¦ 0.9 ¦ P(Simulus > Y ) ¦ 500 ¦ 600 ¦ 700 ¦ 800 ¦ IQM Return (↑) ¦ DMC Proprioception 500K",
+   "Figure 6: Ablations results on the Atari-100K and DeepMind Control Proprioception 500K bench- ¦ marks. A subset of 8 games was used for each ablation.",
+   "Effectiveness in continuous control environments ¦ Figure 4 provides compelling evidence that",
+   "token-based architectures can perform well in continuous domains, even with compact vocabularies:",
+   "Simulus consistently matches DreamerV3 across most tasks and slightly outperforms it on average. ¦ Effectiveness in environments with multi-modal observations",
+   "We evaluate multi-modality per- ¦ formance in Craftax, as it combines a symbolic image-like grid map with a vector of continuous",
+   "features, involving multiple tokenizers (V). Simulus maintains sample-efficiency in this multi-modal",
+   "environment, outperforming both concurrent world model methods (Figure 1) and all model-free",
+   "baselines (Figure 5), including exploration-focused algorithms. With 444 tokens per observation",
+   "arranged into sequences of 147 embeddings, even short trajectories in Craftax contain thousands of ¦ tokens, demonstrating Simulus’s efficient hand",
+   "",
+   "[SECCIÓN «Method»]",
+   "Method ¦ Notations ¦ We consider the Partially Observable Markov Decision Process (POMDP) setting. How-",
+   "ever, since in practice the agent has no knowledge about the hidden state space, consider the following",
+   "state-agnostic formulation. Let Ω, A be the sets of observations and actions, respectively. At every",
+   "step t, the agent observes ot ∈Ωand picks an action at ∈A. From the agent’s perspective, the envi-",
+   "ronment evolves according to ot+1, rt, dt ∼p(ot+1, rt, dt|o≤t, a≤t), where rt, dt are the observed",
+   "reward and termination signals, respectively. The process repeats until a positive termination signal",
+   "dt ∈{0, 1} is obtained. The agent’s objective is to maximize its expected return E[P∞ ¦ t=0 γtrt+1] ¦ where γ ∈[0, 1] is a discount factor.",
+   "For multi-modal observations, let ot = {o(i) ¦ t }|κ| ¦ i=1 where κ is the set of environment modalities and ¦ o(i) ¦ t ¦ denotes the features of modality κi. ¦ Overview",
+   "S",
+   "",
+   "[SECCIÓN «Architecture»]",
+   "Architecture ¦ M comprises a sequence model fθ and multiple heads for the prediction of tokens",
+   "of different observation modalities, rewards, termination signals, and for the estimation of model",
+   "uncertainty. Concretely, fθ is a retentive network (RetNet) [Sun et al., 2023] augmented with a",
+   "parallel observation prediction (POP) [Cohen et al., 2024] mechanism. All heads are implemented as",
+   "multilayer perceptrons (MLP) with a single hidden layer. We defer the details about these architectures ¦ to Appendix A.4. ¦ Embedding",
+   "M translates token trajectories τ into sequences of d-dimensional embeddings X",
+   "using a set of embedding (look-up) tables. By design, each modality is associated with a separate",
+   "table. In cases where an embedding table is not provided by the appropriate encoder-decoder pair, M",
+   "and C learn dedicated tables separately and independently. As embeddings sequences are composed ¦ hierarchi"
+  ]
+ },
+ {
+  "paper_id": "czech2021mcgs",
+  "titulo": "Monte-Carlo Graph Search for AlphaZero",
+  "ruta_txt_completo": "auditoria/papers/czech2021mcgs.txt",
+  "condiciones": [
+   {
+    "id": "czech2021mcgs_mcgs",
+    "locus": "estado",
+    "descripcion_neutra": "MCGS: detecta estados idénticos mediante hash de transposición y comparte estadísticas en subárboles",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "czech2021mcgs_mcts",
+    "locus": "estado",
+    "descripcion_neutra": "MCTS en árbol (AlphaZero estándar) sin tabla de transposiciones ni fusión por igualdad de estados",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "czech2021mcgs_c1",
+    "a": "czech2021mcgs_mcgs",
+    "b": "czech2021mcgs_mcts",
+    "tarea": "Búsqueda y planificación estilo AlphaZero (uso de memoria)",
+    "metrica": "uso de memoria respecto del árbol MCTS (menos es mejor)",
+    "ubicacion": "Sección 4; Sección 4.3",
+    "valor_a": "reducción de 30–70% respecto del árbol",
+    "valor_b": "referencia (árbol MCTS)"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ The AlphaZero algorithm has been successfully applied in a ¦ range of discrete domains, most notably board games. It utilizes",
+   "a neural network, that learns a value and policy function to guide ¦ the exploration in a Monte-Carlo Tree Search. Although many",
+   "search improvements have been proposed for Monte-Carlo Tree ¦ Search in the past, most of them refer to an older variant of",
+   "the Upper Conﬁdence bounds for Trees algorithm that does not ¦ use a policy for planning. We introduce a new, improved search",
+   "algorithm for AlphaZero which generalizes the search tree to ¦ a directed acyclic graph. This enables information ﬂow across",
+   "different subtrees and greatly reduces memory consumption. ¦ Along with Monte-Carlo Graph Search, we propose a number of",
+   "further extensions, such as the inclusion of ϵ-greedy exploration, ¦ a revised terminal solver and the integration of domain knowledge",
+   "as constraints. In our evaluations, we use the CrazyAra engine ¦ on chess and crazyhouse as examples to show that these changes",
+   "bring signiﬁcant improvements to AlphaZero. ¦ Keywords: Monte-Carlo Tree Search, Graph Search,",
+   "",
+   "[UBICACIÓN «4. Using Q-value information for move selection which» ±25 líneas]",
+   "ur focus here ¦ on the planning aspect of AlphaZero. We provide a novel ¦ and generally applicable planning algorithm that is based",
+   "on DAGs and comes with a number of additional enhance- ¦ ments. Speciﬁcally, our contributions for improving the ¦ search of AlphaZero are as follows:",
+   "1. Transforming the search tree into a DAG and providing ¦ a backpropagation algorithm which is stable both for ¦ low and high simulation counts.",
+   "2. Introducing a terminal solver to make optimal choices ¦ in the tree or search graph, in situations where out- ¦ comes can be computed exactly.",
+   "3. Combining the UCT algorithm with ϵ-greedy search ¦ which helps UCT to escape local optima. ¦ 4. Using Q-value information for move selection which",
+   "helps to switch to the second best candidate move ¦ faster if there is a gap in their Q-values. ¦ 5. Adding constraints to narrow the search to events that",
+   "are important with respect to the domain. In the case ¦ of chess these are trajectories that include checks, cap- ¦ tures and threats.",
+   "Note, that each enhancement, with the exception of the ¦ domain knowledge based constraint, can be seen as a stan-",
+   "dalone improvement and also generalizes to other domains. ¦ We proceed as follows. We start off by discussing related",
+   "work. Then, we give a quick recap of the PUCT algorithm ¦ (Rosin, 2011), the variant",
+   "",
+   "[SECCIÓN «WIN, LOSS, DRAW, UNKNOWN»]",
+   "WIN, LOSS, DRAW, UNKNOWN ¦ WIN, LOSS, DRAW, UNKNOWN ¦ WIN and LOSS ¦ Optional Node States ¦ TB WIN, TB LOSS, TB DRAW ¦ - ¦ - ¦ Member Variables ¦ UNKNOWN CHILDREN COUNT,",
+   "UNKNOWN CHILDREN COUNT ¦ - ¦ END IN PLY ¦ Nodes have been proven ¦ Prune ¦ Prune ¦ May revisit ¦ Search in vain ¦ No ¦ No ¦ Maybe ¦ Draw games ¦ \u0013 ¦ \u0013 ¦ \u0017",
+   "Supports Tablebases ¦ \u0013 ¦ \u0017 ¦ \u0017 ¦ Selects shortest mate ¦ \u0013 ¦ \u0017 ¦ \u0017 ¦ Simulation results ¦ Remain unchanged ¦ Remain unchanged ¦ May be changed",
+   "mentioned one. As soon as we reach a tablebase position, ¦ we can still make use of our value evaluation of our neural",
+   "network model, in order to converge to a winning termi- ¦ nal node faster. If we only used the tablebase value evalu-"
+  ]
+ },
+ {
+  "paper_id": "dhariwal2020jukebox",
+  "titulo": "Jukebox: A Generative Model for Music",
+  "ruta_txt_completo": "auditoria/papers/dhariwal2020jukebox.txt",
+  "condiciones": [
+   {
+    "id": "dhariwal2020jukebox_vq2048",
+    "locus": "tokens_audio",
+    "descripcion_neutra": "VQ-VAE de audio crudo, nivel inferior (hop 8), codebook de 2048 códigos , vecino más cercano, EMA, con restart de códigos muertos; decoder no autorregresivo recibe los vectores del codebook",
+    "contextos_en_comparaciones": [
+     "codebook de 2048"
+    ]
+   },
+   {
+    "id": "dhariwal2020jukebox_vq256",
+    "locus": "tokens_audio",
+    "descripcion_neutra": "Igual que vq2048 pero con codebook de 256 códigos",
+    "contextos_en_comparaciones": [
+     "codebook de 256"
+    ]
+   },
+   {
+    "id": "dhariwal2020jukebox_continuo",
+    "locus": "tokens_audio",
+    "descripcion_neutra": "Mismo autoencoder sin cuantización: representación continua entregada al decoder (equivalente, según el paper, a un codebook enorme con todos los embeddings del encoder)",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "dhariwal2020jukebox_c1",
+    "a": "dhariwal2020jukebox_continuo",
+    "b": "dhariwal2020jukebox_vq2048",
+    "tarea": "Reconstrucción de audio, VQ-VAE del nivel inferior (hop 8), 5000 segmentos de 3 s retenidos, 44 kHz",
+    "metrica": "Convergencia espectral en dB (más negativo es mejor)",
+    "ubicacion": "Tabla 2, sección 5.4",
+    "valor_a": "−40.5 dB",
+    "valor_b": "−23.0 dB"
+   },
+   {
+    "id": "dhariwal2020jukebox_c2",
+    "a": "dhariwal2020jukebox_continuo",
+    "b": "dhariwal2020jukebox_vq256",
+    "tarea": "Reconstrucción de audio, VQ-VAE del nivel inferior (hop 8)",
+    "metrica": "Convergencia espectral en dB (más negativo es mejor)",
+    "ubicacion": "Tabla 2, sección 5.4",
+    "valor_a": "−40.5 dB",
+    "valor_b": "−15.9 dB"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ We introduce Jukebox, a model that generates ¦ music with singing in the raw audio domain. We ¦ tackle the long context of raw audio using a multi-",
+   "scale VQ-VAE to compress it to discrete codes, ¦ and modeling those using autoregressive Trans- ¦ formers. We show that the combined model at",
+   "scale can generate high-ﬁdelity and diverse songs ¦ with coherence up to multiple minutes. We can ¦ condition on artist and genre to steer the musical",
+   "and vocal style, and on unaligned lyrics to make ¦ the singing more controllable. We are releasing ¦ thousands of non cherry-picked samples, along",
+   "with model weights and code. ¦ 1. Introduction ¦ Music is an integral part of human culture, existing from the ¦ earliest periods of human civilization and evolving into a",
+   "wide diversity of forms. It evokes a unique human spirit in ¦ its creation, and the question of whether computers can ever",
+   "capture this creative process has fascinated computer scien- ¦ tists for decades. We have had algorithms generating piano",
+   "sheet music (Hiller Jr & Isaacson, 1957; Moorer, 1972; ¦ Hadjeres et al., 2017; Huang et al., 2017), digital vocod",
+   "",
+   "[UBICACIÓN «Table 2. Bottom-level VQ-VAE reconstruction results with dif» ±25 líneas]",
+   "d develops ¦ it further. Similarly, the beginning of Sample 1 is a pro- ¦ gressive jazz piece with a 5/4 polymeter, which has never",
+   "been used in hip hop. Despite this novelty, the rhythm per- ¦ sists throughout the song and is incorporated naturally with ¦ rapping. ¦ 5.4. VQ-VAE Ablations",
+   "Spectral convergence (dB) ¦ Level ¦ Hop length ¦ Without restart ¦ With restart ¦ Bottom ¦ 8 ¦ −21.1 ¦ −23.0 ¦ Middle ¦ 32 ¦ −12.4 ¦ −12.4 ¦ Top ¦ 128 ¦ −8.3 ¦ −8.3",
+   "Table 1. Reconstruction ﬁdelity degrades with higher compression. ¦ Restarting dead codes near random encoder outputs mitigates learn- ¦ ing suboptimal codes.",
+   "Codebook size ¦ Spectral convergence (dB) ¦ 256 ¦ −15.9 ¦ 2048 ¦ −23.0 ¦ No quantization ¦ −40.5 ¦ Table 2. Bottom-level VQ-VAE reconstruction results with differ-",
+   "ent codebook sizes. Using larger codebooks helps reconstruction ¦ because it allows more information to be encoded at the bottleneck",
+   "layers. Removing the bottleneck entirely yields almost perfect ¦ reconstruction. ¦ Jukebox: A Generative Model for Music ¦ 500 ¦ 1k ¦ 2k ¦ 4k ¦ 8k ¦ 16k ¦ 500 ¦ 1k ¦ 2k",
+   "4k ¦ 8k ¦ 16k ¦ 500 ¦ 1k ¦ 2k ¦ 4k ¦ 8k ¦ 16k ¦ 500 ¦ 1k ¦ 2k ¦ 4k ¦ 8k ¦ 16k ¦ 500 ¦ 1k ¦ 2k ¦ 4k ¦ 8k ¦ 16k ¦ 500 ¦ 1k ¦ 2k ¦ 4k",
+   "",
+   "[UBICACIÓN «5.4. VQ-VAE Ablations» ±25 líneas]",
+   " ¦ ability to record an incomplete idea and explore various ¦ continuations without ever needing to tabulate in symbolic",
+   "representations, which would lose details of timbre and ¦ mood. We curate recordings of novel riffs by our in-house",
+   "musicians and prime the model during sampling. Sample 6 ¦ starts with a musical style not widely used in Elton John’s",
+   "songs. The model still carries out the tune and develops ¦ it further. Similarly, the beginning of Sample 1 is a pro-",
+   "gressive jazz piece with a 5/4 polymeter, which has never ¦ been used in hip hop. Despite this novelty, the rhythm per-",
+   "sists throughout the song and is incorporated naturally with ¦ rapping. ¦ 5.4. VQ-VAE Ablations ¦ Spectral convergence (dB) ¦ Level ¦ Hop length ¦ Without restart",
+   "With restart ¦ Bottom ¦ 8 ¦ −21.1 ¦ −23.0 ¦ Middle ¦ 32 ¦ −12.4 ¦ −12.4 ¦ Top ¦ 128 ¦ −8.3 ¦ −8.3 ¦ Table 1. Reconstruction ﬁdelity degrades with higher compression.",
+   "Restarting dead codes near random encoder outputs mitigates learn- ¦ ing suboptimal codes. ¦ Codebook size ¦ Spectral convergence (dB) ¦ 256 ¦ −15.9 ¦ 2048",
+   "",
+   "[SECCIÓN «3.3. Spectral Loss»]",
+   "3.3. Spectral Loss ¦ When using only the sample-level reconstruction loss, the ¦ model learns to reconstruct low frequencies only. To capture",
+   "mid-to-high frequencies, we add a spectral loss which is ¦ deﬁned as ¦ Lspec = ∥|STFT(x)| −|STFT(bx)|∥2 ¦ It encourages the model to match the spectral components",
+   "without paying attention to phase which is more difﬁcult ¦ to learn. This is similar to the use of power loss (Oord",
+   "et al., 2018) and spectral convergence (Arık et al., 2018b) ¦ when training parallel decoders for raw audio. One differ-",
+   "ence between the latter approach and ours is that we are no ¦ longer optimizing the spectral signal-to-noise ratio; dividing",
+   "by the magnitude of the signal results in numerical insta- ¦ bility for mostly silent inputs. To prevent the model from",
+   "overﬁtting to a particular choice of the STFT parameters, ¦ we use the sum of the spectral losses Lspec calculated over ¦ multiple STFT"
+  ]
+ },
+ {
+  "paper_id": "energymlip2025",
+  "titulo": "From Regression to Classification: Exploring the Benefits of Categorical Representations of Energy in MLIPs",
+  "ruta_txt_completo": "auditoria/papers/energymlip2025.txt",
+  "condiciones": [
+   {
+    "id": "energymlip2025_base",
+    "locus": "objetivo",
+    "descripcion_neutra": "UMA-S (150M), energía por regresión escalar con error absoluto (L1); fuerzas con cabeza separada y pérdida de regresión",
+    "contextos_en_comparaciones": [
+     "Neutral Organics"
+    ]
+   },
+   {
+    "id": "energymlip2025_hl256",
+    "locus": "objetivo",
+    "descripcion_neutra": "UMA-S, cabeza de energía HL-Gauss con 256 bins, CE contra histograma gaussiano; el multiplicador σ de esta condición no se indica en el paper; fuerzas por regresión; Ltotal=0.7 LCE+0.3 LForce; softmax temperatura 2.0",
+    "contextos_en_comparaciones": [
+     "Neutral Organics",
+     "256 bins, σ no indicado"
+    ]
+   },
+   {
+    "id": "energymlip2025_hl128_s025",
+    "locus": "objetivo",
+    "descripcion_neutra": "Igual que HL-Gauss pero 128 bins, σ = 0.25 × ancho de bin",
+    "contextos_en_comparaciones": [
+     "σ = 0.25 × ancho de bin"
+    ]
+   },
+   {
+    "id": "energymlip2025_hl128_s075",
+    "locus": "objetivo",
+    "descripcion_neutra": "Igual que HL-Gauss pero 128 bins, σ = 0.75 × ancho de bin",
+    "contextos_en_comparaciones": [
+     "σ = 0.75 × ancho de bin",
+     "128 bins, σ = 0.75"
+    ]
+   },
+   {
+    "id": "energymlip2025_hl128_s200",
+    "locus": "objetivo",
+    "descripcion_neutra": "Igual que HL-Gauss pero 128 bins, σ = 2.0 × ancho de bin",
+    "contextos_en_comparaciones": [
+     "σ = 2.0 × ancho de bin"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "energymlip2025_c1",
+    "a": "energymlip2025_base",
+    "b": "energymlip2025_hl256",
+    "tarea": "Predicción de energía y fuerzas en OMol25 (validación), UMA-S 150M, Direct Force Pre-training",
+    "metrica": "Energy MAE (meV/atom, según el pie de la Tabla 1), Overall (menos es mejor)",
+    "ubicacion": "Tabla 1, columna Overall E, sección 3.2",
+    "valor_a": "0.0091",
+    "valor_b": "0.0153"
+   },
+   {
+    "id": "energymlip2025_c2",
+    "a": "energymlip2025_base",
+    "b": "energymlip2025_hl256",
+    "tarea": "Predicción de energía y fuerzas en OMol25 (validación), UMA-S 150M, Direct Force Pre-training",
+    "metrica": "Force MAE (meV/Å, según el pie de la Tabla 1), Overall (menos es mejor)",
+    "ubicacion": "Tabla 1, columna Overall F, sección 3.2",
+    "valor_a": "0.0250",
+    "valor_b": "0.0310"
+   },
+   {
+    "id": "energymlip2025_c3",
+    "a": "energymlip2025_base",
+    "b": "energymlip2025_hl128_s075",
+    "tarea": "Predicción de energía y fuerzas en OMol25 (validación), UMA-S 150M, Direct Force Pre-training",
+    "metrica": "Energy MAE (meV/atom, según el pie de la Tabla 1), Overall (menos es mejor)",
+    "ubicacion": "Tabla 1, columna Overall E, sección 3.2",
+    "valor_a": "0.0091",
+    "valor_b": "0.0122"
+   },
+   {
+    "id": "energymlip2025_c4",
+    "a": "energymlip2025_base",
+    "b": "energymlip2025_hl128_s075",
+    "tarea": "Predicción de energía y fuerzas en OMol25 (validación), UMA-S 150M, Direct Force Pre-training",
+    "metrica": "Force MAE (meV/Å, según el pie de la Tabla 1), Overall (menos es mejor)",
+    "ubicacion": "Tabla 1, columna Overall F, sección 3.2",
+    "valor_a": "0.0250",
+    "valor_b": "0.0284"
+   },
+   {
+    "id": "energymlip2025_c5",
+    "a": "energymlip2025_base",
+    "b": "energymlip2025_hl256",
+    "tarea": "Predicción de energía y fuerzas en OMol25 (validación), UMA-S 150M, Direct Force Pre-training",
+    "metrica": "Energy MAE (meV/atom, según el pie de la Tabla 1), Neutral Organics (menos es mejor)",
+    "ubicacion": "Tabla 1, columna Neutral Organics E, sección 3.2",
+    "valor_a": "0.0247",
+    "valor_b": "0.0147"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Density Functional Theory (DFT) is a widely used com- ¦ putational method for estimating the energy and behav-",
+   "ior of molecules. Machine Learning Interatomic Potentials ¦ (MLIPs) are models trained to approximate DFT-level en-",
+   "ergies and forces at dramatically lower computational cost. ¦ Many modern MLIPs rely on a scalar regression formula-",
+   "tion; given information about a molecule, they predict a sin- ¦ gle energy value and corresponding forces while minimiz-",
+   "ing absolute error with DFT’s calculations. In this work, we ¦ explore a multi-class classification formulation that predicts",
+   "a categorical distribution over energy/force values, provid- ¦ ing richer supervision through multiple targets. Most im-",
+   "portantly, this approach offers a principled way to quantify ¦ model uncertainty. ¦ In particular, our method predicts a histogram of the",
+   "energy/force distribution, converts scalar targets into his- ¦ tograms, and trains the model using cross-entropy loss. Our",
+   "results demonstrate that this categorical formulation can ¦ achieve absolute error performance comparable to regres- ¦ sion baselines. Furth",
+   "",
+   "[UBICACIÓN «Table 1. Evaluation results on OMol25 evaluation splits. Met» ±25 líneas]",
+   "is an imprecise measure ¦ of uncertainty. An interesting experiment would be to eval- ¦ uate correlation on larger datasets or later on in training. ¦ 4. Conclusion",
+   "In this work, we investigated the efficacy of replacing stan- ¦ dard scalar regression with a categorical energy classifica-",
+   "tion head for training Machine Learning Interatomic Poten- ¦ tials (MLIPs). By predicting a histogram of energy dis- ¦ tributions using the Universal Model for Atoms (UMA)",
+   "architecture, we demonstrated that a cross-entropy for- ¦ mulation—specifically the Histogram Loss with Gaussian ¦ smoothing (HL-Gauss)—achieves performance comparable",
+   "to traditional regression baselines. ¦ Table 1. Evaluation results on OMol25 evaluation splits. Metrics are Energy MAE (meV/atom) and Force MAE (meV/ ˚A). Best results are",
+   "in bold. ¦ Model ¦ Biomolecules ¦ Electrolytes ¦ Metal Complexes ¦ Neutral Organics ¦ Overall ¦ E ¦ F ¦ E ¦ F ¦ E ¦ F ¦ E ¦ F ¦ E ¦ F ¦ Baseline (MAE) ¦ 0.0039 ¦ 0.0182",
+   "0.0080 ¦ 0.0247 ¦ 0.0099 ¦ 0.0623 ¦ 0.0247",
+   "",
+   "[UBICACIÓN «3.2. Main Results.» ±25 líneas]",
+   ". ¦ All models use the same pre-training hyperparameters ¦ (AdamW, Cosine scheduler) and are evaluated on the of- ¦ ficial OMol25 validation set across biomolecules, elec-",
+   "trolytes, metal complexes, and neutral organics. All models ¦ have 150M parameters, corresponding to the UMA-S vari- ¦ ant.",
+   "We train the model on the basic Direct Force Pre- ¦ training Stage of the UMA [2]. In this stage, forces are ¦ also predicted in addition to the energy. The forces are pre-",
+   "dicted by a separate head. The final training objective is ¦ a weighted sum of the cross-entropy loss for energy:(LCE) ¦ and the regression loss for forces (LForce):",
+   "Ltotal = 0.7 LCE + 0.3 LForce ¦ (4) ¦ 3.2. Main Results. ¦ We report the Mean Absolute Error (MAE) for energy and",
+   "forces across the standard evaluation splits. Table 1 sum- ¦ marizes the performance of the baseline regression model ¦ versus the HL-Gauss classification models.",
+   "We find that the classification approach, particularly ¦ the 128-bin configuration, achieves comparable accuracy ¦ (±0.0015) with the scalar baseline. With more hyperpa-",
+   "rameter tuning, it’s possible that we get better performance ¦ with HL-Gauss loss. However, the baseline outperforms ¦ HL-Gauss on all the tasks except for one.",
+   "3.3. Ablations. ¦ Our experiments focus on an ablation study to determine ¦ the impact of bin res",
+   "",
+   "[SECCIÓN «2. Methodology»]",
+   "2. Methodology ¦ In this section, we introduce MLIPs and describe our his- ¦ togram representations. ¦ 2.1. Background.",
+   "MLIP models predict the energy and forces of atoms within ¦ a given molecule. ¦ The input is a graph representing a",
+   "molecule, where each node represents an atom. For the pur- ¦ pose of this paper, we focus on predicting energy only, but a",
+   "similar method could be used for predicting atomic forces. ¦ The MLIP outputs the energy for each atom ˆe. DFT com-",
+   "putes the energy of a molecule. The ground truth energy ¦ for the atom e is computed by dividing (DFT’s estimated) ¦ molecule energy by the number of atoms in the molecule.",
+   "In many MLIPs the loss is chosen to be the absolute error ¦ between [2]: ¦ LMAE = |e −ˆe| ¦ 2.2. Motivation for Classification Formulation",
+   "Classification losses and categorical representations are ¦ commonly used in many scalable foundation models such ¦ as Large Language Models"
+  ]
+ },
+ {
+  "paper_id": "fan2024fluid",
+  "titulo": "Fluid: Scaling Autoregressive Text-to-image Generative Models with Continuous Tokens",
+  "ruta_txt_completo": "auditoria/papers/fan2024fluid.txt",
+  "condiciones": [
+   {
+    "id": "fan2024fluid_disc_random",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "Tokens VQGAN (vocabulario 8192, 16x16 tokens), cabeza softmax con pesos reusados del embedding de entrada, entropía cruzada, muestreo categórico con temperatura; orden aleatorio, atención bidireccional (tipo BERT)",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "fan2024fluid_disc_raster",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "Igual que la anterior pero orden raster con atención causal (tipo GPT)",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "fan2024fluid_cont_random",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "Tokens continuos del VAE de Stable Diffusion (32x32x4 agrupados 2x2 en 256 tokens de 16 canales), cabeza de difusión MLP de 6 capas por token; orden aleatorio, atención bidireccional (Fluid)",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "fan2024fluid_cont_raster",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "Igual que la anterior pero orden raster con atención causal",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "fan2024fluid_c1",
+    "a": "fan2024fluid_disc_random",
+    "b": "fan2024fluid_cont_random",
+    "tarea": "Texto a imagen, entrenado en subconjunto de WebLI, 150M a 3B parámetros; FID zero-shot en MS-COCO 2014 (30K)",
+    "metrica": "FID-30K (menos es mejor)",
+    "ubicacion": "Figura 6 (sección 5.1); Figura 11 y Figura 12 en el apéndice",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "fan2024fluid_c2",
+    "a": "fan2024fluid_disc_random",
+    "b": "fan2024fluid_cont_random",
+    "tarea": "Texto a imagen; GenEval con 553 prompts, 4 imágenes por prompt",
+    "metrica": "GenEval overall (más es mejor)",
+    "ubicacion": "Figura 6 (pie de figura); Figura 13 (desglose por categoría, apéndice)",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "fan2024fluid_c3",
+    "a": "fan2024fluid_disc_raster",
+    "b": "fan2024fluid_cont_raster",
+    "tarea": "Texto a imagen, calidad visual de muestras con modelos de 0.2B a 3.1B",
+    "metrica": "calidad visual cualitativa (Mona Lisa, corgi, etc.)",
+    "ubicacion": "Figura 9, sección 5.1 (párrafo «Continuous tokens and large models are crucial for visual quality»)",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "fan2024fluid_c4",
+    "a": "fan2024fluid_disc_random",
+    "b": "fan2024fluid_cont_random",
+    "tarea": "Reconstrucción de imágenes de 256x256 por el tokenizador (sin modelo autoregresivo)",
+    "metrica": "PSNR (más es mejor)",
+    "ubicacion": "Figura 4, sección 4 (Image Tokenizer)",
+    "valor_a": "PSNR: 26.6",
+    "valor_b": "PSNR: 31.5"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "ABSTRACT ¦ Scaling up autoregressive models in vision has not proven as beneficial as in large",
+   "language models. In this work, we investigate this scaling problem in the context ¦ of text-to-image generation, focusing on two critical factors: whether models use",
+   "discrete or continuous tokens, and whether tokens are generated in a random or ¦ fixed raster order using BERT- or GPT-like transformer architectures. Our em-",
+   "pirical results show that, while all models scale effectively in terms of validation ¦ loss, their evaluation performance—measured by FID, GenEval score, and visual",
+   "quality—follows different trends. Models based on continuous tokens achieve ¦ significantly better visual quality than those using discrete tokens. Furthermore,",
+   "the generation order and attention mechanisms significantly affect the GenEval ¦ score: random-order models achieve notably better GenEval scores compared to",
+   "raster-order models. Inspired by these findings, we train Fluid, a random-order ¦ autoregressive model on continuous tokens. Fluid 10.5B model achieves a new",
+   "state-of-the-art zero-shot FID of 6.16 on MS-COCO 30",
+   "",
+   "[UBICACIÓN «Figure 6: Random-order models using continuous tokens (orang» ±25 líneas]",
+   "1.0 ¦ 3.0 ¦ Parameters (B) ¦ 6.5 ¦ 7.0 ¦ 7.5 ¦ 8.0 ¦ 8.5 ¦ FID ¦ 0.1 ¦ 0.3 ¦ 1.0 ¦ 3.0 ¦ Parameters (B) ¦ 0.45 ¦ 0.50 ¦ 0.55 ¦ 0.60 ¦ 0.65 ¦ 0.70 ¦ GenEval (overall)",
+   "Raster Order, Discrete ¦ Random Order, Discrete ¦ Raster Order, Continuous ¦ Random Order, Continuous",
+   "Figure 6: Random-order models using continuous tokens (orange) achieve the best perfor-",
+   "mance on evaluation metrics. FID (lower is better) is evaluated on 30K images randomly sampled",
+   "from the MS-COCO 2014 training set, while the GenEval overall score (higher is better) is as-",
+   "sessed using the 553 prompts provided by the official benchmark, with four images generated for ¦ each",
+   "",
+   "[UBICACIÓN «Figure 11: Validation loss and FID w.r.t. training FLOPs for» ±25 líneas]",
+   "1020 ¦ 1021 ¦ 1022 ¦ Training FLOPs ¦ 6.45 ¦ 6.50 ¦ 6.55 ¦ 6.60 ¦ 6.65 ¦ 6.70 ¦ 6.75 ¦ 6.80 ¦ Validation Loss ¦ 1020 ¦ 1021 ¦ 1022 ¦ Training FLOPs ¦ 6.5 ¦ 7.0 ¦ 7.5 ¦ 8.0",
+   "8.5 ¦ 9.0 ¦ 9.5 ¦ FID ¦ 6.5 ¦ 6.6 ¦ 6.7 ¦ Validation Loss ¦ 6.5 ¦ 7.0 ¦ 7.5 ¦ 8.0 ¦ 8.5 ¦ 9.0 ¦ 9.5 ¦ FID ¦ 0.2B ¦ 0.3B ¦ 0.6B ¦ 1.0B ¦ 3.0B",
+   "Figure 11: Validation loss and FID w.r.t. training FLOPs for random-order models with discrete ¦ tokens. ¦ 1020 ¦ 1021 ¦ 1022 ¦ Training FLOPs ¦ 0.235 ¦ 0.240 ¦ 0.245",
+   "0.250 ¦ 0.255 ¦ 0.260 ¦ 0.265 ¦ Validation Loss ¦ 1021 ¦ 1022 ¦ Training FLOPs ¦ 6.5 ¦ 7.0 ¦ 7.5 ¦ 8.0 ¦ 8.5 ¦ 9.0 ¦ 9.5 ¦ FID ¦ 0.24 ¦ 0.25 ¦ 0.26 ¦ Validation Loss ¦ 6.5",
+   "7.0 ¦ 7.5 ¦ 8.0 ¦ 8.5 ¦ 9.0 ¦ 9.5 ¦ FID ¦ 0.2B ¦ 0.4B ¦ 0.7B ¦ 1.1B ¦ 3.1B ¦ Figure 12: Validation loss and",
+   "",
+   "[UBICACIÓN «Figure 12: Validation loss and FID w.r.t. training FLOPs for» ±25 líneas]",
+   "6.5 ¦ 7.0 ¦ 7.5 ¦ 8.0 ¦ 8.5 ¦ 9.0 ¦ 9.5 ¦ FID ¦ 0.24 ¦ 0.25 ¦ 0.26 ¦ Validation Loss ¦ 6.5 ¦ 7.0 ¦ 7.5 ¦ 8.0 ¦ 8.5 ¦ 9.0 ¦ 9.5 ¦ FID ¦ 0.2B ¦ 0.4B ¦ 0.7B ¦ 1.1B ¦ 3.1B",
+   "Figure 12: Validation loss and FID w.r.t. training FLOPs for raster-order models with continuous ¦ tokens. ¦ Scaling behavior w.r.t training FLOPs.",
+   "In Figure 10 – 12, we present the relationship between ¦ validation loss and FID with respect to training FLOPs for the other three autoregressive variants.",
+   "As shown, all three variants exhibit consistent scaling behavior in validation loss, but the FID gains",
+   "start to level off for the 3B raster-order model that uses discrete tokens. Th",
+   "",
+   "[UBICACIÓN «Figure 13: Validation loss and FID w.r.t. training FLOPs for» ±25 líneas]",
+   "Parameters (B) ¦ 0.15 ¦ 0.20 ¦ 0.25 ¦ 0.30 ¦ 0.35 ¦ 0.40 ¦ GenEval Position ¦ 0.1 ¦ 0.3 ¦ 1.0 ¦ 3.0 ¦ Parameters (B) ¦ 0.25 ¦ 0.30 ¦ 0.35 ¦ 0.40 ¦ 0.45 ¦ 0.50 ¦ 0.55",
+   "GenEval Color Attribution ¦ Raster Order, Discrete ¦ Random Order, Discrete ¦ Raster Order, Continuous ¦ Random Order, Continuous",
+   "Figure 13: Validation loss and FID w.r.t. training FLOPs for raster-order models with discrete ¦ tokens.",
+   "increases. Additionally, we observe that random-order models significantly outperform raster-order",
+   "models in metrics related to counting and position, both of which require a better global generation ¦ structure—an area where random-order models hav",
+   "",
+   "[SECCIÓN «Validation Loss»]",
+   "Validation Loss ¦ 0.1 ¦ 0.3 ¦ 1.0 ¦ 3.0 ¦ Parameters (B) ¦ 6.45 ¦ 6.50 ¦ 6.55 ¦ 6.60 ¦ 6.65 ¦ Validation Loss ¦ 0.1 ¦ 0.3 ¦ 1.0 ¦ 3.0 ¦ Parameters (B) ¦ 0.235 ¦ 0.240",
+   "0.245 ¦ 0.250 ¦ 0.255 ¦ Validation Loss ¦ 0.1 ¦ 0.3 ¦ 1.0 ¦ 3.0 ¦ Parameters (B) ¦ 0.294 ¦ 0.298 ¦ 0.302 ¦ 0.306 ¦ Validation Loss ¦ Raster Order, Discrete",
+   "Random Order, Discrete ¦ Raster Order, Continuous ¦ Random Order, Continuous",
+   "Figure 5: Validation loss scales as a power-law with model size. The validation loss is evaluated",
+   "on 30K images randomly sampled from the MS-COCO 2014 training set. The x and y axes are in",
+   "log-scale. The change in y is relatively small for each plot, making the log-scale alike linear-scale."
+  ]
+ },
+ {
+  "paper_id": "farebrother2024",
+  "titulo": "Stop Regressing: Training Value Functions via Classification for Scalable Deep RL",
+  "ruta_txt_completo": "auditoria/papers/farebrother2024.txt",
+  "condiciones": [
+   {
+    "id": "farebrother2024_mse",
+    "locus": "objetivo",
+    "descripcion_neutra": "Valor Q escalar entrenado con MSE sobre el objetivo TD (DQN/IMPALA/CQL/Q-Transformer); baseline de regresión",
+    "contextos_en_comparaciones": [
+     "Atari determinista",
+     "Offline SARSA"
+    ]
+   },
+   {
+    "id": "farebrother2024_hlgauss",
+    "locus": "objetivo",
+    "descripcion_neutra": "Valor Q = esperanza de una categórica; objetivo TD convertido a categórica con HL-Gauss (σ/ς=0.75) y CE",
+    "contextos_en_comparaciones": [
+     "Atari determinista",
+     "Offline SARSA"
+    ]
+   },
+   {
+    "id": "farebrother2024_twohot",
+    "locus": "objetivo",
+    "descripcion_neutra": "Igual que HL-Gauss pero objetivo two-hot (masa en dos bins) y CE",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "farebrother2024_c51",
+    "locus": "objetivo",
+    "descripcion_neutra": "Categórica de retorno C51 (RL distribucional) con CE; Q = esperanza",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "farebrother2024_mse_softmax",
+    "locus": "objetivo",
+    "descripcion_neutra": "Misma parametrización categórica/softmax que HL-Gauss (Q = esperanza de softmax sobre bins) pero entrenada con MSE",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "farebrother2024_onehot",
+    "locus": "objetivo",
+    "descripcion_neutra": "Objetivo one-hot (Ruoss et al. 2024) con CE sobre bins, para destilar Q de Stockfish",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "farebrother2024_c1",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse",
+    "tarea": "DQN en 60 juegos Atari, 200M frames, 5 semillas (acciones pegajosas)",
+    "metrica": "IQM de puntaje normalizado a humano (más es mejor)",
+    "ubicacion": "Figura 4 (izq.), §4.1; Figura C.1 por juego",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "farebrother2024_c2",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse",
+    "tarea": "CQL offline, 10% del dataset DQN de Atari, 17 juegos, 6.25M pasos",
+    "metrica": "IQM de puntaje normalizado a la política de comportamiento",
+    "ubicacion": "Figura 4 (der.), §4.1",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "farebrother2024_c3",
+    "a": "farebrother2024_twohot",
+    "b": "farebrother2024_mse",
+    "tarea": "DQN online 60 juegos Atari y CQL offline 17 juegos",
+    "metrica": "IQM de puntaje normalizado",
+    "ubicacion": "Figura 4 (leyenda), §4.1",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "farebrother2024_c4",
+    "a": "farebrother2024_c51",
+    "b": "farebrother2024_mse",
+    "tarea": "DQN online (60 juegos) y CQL offline (17 juegos), Atari",
+    "metrica": "IQM de puntaje normalizado",
+    "ubicacion": "Figura 4, §4.1",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "farebrother2024_c5",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_c51",
+    "tarea": "DQN online 60 juegos y CQL offline 17 juegos, Atari",
+    "metrica": "IQM de puntaje normalizado",
+    "ubicacion": "Figura 4, §4.1 (también Figura 7 para multi-game)",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "farebrother2024_c6",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse",
+    "tarea": "DQN con SoftMoE (1, 2, 4, 8 expertos), 20 juegos Atari, 5 semillas",
+    "metrica": "IQM de puntaje normalizado",
+    "ubicacion": "Figura 5, §4.2.1; Introducción p. 2",
+    "valor_a": "≈ 30% IQM improvement (pie de Figura 5, HL-Gauss sobre MSE)",
+    "valor_b": "MSE (referencia)"
+   },
+   {
+    "id": "farebrother2024_c7",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse",
+    "tarea": "IMPALA multi-tarea con ResNets hasta ResNet-101 (44M), 63 variantes de Asteroids y 29 de Space Invaders, 15 mil millones de frames",
+    "metrica": "Puntaje normalizado por IMPALA con MSE; y escalado con tamaño",
+    "ubicacion": "Introducción p. 2; Figura 1; Figura 6 y Figura D.3; §4.2.2",
+    "valor_a": "1.8 − 2.1× performance in multi-task setups on Atari (Introducción; rango que agrupa multi-tarea online y multi-game offline, no se desglosa en texto)",
+    "valor_b": "MSE (referencia)"
+   },
+   {
+    "id": "farebrother2024_c8",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_c51",
+    "tarea": "Multi-game offline, 40 juegos Atari, ResNet-101 (80M), receta de Kumar et al. 2023",
+    "metrica": "IQM de puntaje normalizado a humano",
+    "ubicacion": "§4.2.2 Multi-game Offline RL; Figura 7",
+    "valor_a": "about 45% improvement over the best prior multi-game result (ResNet-101, 80M), vs C51 de Kumar et al. 2023",
+    "valor_b": "C51 (mejor resultado previo)"
+   },
+   {
+    "id": "farebrother2024_c9",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse",
+    "tarea": "Wordle offline, Transformer GPT de 125M, 20K pasos, regularizador CQL {0.1, 0.3, 1.0}",
+    "metrica": "Tasa de éxito al adivinar la palabra en un turno",
+    "ubicacion": "Introducción p. 2; Figura 8; §4.3.1",
+    "valor_a": "40% better performance (Introducción; Figura 1 con regularización 0.1)",
+    "valor_b": "MSE (referencia)"
+   },
+   {
+    "id": "farebrother2024_c10",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_onehot",
+    "tarea": "Chess sin búsqueda: destilación de Stockfish 16, Transformers de 9M, 137M, 270M, 10 mil puzzles de Lichess",
+    "metrica": "Precisión en puzzles de Lichess (10k)",
+    "ubicacion": "Introducción p. 2; Figura 1 (pie); Figura 9; §4.3.2",
+    "valor_a": "70% improvement (Introducción; Figura 1: mejora de la brecha respecto del maestro Stockfish, 270M)",
+    "valor_b": "one-hot de Ruoss et al. 2024"
+   },
+   {
+    "id": "farebrother2024_c11",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse",
+    "tarea": "Q-Transformer de 60M, manipulación robótica simulada, 500 000 episodios offline",
+    "metrica": "Tasa de éxito (pico)",
+    "ubicacion": "§4.3.3; Figura 10; Introducción p. 2",
+    "valor_a": "67% higher peak performance (§4.3.3)",
+    "valor_b": "regresión MSE (referencia)"
+   },
+   {
+    "id": "farebrother2024_c12",
+    "a": "farebrother2024_mse_softmax",
+    "b": "farebrother2024_mse",
+    "tarea": "DQN online (Fig. 11) y offline Double DQN y CQL (Fig. 12), Atari",
+    "metrica": "IQM de puntaje normalizado",
+    "ubicacion": "Figuras 11 y 12, §5.1.1",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "farebrother2024_c13",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse_softmax",
+    "tarea": "DQN online (Fig. 11) y offline Double DQN y CQL (Fig. 12), Atari",
+    "metrica": "IQM de puntaje normalizado",
+    "ubicacion": "Figuras 11 y 12, §5.1.1",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "farebrother2024_c14",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse",
+    "tarea": "DQN online en 60 juegos Atari con acciones pegajosas desactivadas (dinámica determinista)",
+    "metrica": "IQM de puntaje normalizado",
+    "ubicacion": "Figura 15, §5.2.1(b)",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "farebrother2024_c15",
+    "a": "farebrother2024_hlgauss",
+    "b": "farebrother2024_mse",
+    "tarea": "CQL vs SARSA offline en Atari (controla la no estacionariedad del objetivo)",
+    "metrica": "IQM de puntaje normalizado",
+    "ubicacion": "Figura 18, §5.2.3",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Stop Regressing: Training Value Functions via ¦ Classification for Scalable Deep RL",
+   "Jesse Farebrother1,2,*, Jordi Orbay1,†, Quan Vuong1,†, Adrien Ali Taïga1,†, Yevgen Chebotar1, Ted Xiao1, Alex",
+   "Irpan1, Sergey Levine1, Pablo Samuel Castro1,3,†, Aleksandra Faust1, Aviral Kumar1,†, Rishabh Agarwal1,3,*",
+   "*Equal Contribution, †Core Contribution, 1Google DeepMind, 2Mila, McGill University, 3Mila, Université de Montréal",
+   "Value functions are a central component of deep reinforcement learning (RL). These functions, param-",
+   "eterized by neural networks, are trained using a mean squared error regression objective to match",
+   "bootstrapped target values. However, scaling value-based RL methods that use regression to large",
+   "networks, such as high-capacity Transformers, has proven challenging. This difficulty is in stark contrast",
+   "to supervised learning: by leveraging a cross-entropy classification loss, supervised methods have scaled",
+   "reliably to massive networks. Observing this discrepancy, in this paper, we investigate whether the scala-",
+   "bility of deep RL can also be improved simply by using classification",
+   "",
+   "[UBICACIÓN «Figure 4 | Regression vs cross-entropy losses for (Left) Onl» ±25 líneas]",
+   "Two-Hot ¦ IQM ¦ 0.2 ¦ 0.3 ¦ 0.3 ¦ 0.3 ¦ Optimality Gap ¦ Online RL: Atari 200M Aggregate Statistics ¦ Human Normalized Score ¦ 0 ¦ 25 ¦ 50 ¦ 75 ¦ 100",
+   "Number of Gradient Updates (x 62.5k) ¦ 0.0 ¦ 0.5 ¦ 1.0 ¦ 1.5 ¦ IQM Normalized Score ¦ HL-Gauss ¦ Two-Hot ¦ C51 ¦ MSE ¦ Offline RL: Atari CQL",
+   "Figure 4 | Regression vs cross-entropy losses for (Left) Online RL and (Right) Offline RL (§4.1). HL-Gauss and",
+   "CDRL outperform MSE, with HL-Gauss performing the best. Moreover, Two-Hot loss underperforms MSE but is more stable",
+   "with prolonged training in offline RL, akin to other cross-entropy losses. See §4.1 for more details. ¦ 4.1. Single-Task RL on Ata",
+   "",
+   "[UBICACIÓN «4.1. Single-Task RL on Atari Games» ±25 líneas]",
+   "ss-entropy losses for (Left) Online RL and (Right) Offline RL (§4.1). HL-Gauss and",
+   "CDRL outperform MSE, with HL-Gauss performing the best. Moreover, Two-Hot loss underperforms MSE but is more stable",
+   "with prolonged training in offline RL, akin to other cross-entropy losses. See §4.1 for more details. ¦ 4.1. Single-Task RL on Atari Games",
+   "We first evaluate the efficacy of HL-Gauss, Two-Hot, and C51 (Bellemare et al., 2017) – an instantiation",
+   "of categorical distributional RL, on the Arcade Learning Environment (Bellemare et al., 2013). For our ¦ regression baseline we train DQN (Mnih et al., 2015) on",
+   "",
+   "[UBICACIÓN «Figure 7 | Scaling curves on Multi-game Atari (Offline RL). » ±25 líneas]",
+   "scale increases tends to also be larger for the HL-Gauss loss ¦ compared to C51. ¦ Amidar ¦ Asterix ¦ Zaxxon ¦ Yars ¦ Revenge ¦ Residual Neural Network",
+   "Multi-Game DT (200M) ¦ 31M ¦ 60M ¦ 79M ¦ Number of Parameters ¦ 0.60 ¦ 0.90 ¦ 1.20 ¦ 1.50 ¦ IQM Normalized Score ¦ MSE ¦ C51 ¦ Two-Hot ¦ HL-Gauss",
+   "Offline RL (Multi-Game): Scaling Capacity ¦ Figure 7 | Scaling curves on Multi-game Atari (Offline RL). IQM human normalized score for ResNet-{34, 50, 101}, with",
+   "spatial embeddings, to play 40 Atari games simultaneously using a single value network (Kumar et al., 2023). HL-Gauss",
+   "enables remarkable scaling, substantially outperforming categor",
+   "",
+   "[UBICACIÓN «Figure 5 | MoE scaling curves for HL-Gauss and MSE» ±25 líneas]",
+   "towards enabling better performance with parameter scaling for value-networks. ¦ 7 ¦ Stop Regressing: Training Value Functions via Classification for Scalable Deep RL ¦ 1",
+   "2 ¦ 4 ¦ 8 ¦ Number of Experts ¦ 2.5 ¦ 3.0 ¦ 3.5 ¦ 4.0 ¦ 4.5 ¦ IQM Normalized Score ¦ MSE ¦ MoE+ ¦ HL-Gauss ¦ MoE+MSE ¦ Online RL (Atari): SoftMoE Expert Scaling.",
+   "Figure 5 | MoE scaling curves for HL-Gauss and MSE ¦ on Online RL. HL-Gauss, with a single expert, outperform ¦ all regression configurations. Both HL-Gauss and MSE scale",
+   "similarly when employing SoftMoE, with HL-Gauss providing ¦ ≈30% IQM improvement. SoftMoE also mitigates negative ¦ scaling observed wit",
+   "",
+   "[UBICACIÓN «4.2.1. Scaling with Mixture-of-Experts» ±25 líneas]",
+   "e RL. Results ¦ for actor-critic IMPALA with ResNets on Asteroids. HL- ¦ Gauss outperforms MSE and notably reliably scales better",
+   "with larger networks. Since human scores are not available ¦ for variants, we report normalized scores using a baseline",
+   "IMPALA agent with MSE loss. See §4.2.2 for more details. ¦ 4.2.1. Scaling with Mixture-of-Experts",
+   "Recently, Obando-Ceron et al. (2024) demonstrate that while parameter scaling with convolutional",
+   "networks hurts single-task RL performance on Atari, incorporating Mixture-of-Expert (MoE) modules ¦ in such networks improves performance. Following their setup, we",
+   "",
+   "[UBICACIÓN «Figure 1 | Performance gains from HL-Gauss cross-entropy los» ±25 líneas]",
+   ") ¦ Online ¦ Multi-task Atari ¦ (IMPALA) ¦ +82% ¦ +115% ¦ Training Generalist Policies: ¦ ResNet-101 ¦ Language Agent: ¦ Wordle (CQL) ¦ Robotic ¦ Manipulation",
+   "(Q-Transformer) ¦ Chess ¦ (Q-function ¦ Distillation) ¦ +43% ¦ +67% ¦ +70% ¦ Scaling Beyond Atari: ¦ High-capacity Transformers ¦ Regression (MSE)",
+   "Classification (HL-Gauss) ¦ Figure 1 | Performance gains from HL-Gauss cross-entropy loss (§3.1) over MSE regression loss for training value-",
+   "networks with modern architectures, including MoEs (§4.2.1), ResNets (§4.2), and Transformers (§4.3). The x-axis labels",
+   "correspond to domain name, with training method in brackets. For"
+  ]
+ },
+ {
+  "paper_id": "fifty2025rotation",
+  "titulo": "Restructuring Vector Quantization with the Rotation Trick",
+  "ruta_txt_completo": "auditoria/papers/fifty2025rotation.txt",
+  "condiciones": [
+   {
+    "id": "fifty2025rotation_ste",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "VQ-VAE/VQGAN con estimador straight-through (STE) en la capa de cuantización; mismo modelo e hiperparámetros que la variante rotation",
+    "contextos_en_comparaciones": [
+     "STE: VQGAN latent diffusion, latente 32×32×4, 16384 códigos",
+     "STE: VQGAN latent diffusion, 32×32×4, 16384 códigos",
+     "STE: VQGAN latent diffusion, 64×64×3, 8192 códigos",
+     "STE: VQGAN autorregresivo (taming-transformers), 16×16×256, 1024 códigos",
+     "STE: VQGAN autorregresivo, 16×16×256, 1024 códigos",
+     "STE: ViT-VQGAN, 8×8×32, 8192 códigos"
+    ]
+   },
+   {
+    "id": "fifty2025rotation_rot",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "VQ-VAE/VQGAN con rotation trick (gradiente transportado por rotación, q̃ = (||q||/||e||) R e); forward idéntico al STE",
+    "contextos_en_comparaciones": [
+     "Rotation trick: VQGAN latent diffusion, latente 32×32×4, 16384 códigos",
+     "Rotation trick: VQGAN latent diffusion, 32×32×4, 16384 códigos",
+     "Rotation trick: VQGAN latent diffusion, 64×64×3, 8192 códigos",
+     "Rotation trick: VQGAN autorregresivo (taming-transformers), 16×16×256, 1024 códigos",
+     "Rotation trick: VQGAN autorregresivo, 16×16×256, 1024 códigos",
+     "Rotation trick: ViT-VQGAN, 8×8×32, 8192 códigos"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "ABSTRACT ¦ Vector Quantized Variational AutoEncoders (VQ-VAEs) are designed to compress ¦ a continuous input to a discrete latent space and reconstruct it with minimal",
+   "distortion. They operate by maintaining a set of vectors—often referred to as ¦ the codebook—and quantizing each encoder output to the nearest vector in the",
+   "codebook. However, as vector quantization is non-differentiable, the gradient to ¦ the encoder flows around the vector quantization layer rather than through it in",
+   "a straight-through approximation. This approximation may be undesirable as all ¦ information from the vector quantization operation is lost. In this work, we propose",
+   "a way to propagate gradients through the vector quantization layer of VQ-VAEs. ¦ We smoothly transform each encoder output into its corresponding codebook vector",
+   "via a rotation and rescaling linear transformation that is treated as a constant during ¦ backpropagation. As a result, the relative magnitude and angle between encoder",
+   "output and codebook vector becomes encoded into the gradient as it propagates ¦ through the vector quantization layer and back to",
+   "",
+   "[SECCIÓN «Approach»]",
+   "Approach ¦ Training Metrics ¦ Validation Metrics ¦ Codebook Usage (↑) ¦ Rec. Loss (↓) ¦ Quantization Error (↓) ¦ Rec. Loss (↓) ¦ r-FID (↓) ¦ r-IS (↑)",
+   "Codebook Lookup: Euclidean & Latent Shape: 32 × 32 × 32 & Codebook Size: 1024 ¦ VQ-VAE ¦ 100% ¦ 0.107 ¦ 5.9e-3 ¦ 0.115 ¦ 106.1 ¦ 11.7 ¦ VQ-VAE w/ Rotation Trick ¦ 97%",
+   "0.116 ¦ 5.1e-4 ¦ 0.122 ¦ 85.7 ¦ 17.0 ¦ Codebook Lookup: Cosine & Latent Shape: 32 × 32 × 32 & Codebook Size: 1024 ¦ VQ-VAE ¦ 75% ¦ 0.107 ¦ 2.9e-3 ¦ 0.114 ¦ 84.3 ¦ 17.7",
+   "VQ-VAE w/ Rotation Trick ¦ 91% ¦ 0.105 ¦ 2.7e-3 ¦ 0.111 ¦ 82.9 ¦ 18.1 ¦ Codebook Lookup: Euclidean & Latent Shape: 64 × 64 × 3 & Codebook Size: 8192",
+   "",
+   "[SECCIÓN «Latent Shape»]",
+   "Latent Shape ¦ Codebook Size ¦ Codebook Usage ¦ Quantization Error (↓) ¦ Valid Loss (↓) ¦ r-FID (↓) ¦ r-IS (↑) ¦ VQGAN ¦ 64 × 64 × 3 ¦ 8192 ¦ 15% ¦ 2.5e-3 ¦ 0.183 ¦ 0.53",
+   "220.6 ¦ Gumbel VQGAN ¦ 64 × 64 × 3 ¦ 8192 ¦ 4% ¦ — ¦ 0.197 ¦ 0.60 ¦ 219.7 ¦ VQGAN w/ Rotation Trick ¦ 64 × 64 × 3 ¦ 8192 ¦ 86% ¦ 1.7e-4 ¦ 0.142 ¦ 0.27 ¦ 228.0 ¦ VQGAN",
+   "32 × 32 × 4 ¦ 16384 ¦ 2% ¦ 1.2e-2 ¦ 0.385 ¦ 5.0 ¦ 141.5 ¦ Gumbel VQGAN",
+   "",
+   "[SECCIÓN «Rec. Loss (↓)»]",
+   "Rec. Loss (↓) ¦ Quantization Error (↓) ¦ Rec. Loss (↓) ¦ r-FID (↓) ¦ r-IS (↑) ¦ Codebook Lookup: Euclidean & Latent Shape: 32 × 32 × 32 & Codebook Size: 1024 ¦ VQ-VAE",
+   "100% ¦ 0.107 ¦ 5.9e-3 ¦ 0.115 ¦ 106.1 ¦ 11.7 ¦ VQ-VAE w/ Rotation Trick ¦ 97% ¦ 0.116 ¦ 5.1e-4 ¦ 0.122 ¦ 85.7 ¦ 17.0",
+   "Codebook Lookup: Cosine & Latent Shape: 32 × 32 × 32 & Codebook Size: 1024 ¦ VQ-VAE ¦ 75% ¦ 0.107 ¦ 2.9e-3 ¦ 0.114 ¦ 84.3 ¦ 17.7 ¦ VQ-VAE w/ Rotation Trick ¦ 91% ¦ 0.105",
+   "2.7e-3 ¦ 0.111 ¦ 82.9 ¦ 18.1 ¦ Codebook Lookup: Euclidean & Latent Shape: 64 × 64 × 3 & Codebook Size: 8192 ¦ VQ-VAE ¦ 100% ¦ 0.028 ¦ 1.0e-3",
+   "",
+   "[SECCIÓN «Quantization Error (↓)»]",
+   "Quantization Error (↓) ¦ Rec. Loss (↓) ¦ r-FID (↓) ¦ r-IS (↑) ¦ Codebook Lookup: Euclidean & Latent Shape: 32 × 32 × 32 & Codebook Size: 1024 ¦ VQ-VAE ¦ 100% ¦ 0.107",
+   "5.9e-3 ¦ 0.115 ¦ 106.1 ¦ 11.7 ¦ VQ-VAE w/ Rotation Trick ¦ 97% ¦ 0.116 ¦ 5.1e-4 ¦ 0.122 ¦ 85.7 ¦ 17.0",
+   "Codebook Lookup: Cosine & Latent Shape: 32 × 32 × 32 & Codebook Size: 1024 ¦ VQ-VAE ¦ 75% ¦ 0.107 ¦ 2.9e-3 ¦ 0.114 ¦ 84.3 ¦ 17.7 ¦ VQ-VAE w/ Rotation Trick ¦ 91% ¦ 0.105",
+   "2.7e-3 ¦ 0.111 ¦ 82.9 ¦ 18.1 ¦ Codebook Lookup: Euclidean & Latent Shape: 64 × 64 × 3 & Codebook Size: 8192 ¦ VQ-VAE ¦ 100% ¦ 0.028 ¦ 1.0e-3 ¦ 0.030"
+  ]
+ },
+ {
+  "paper_id": "fu2018dorn",
+  "titulo": "Deep Ordinal Regression Network for Monocular Depth Estimation",
+  "ruta_txt_completo": "auditoria/papers/fu2018dorn.txt",
+  "condiciones": [
+   {
+    "id": "fu2018dorn_mccud",
+    "locus": "objetivo",
+    "descripcion_neutra": "MCC-UD: clasificación multiclase con CE sobre profundidad discretizada",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "fu2018dorn_mse",
+    "locus": "objetivo",
+    "descripcion_neutra": "Regresión MSE sobre profundidad continua, misma arquitectura base",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "fu2018dorn_c1",
+    "a": "fu2018dorn_mccud",
+    "b": "fu2018dorn_mse",
+    "tarea": "Estimación monocular de profundidad en KITTI",
+    "metrica": "Abs Rel (menos es mejor)",
+    "ubicacion": "Tabla 5; §4.2.1 Depth Discretization; pp. 2007-2008",
+    "valor_a": "0.093",
+    "valor_b": "0.109"
+   },
+   {
+    "id": "fu2018dorn_c2",
+    "a": "fu2018dorn_mccud",
+    "b": "fu2018dorn_mse",
+    "tarea": "Estimación monocular de profundidad en KITTI",
+    "metrica": "RMSE (menos es mejor)",
+    "ubicacion": "Tabla 5; §4.2.1 Depth Discretization; pp. 2007-2008",
+    "valor_a": "3.438",
+    "valor_b": "3.660"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Monocular depth estimation, which plays a crucial role ¦ in understanding 3D scene geometry, is an ill-posed prob-",
+   "lem. Recent methods have gained signiﬁcant improvement ¦ by exploring image-level information and hierarchical fea- ¦ tures from deep convolutional neural networks (DCNNs).",
+   "These methods model depth estimation as a regression prob- ¦ lem and train the regression networks by minimizing mean",
+   "squared error, which suffers from slow convergence and un- ¦ satisfactory local solutions. Besides, existing depth estima-",
+   "tion networks employ repeated spatial pooling operations, ¦ resulting in undesirable low-resolution feature maps. To ob-",
+   "tain high-resolution depth maps, skip-connections or multi- ¦ layer deconvolution networks are required, which com- ¦ plicates network training and consumes much more com-",
+   "putations. ¦ To eliminate or at least largely reduce these ¦ problems, we introduce a spacing-increasing discretization",
+   "(SID) strategy to discretize depth and recast depth network ¦ learning as an ordinal regression problem. ¦ By training",
+   "the network using an ordinary regression loss, our met",
+   "",
+   "[UBICACIÓN «Table 5: Depth Discretization and Ordinal Regression. MSE: m» ±25 líneas]",
+   "0.915 ¦ 0.980 ¦ 0.993 ¦ 0.081 ¦ 0.376 ¦ 3.056 ¦ 0.132 ¦ berHu† ¦ 0.6M ¦ 0.909 ¦ 0.978 ¦ 0.992 ¦ 0.086 ¦ 0.385 ¦ 3.365 ¦ 0.136 ¦ DORN† ¦ 0.3M ¦ 0.932 ¦ 0.984 ¦ 0.994 ¦ 0.072",
+   "0.307 ¦ 2.727 ¦ 0.120 ¦ Table 5: Depth Discretization and Ordinal Regression. MSE: mean squared error in log space. MCC: multi-class classiﬁcation.",
+   "DORN: proposed ordinal regression. Note that training by MSE for 1M iterations only slightly improve the performance compared with",
+   "0.5M (about 0.001 on δ < 1.25). berHu: the reverse Huber loss. †: ResNet based model. ¦ for ResNet, we learn two separate models for C1 and C2 ¦ respectively.",
+   "NYU Depth v2 The NYU Depth v2 [41] dataset contains ¦ 464 indoor video scenes taken with a Microsoft Kinect ¦ camera. We train our DORN using all images (about 120K)",
+   "from the 249 training scenes, and test on the 694-image ¦ test set following previous works. To speed up training, all",
+   "the images are reduced to the resolution of 288 × 384 from ¦ 480 × 640. And the model are trained on random crops ¦ of size 257 × 353. We report our scores on a pre-deﬁned",
+   "center cropping by Eigen [10]. ¦ Performance Tab. 2 and Tab. 3 give the results on two out- ¦ door datasets, i.e., KITTI and Make3D. It can be seen that",
+   "our DORN improves the accuracy by 5% ∼30% in terms ¦ of all metrics compared with previous works in all settings. ¦ Some qualitative results are show",
+   "",
+   "[SECCIÓN «3. Method»]",
+   "3. Method ¦ This section ﬁrst introduces the architecture of our deep ¦ ordinal regression network; then presents the SID strategy",
+   "to divide continuous depth values into discrete values; and ¦ ﬁnally details how the network parameters can be learned ¦ in the ordinal regression framework.",
+   "3.1. Network Architecture ¦ As shown in Fig. 2, the divised network consists of two ¦ parts, i.e., a dense feature extractor and a scene understand-",
+   "ing modular, and outputs multi-channel dense ordinal labels ¦ given an image. ¦ 3.1.1 ¦ Dense Feature Extractor ¦ Previous depth estimation networks [9, 15, 31, 33, 38, 57]",
+   "usually apply standard DCNNs originally designed for im- ¦ age recognition as the feature extractor. However, the re-",
+   "peated combination of max-pooling and striding signiﬁ- ¦ cantly reduces the spatial resolution of the feature maps.",
+   "Also, to incorporate multi-scale information and reconstruct ¦ high-resolution de",
+   "",
+   "[SECCIÓN «3.1. Network Architecture»]",
+   "3.1. Network Architecture ¦ As shown in Fig. 2, the divised network consists of two ¦ parts, i.e., a dense feature extractor and a scene understand-",
+   "ing modular, and outputs multi-channel dense ordinal labels ¦ given an image. ¦ 3.1.1 ¦ Dense Feature Extractor ¦ Previous depth estimation networks [9, 15, 31, 33, 38, 57]",
+   "usually apply standard DCNNs originally designed for im- ¦ age recognition as the feature extractor. However, the re-",
+   "peated combination of max-pooling and striding signiﬁ- ¦ cantly reduces the spatial resolution of the feature maps.",
+   "Also, to incorporate multi-scale information and reconstruct ¦ high-resolution depth maps, some partial remedies, includ-",
+   "ing stage-wise reﬁnement [10, 9], skip connection [57] ¦ and multi-layer deconvolution network [15, 31, 33] can be",
+   "adopted, which nevertheless not only requires additional ¦ computational and memory cost, but also complicates the ¦ network archit"
+  ]
+ },
+ {
+  "paper_id": "garrido2026",
+  "titulo": "Learning Latent Action World Models In The Wild",
+  "ruta_txt_completo": "auditoria/papers/garrido2026.txt",
+  "condiciones": [
+   {
+    "id": "garrido2026_sparse",
+    "locus": "accion",
+    "descripcion_neutra": "Acción latente continua de 128 dim con regularización de esparsidad (L1 + VCM, varía λ1 para regular la información). IDM infiere z_t desde (s_t, s_{t+1}); world model ViT-L condiciona con AdaLN-zero.",
+    "contextos_en_comparaciones": [
+     "capacidad High",
+     "capacidad Low"
+    ]
+   },
+   {
+    "id": "garrido2026_noisy",
+    "locus": "accion",
+    "descripcion_neutra": "Acción latente continua de 128 dim con ruido tipo VAE: KL(q(z|s_t,s_t+1)||N(0,1)) con peso β que se barre explícitamente para regular la capacidad.",
+    "contextos_en_comparaciones": [
+     "capacidad Low",
+     "capacidad High"
+    ]
+   },
+   {
+    "id": "garrido2026_vq",
+    "locus": "accion",
+    "descripcion_neutra": "Acción latente discreta por VQ clásico (esquema de UniVLA), commitment β=0.25, |C| en {16, 1024, 4096, 32768}, reinicio de códigos no usados. Es el baseline de discretización.",
+    "contextos_en_comparaciones": [
+     "capacidad High",
+     "capacidad Low"
+    ]
+   },
+   {
+    "id": "garrido2026_sin_restriccion",
+    "locus": "accion",
+    "descripcion_neutra": "Acción latente continua 128 dim sin regularización de información ('No constraint', Figura 4): todo el espacio continuo.",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "garrido2026_sin_condicionamiento",
+    "locus": "accion",
+    "descripcion_neutra": "Modelo de mundo determinista sin acción latente ('No conditioning', Figura 4).",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "garrido2026_c1",
+    "a": "garrido2026_sin_restriccion",
+    "b": "garrido2026_sparse",
+    "tarea": "Predicción de un paso con IDM sobre videos in-the-wild (YoutubeTemporal-1B)",
+    "metrica": "In-the-wild prediction error (menos es mejor; el paper lo usa como proxy inverso de capacidad)",
+    "ubicacion": "Figura 4, sección 5",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "garrido2026_c2",
+    "a": "garrido2026_sparse",
+    "b": "garrido2026_vq",
+    "tarea": "Predicción de un paso con IDM sobre videos in-the-wild",
+    "metrica": "In-the-wild prediction error (menos es mejor)",
+    "ubicacion": "Figura 4, sección 5 (texto: 'the vector quantization based approach struggles to scale its capacity and remains very close to the deterministic baseline')",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "garrido2026_c3",
+    "a": "garrido2026_noisy",
+    "b": "garrido2026_vq",
+    "tarea": "Predicción de un paso con IDM sobre videos in-the-wild",
+    "metrica": "In-the-wild prediction error (menos es mejor)",
+    "ubicacion": "Figura 4, sección 5",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "garrido2026_c4",
+    "a": "garrido2026_sparse",
+    "b": "garrido2026_vq",
+    "tarea": "Error de predicción sin cambio de escena, Kinetics",
+    "metrica": "LPIPS sin cambio de escena (menos es mejor)",
+    "ubicacion": "Tabla 1 (filas Sparse High y Discrete High, columna w/o change)",
+    "valor_a": "0.20",
+    "valor_b": "0.29"
+   },
+   {
+    "id": "garrido2026_c5",
+    "a": "garrido2026_sparse",
+    "b": "garrido2026_vq",
+    "tarea": "Consistencia cíclica de acciones latentes, Kinetics, predicción a 2 s",
+    "metrica": "LPIPS tras transferir (menos es mejor) y razón de aumento respecto a Original",
+    "ubicacion": "Tabla 2 (Kinetics, filas Sparse High y Discrete High)",
+    "valor_a": "Original 0.19, Transfer 0.24 (×1.30)",
+    "valor_b": "Original 0.27, Transfer 0.29 (×1.07)"
+   },
+   {
+    "id": "garrido2026_c6",
+    "a": "garrido2026_noisy",
+    "b": "garrido2026_vq",
+    "tarea": "Consistencia cíclica, Kinetics, predicción a 2 s",
+    "metrica": "LPIPS tras transferir (menos es mejor) y razón de aumento",
+    "ubicacion": "Tabla 2 (Kinetics, filas Noisy Low y Discrete Low)",
+    "valor_a": "Original 0.30, Transfer 0.34 (×1.13)",
+    "valor_b": "Original 0.32, Transfer 0.33 (×1.03)"
+   },
+   {
+    "id": "garrido2026_c7",
+    "a": "garrido2026_sparse",
+    "b": "garrido2026_vq",
+    "tarea": "Planificación con CEM en DROID (H=3), tras entrenar controlador",
+    "metrica": "Distancia al objetivo Δxyz en m (menos es mejor)",
+    "ubicacion": "Tabla S1 (derecha; Apéndice C), resumida en Figura 11 (arriba derecha)",
+    "valor_a": "0.13",
+    "valor_b": "0.14"
+   },
+   {
+    "id": "garrido2026_c8",
+    "a": "garrido2026_sparse",
+    "b": "garrido2026_vq",
+    "tarea": "Planificación con CEM en DROID (H=3)",
+    "metrica": "Distancia al objetivo Δxyz en m (menos es mejor)",
+    "ubicacion": "Tabla S1 (derecha, filas Sparse Low y Discrete Low)",
+    "valor_a": "0.33",
+    "valor_b": "0.18"
+   },
+   {
+    "id": "garrido2026_c9",
+    "a": "garrido2026_noisy",
+    "b": "garrido2026_vq",
+    "tarea": "Planificación con CEM en DROID (H=3)",
+    "metrica": "Distancia al objetivo Δxyz en m (menos es mejor)",
+    "ubicacion": "Tabla S1 (derecha, filas Noisy High y Discrete High)",
+    "valor_a": "0.10",
+    "valor_b": "0.14"
+   },
+   {
+    "id": "garrido2026_c10",
+    "a": "garrido2026_sparse",
+    "b": "garrido2026_vq",
+    "tarea": "Planificación con CEM en RECON (protocolo NWM)",
+    "metrica": "RPE (menos es mejor)",
+    "ubicacion": "Tabla S2 (derecha, filas Sparse Low y Discrete Low)",
+    "valor_a": "0.48",
+    "valor_b": "0.51"
+   },
+   {
+    "id": "garrido2026_c11",
+    "a": "garrido2026_sparse",
+    "b": "garrido2026_vq",
+    "tarea": "Calidad de rollout con controlador en DROID",
+    "metrica": "Controller LPIPS (menos es mejor)",
+    "ubicacion": "Tabla S1 (izquierda, filas Sparse High y Discrete High)",
+    "valor_a": "0.14 (IDM 0.09, ×1.46)",
+    "valor_b": "0.12 (IDM 0.11, ×1.02)"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "abstract, general latent action space. ¦ Latent Action Models. Latent action models aim at ¦ learning actions from unlabeled videos. Latent ac-",
+   "tions can be inferred using a latent policy (Edwards ¦ et al., 2019), or by using an explicit inverse dynamics ¦ model (IDM) that predicts the latent action from the",
+   "past and future frames (Rybkin et al., 2019; Mena- ¦ pace et al., 2021, 2022; Schmidt and Jiang, 2024). ¦ This is then combined with a forward model that pre-",
+   "dicts the future frame from the past and the latent ¦ action. The used of an IDM introduces a causal leak- ¦ age in information and a key challenge is to ensure",
+   "that the latent actions do not capture too much infor- ¦ mation, e.g. the entire next frame. A commonly used ¦ approach is to discretize the latent actions. This is",
+   "the approach of choice in methods such as ILPO Ed- ¦ wards et al. (2019), LAPO (Schmidt and Jiang, 2024), ¦ Genie (Bruce et al., 2024), LAPA (Ye et al., 2025), or",
+   "UniVLA (Bu et al., 2025). This can for example be ¦ motivated by prior knowledge of the desired action ¦ space (Bruce et al., 2024). Other methods such as ¦ CLASP (Rybkin e",
+   "",
+   "[UBICACIÓN «Figure 4 IDM performance. We report the one step predic-» ±25 líneas]",
+   "specified oth- ¦ erwise, all models are trained on YoutubeTemporal- ¦ 1B (Zellers et al., 2022) with 16 frames clips at 4",
+   "fps, for 30000 iterations at a batch size of 1024. We ¦ 5 ¦ 0.36 ¦ 0.38 ¦ 0.40 ¦ 0.42 ¦ 0.44 ¦ 0.46 ¦ 0.48 ¦ 0.50 ¦ 0.52 ¦ In-the-wild prediction error ¦ Discrete Noisy",
+   "Sparse ¦ No constraint ¦ No conditioning ¦ Figure 4 IDM performance. We report the one step predic- ¦ tion error on in-the-wild videos. Adjusting the capacity of",
+   "sparsity and noise based latent actions allows for varying ¦ performance, while quantized ones struggle to adapt to ¦ the complexity.",
+   "use the Muon optimizer (Jordan et al., 2024) with ¦ a",
+   "",
+   "[UBICACIÓN «Table 1 Prediction error increase under scene changes. On» ±25 líneas]",
+   "trating transferability of latent actions. We then re-infer the latent actions and apply them to the original",
+   "video. We can see the man moving to the left again, indicating that the motion was re-inferred correctly. Human",
+   "videos recorded by the authors, flying ball video from (Riochet et al., 2022). ¦ Table 1 Prediction error increase under scene changes. On",
+   "Kinetics (Kay et al., 2017), all models exhibit a signif- ¦ icantly higher error when a scene change occurs. This",
+   "shows that the latent actions cannot simply copy the next ¦ frame. We report LPIPS values for ease of interpretation. ¦ Latents ¦ Capac",
+   "",
+   "[UBICACIÓN «Table 2 Action cycle consistency. Actions are inferred on» ±25 líneas]",
+   "er capacity lead to a ¦ worse transfer, their performance remains higher af- ¦ ter transfer than their more constrained counterparts.",
+   "As shown by the previous lack of leakage of the future ¦ frame, this transfer does not stem from copying the ¦ next frame, which would be a way to obtain perfect",
+   "performance. ¦ Table 2 Action cycle consistency. Actions are inferred on ¦ Video 1, then applied on Video 2. ¦ Actions are again",
+   "inferred and applied again on Video 1. The small increase ¦ in prediction error indicates that actions can reliably be",
+   "transferred and re-inferred. We report LPIPS values over ¦ 2s prediction f",
+   "",
+   "[UBICACIÓN «Table S1 Results on DROID. We first train a controller to ma» ±25 líneas]",
+   "break ¦ down when handling continuous latents. An interesting angle of attack to tackle this sampling problem could ¦ 19",
+   "be to use learning based methods that make fewer assumptions about the latent action distribution, such as ¦ diffusion models (Sohl-Dickstein et al., 2015). ¦ C",
+   "Detailed planning results ¦ Table S1 Results on DROID. We first train a controller to map actions to latent actions and measure the quality of the",
+   "unrollings compared to the IDM (left). We then select unseen videos and infer actions based on a goal image. We ¦ measure performance as the distance to the goal (right) .",
+   "Latents ¦ Ca",
+   "",
+   "[UBICACIÓN «Figure 11 Controller and planning performance. On both DROID» ±25 líneas]",
+   "0.42 ¦ 0.44 ¦ 0.46 ¦ Controller LPIPS ¦ Sparse ¦ Noisy ¦ Discrete ¦ 0.38 ¦ 0.40 ¦ 0.42 ¦ 0.44 ¦ 0.46 ¦ 0.48 ¦ In-the-wild prediction error ¦ 0.35 ¦ 0.40 ¦ 0.45 ¦ 0.50",
+   "0.55 ¦ Planning error (RPE) ¦ Sparse ¦ Noisy ¦ Discrete ¦ NoMaD ¦ NWM",
+   "Figure 11 Controller and planning performance. On both DROID and RECON, we are able to successfully train a model",
+   "to map real to latent actions (left). Using these action with classical planning protocols, we are able to achieve similar",
+   "performance to world model or policy baselines, that are trained with actions from the start (right). Overall, the best",
+   "performing models are the ones where the latent acti"
+  ]
+ },
+ {
+  "paper_id": "ghahremani2018age",
+  "titulo": "End-to-End Deep Neural Network Age Estimation",
+  "ruta_txt_completo": "auditoria/papers/ghahremani2018age.txt",
+  "condiciones": [
+   {
+    "id": "ghahremani2018age_cls",
+    "locus": "objetivo",
+    "descripcion_neutra": "Red x-vector entrenada con objetivo de clasificación (entropía cruzada) para edad desde voz",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "ghahremani2018age_reg",
+    "locus": "objetivo",
+    "descripcion_neutra": "Misma red x-vector entrenada con objetivo de regresión para edad desde voz",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "ghahremani2018age_c1",
+    "a": "ghahremani2018age_cls",
+    "b": "ghahremani2018age_reg",
+    "tarea": "Estimación de edad desde voz (SRE08→SRE10)",
+    "metrica": "MAE (años, menos es mejor)",
+    "ubicacion": "Tabla 2; sección 5.1 (Regression vs. classification)",
+    "valor_a": "5.1",
+    "valor_b": "11.9"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ In this paper, we apply the recently proposed x-vector neural ¦ network architecture for the task of age estimation. This archi-",
+   "tecture maps a variable length utterance into a ﬁxed dimensional ¦ embedding which retains the relevant sequence level informa-",
+   "tion. This is achieved by a temporal pooling layer. From the ¦ embedding, a series of layers is applied to make predictions.",
+   "The full network is trained end-to-end in a discriminative fash- ¦ ion. This kind of network is starting to outperform the state-of-",
+   "the-art i-vector embeddings in tasks like speaker and language ¦ recognition. Motivated by this, we investigated the optimum",
+   "way to train x-vectors for the age estimation task. Despite that ¦ a regression objective is typical for this task, we found that op-",
+   "timizing a mixture of classiﬁcation and regression losses pro- ¦ vides better results. We trained our models on the NIST SRE08",
+   "dataset and evaluated on SRE10. The proposed approach im- ¦ proved mean absolute error (MAE) by 12% w.r.t the i-vector ¦ baseline.",
+   "Index Terms: Age identiﬁcation, x-vector, i-vector ¦ 1. Introduction ¦ Speech is",
+   "",
+   "[UBICACIÓN «Table 2: MAE, regression vs. classiﬁcation objectives for x-» ±25 líneas]",
+   "ted through next layers and the output softmax layer. ¦ The training examples consisted of mini-batches of speech ut-",
+   "terances with the corresponding age label. To make the network ¦ robust to variable-length test utterances, we trained the DNN",
+   "model using variable length chunks randomly sampled from the ¦ full-length utterances. The effect of ﬁxed versus variable length",
+   "training chunk length is investigated in details in Section 5.2. ¦ Since x-vector is data greedy approach, we also used data aug-",
+   "mentation, consisting in adding noise and reverberation to in- ¦ crease the amount of training data, which improved the mean ¦ absolute error from 5.9 to 4.9.",
+   "Table 2: MAE, regression vs. classiﬁcation objectives for x- ¦ vector training on SRE08 and testing on SRE10 ¦ Classiﬁcation weight ¦ Regression weight ¦ MAE ¦ 1 ¦ 0 ¦ 5.1",
+   "0 ¦ 1 ¦ 11.9 ¦ 1 ¦ 0.001 ¦ 4.9 ¦ 4.3. i-Vector system conﬁguration ¦ The i-vector system also used MFCC features with short-time",
+   "centering. The UBM and i-vector extractors were trained on ¦ NIST SRE04-06 English telephone speech containing 1936 fe-",
+   "male speakers and 679 male speakers. We used a 2048 com- ¦ ponent GMM-UBM model with full covariance matrices. Total",
+   "variability subspace dimension was set to 400. It is worth men- ¦ tioning that there is no speaker overlap between the data used ¦ to train the i-v",
+   "",
+   "[UBICACIÓN «5.1. Regression vs. classiﬁcation» ±25 líneas]",
+   "6.67 ¦ 0.82 ¦ with LDA ¦ 6.30 ¦ 0.80 ¦ 4.50 ¦ 0.92 ¦ 5.30 ¦ 0.87 ¦ Fusion i-vec+x-vec (x-vec train on 10s) ¦ w/o LDA ¦ 6.01 ¦ 0.83 ¦ 4.98 ¦ 0.92 ¦ 5.44 ¦ 0.88 ¦ with LDA",
+   "5.84 ¦ 0.83 ¦ 4.68 ¦ 0.92 ¦ 5.20 ¦ 0.88 ¦ 5. Results ¦ 5.1. Regression vs. classiﬁcation ¦ Table 2, shows results for x-vector systems trained with dif-",
+   "ferent weights of the regression and classiﬁcation objectives. ¦ While in principle classiﬁcation is clearly superior to regres-",
+   "sion, combining both we improved by 4% relative. Note that ¦ though the regression weight is much lower than the classiﬁca-",
+   "tion weight, that doesn’t mean that regression is less important. ¦ The dynamic range of the mean square error objective is larger",
+   "than the one of the cross-entropy objective, so the low value of ¦ the regression weight compensates for that. ¦ 5.2. Train/test duration analysis",
+   "For the same application of age estimation, we need to be able ¦ to estimate the user age as fast as possible. For example, in",
+   "call centers, we want to pair the customer with an agent that is ¦ expert dealing with people in a given age range. Therefore, we",
+   "experimented with what is the best way to train the x-vector net- ¦ work to work well with short speech durations. When training",
+   "the network, we randomly select speech chunks from the full- ¦ length training recordings. Those chunks can have a ﬁxed du- ¦ rati",
+   "",
+   "[SECCIÓN «2.1. Network architecture»]",
+   "2.1. Network architecture ¦ Recent works [14, 10] introduced a successful neural network ¦ architecture to map sequences into speaker discriminant ﬁxed-",
+   "length vectors. Authors denominated these embeddings as x- ¦ vectors. Figure 1 depicts a generic x-vector neural network.",
+   "The network receives a sequence of feature frames, which are ¦ processed by several layers. The result is summarized by a pool-",
+   "ing layer that computes mean and standard deviation over time. ¦ We compute these statistics for every 3 frames over all possible",
+   "outputs of layer 4. Mean and standard deviation are concate- ¦ nated together and propagated to the output through a series",
+   "of feed-forward layers. The output is a dense layer with soft- ¦ max activation predicting the class"
+  ]
+ },
+ {
+  "paper_id": "gilles2021home",
+  "titulo": "HOME: Heatmap Output for future Motion Estimation",
+  "ruta_txt_completo": "auditoria/papers/gilles2021home.txt",
+  "condiciones": [
+   {
+    "id": "gilles2021home_heatmap",
+    "locus": "objetivo",
+    "descripcion_neutra": "HOME con salida de mapa de calor (heatmap) multimodal sobre Argoverse",
+    "contextos_en_comparaciones": [
+     "evaluación best-of-K con K=6",
+     "evaluación single-shot con K=1"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract— In this paper, we propose HOME, a framework ¦ tackling the motion forecasting problem with an image output",
+   "representing the probability distribution of the agent’s future ¦ location. This method allows for a simple architecture with",
+   "classic convolution networks coupled with attention mechanism ¦ for agent interactions, and outputs an unconstrained 2D top-",
+   "view representation of the agent’s possible future. Based on ¦ this output, we design two methods to sample a ﬁnite set of",
+   "agent’s future locations. These methods allow us to control the ¦ optimization trade-off between miss rate and ﬁnal displacement",
+   "error for multiple modalities without having to retrain any part ¦ of the model. We apply our method to the Argoverse Motion",
+   "Forecasting Benchmark and achieve 1st place on the online ¦ leaderboard. ¦ I. INTRODUCTION ¦ Forecasting the future motion of surrounding actors is an",
+   "essential part of the autonomous driving pipeline, necessary ¦ for safe planning and useful for simulation of realistic",
+   "behaviors. In order to capture the complexity of a driving ¦ scenario, the prediction model needs to take",
+   "",
+   "[SECCIÓN «III. METHOD»]",
+   "III. METHOD ¦ We describe our general pipeline in Fig. 2. Our method ¦ takes as input a rasterized image of the agent environment,",
+   "and outputs a probability distribution heatmap representing ¦ where the agent could be at a ﬁxed time horizon T in the",
+   "future. A ﬁnite set of possible locations are then extracted ¦ from the heatmap to ensure appropriate coverage. Future",
+   "locations are sampled to minimize either rate of misses or ¦ ﬁnal displacement errors. Finally for each sampled future",
+   "location, a trajectory representing the motion of agent from ¦ the initial state to the future location is computed. ¦ The aim of motion estimation is to predict the fu-",
+   "ture positions of the target agent a for T timesteps ¦ {(xt ¦ a, yt ¦ a) for t in [[1, T]]}. The model is given the past H ¦ timesteps {(xt ¦ a, yt",
+   "a) for t in [[−H, 0]]} for the target agent ¦ a and the N neighbor agents a′. Supplementary context ¦ informations are ava"
+  ]
+ },
+ {
+  "paper_id": "girase2021loki",
+  "titulo": "LOKI: Long Term and Key Intentions for Trajectory Prediction",
+  "ruta_txt_completo": "auditoria/papers/girase2021loki.txt",
+  "condiciones": [
+   {
+    "id": "girase2021loki_ours",
+    "locus": "objetivo",
+    "descripcion_neutra": "LOKI (Ours): predictor multimodal de trayectorias para vehículos y peatones",
+    "contextos_en_comparaciones": [
+     "evaluación best-of-20 (N=20)",
+     "evaluación single-shot (N=1)"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Recent advances in trajectory prediction have shown ¦ that explicit reasoning about agents’ intent is important",
+   "to accurately forecast their motion. However, the current ¦ research activities are not directly applicable to intelli-",
+   "gent and safety critical systems. This is mainly because ¦ very few public datasets are available, and they only con-",
+   "sider pedestrian-speciﬁc intents for a short temporal hori- ¦ zon from a restricted egocentric view. To this end, we pro-",
+   "pose LOKI (LOng term and Key Intentions), a novel large- ¦ scale dataset that is designed to tackle joint trajectory and",
+   "intention prediction for heterogeneous trafﬁc agents (pedes- ¦ trians and vehicles) in an autonomous driving setting. The",
+   "LOKI dataset is created to discover several factors that may ¦ affect intention, including i) agent’s own will, ii) social in-",
+   "teractions, iii) environmental constraints, and iv) contex- ¦ tual information. We also propose a model that jointly per-",
+   "forms trajectory and intention prediction, showing that re- ¦ currently reasoning about intention can assist with trajec- ¦ tory prediction. We sho",
+   "",
+   "[SECCIÓN «4. Proposed Method»]",
+   "4. Proposed Method ¦ 4.1. Problem Formulation ¦ In this work, we tackle the problem of multi-agent tra- ¦ jectory forecasting while concurrently predicting agent in-",
+   "tentions. The type of intentions vary between agent classes: ¦ vehicles and pedestrians. We formulate the problem as fol- ¦ lows.",
+   "Suppose in a given scene, S, we have N agents, ¦ A1:N. Given the past tobs = 3s of trajectory history in ¦ BEV coordinates, the problem requires forecasting the fu-",
+   "ture tpred = 5s coordinates of the agent in top-down image ¦ space. Since our dataset allows for frame-wise intention",
+   "predictions depending on agent type (pedestrians vs. ve- ¦ hicles), we deﬁne another task to predict discrete intentions",
+   "for each agent at each timestep, in addition to the traditional ¦ trajectory prediction problem. ¦ 4.2. Model Design ¦ 4.2.1 ¦ Long-term Goal Proposal Network",
+   "Intuitively, agents have a predetermined, long-term goal that ¦ they",
+   "",
+   "[SECCIÓN «Loss Functions»]",
+   "Loss Functions ¦ Our goal proposal network (GPN) follows the approach in- ¦ troduced in [9] and is trained via the following loss function:",
+   "LGP N = ↵1DKL(N(µ, σ)kN(0, I)) + ↵2k ˆG −Gk2 ¦ 2 ¦ Here ↵1 and ↵2 are tunable parameters to weight the KL ¦ Divergence loss and goal reconstruction loss for training",
+   "the CVAE. We observed that training via conditioning with ¦ ground-truth goal positions helps with model convergence",
+   "because the intentions are dependent on the long-term goal. ¦ Our decoder module which is responsible for both inten-",
+   "tion and trajectory prediction is composed of separate loss ¦ terms for each. Our intention loss is deﬁned as follows: ¦ Lint = − ¦ tf ¦ X ¦ j=tob+1 ¦ n ¦ X ¦ i=0",
+   "wij ⇤yij ⇤log( ˆ ¦ yij) ¦ Due to heavy class imbalance, we not only augment rare ¦ trajectories such as lane changes and turning but also weight",
+   "the cross entropy loss by wi, which is the inverse frequency ¦ of the class. ¦ Since we pre",
+   "",
+   "[SECCIÓN «4.2. Model Design»]",
+   "4.2. Model Design ¦ 4.2.1 ¦ Long-term Goal Proposal Network ¦ Intuitively, agents have a predetermined, long-term goal that",
+   "they want to reach. Many recent goal-directed works have ¦ focused on modeling this through estimating ﬁnal ”end-",
+   "point” or ”goal state” distributions as done in [9, 3, 5, 28, 4]. ¦ Inspired by agents’ rational decision-making process and ¦ 9806 ¦ Actor States ¦ Actor Trajectories ¦ …",
+   "𝜇 ¦ 𝜎 ¦ Encoder ¦ Long-term Goal Proposal ¦ Predicted ¦ Goal, 𝐺 ¦ Ak ¦ A1 ¦ A2 ¦ A3 ¦ A4 ¦ Vehicle ¦ Intention, 𝐼௩ ¦ Pedestrian ¦ Intention, 𝐼௣ ¦ Trajectory ¦ Decoder",
+   "Scene Graph + Prediction ¦ Output Trajectories ¦ Decoder ¦ Observation ¦ Encoder ¦ Figure 4: Our model ﬁrst encodes past observation history",
+   "of each agent to propose a long-term goal distribution over ¦ potential ﬁnal destinations for each agent independently. A",
+   "goal, G is then sampled and passed into the Joint Interac- ¦ tion and Prediction module. A scene graph is constructed ¦ to all"
+  ]
+ },
+ {
+  "paper_id": "guo2021softthenhard",
+  "titulo": "Soft then Hard: Rethinking the Quantization in Neural Image Compression",
+  "ruta_txt_completo": "auditoria/papers/guo2021softthenhard.txt",
+  "condiciones": [
+   {
+    "id": "guo2021softthenhard_hard",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "Compresión neuronal de imágenes con redondeo duro sobre el locus latente (λ=192)",
+    "contextos_en_comparaciones": [
+     "baseline 1, λ=192",
+     "baseline 2, λ=192"
+    ]
+   },
+   {
+    "id": "guo2021softthenhard_soft",
+    "locus": "tokens_imagen",
+    "descripcion_neutra": "Mismo locus latente con cuantización suave en lugar de redondeo duro (λ=192)",
+    "contextos_en_comparaciones": [
+     "baseline 1, λ=192",
+     "baseline 2, λ=192"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "guo2021softthenhard_c1",
+    "a": "guo2021softthenhard_hard",
+    "b": "guo2021softthenhard_soft",
+    "tarea": "Compresión neuronal de imágenes en Kodak (baseline 1, λ=192)",
+    "metrica": "PSNR (dB, más es mejor; brecha entre cuantización suave y redondeo duro)",
+    "ubicacion": "Apéndice, Tabla 2",
+    "valor_a": "brecha −0.26 dB respecto de cuantización suave",
+    "valor_b": "referencia (cuantización suave)"
+   },
+   {
+    "id": "guo2021softthenhard_c2",
+    "a": "guo2021softthenhard_hard",
+    "b": "guo2021softthenhard_soft",
+    "tarea": "Compresión neuronal de imágenes en Kodak (baseline 2, λ=192)",
+    "metrica": "PSNR (dB, más es mejor; brecha entre cuantización suave y redondeo duro)",
+    "ubicacion": "Apéndice, Tabla 2",
+    "valor_a": "brecha −0.14 dB respecto de cuantización suave",
+    "valor_b": "referencia (cuantización suave)"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Quantization is one of the core components in ¦ lossy image compression. For neural image com- ¦ pression, end-to-end optimization requires differ-",
+   "entiable approximations of quantization, which ¦ can generally be grouped into three categories: ¦ additive uniform noise, straight-through estimator",
+   "and soft-to-hard annealing. Training with additive ¦ uniform noise approximates the quantization error ¦ variationally but suffers from the train-test mis-",
+   "match. The other two methods do not encounter ¦ this mismatch but, as shown in this paper, hurt ¦ the rate-distortion performance since the latent",
+   "representation ability is weakened. We thus pro- ¦ pose a novel soft-then-hard quantization strategy ¦ for neural image compression that first learns an",
+   "expressive latent space softly, then closes the train- ¦ test mismatch with hard quantization. In addition, ¦ beyond the fixed integer quantization, we apply",
+   "scaled additive uniform noise to adaptively con- ¦ trol the quantization granularity by deriving a new ¦ variational upper bound on actual rate. Experi-",
+   "ments demonstrate that our proposed methods are ¦ easy t",
+   "",
+   "[UBICACIÓN «Table 2. Network architecture in this illustrative task.» ±25 líneas]",
+   "ustrative experiment to ¦ show that additive uniform noise is superior in learning an ¦ expressive latent space for compression. Here we introduce",
+   "the detailed settings of this experiment. ¦ The core of this experiment is an image compression task. ¦ We build the compression model that first encodes the im-",
+   "age from MNIST dataset to latent variables. We then try ¦ three quantization methods to discretize the latent variables",
+   "for end-to-end optimization. A decoder will correspond- ¦ ingly generate the reconstruction from the quantized latent",
+   "variables. Since the image resolution in MNIST dataset is ¦ 28 × 28, the network architecture is designed as follows:",
+   "Table 2. Network architecture in this illustrative task. ¦ Encoder ¦ Decoder ¦ Conv: 5×5 c32 s2 ¦ Deconv: 7×7 c32 s1 ¦ LeakyReLU ¦ LeakyReLU ¦ Conv: 5×5 c32 s2",
+   "Deconv: 5×5 c32 s2 ¦ LeakyReLU ¦ LeakyReLU ¦ Conv: 7×7 c4 s1 ¦ Deconv: 5×5 c1 s2 ¦ This model will transform the image to a four-dimension",
+   "latent vector, i.e., the 28 × 28 × 1 image will be mapped to ¦ the 1 × 1 × 4 latent variable. Ideally, one continuous real",
+   "number is able to represent any information if the transform ¦ network is very powerful. However, the encoder network",
+   "here is not strong enough. We thereby design to restrict the ¦ latent capacity to investigate the latent representation ability ¦ that is lea",
+   "",
+   "[UBICACIÓN «Appendix B for empirical evidence). Therefore, we evaluate» ±25 líneas]",
+   "n et al., 2018). ¦ step is important to support spatial bit allocation, because ¦ even in traditional compression, different frequency bases",
+   "are assigned with different quantization steps to adapt image ¦ contexts (Sullivan et al., 2012). ¦ 5. Experiments",
+   "Both our proposed two methods are plug-and-play, compati- ¦ ble with all previous noise-relaxed lossy image compression",
+   "models. Only the new branch hsq that learns noise scales ¦ requires minor additional parameters. Experimentally, we",
+   "observe that the mismatch issue between training and test ¦ phases deteriorates the compression performance more ob-",
+   "viously when the compression model is more complex (see ¦ Appendix B for empirical evidence). Therefore, we evaluate",
+   "our proposed new techniques upon different base models: ¦ a simplified model (Minnen et al., 2018) and two powerful",
+   "models (Cheng et al., 2020; Guo et al., 2020). These mod- ¦ els are entirely reproduced by us unless otherwise stated.",
+   "For fair comparison, we keep all experimental conditions ¦ as the same as possible (e.g., training data is not public in",
+   "some previous works). We train the compression models on ¦ the full ImageNet training set (Deng et al., 2009) and test",
+   "the rate-distortion performance on Kodak dataset (Kodak, ¦ 1993), a widely used dataset for evaluating the performance ¦ of ima",
+   "",
+   "[SECCIÓN «2.2. Other Quantization Methods»]",
+   "2.2. Other Quantization Methods ¦ As introduced in Section 2.1, training the lossy image com- ¦ pression model with additive uniform noise approximates",
+   "the quantization error variationally. In addition, there are ¦ two other methods that tackle the non-differentiable issue",
+   "of quantization in neural image compression. We briefly ¦ review them as follows. Note that we focus on the integer",
+   "quantization and omit the binary quantization in some early ¦ works (Toderici et al., 2015; 2017). ¦ Straight-Through Estimator. Straight-through estimator",
+   "(STE) (Bengio et al., 2013) applies the identity gradients to ¦ pass through the hard rounding layer to enable back propa-",
+   "gation. A few previous works adopt this method as a trivial ¦ replacem"
+  ]
+ },
+ {
+  "paper_id": "hafner2021dreamerv2",
+  "titulo": "Mastering Atari with Discrete World Models (DreamerV2)",
+  "ruta_txt_completo": "auditoria/papers/hafner2021dreamerv2.txt",
+  "condiciones": [
+   {
+    "id": "hafner2021dreamerv2_cat",
+    "locus": "estado",
+    "descripcion_neutra": "DreamerV2: estado estocástico z = 32 variables categóricas de 32 clases (vector binario de 1024 con 32 unos), gradientes straight-through, prior y posterior categóricos con KL, se muestrea z en la imaginación; KL balancing activo (α=0.8)",
+    "contextos_en_comparaciones": [
+     "KL balancing activado (α=0.8)",
+     "KL balancing activado"
+    ]
+   },
+   {
+    "id": "hafner2021dreamerv2_gauss",
+    "locus": "estado",
+    "descripcion_neutra": "DreamerV1/PlaNet-style: z gaussiana diagonal con gradientes de reparametrización, KL gaussiano (versión ligeramente anterior de DreamerV2, con KL balancing); etiquetada 'No Discrete Latents' en Tabla 2 y 'Gaussian' en Figura 5",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "hafner2021dreamerv2_cat_nokl",
+    "locus": "estado",
+    "descripcion_neutra": "DreamerV2 con z categórica pero sin KL balancing (regularizador KL estándar)",
+    "contextos_en_comparaciones": [
+     "KL balancing desactivado (KL estándar)",
+     "KL balancing desactivado"
+    ]
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "hafner2021dreamerv2_c1",
+    "a": "hafner2021dreamerv2_cat",
+    "b": "hafner2021dreamerv2_gauss",
+    "tarea": "Atari 55 juegos, sticky actions, 200M frames de entorno",
+    "metrica": "Clipped Record Mean (normalizada por récord humano y recortada a 1; más es mejor)",
+    "ubicacion": "Tabla 2 (última columna), §3.2; curvas en Figura 5 (panel Latent Variables)",
+    "valor_a": "0.25 (DreamerV2)",
+    "valor_b": "0.19 (No Discrete Latents)"
+   },
+   {
+    "id": "hafner2021dreamerv2_c2",
+    "a": "hafner2021dreamerv2_cat",
+    "b": "hafner2021dreamerv2_gauss",
+    "tarea": "Atari 55 juegos, 200M frames",
+    "metrica": "Gamer Median (normalizada por jugador profesional, mediana sobre juegos; más es mejor)",
+    "ubicacion": "Tabla 2 (columna Gamer Median)",
+    "valor_a": "1.64 (DreamerV2)",
+    "valor_b": "1.08 (No Discrete Latents)"
+   },
+   {
+    "id": "hafner2021dreamerv2_c3",
+    "a": "hafner2021dreamerv2_cat",
+    "b": "hafner2021dreamerv2_gauss",
+    "tarea": "Atari, comparación por juego (55 juegos)",
+    "metrica": "número de juegos en que gana, pierde o empata (empate = dentro del 5%)",
+    "ubicacion": "§3.2, párrafo 'Categorical latents'; curvas por juego en Figura G.1 (apéndice G)",
+    "valor_a": "categórica mejor en 42 tareas",
+    "valor_b": "gaussiana mejor en 8 tareas; empate en 5 tareas"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "ABSTRACT ¦ Intelligent agents need to generalize from past experience to achieve goals in ¦ complex environments. World models facilitate such generalization and allow",
+   "learning behaviors from imagined outcomes to increase sample-efﬁciency. While ¦ learning world models from image inputs has recently become feasible for some",
+   "tasks, modeling Atari games accurately enough to derive successful behaviors ¦ has remained an open challenge for many years. We introduce DreamerV2, a",
+   "reinforcement learning agent that learns behaviors purely from predictions in the ¦ compact latent space of a powerful world model. The world model uses discrete",
+   "representations and is trained separately from the policy. DreamerV2 constitutes ¦ the ﬁrst agent that achieves human-level performance on the Atari benchmark of 55",
+   "tasks by learning behaviors inside a separately trained world model. With the same ¦ computational budget and wall-clock time, Dreamer V2 reaches 200M frames and",
+   "surpasses the ﬁnal performance of the top single-GPU agents IQN and Rainbow. ¦ DreamerV2 is also applicable to tasks with continuous actions, where i",
+   "",
+   "[UBICACIÓN «Table 2: Ablations to DreamerV2 measured by their Atari perf» ±25 líneas]",
+   "No Reward Gradients ¦ 1.68 ¦ 6.18 ¦ 0.37 ¦ 0.24 ¦ No Discrete Latents ¦ 1.08 ¦ 3.71 ¦ 0.24 ¦ 0.19 ¦ No KL Balancing ¦ 0.84 ¦ 3.49 ¦ 0.19 ¦ 0.16 ¦ No Policy Reinforce ¦ 0.69",
+   "2.74 ¦ 0.16 ¦ 0.15 ¦ No Image Gradients ¦ 0.04 ¦ 0.31 ¦ 0.01 ¦ 0.01 ¦ Table 2: Ablations to DreamerV2 measured by their Atari performance at 200M frames, sorted by the",
+   "last column. The this experiment uses a slightly earlier version of DreamerV2 compared to Table 1.",
+   "Each ablation only removes one part of the DreamerV2 agent. Discrete latent variables and KL",
+   "balancing substantially contribute to the success of DreamerV2. Moreover, the world model relies ¦ on image gradients to learn general representations that lead to suc",
+   "",
+   "[UBICACIÓN «Figure 5: Clipped record normalized scores of various ablati» ±25 líneas]",
+   "0.06 ¦ 0.12 ¦ 0.18 ¦ 0.24 ¦ KL Balancing ¦ Enabled ¦ Disabled ¦ 0.0 0.5 1.0 1.5 2.0 ¦ 0.00 ¦ 0.08 ¦ 0.16 ¦ 0.24 ¦ Image Gradients ¦ Enabled ¦ Disabled ¦ 0.0 0.5 1.0 1.5 2.0",
+   "1e8 ¦ 0.00 ¦ 0.06 ¦ 0.12 ¦ 0.18 ¦ 0.24 ¦ Reward Gradients ¦ Enabled ¦ Disabled",
+   "Figure 5: Clipped record normalized scores of various ablations of the DreamerV2 agent. This",
+   "experiment uses a slightly earlier version of DreamerV2. The score curves for individual tasks are",
+   "shown in Figure H.1. The ablations highlight the beneﬁt of using categorical over Gaussian latent",
+   "variables and of using KL balancing. Moreover, they show that the world model relies on image ¦ gradients for learning its representations. Stopping reward",
+   "",
+   "[UBICACIÓN «G Brockman, V Cheung, L Pettersson, J Schneider, J Schulman,» ±25 líneas]",
+   "Intelligence Research, 47, 2013. ¦ MG Bellemare, W Dabney, R Munos. A Distributional Perspective on Reinforcement Learning. ¦ ArXiv Preprint ArXiv:1707.06887, 2017.",
+   "Y Bengio, N Léonard, A Courville. Estimating or Propagating Gradients Through Stochastic Neurons ¦ for Conditional Computation. ArXiv Preprint ArXiv:1308.3432, 2013.",
+   "G Brockman, V Cheung, L Pettersson, J Schneider, J Schulman, J Tang, W Zaremba. Openai Gym, ¦ 2016.",
+   "J Buckman, D Hafner, G Tucker, E Brevdo, H Lee. Sample-Efﬁcient Reinforcement Learning With",
+   "Stochastic Ensemble Value Expansion. Advances in Neural Information Processing Systems, 2018. ¦ L Buesing, T Weber, S Racaniere, S Eslam",
+   "",
+   "[SECCIÓN «Latent Variables»]",
+   "Latent Variables ¦ Categorical ¦ Gaussian ¦ 0.0 0.5 1.0 1.5 2.0 ¦ 0.00 ¦ 0.06 ¦ 0.12 ¦ 0.18 ¦ 0.24 ¦ KL Balancing ¦ Enabled ¦ Disabled ¦ 0.0 0.5 1.0 1.5 2.0 ¦ 0.00 ¦ 0.08",
+   "0.16 ¦ 0.24 ¦ Image Gradients ¦ Enabled ¦ Disabled ¦ 0.0 0.5 1.0 1.5 2.0 ¦ 1e8 ¦ 0.00 ¦ 0.06 ¦ 0.12 ¦ 0.18 ¦ 0.24 ¦ Reward Gradients ¦ Enabled ¦ Disabled",
+   "Figure 5: Clipped record normalized scores of various ablations of the DreamerV2 agent. This",
+   "experiment uses a slightly earlier version of DreamerV2. The score curves for individual tasks are",
+   "shown in Figure H.1. The ablations highlight the beneﬁt of using categorical over Gaussian latent",
+   "variables and of using KL balancing. Moreover, they show that the world model relies on image",
+   "gradients for learning its representations. Stopping reward gradients even improves performance",
+   "on some tasks, suggesting that representations that are not speciﬁcally trained to predict previously ¦ experienced rewards may generalize better to new"
+  ]
+ },
+ {
+  "paper_id": "hafner2025dreamerv3",
+  "titulo": "Mastering Diverse Domains through World Models (DreamerV3)",
+  "ruta_txt_completo": "auditoria/papers/hafner2025dreamerv3.txt",
+  "condiciones": [
+   {
+    "id": "hafner2025dreamerv3_twohot",
+    "locus": "objetivo",
+    "descripcion_neutra": "DreamerV3 completo: cabezas de recompensa y critico emiten softmax sobre bins exponenciales B = symexp(-20...+20), entrenadas con entropia cruzada contra targets two-hot (ecs. 10-12); prediccion leida como esperanza (ec. 10; seccion Critic learning, v_t = E[v_psi(.|s_t)]).",
+    "contextos_en_comparaciones": []
+   },
+   {
+    "id": "hafner2025dreamerv3_huber",
+    "locus": "objetivo",
+    "descripcion_neutra": "Ablacion 'No symexp twohot (Huber)': cabezas de recompensa y critico con regresion (Huber) en lugar de symexp two-hot.",
+    "contextos_en_comparaciones": []
+   }
+  ],
+  "comparaciones_piezas": [
+   {
+    "id": "hafner2025dreamerv3_c1",
+    "a": "hafner2025dreamerv3_twohot",
+    "b": "hafner2025dreamerv3_huber",
+    "tarea": "Media normalizada de 14 tareas (Atari, Crafter, DMLab, ProcGen, PinPad, control propioceptivo y visual, entre otras)",
+    "metrica": "Return (%) medio normalizado en 14 tareas frente a pasos de entorno (%); mas es mejor",
+    "ubicacion": "Figura 6a; texto en seccion Experiments, parrafo 'Ablations' (pag. 9)",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   },
+   {
+    "id": "hafner2025dreamerv3_c2",
+    "a": "hafner2025dreamerv3_twohot",
+    "b": "hafner2025dreamerv3_huber",
+    "tarea": "Curvas individuales por tarea de la ablacion de robustez (p. ej. Atari, Crafter, DMLab, ProcGen, PinPad, Proprio y Visual Control)",
+    "metrica": "Return por tarea frente a pasos de entorno; mas es mejor",
+    "ubicacion": "Figura 17 (apendice, pag. 39-40)",
+    "valor_a": "solo figura",
+    "valor_b": "solo figura"
+   }
+  ],
+  "extracto_relevante": [
+   "[ABSTRACT]",
+   "Abstract ¦ Developing a general algorithm that learns to solve tasks across a wide range of",
+   "applications has been a fundamental challenge in artificial intelligence. Although ¦ current reinforcement learning algorithms can be readily applied to tasks similar to",
+   "what they have been developed for, configuring them for new application domains ¦ requires significant human expertise and experimentation. We present DreamerV3, a",
+   "general algorithm that outperforms specialized methods across over 150 diverse tasks,",
+   "with a single configuration. Dreamer learns a model of the environment and improves its",
+   "behavior by imagining future scenarios. Robustness techniques based on normalization,",
+   "balancing, and transformations enable stable learning across domains. Applied out of the",
+   "box, Dreamer is the first algorithm to collect diamonds in Minecraft from scratch without",
+   "human data or curricula. This achievement has been posed as a significant challenge in",
+   "artificial intelligence that requires exploring farsighted strategies from pixels and sparse ¦ rewards in an open world. Our work allows solving challenging",
+   "",
+   "[UBICACIÓN «Figure 17: Individual learning curves for the robustness abl» ±25 líneas]",
+   "150 ¦ 300 ¦ Proprio Control ¦ Dog Run ¦ 0 ¦ 5M ¦ 10M ¦ 0 ¦ 300 ¦ 600 ¦ 900 ¦ Proprio Control ¦ Reacher Hard ¦ 0 ¦ 5M ¦ 10M ¦ Env Steps ¦ 0 ¦ 80 ¦ 160 ¦ 240 ¦ Return",
+   "Visual Control ¦ Acrobot Sparse ¦ 0 ¦ 4M ¦ Env Steps ¦ 0 ¦ 40 ¦ 80 ¦ 120 ¦ Visual Control ¦ Humanoid Run ¦ 0 ¦ 50 ¦ 100 ¦ Env Steps (%) ¦ 0 ¦ 25 ¦ 50 ¦ 75 ¦ 100",
+   "Return (%) ¦ Normalized ¦ Task Mean ¦ Dreamer ¦ No obs symlog ¦ No retnorm (advnorm) ¦ No symexp twohot (Huber) ¦ No KL balance & free bits ¦ Without all",
+   "Figure 17: Individual learning curves for the robustness ablation experiment. All robustness",
+   "techniques contribute to the overall performance of Dreamer, although each individual technique ¦ may only improve the performance on a subset of the tasks. ¦ 39",
+   "Learning signal ablations ¦ 0 ¦ 20M ¦ 0 ¦ 400K ¦ 800K ¦ 1.2M ¦ Return ¦ Atari ¦ Atlantis ¦ 0 ¦ 20M ¦ 0 ¦ 100 ¦ 200 ¦ 300 ¦ Atari ¦ Breakout ¦ 0 ¦ 20M ¦ 0 ¦ 800 ¦ 1.6K",
+   "2.4K ¦ Atari ¦ Montezuma ¦ 0 ¦ 5M ¦ 4 ¦ 8 ¦ 12 ¦ 16 ¦ Crafter ¦ Reward ¦ 0 ¦ 20M ¦ 0 ¦ 100 ¦ 200 ¦ 300 ¦ Return ¦ DMLab ¦ Goals Small ¦ 0 ¦ 20M ¦ 0 ¦ 20 ¦ 4",
+   "",
+   "[SECCIÓN «Methods»]",
+   "Methods ¦ Baselines ¦ We employ the Proximal Policy Optimization (PPO) algorithm5, which has become a standard",
+   "choice in the field, to compare Dreamer under fixed hyperparameters across all benchmarks. There",
+   "are a large number of PPO implementations available publicly and they are known to substantially",
+   "vary in task performance55. To ensure a comparison that is representative of the highest performance",
+   "PPO can achieve under fixed hyperparameters across domains, we choose the high-quality PPO",
+   "implementation available in the Acme framework56 and select its hyperparameters in Table 1",
+   "following recommendations55,13 and additionally tune its epoch batch size to be large enough for",
+   "complex environments42, its learning rate, and its entropy scale. We match the discount factor to",
+   "Dreamer because it works well across domains and is a common choice in the literature35,8. We ¦ choose the IMPALA network a",
+   "",
+   "[SECCIÓN «Codes per latent (d/16)»]",
+   "Codes per latent (d/16) ¦ 16 ¦ 24 ¦ 32 ¦ 48 ¦ 64 ¦ 96 ¦ Table 3: Dreamer model sizes. The number of MLP hidden units defines the model dimension,",
+   "from which recurrent units, convolutional channels, and number of codes per latent are derived. The ¦ number of layers and latents is constant across model sizes.",
+   "Previous Dreamer generations ¦ We present the third generation of the Dreamer line of work. Where the distinction is useful, we refer",
+   "to this algorithm as DreamerV3. The DreamerV1 algorithm21 was limited to continuous control,",
+   "the DreamerV2 algorithm22 surpassed human performance on Atari, and the DreamerV3 algorithm ¦ enables out-of-the-box learning across diverse benchmarks.",
+   "We summarize the changes that DreamerV3 introduces as follows: ¦ • Robustness techniques: Observation symlog, KL balance and free bits, 1% unimix for all categor-",
+   "icals, percentile return normalization, symexp twohot loss for the rew",
+   "",
+   "[SECCIÓN «World model learning»]",
+   "World model learning ¦ The world model learns compact representations of sensory inputs through autoencoding23 and en-",
+   "ables planning by predicting future representations and rewards for potential actions. We implement",
+   "the world model as a Recurrent State-Space Model (RSSM)24, shown in Figure 3. First, an encoder",
+   "maps sensory inputs xt to stochastic representations zt. Then, a sequence model with recurrent",
+   "state ht predicts the sequence of these representations given past actions at−1. The concatenation of ¦ 3 ¦ True ¦ Context Input ¦ Open Loop Prediction ¦ Model ¦ True",
+   "T = 0 ¦ Model ¦ 5 ¦ 10 ¦ 15 ¦ 20 ¦ 25 ¦ 30 ¦ 35 ¦ 40 ¦ 45 ¦ 50 ¦ Figure 4: Multi-step video predictions of a DMLab maze (top) and a quadrupedal robot (bottom).",
+   "Given 5 context images and the full ac"
+  ]
+ }
+]

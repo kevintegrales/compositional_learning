@@ -1,0 +1,14 @@
+Papers: 172 · condiciones: 531 (20 ambiguas) · comparaciones: 552
+Comparaciones por eje: {'piezas': 473, 'tamaño': 41, 'horizonte': 9, 'estimador': 28, 'entorno': 1}
+Vértices: 33 con evidencia firme, 2 solo ambigua, 29 sin evidencia (de 64)
+Vértices con evidencia firme: 000000 000010 000011 000100 001000 001100 001110 010000 010010 010110 010111 011000 011100 011110 100000 100010 100011 100110 100111 101000 101010 101110 101111 110000 110010 110011 110100 110110 111000 111010 111100 111110 111111
+Aristas con ablación limpia: 6 de 192 · contrastes limpios: 58
+Contrastes de piezas con distancia 0 (solo confusores): 104
+Por pieza (contrastes limpios / aristas distintas / posibles con «?»):
+  1 Capacidad    2 /  1 /  32
+  2 Geometría    4 /  2 /   6
+  3 Pérdida     46 /  1 /  34
+  4 Modos        3 /  1 /  37
+  5 Redondeo     3 /  1 /  22
+  6 Identidad    0 /  0 /   6
+Pieza peor cubierta: 6 Identidad
