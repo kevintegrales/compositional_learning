@@ -1,10 +1,10 @@
 # El hipercubo del paquete: ¿ayuda realmente discretizar?
 
-Este repositorio contiene los datos, el código y la trazabilidad del informe final del IPre
+Esta carpeta contiene los datos, el código y la trazabilidad del informe final del IPre
 **«¿Ayuda realmente discretizar?»** (Kevin Cardemil y Mircea Petrache, Pontificia Universidad Católica de Chile,
-diciembre de 2026). El texto del informe (LaTeX, PDF y Word) está en el otro repositorio del proyecto,
-[Compositional-Learning-and-Wake-Sleep-Training-of-Neural-Networks](https://github.com/kevintegrales/Compositional-Learning-and-Wake-Sleep-Training-of-Neural-Networks),
-carpeta `Informe Final/`.
+diciembre de 2026). El texto del informe (LaTeX, PDF y Word) está en
+[`semestre_2026_2/informe/`](../../semestre_2026_2/informe/), en este mismo repositorio. Hasta diciembre de 2026 esta
+carpeta era un repositorio aparte, `compositional_hipercube`. Las rutas y los comandos de esta página son relativos a ella.
 
 **Tesis del informe.** Discretizar una representación latente no es una sola intervención. Es un paquete de seis
 cambios simultáneos, y la literatura casi nunca aísla cuál de ellos produce la mejora. Cada configuración del
@@ -51,7 +51,7 @@ Un `?` significa que el artículo no permite decidir ese bit. La razón queda en
 
 ## Cifras del informe y de dónde salen
 
-Todas las cifras se reproducen desde los archivos del repositorio. «Directo» significa
+Todas las cifras se reproducen desde los archivos de esta carpeta. «Directo» significa
 `dist_exacta = sí` y `dist_max = 1` en `contrastes.csv`.
 
 ### Corpus general (79 artículos)
@@ -64,7 +64,7 @@ Todas las cifras se reproducen desde los archivos del repositorio. «Directo» s
 | 7 aristas con contraste directo, 5 con ablación limpia, 56 ablaciones limpias, 46 de ellas en `000000`–`001000` | [`hipercubo/contrastes.csv`](hipercubo/contrastes.csv) | Columnas `dist_exacta`, `dist_max`, `limpia` y `arista`. |
 | 62 comparaciones a distancia 0 (solo confusores) | [`hipercubo/contrastes.csv`](hipercubo/contrastes.csv) | Columna `solo_confusores`. |
 | Tabla 1 (contrastes directos por pieza: aristas, contrastes, mejor/peor/empate) | [`hipercubo/contrastes.csv`](hipercubo/contrastes.csv) | Contrastes directos agrupados por `bits_cambian`. «Mejor» = gana el extremo con la pieza en `1`. |
-| Figura 1 (cobertura) y Figura 2 (dirección por arista) | `Informe Final/codigo/figura_hipercubo.py` (otro repositorio) | `python codigo/figura_hipercubo.py RUTA_A_ESTE_REPO`. Lee `hipercubo/condiciones.csv`, `hipercubo/contrastes.csv` y `rubrica/vertices.csv`. |
+| Figura 1 (cobertura) y Figura 2 (dirección por arista) | [`semestre_2026_2/informe/codigo/figura_hipercubo.py`](../../semestre_2026_2/informe/codigo/figura_hipercubo.py) | Desde `semestre_2026_2/informe/`: `python codigo/figura_hipercubo.py ../../hipercube/compositional_hipercube`. Lee `hipercubo/condiciones.csv`, `hipercubo/contrastes.csv` y `rubrica/vertices.csv`. |
 | 40 vértices improbables (familias A, B y C) y Tabla 2 | [`rubrica/combinaciones_dudosas.md`](rubrica/combinaciones_dudosas.md) | Salida de `python hipercubo/listas.py`. |
 | Los 14 vértices sin evidencia tienen la forma `0????1` | [`hipercubo/vertices_cobertura.csv`](hipercubo/vertices_cobertura.csv) | Filtrar `evidencia = ninguna`. |
 | 8 aristas entre vértices firmes sin contraste directo (sección 3.5) | [`hipercubo/vertices_cobertura.csv`](hipercubo/vertices_cobertura.csv), [`hipercubo/contrastes.csv`](hipercubo/contrastes.csv) | Pares de vértices firmes a distancia 1 sin contraste directo (todas tienen algún contraste candidato con «?»; por ejemplo, `wang2024comparativestudyspeech_c1`, `1?0011` frente a `1?0010`, es candidato para `110010-110011`): `001000-101000`, `100000-100001`, `100000-100100`, `100000-101000`, `100010-110010`, `110010-110011`, `110010-111010`, `111010-111110`. |
@@ -99,7 +99,7 @@ La extensión tuvo dos tareas. Su plan está en [`sueno_vigilia/plan.md`](sueno_
 
 ## Explorar los grafos
 
-Descarga o clona el repositorio y abre el HTML en un navegador.
+Clona el repositorio y abre el HTML en un navegador.
 
 | Grafo | Qué representa |
 |---|---|
@@ -118,7 +118,7 @@ la mejora podría venir de cualquiera de los dos cambios.
 A, B y C del informe). Un anillo rojo marca cada vértice. Entre sus aristas, el borde café indica que algún
 artículo aporta un contraste con los filtros actuales y el rojo que ninguno lo hace.
 
-## Estructura del repositorio
+## Estructura de la carpeta
 
 | Ruta | Contenido |
 |---|---|
@@ -129,6 +129,8 @@ artículo aporta un contraste con los filtros actuales y el rojo que ninguno lo 
 | `hipercubo/` | `construir.py` (cruce determinista), `listas.py`, CSV de condiciones, contrastes y cobertura, `cobertura.png` y el visor `grafo.html`. |
 | `fichas/` | Una ficha por vértice con la evidencia que lo alcanza. |
 | `verificacion/` | Verificación independiente de cifras del corpus general. |
+| `auditoria/` | Auditoría ciega posterior al informe (ver [más abajo](#auditoría-ciega-posterior-al-informe)). |
+| `Report/` | Reportes semanales del 9 al 22 de noviembre (Typst y PDF). |
 | `logs/` | Registro de cada búsqueda (`busquedas.md`) y bitácoras de cada ronda (`parcial/`). |
 | `informe.md`, `resumen.md` | Informe de trabajo del hipercubo general, previo al informe final, con las cifras actualizadas a 79 artículos. |
 | `sueno_vigilia/` | Extensión: rúbrica, corpus, extracciones, cruce (`cruce/`), verificación, fichas y la propuesta de la Tarea B. |
@@ -136,7 +138,7 @@ artículo aporta un contraste con los filtros actuales y el rojo que ninguno lo 
 
 ## Cómo reproducir
 
-Requiere Python 3 y `matplotlib`. Todo es determinista y no usa modelos de lenguaje.
+Los comandos se ejecutan desde esta carpeta (`hipercube/compositional_hipercube/`). Requiere Python 3 y `matplotlib`. Todo es determinista y no usa modelos de lenguaje.
 
 ```bash
 python hipercubo/construir.py            # corpus general: CSV, cobertura.png y resumen en consola
@@ -150,6 +152,23 @@ python sueno_vigilia/fichas/generar_fichas.py
 ```
 
 En Windows conviene fijar `PYTHONIOENCODING=utf-8` para que la consola muestre bien los acentos.
+
+## Auditoría ciega posterior al informe
+
+Un segundo codificador, también un modelo de lenguaje, volvió a asignar los bits y la certeza de los 172 artículos de
+la unión (531 condiciones) sin ver la codificación original. **No cambia las cifras del informe.** La lectura
+completa está en [`auditoria/lectura_manual.md`](auditoria/lectura_manual.md).
+
+- Cuando ambos deciden un bit (0 o 1), el acuerdo en la unión es alto: κ de 0,83 a 0,96 en los bits 1 a 5 y 0,78 en
+  identidad exacta. En la certeza es bajo (κ = 0,29).
+- Las 5 aristas limpias del informe se mantienen. El revisor obtiene 14, pero casi todas las nuevas dependen de su
+  criterio de certeza más laxo: es un límite superior que falta arbitrar, no un hallazgo.
+- El revisor deja «?» en 20 condiciones y el original en 184, sobre todo por el bit 1 (capacidad), que la rúbrica
+  deja abierto en casos límite.
+
+Los scripts son `preparar_172.py` (descarga los textos y arma los paquetes ciegos; requiere `requests` y PyMuPDF),
+`evaluar_172.py` (comparación y κ) y `generar_pdf_auditoria.py` (PDF; requiere PyMuPDF). Los dos últimos escriben su
+informe en `../../Posterior/`, fuera de esta carpeta. Los textos de `auditoria/papers/` no van en git.
 
 ## Cómo se construyó y sus límites
 

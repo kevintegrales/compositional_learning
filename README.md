@@ -16,11 +16,11 @@ entrena con datos generados internamente. El semestre avanzó en tres etapas:
 
 | Si buscas… | Mira |
 |---|---|
-| El entregable final | [`Informe Final/`](Informe%20Final/): `informe.pdf` y las fuentes LaTeX. Las dos versiones entregadas están en [`Informe Final/Entrega/`](Informe%20Final/Entrega/). |
-| Los datos y el código que respaldan cada cifra del informe | El repositorio [compositional_hipercube](https://github.com/kevintegrales/compositional_hipercube). Su README tiene una tabla que liga cada cifra del informe con el archivo y el script que la producen. |
-| El marco conceptual detrás del informe | El apunte [`Notes/main.pdf`](Notes/main.pdf), en especial el capítulo de discretización (`Notes/chapters/ch_discretizacion.typ`) y el de sueño-vigilia (`ch_sueno_vigilia.typ`). |
-| El avance semana a semana | Los reportes semanales en `Week N/Report/` (PDF compilado y fuente Typst). |
-| Los encargos de investigación de noviembre | `Week 12/tarea1_hipercubo.pdf` (origen del repositorio del hipercubo) y `Week 12/tarea2_arbol.pdf`. |
+| El entregable final | [`semestre_2026_2/informe/`](semestre_2026_2/informe/): `informe.pdf` y las fuentes LaTeX. Las dos versiones entregadas están en [`semestre_2026_2/informe/Entrega/`](semestre_2026_2/informe/Entrega/). |
+| Los datos y el código que respaldan cada cifra del informe | La carpeta [`hipercube/compositional_hipercube/`](hipercube/compositional_hipercube/). Su [README](hipercube/compositional_hipercube/README.md) tiene una tabla que liga cada cifra del informe con el archivo y el script que la producen. |
+| El marco conceptual detrás del informe | El apunte [`semestre_2026_2/notas/main.pdf`](semestre_2026_2/notas/main.pdf), en especial el capítulo de discretización (`chapters/ch_discretizacion.typ`) y el de sueño-vigilia (`ch_sueno_vigilia.typ`). |
+| El avance semana a semana | Los reportes semanales en `semestre_2026_2/Week N/Report/` (PDF compilado y fuente Typst). |
+| Los encargos de investigación de noviembre | En `semestre_2026_2/Week 12/`: `tarea1_hipercubo.pdf` (origen del hipercubo) y `tarea2_arbol.pdf`. |
 
 ## El informe final
 
@@ -44,43 +44,71 @@ entrena con datos generados internamente. El semestre avanzó en tres etapas:
 - **Extensión a sueño-vigilia.** El informe incluye solo la Tarea A: aplicar el mismo paquete de seis piezas a
   los algoritmos de sueño-vigilia. La Tarea B, sobre cuándo conviene soñar, quedó como **propuesta de experimento**
   y no forma parte de los resultados. Está descrita en
-  [`sueno_vigilia/PROPUESTA_TAREA_B.md`](https://github.com/kevintegrales/compositional_hipercube/blob/main/sueno_vigilia/PROPUESTA_TAREA_B.md)
-  del repositorio del hipercubo.
+  [`sueno_vigilia/PROPUESTA_TAREA_B.md`](hipercube/compositional_hipercube/sueno_vigilia/PROPUESTA_TAREA_B.md),
+  dentro de la carpeta del hipercubo.
 
-Archivos de `Informe Final/`:
+Archivos de `semestre_2026_2/informe/`:
 
 | Archivo | Contenido |
 |---|---|
 | `informe.tex`, `secciones/00–06` | Fuente LaTeX: resumen, introducción, metodología, resultados, conclusiones, glosario y declaración de uso de IA. |
 | `referencias.bib` | Bibliografía en APA (biblatex + biber). |
-| `figuras/`, `codigo/figura_hipercubo.py` | Las dos figuras y el script que las genera desde el repositorio del hipercubo. |
+| `figuras/`, `codigo/figura_hipercubo.py` | Las dos figuras y el script que las genera desde los datos del hipercubo. |
 | `informe.pdf` | Informe compilado. |
 | `Entrega/informe_ipre.zip`, `Entrega/informe_ipre.docx` | Lo entregado: el proyecto LaTeX con su PDF y la versión Word. |
+| `main.tex`, `chapters/`, `main.pdf` | Plantilla de prueba y borrador de estructura. No es el informe entregado. |
 
 Compilación: `latexmk -pdf informe.tex`, o bien `pdflatex informe && biber informe && pdflatex informe && pdflatex informe`.
+
+Las figuras se regeneran desde `semestre_2026_2/informe/` con
+`python codigo/figura_hipercubo.py ../../hipercube/compositional_hipercube`.
 
 ## Estructura del repositorio
 
 | Carpeta | Contenido |
 |---|---|
+| `semestre_2026_2/` | Todo el trabajo del semestre: semanas, apunte, presentación e informe final. |
+| `hipercube/` | El hipercubo del paquete: datos, código, grafos y documentos derivados. |
+| `Additional/`, `Books/` | Material de apoyo: apuntes, planes y libros de referencia. |
+
+### `semestre_2026_2/`
+
+| Carpeta | Contenido |
+|---|---|
 | `Week 1` – `Week 4` | Flat minima, DreamCoder, síntesis de programas por gradiente, espacios latentes de programas (LPN), VAEs, Gumbel-Softmax y colapso posterior. Notas propias y papers. |
-| `Week 8` – `Week 9` | Aprendizaje de conceptos (Tenenbaum, reglas y similitud) y JEPA, con papers anotados. |
+| `Week 8` – `Week 9` | Aprendizaje de conceptos (Tenenbaum, reglas y similitud) y JEPA, con papers anotados. `Week 9/Plantilla de anotaciones/` es una herramienta en Typst para anotar PDF al margen, con su propio README. |
 | `Week 10` – `Week 11` | Capítulo «¿Qué gana y qué pierde un modelo al discretizar?», en Typst, PDF y EPUB, y su plan. Es el capítulo donde nace el paquete de seis piezas. |
 | `Week 12` | Encargos del hipercubo (Tarea 1) y del árbol de decisión (Tarea 2). |
 | `Week 13` – `Week 14` | Papers de sueño-vigilia y FSQ, y los reportes semanales de noviembre. |
-| `Notes/` | Apunte del curso en Typst (`main.typ`, `chapters/`) y su PDF. Las cifras del hipercubo en `ch_discretizacion.typ` coinciden con las del informe final. |
-| `Notes (preorder)/` | Versión anterior del apunte, ordenada por semana. |
-| `Presentación/` | Presentación del proyecto (Typst y PDF). |
-| `Additional/`, `Books/` | Material de apoyo: apuntes, planes y libros de referencia. |
-| `Informe Final/` | El informe final (ver arriba). |
+| `notas/` | Apunte del curso en Typst (`main.typ`, `chapters/`) y su PDF. Las cifras del hipercubo en `ch_discretizacion.typ` coinciden con las del informe final. |
+| `presentación/` | Presentación del proyecto (Typst y PDF). |
+| `informe/` | El informe final (ver arriba). |
 
 Los reportes semanales y el apunte se compilan con [Typst](https://typst.app). Por ejemplo, el apunte se compila con
-`typst compile --root Notes Notes/main.typ`.
+`typst compile --root semestre_2026_2/notas semestre_2026_2/notas/main.typ`.
+
+### `hipercube/`
+
+| Ruta | Contenido |
+|---|---|
+| `compositional_hipercube/` | El corpus, las extracciones, el cruce determinista y los grafos interactivos que respaldan el informe final, más la extensión a sueño-vigilia y una auditoría posterior. **Es la fuente vigente de las cifras.** |
+| `informe.md`, `resumen.md`, sus versiones `(extended)`, `Informe.pdf` y `Resumen.pdf` | Versiones de comienzos de noviembre, con 59 artículos. Las cifras actualizadas a 79 están en `compositional_hipercube/`. |
+| `El hipercubo del paquete descripciones, combinaciones imposibles y experimento.pdf` | Documento del 14 de noviembre: cómo se describen las condiciones, qué combinaciones son improbables y un experimento propuesto. |
+| `guia_composicionalidad_y_sueno_vigilia.pdf` | Guía introductoria a la composicionalidad y al sueño-vigilia. Hay una copia idéntica en `output/pdf/`. |
+| `output/pdf/revision_metodologia_y_resultados.pdf` | Revisión breve de la metodología y de cómo leer los dos grafos. |
+| `grafo.html` | Copia anterior del visor. La vigente es `compositional_hipercube/hipercubo/grafo.html`. |
+| `respaldo-ramas-2a9a3ce.bundle` | Respaldo de Git con cuatro ramas de trabajo del antiguo repositorio del hipercubo. Se recupera desde un repositorio vacío con `git fetch RUTA_AL_BUNDLE 'refs/remotes/origin/*:refs/heads/*'`. |
+
+## Clonar en Windows
+
+Algunas rutas de `hipercube/` son muy largas. Para evitar errores al clonar:
+
+```bash
+git clone -c core.longpaths=true https://github.com/kevintegrales/Compositional-Learning-and-Wake-Sleep-Training-of-Neural-Networks.git
+```
 
 ## Repositorios relacionados
 
-- [compositional_hipercube](https://github.com/kevintegrales/compositional_hipercube): el corpus, las
-  extracciones, el cruce determinista y los grafos interactivos que respaldan el informe final, más la extensión a
-  sueño-vigilia.
+- `compositional_hipercube`: se integró en este repositorio en diciembre de 2026, en `hipercube/compositional_hipercube/`.
 - [compositional_tree](https://github.com/kevintegrales/compositional_tree): trabajo sobre el encargo del árbol de
-  decisión (`Week 12/tarea2_arbol.pdf`). No forma parte del informe final.
+  decisión (`semestre_2026_2/Week 12/tarea2_arbol.pdf`). No forma parte del informe final.
