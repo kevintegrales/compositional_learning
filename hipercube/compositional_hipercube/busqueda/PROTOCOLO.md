@@ -1,6 +1,6 @@
 # Protocolo de búsqueda · ampliación del corpus
 
-Versión 3, 26-12-2026. Todo cambio se anota al final, con fecha y motivo.
+Versión 4, 26-12-2026. Todo cambio se anota al final, con fecha y motivo.
 
 ## 1. Pregunta
 ¿Qué combinaciones de las seis piezas de [`rubrica/rubrica.md`](../rubrica/rubrica.md) se han usado, y cuáles se han
@@ -31,13 +31,18 @@ Es un *snowballing* por niveles (BFS), hacia atrás y hacia adelante, más búsq
    `n_semillas`). La lista más amplia, con 3 o más enlaces con toda la base (`n_base`), la contiene y queda disponible.
    El 3 es una decisión práctica, no un valor de la literatura; su efecto está en `resumen_nivel1.md`.
 5. **Cribado por título y resumen:** según `cribado/instrucciones_cribado.md`. Pasan `si` y `duda`.
-6. **Texto completo:** `terminos.py` extrae los fragmentos relevantes y un modelo decide la categoría. Una exclusión
-   requiere un motivo. Si ningún término aparece, se revisa que el texto se haya extraído bien antes de excluir.
+6. **Texto completo, solo los prioritarios** (`prioritarios.py`): los `S1` y los `S2` de las piezas 2 o 6; en la vía dirigida, además
+   todos los `S2` y las dudas marcadas con esas piezas. El resto queda «guardado sin leer», que no es descartado. Un modelo lee el
+   extracto y consulta el texto completo según `lectura_instrucciones.md`. Cada artículo sale como `limpia`, `confundida`, `solo_uso`
+   o `nada`; `evaluar_lectura.py` recalcula la salida desde los bits y comprueba las citas.
 7. **Búsquedas dirigidas** (prioridad, porque los huecos están donde las citas no llegan): condiciones booleanas fijas en
    `consultas_dirigidas.csv`, ejecutadas con `dirigidas.py` sobre título y resumen, con fecha de corte 26-12-2026. Se guarda la lista
    completa; el orden se calcula con una regla propia y se criban los primeros 30 artículos nuevos de cada consulta. No se exige el
    umbral de enlaces. Una consulta cambiada recibe otro número.
-8. **Nivel siguiente:** se repite desde los artículos recién incluidos.
+8. **Elegir una arista y buscar a fondo solo esa.** Filtros, en orden: vértice factible; sin evidencia firme, o firme pero con la
+   arista sin ablación limpia; al menos un vecino firme que sirva de referencia. Entre los finalistas decide el estudiante. La búsqueda
+   a fondo fija los seis bits y se aplica también a **todos** los guardados sin leer, los pendientes sin texto y los huérfanos. La conclusión máxima
+   es «no encontrado tras una búsqueda dirigida», nunca «vacío».
 
 Cada artículo conserva su **vía de entrada**: semilla, referencia, citante o búsqueda dirigida.
 
@@ -114,6 +119,12 @@ El lote 1 se sorteó con la versión 1. Sus archivos se conservan, pero `candida
 
 **Búsquedas dirigidas (26-12-2026), antes de ejecutarlas.** Se adelantan a la lectura de textos completos y empiezan por las piezas 2
 y 6, con pocos candidatos por citas. Se ajustaron 4 de las 16 consultas simulándolas sobre los artículos ya descargados.
+
+**Versión 4 (26-12-2026), por decisión del usuario y tras una revisión independiente, antes de cribar y leer.**
+- No se leen los 2 252 que pasaron el cribado, sino los prioritarios. No se hace otro nivel de citas: se busca a fondo una arista. La regla de
+  parada de la sección 5 queda sin uso por ahora.
+- El paso de lectura tiene cuatro salidas. Preguntar solo si «compara» habría excluido los de «solo uso», y un vértice usado
+  parecería vacío.
 
 ## Resultados
 Ver `resumen_nivel1.md` y `procedencia.csv`.

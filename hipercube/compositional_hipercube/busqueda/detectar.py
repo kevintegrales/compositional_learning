@@ -5,7 +5,7 @@ no le afectan los cortes de palabra ni los guiones.
 
 Uso:
     python busqueda/detectar.py --calibrar     # con los artículos ya codificados (auditoria/papers)
-    python busqueda/detectar.py                # sobre busqueda/textos -> deteccion_nivel1.csv
+    python busqueda/detectar.py                # sobre busqueda/textos -> deteccion.csv
 """
 import csv
 import re
@@ -136,7 +136,7 @@ def calibrar():
 def main():
     if "--calibrar" in sys.argv:
         return calibrar()
-    with open(BUS / "textos_nivel1.csv", encoding="utf-8") as f:
+    with open(BUS / "textos.csv", encoding="utf-8") as f:
         filas = list(csv.DictReader(f))
     out = []
     for r in filas:
@@ -147,7 +147,7 @@ def main():
         out.append({"s2": r["s2"], "arxiv": r["arxiv"], "codigo": r["codigo"], "titulo": r["titulo"], "puntaje": puntaje(p),
                     **{k: len(p.get(k, [])) for k in PARES}})
     out.sort(key=lambda r: (-r["puntaje"], r["s2"]))
-    with open(BUS / "deteccion_nivel1.csv", "w", newline="", encoding="utf-8") as f:
+    with open(BUS / "deteccion.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, list(out[0]))
         w.writeheader()
         w.writerows(out)

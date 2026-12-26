@@ -10,3 +10,4 @@ busqueda/textos/
 busqueda/cribado/**/entrada_*.jsonl
 busqueda/cribado/lote01_entrada.jsonl
 busqueda/cribado/lote01_revision_humana.csv
+busqueda/lectura/entrada/

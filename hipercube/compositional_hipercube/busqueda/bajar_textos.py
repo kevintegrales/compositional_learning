@@ -1,13 +1,11 @@
-"""Etapa de texto completo: baja de arXiv el PDF de cada candidato que pasó el cribado, extrae el texto con
+"""Etapa de texto completo: baja de arXiv el PDF de cada artículo de prioritarios.csv, extrae el texto con
 pdftotext y borra el PDF. Una sola conexión y 3 s entre pedidos, como pide arXiv. Se puede cortar y reanudar.
-Orden: S1, S2, D3, D1, D2. No elude bloqueos: lo que no se puede bajar queda anotado en textos_nivel1.csv.
+No elude bloqueos: lo que no se puede bajar queda anotado en textos.csv.
 
 Uso: python busqueda/bajar_textos.py [--max N]
 Los textos quedan en busqueda/textos/<arxiv>.txt (no van en git)."""
 import argparse
 import csv
-import gzip
-import io
 import subprocess
 import tempfile
 import time
@@ -19,17 +17,11 @@ from pathlib import Path
 BUS = Path(__file__).resolve().parent
 TXT = BUS / "textos"
 PAUSA = 3.0
-ORDEN = {"S1": 0, "S2": 1, "D3": 2, "D1": 3, "D2": 4}
 
 
 def lista():
-    with gzip.open(BUS / "candidatos_nivel1.csv.gz") as g:
-        ax = {r["s2"]: r["arxiv"] for r in csv.DictReader(io.TextIOWrapper(g, encoding="utf-8"))}
-    with open(BUS / "cribado" / "nivel1" / "decisiones.csv", encoding="utf-8") as f:
-        r = [x for x in csv.DictReader(f) if x["origen"] == "candidato" and x["decision"] != "no"]
-    for x in r:
-        x["arxiv"] = ax[x["s2"]]
-    return sorted(r, key=lambda x: (ORDEN[x["codigo"]], x["s2"]))
+    with open(BUS / "prioritarios.csv", encoding="utf-8") as f:
+        return sorted(csv.DictReader(f), key=lambda x: (x["codigo"], x["s2"]))
 
 
 def ruta(ax):
@@ -71,7 +63,7 @@ def main():
     ap.add_argument("--max", type=int, default=10 ** 9)
     a = ap.parse_args()
     TXT.mkdir(exist_ok=True)
-    reg = BUS / "textos_nivel1.csv"
+    reg = BUS / "textos.csv"
     est = {}
     if reg.exists():
         est = {r["s2"]: r["estado"] for r in csv.DictReader(open(reg, encoding="utf-8"))}

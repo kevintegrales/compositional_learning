@@ -1,0 +1,242 @@
+s2,arxiv,codigo,piezas,titulo,via
+0046968c2f9364612adf4d46b4d7c4cbda4e89ed,2611.28078,S1,5,Adversarial Attacks Expose Path-Dependent Failures in Discrete Medical Image Tokenizers,citas
+008a428e049003fe768068a0f1fa1416af5c4982,2112.09133,S1,3,Masked Feature Prediction for Self-Supervised Visual Pre-Training,citas
+00c367427d9135209d84008e6cb5e90f0adba881,2304.09116,S1,5;4,NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers,citas
+011e36ce6430fe1894e6467f90d11df2f5a2ebd5,2503.17155,S1,5;4,D2C: Unlocking the Potential of Continuous Autoregressive Image Generation with Discrete Tokens,citas
+0176403044d7bd74f3cea3cf0a27f85a0855a59b,2505.12404,S1,5,Hyperbolic Residual Quantization: Discrete Representations for Data with Latent Hierarchies,citas
+0202b127a65974a73cd3fe71949aa9477648f0a7,2610.04651,S1,5;1,GS-Codec: A Gaussian-Splatting Bottleneck for Neural Audio Coding,citas
+0265a4438ac82ebd11f708af95e2371a220c6651,2605.19354,S1,5;3;4,Next-Acceleration-Scale Prediction for Autoregressive MRI Reconstruction,citas
+02aaccf045178a0ad70906941f21b1eabde34227,2310.00311,S1,5;4,Efficient Planning with Latent Diffusion,citas
+02be98339098fe370906ede76ae74eba6f71b308,,S1,5,Adaptive AV2 In-loop Filtering via Guided Neural Model with Vectorized Quantization,citas
+02ea85d38f3c35187b9a4153864827f3eaadabeb,2611.29395,S1,5,BQDNA: Multi-Head Binary Spherical Quantization for Genomic Sequence Modeling,citas
+030017b3453b11d20610cbd90003dd5815edede8,2606.25610,S1,5;3,The Galaxy's Guide to the Tokenizer: A Benchmark for Scientific Foundation Models,citas
+03aeaf92956a7ca8c35f9946b678a13df40bace3,2510.24717,S1,5;4,Uniform Discrete Diffusion with Metric Path for Video Generation,citas
+03f35ef49ef1bd11955ca7126f8e9748d33fba37,2502.08769,S1,3;5,Cluster and Predict Latent Patches for Improved Masked Image Modeling,citas
+049b6e2c053d289c6e9f15cd9562836cdeece2c2,2306.08121,S1,5,Better Generalization with Semantic IDs: A Case Study in Ranking for Recommendations,citas
+050cf08f099a59e0f34c9f5c3aed45bad4069770,2506.03682,S1,3,How PARTs assemble into wholes: Learning the relative composition of images,citas
+05a1216f1c7edc01c1afdd3d26686e3b7c4f9ba9,,S1,5;1,NetGlyph: Representation Learning to generate Network Traffic with Transformers,citas
+06e0e7e23a729f98f0cfbee158367fafcb07ae1b,2503.02379,S1,3;2,Teaching Metric Distance to Discrete Autoregressive Language Models,citas
+08be1f253a851a8a0a2bdcef2b4daa61bf839365,2610.30129,S1,1;3,Rethinking Video Autoencoders for Interactive World Models,citas
+0943b27cd027995ba375bbdade6e6fb02acafefc,2502.20388,S1,3;4,Beyond Next-Token: Next-X Prediction for Autoregressive Visual Generation,citas
+0c5f9f85015819473870bd73e51f4bd7b9070fe8,2602.04215,S1,5;1,OAT: Ordered Action Tokenization,citas
+0ecc12301078dfd0a7e55c8ba227a90729a62ef0,2609.30647,S1,3,Conditional Predictive Sufficient Statistics for Visual Representation Learning,citas
+11e41d88881b38a9f6827cee976c900f5d3c07d2,2510.00351,S1,5,Flow Autoencoders are Effective Protein Tokenizers,citas
+128bf4d8d09224f2af79f51520844661a78f7b0b,2511.12181,S1,5;3,MixAR: Mixture Autoregressive Image Generation,citas
+129d10ee70a316425169f994a880a4935c44c938,2602.18532,S1,3;4;5,VLANeXt Family: A Systematic Study of VLA Models from Core Recipes to Emerging Paradigms,citas
+13907fdb40d572773c73b61b44de27aecd92a337,2610.04767,S1,5;1,Flow Policies as Actions of Skill-Level World Models: Learned and Symbolic Abstractions for Long-Horizon Planning,citas
+13bac2ea3da158e357bb1ce247208d789d27a4a6,2605.26089,S1,5;1,Channel-wise Vector Quantization,citas
+18e1cc814d5a5a502b8c45c4e7723b919ddcfbfa,2410.10812,S1,5;4,HART: Efficient Visual Generation with Hybrid Autoregressive Transformer,citas
+1b2311aba905eabfa10500d057cad5c271840344,2310.03004,S1,5,Soft Convex Quantization: Revisiting Vector Quantization with Convex Optimization,citas
+1b4942e9c97886029dd71ae1a077f732e987d5c1,2610.02860,S1,3;1,"Counterfactual Action Evaluation, Observation Bottlenecks, and Representation Geometry in Joint-Embedding Predictive World Models",citas
+1cbeb69f21d1881fd9975ae98fa4cdd27a707bb2,,S1,3,Learning Protein Structure Representations through Joint-Embedding Prediction,citas
+1d3b4bd9b04c83c8ff7e75bc951b98d263f05bd1,2406.14294,S1,5;1,DASB - Discrete Audio and Speech Benchmark,citas
+1dd15d88f5212e858c6b651935d4a248baaba07f,2508.09857,S1,5;1,OneVAE: Joint Discrete and Continuous Optimization Helps Discrete Video VAE Train Better,citas
+1e8125e23989228e05bdd531fecf81547abe36d8,2410.16048,S1,5;4,Speech Synthesis From Continuous Features Using Per-Token Latent Diffusion,citas
+20f715deab507ccd8b1c19209d306c4e3ca9ae2d,2302.07950,S1,5,Self-organising Neural Discrete Representation Learning à la Kohonen,citas
+219125dcad6ffe7fa8d1b1bbd1900e8a42782b0c,2301.02379,S1,5;3,CodeTalker: Speech-Driven 3D Facial Animation with Discrete Motion Prior,citas
+22cf98a209bb3c75ae6546ff79e5afd8f74c8a0a,2608.13183,S1,3,A Controlled Study of Self-Supervised Image and Video Pretraining under Limited Resources,citas
+23aa5694202c8ed111c2d54471d2df226b986370,2609.09143,S1,5;1,Studying Image Tokenizers as Visual Languages in Unified Multimodal Models,citas
+23f953773609d673caf468aeea02da9c3f496592,2603.13227,S1,3,Representation Learning for Spatiotemporal Physical Systems,citas
+243ee737bd0d45686d920e3b44ccb8961bf634b5,2409.02529,S1,4;3,Sample what you cant compress,citas
+2512bd3eca49b4c849f0260119db78f5072d5757,2503.22275,S1,5;1,Make Some Noise: Towards LLM audio reasoning and generation using sound tokens,citas
+278967f58457acb83b986760208e28c08f464d9a,2503.22145,S1,5;1,Tokenization of Gaze Data,citas
+27cb66953aa555ffdd822eaeeec2844fb0335dbd,2507.12825,S1,5;1,Autoregressive Speech Enhancement via Acoustic Tokens,citas
+27cbd9f3c2ad568cb80731164c41424ed3232dda,2410.16257,S1,5;1;4,Elucidating the design space of language models for image generation,citas
+28055fcaa48863e538dd82fe097d1b8734d703ae,2505.18142,S1,5;1,TokBench: Evaluating Your Visual Tokenizer before Visual Generation,citas
+2abd477a68d5ea8d33a5fded613117cfd0901467,2512.01537,S1,5;1,Two-Dimensional Quantization for Geometry-Aware Audio Coding,citas
+2b8d6e3a4beca158ffbfe1284ebe3e25de9b81d3,2610.22060,S1,3;5,FeaTok: Feature-Loss Tokenization for Image Generation,citas
+2bbf821fc6a610c9a2745ecc99fbe0604a61b6cf,2411.04406,S1,5;3,Image Understanding Makes for A Good Tokenizer for Image Generation,citas
+2d51f0b1d041532cabd2aa89d10fc9e314a55df9,2507.13032,S1,5,Resurrect Mask AutoRegressive Modeling for Efficient and Scalable Image Generation,citas
+2da15b91264f4f08e57b9534f6ea7392b07875e1,2503.14259,S1,5;3;4,Quantization-Free Autoregressive Action Transformer,citas
+2f6af0ecf927121c0fb4990d370a775fd59b87a8,2505.22772,S1,3;4,Calibrated Value-Aware Model Learning with Probabilistic Environment Models,citas
+3074733dd752d41cdbfc6d8b1664d0c004e8e77c,2610.33540,S1,1,Patch-Derived or Register Tokens? Comparing Variable-Length Image Tokenizers,citas
+33d5ea3cf55a00b52875f5623a61eb450b4cbf06,2606.09725,S1,5;1,Disentanglement with Holographic Reduced Representations,citas
+352e78b6159a83270797bfffb6956efa36d0bd69,,S1,5;1,Hierarchical Quantized Cross-modal Masked Autoencoders for Audio-Visual Emotion Recognition,citas
+35fc38884dacfaf54e87d739fdb4104bc49b63e5,2512.24497,S1,3,What Drives Success in Physical Planning with Joint-Embedding Predictive World Models?,citas
+3614bda6fa61d9891c152966b67ef64adccd7794,2610.09178,S1,2;5,CAP: Codebook-Aligned Prediction for Tokenized Robot Policies,citas
+370b17e2be35c345783bf545427fb4b7d30b9abd,2609.22175,S1,3,Contrastive World Models,citas
+37977043572cbf4a550592fd20832bcf735a81ff,2507.00472,S1,4;5;3,ARIG: Autoregressive Interactive Head Generation for Real-Time Conversations,citas
+3871015ae91e65cfd8193e9e63f63fdf7a879ef2,2405.08417,S1,5,Neural Speech Coding for Real-Time Communications Using Constant Bitrate Scalar Quantization,citas
+3af4bbb6fbf35afa8c15f631adde1e923ce84966,2505.10562,S1,5;2,End-to-End Vision Tokenizer Tuning,citas
+3afbdb34709bc596fa19284a5aed75fe8e2328a8,2505.13439,S1,5,VTBench: Evaluating Visual Tokenizers for Autoregressive Image Generation,citas
+3be514022b5a4c99c85eca7b56d590fb7d2d6d79,2509.06926,S1,5;4,Continuous Audio Language Models,citas
+3e6a1cc5ab8538ba92ea8b29a9ed83263d3d6f78,,S1,4;5,Autoregressive Motion Generation with Gaussian Mixture-Guided Latent Sampling,citas
+3e7a7bae0b6aaaa1d0111a4a6329d519da3aa206,2505.07812,S1,5;3;4,Continuous Visual Autoregressive Generation via Score Maximization,citas
+3f16dcc4c4dafc6c02deb47aa1cd610b140df097,2602.18904,S1,5;1,PCA-VAE: Differentiable Subspace Quantization without Codebook Collapse,citas
+420dc9dc7dc17edb25df5f82c38717b5c451828a,2407.15447,S1,3;5;1,SIGMA: Sinkhorn-Guided Masked Video Modeling,citas
+429c0bd31de6858b2cacd286b7bb36767cc4cc39,2602.04805,S1,5;3,SkinTokens: A Learned Compact Representation for Unified Autoregressive Rigging,citas
+4393655baf5a41bf365741bf2b6de89a43c35ad0,2407.15835,S1,5;3,dMel: Speech Tokenization made Simple,citas
+44800706d41c9b786fb4c26c8635942f6658fc61,2502.02996,S1,3,"Building Bridges between Regression, Clustering, and Classification",citas
+44f047e5690e71734574c15fa95f6db2194250a4,2409.14851,S1,5;1,Disentanglement with Factor Quantized Variational Autoencoders,citas
+450d25d786c527d69fd0dc4f7e9bb024b2a7aaf9,2608.19613,S1,5;3;1,What Matters for Latent Actions in Robot Learning,citas
+45de1627c15d291aac20233bf7b48f61f3b47c50,2611.09598,S1,5;1,Transformer-FSQ: Discrete Latents for Extreme KV-Cache Compression,citas
+463c2359e8b133cacedb17387207b061510a238e,2509.19252,S1,5;1,Adversarially-Refined VQ-GAN with Dense Motion Tokenization for Spatio-Temporal Heatmaps,citas
+46fc9e8cdcba7e149c775d1e90f5f710f4206499,2608.03127,S1,5;1,DigitCode: Symbolic Tokenization of Hand Motion by Anatomical Units,citas
+47ba7df38e24da9bad9266d2b58abbb2b70db6e5,2305.18108,S1,5,Exploration of Efficient End-to-End ASR using Discretized Input from Self-Supervised Learning,citas
+47fcd09d59653eed78659af16e4b67151271b0d1,2510.12995,S1,5;3;4,Continuous-Token Diffusion for Speaker-Referenced TTS in Multimodal LLMs,citas
+48632df62a1e1c8ed7ad04b3ffd1bc62c133b3af,2110.14565,S1,3;5,DreamerPro: Reconstruction-Free Model-Based Reinforcement Learning with Prototypical Representations,citas
+4893cfcb7da09342b0a70d43c1fa9f6cd73f681f,2602.16086,S1,5;1,LGQ: Learnable Geometric Quantization for Image Tokenization,citas
+4bac252efcbd9237b6991065a417b5f31eb943db,2601.19786,S1,1;5,Rethinking Discrete Speech Representation Tokens for Accent Generation,citas
+4cba3c8818b3859dc36600c8a6560df3cfc46679,2502.03444,S1,1;4,Masked Autoencoders Are Effective Tokenizers for Diffusion Models,citas
+4ebdb7038990edf6cdafb6b0377b2628f6a3ad63,2406.05551,S1,5;4,Autoregressive Diffusion Transformer for Text-to-Speech Synthesis,citas
+4f02bdf2229fd96afdf382b23dace98485fd7d7f,2502.06490,S1,5,Recent Advances in Discrete Speech Tokens: A Review,citas
+4fd27023080dcd9ee7374ebf12a53d880219eabd,2503.15617,S1,5;4,CAM-Seg: A Continuous-valued Embedding Approach for Semantic Image Generation,citas
+509bd7df56ec92ed69a1ad73d349d6de2f38cd4f,2510.01478,S1,3;4;5,Purrception: Variational Flow Matching for Vector-Quantized Image Generation,citas
+50d1aaa5c413eb31a5bbb101a4c5ab14e6ca38cb,2611.24781,S1,3;5,Reconstruction vs. Prediction Pre-Training of Discrete Video Representations for Continuous Control,citas
+5689bd07b0ccf1683266a22963dbb688d8950b42,2608.07713,S1,5,Tokenizer Generator Coupling in Medical Image Generation,citas
+599a971110d1841a609ed41cdab0b3ccc18ba4d0,2503.01206,S1,5;1,Action Tokenizer Matters in In-Context Imitation Learning,citas
+5cccbe8691484f9c3c98fb91b90a3a9250cdc6fe,2412.11449,S1,5;3,Whisper-GPT -- Continuous Discrete Hybrid Representation Language Models For Speech And Music,citas
+5f8f2b05ed9850b2facedb7cf97a0bcef991dee8,,S1,5;1,Tokenized and continuous embedding compressions of protein sequence and structure,citas
+6001d49dfce58fe907b9b2b427208558926c434d,2503.07197,S1,4;3,Effective and Efficient Masked Image Generation Models,citas
+60edc5bdfb3bf22399ffc7a9970d13266f01c5e0,2607.23366,S1,1,Codebook Capacity Governs Perceptual Quality Across Resolutions in Hierarchical Discrete Video Compression,citas
+61613785fe09423e8df112ea726bb1195bc2575c,2403.13015,S1,5,HyperVQ: MLR-based Vector Quantization in Hyperbolic Space,citas
+6380b237ffb3a86daeda12040474657dd7615039,2312.03406,S1,5;1,Does Vector Quantization Fail in Spatio-Temporal Forecasting? Exploring a Differentiable Sparse Soft-Vector Quantization Approach,citas
+655a942c36ff5e79a1ef5aba0ef1bb216eb06f0f,2611.17905,S1,5;1,Cracks in Embeddings: Robustness and Stability of JEPA-Based Chest X-Ray Representations,citas
+6626595e3ddf5c89f6374abb95985efb32b6876a,2405.13218,S1,4;3;5,"Computational Tradeoffs in Image Synthesis: Diffusion, Masked-Token, and Next-Token Prediction",citas
+67cf19a5840d78066bdee8f3badb095f082b85ec,2307.14151,S1,5,Learning Disentangled Discrete Representations,citas
+69d957bf9a1da99e2bf33838e66a986b4cbdb777,2602.09764,S1,5;1;3,Self-Supervised Learning as Discrete Communication,citas
+6a42cbe70af6a10f519112de14cddca13e54352e,,S1,5,NSVQ: Noise Substitution in Vector Quantization for Machine Learning,citas
+6a97d2668187965743d1b825b306defccbabbb4c,1606.04934,S1,4,Improved Variational Inference with Inverse Autoregressive Flow,citas
+6d20573eb178a1a28dbf640fe6383e8cf560a814,2612.07941,S1,4,Denoising Predictive Coding: End-to-End Generative World Models,citas
+6d32dccc6ece3219d61ccf0c81a8c9b3db2bd3f1,2510.23118,S1,5,Quantizing Space and Time: Fusing Time Series and Images for Earth Observation,citas
+715525ec6160be2d3b660f3185f57e7a5cf5ad83,2205.15894,S1,5;1,VQ-AR: Vector Quantized Autoregressive Probabilistic Time Series Forecasting,citas
+715b8bf75773f280214a452cf189a00c49e85c02,2106.13871,S1,4,Transflower,citas
+7311082fddd1dfe917ed12132887bcdf5c0c8c84,2608.21012,S1,5;1,From a Static Multi-Level Small Semantic Codebook to a Dynamic Single-Level Large Semantic Codebook for Generative Recommendation,citas
+736e8d88e82cfc6e773487566804e83f269aabd0,2605.15618,S1,3,Latent Video Prediction for World Modeling: An Evaluation Uncovering Intriguing Favorable Evidence,citas
+755d1beaf9d53f1975d907cc31cbe918d5c799c2,2505.13181,S1,5;3;4,Efficient Speech Language Modeling via Energy Distance in Continuous Latent Space,citas
+766d99d00116a91c3f783a63b2ecdf44ebe12620,2512.03301,S1,5;1,Comparing Unsupervised and Supervised Semantic Speech Tokens: A Case Study of Child ASR,citas
+7dd0ee953dce06a92095b0ca89a45db6566efe46,2402.01571,S1,1;5,Spiking Music: Audio Compression with Event Based Auto-encoders,citas
+7e3c062d93f18394ef5dc8ca4fdbecde6d01c949,2601.22244,S1,5;1,Is Hierarchical Quantization Essential for Optimal Reconstruction?,citas
+7ecaa394dea4ca03cd90e8ceb4913007cbf270a2,2503.16430,S1,5;3,Bridging Continuous and Discrete Tokens for Autoregressive Visual Generation,citas
+809a5a73c09615e4470ec424b7149df5b2e905b8,2405.00420,S1,5;3,Self-supervised Pre-training of Text Recognizers,citas
+810e721d49db777762af1b2ac24666c849562195,2412.16326,S1,1;5,When Worse is Better: Navigating the compression-generation tradeoff in visual tokenization,citas
+827cad310770343252dd0f2f20c1635a053bdf32,2303.12822,S1,5;4;3,Co-Speech Gesture Synthesis using Discrete Gesture Token Learning,citas
+860a2809db01c3166da5990f136b82ff8b64267e,2606.09605,S1,5;3,Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction,citas
+897c6d64742b47722d3ffbb530f5135c85add669,2509.09550,S1,5;1,Finite Scalar Quantization Enables Redundant and Transmission-Robust Neural Audio Compression at Low Bit-rates,citas
+89a1dbbfd4c96d90b769f5d3427bd970b082898e,2212.09058,S1,5;3,BEATs: Audio Pre-Training with Acoustic Tokenizers,citas
+8b6c00246a0ae34f097aa64af7d9cb35b2b43a30,2309.00169,S1,5,RepCodec: A Speech Representation Codec for Speech Tokenization,citas
+906a0a0373824cba14ea1a12026bcb435f9d5947,2612.07087,S1,4,Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning,citas
+915c4bb289b3642489e904c65a47fa56efb60658,1603.08155,S1,3,Perceptual Losses for Real-Time Style Transfer and Super-Resolution,citas
+984fa11614219c0ee977f07790ff6e3f25f1807c,,S1,5;1,Generating Stereophonic Music with Single-Stage Language Models,citas
+99b91409746ac23e5452dec9215998a370490563,2603.13389,S1,2;5,Logit-Conditioned Diffusion Decoding for Frozen Discrete-Token VLMs,citas
+9f64962b7d89a86cee02d6f6e7511ce8840ea83d,2609.29048,S1,5,Where Hallucinations Live: A Cross-Architecture Circuit in VQ-Tokenized Vision-Language Models,citas
+9f71775a2102dbb15788fd8d710edd8e8670720a,,S1,4;1,Self-Supervised Variational Autoencoders with Diffusion Priors for Controllable Generation of High-Fidelity Educational Diagrams,citas
+9f9257b8ade6b2cb31ab1553db74b9b914943685,2504.14113,S1,5;1,Lightweight Road Environment Segmentation using Vector Quantization,citas
+a010c7618d1d7398071a94ed821bca2763052a87,2504.04721,S1,5,Bridging the Gap Between Continuous and Informative Discrete Representations by Random Product Quantization,citas
+a457360428673433157dbc1d71d47359667a10d2,2505.17006,S1,5;1,CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning,citas
+a9715b7ca428143a8ac8b757358ddba3ce95d050,2604.04913,S1,4;1,A Frame is Worth One Token: Efficient Generative World Modeling with Delta Tokens,citas
+a9b782eca4a3bfb87629311cfbe474821c48cc84,,S1,5,VQ-DCR: Vector-Quantized Disentangled Item Cold-Start Recommendation,citas
+ac73ff83796b7010df138dbd777fbaca894411e8,2603.02765,S1,3,Next Embedding Prediction Makes World Models Stronger,citas
+acb718a8659640ac1258d3bd391ddd9f1f2d7251,2603.03276,S1,4;3,Beyond Language Modeling: An Exploration of Multimodal Pretraining,citas
+adc8871bf8082d1b883a03621ee83681f407c396,2610.08526,S1,5,WareFly-VLA: A Vision-Language-Action Framework for UAV Navigation and Human Tracking in Smart Warehouses,citas
+ae0085905f84917911fdea65f4289016a443c7f4,2508.15860,S1,5;1,Robust Residual Finite Scalar Quantization for Neural Compression,citas
+b15e6e2b1d81bc110f8fc98c3caf2e25e2512539,2406.06525,S1,5;1;3,Autoregressive Model Beats Diffusion: Llama for Scalable Image Generation,citas
+b3cdeef460e6b2f38241e8e72f6d5ff15b5a32c5,2410.24177,S1,5;1,DC-Spin: A Speaker-invariant Speech Tokenizer for Spoken Language Models,citas
+b5d2d6e2fe6e033bd5b1391278ae22b34ca8e62b,2611.32168,S1,5;1,Benchmarking Protein Structure Tokenizers as Generation Targets for Language Models,citas
+b629e698797c6e0d7bc2ff2929b050875b05a662,2508.13922,S1,4;5,Categorical Policies: Multimodal Policy Learning and Exploration in Continuous Control,citas
+b7f7800ec17113f49a58784e3eb1e65772aa7278,2611.04764,S1,1,Pixel-space video generation with U-JiT,citas
+b8054d2e1b2d07c0a9f1b6ba9ace8b618c0cb27d,2612.29152,S1,4;3,AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction,citas
+b8bc88b75976f6a1909aeb7043e32f0ecd4567f9,2401.01885,S1,5;4,From Audio to Photoreal Embodiment: Synthesizing Humans in Conversations,citas
+bb4c59fc93d5be6b3d85dfde9d08e3dab80db9b7,2309.15800,S1,5;6,"Exploring Speech Recognition, Translation, and Understanding with Discrete Speech Units: A Comparative Study",citas
+bc4119c314e72e5006cd008608e8476a85920c58,2312.10628,S1,5,T2M-HiFiGPT: Generating High Quality Human Motion from Textual Descriptions with Residual Discrete Representations,citas
+bc54ad083d16d9bfd1f1fbb896203bc7b28f657c,2603.15150,S1,3;5,SNCE: Geometry-Aware Supervision for Scalable Discrete Image Generation,citas
+bd0aebc0abab4ba927c8733edeffb069163e8d8d,2508.19098,S1,5;4,CLEAR: Continuous Latent Autoregressive Modeling for High-quality and Low-latency Speech Synthesis,citas
+bda43eaf9a239a5e03f928b1537309f2e7637fda,2303.06424,S1,5,Regularized Vector Quantization for Tokenized Image Synthesis,citas
+bdee94697937b6fea59e64f262888e9c80ed519a,2407.15843,S1,1,CarFormer: Self-Driving with Learned Object-Centric Representations,citas
+be5bf5898270c51b2acdf66e650afd23baa0d3ce,2510.03191,S1,5;1,Product-Quantised Image Representation for High-Quality Image Synthesis,citas
+c05039f5dd3f50db644137d22212df842d858e43,2507.22224,S1,5,Generative Recommendation with Semantic IDs: A Practitioner's Handbook,citas
+c30495d44b183f3c12e57ce99d2007372c11d389,2307.16549,S1,4;5,DiffProsody: Diffusion-Based Latent Prosody Generation for Expressive Speech Synthesis With Prosody Conditional Adversarial Training,citas
+c40bcef329db875fa727454ffea53dc716a8f8c6,2510.18457,S1,1;3,Vision Foundation Models Can Be Good Tokenizers for Latent Diffusion Models,citas
+c561b3f596106a079733399961ea3d3044fb2747,2402.01203,S1,5,Neural Language of Thought Models,citas
+c57293882b2561e1ba03017902df9fc2f289dea2,2204.06125,S1,4,Hierarchical Text-Conditional Image Generation with CLIP Latents,citas
+c5d631f42700d9157774c4e11409ff8bdbf7578c,2502.01084,S1,5;4,Continuous Autoregressive Modeling with Stochastic Monotonic Alignment for Speech Synthesis,citas
+c660442b3c2adf87bc7cce5b50358878ce429069,,S1,5;4;3,Continuous Masked Diffusion for Autonomous Driving,citas
+c698e0aada2154f15305de0da54bcc8755b3e8a7,2507.09834,S1,5;4;3,Generative Audio Language Modeling with Continuous-valued Tokens and Masked Next-Token Prediction,citas
+c6bf37c47eabc93b552130bd052fe8d3d90c8a27,2207.07611,S1,3,Position Prediction as an Effective Pretraining Strategy,citas
+c86e421a185b7e46d80a03568ad40c39c1899242,2406.08416,S1,5,TokSing: Singing Voice Synthesis based on Discrete Tokens,citas
+c97df0846d6973602c18ec8049f9b026e491c088,2312.02116,S1,5;4;2,GIVT: Generative Infinite-Vocabulary Transformers,citas
+c9a31948d3945f9151a4ce069c5f480c4848a0ac,2602.09024,S1,5;1,Autoregressive Image Generation with Masked Bit Modeling,citas
+ca287d36e8e8cd45b3950d1a9c23642a2cecb27e,2610.42149,S1,5,Latent Reasoning in Continuous Space for Unified Multimodal Models,citas
+cbfbb3375537101d87680a19e381d93ad25ed15a,,S1,5;1,Diagnosing and Improving Vector-Quantization-Based Blind Image Restoration,citas
+cd5e25c299468822540ae79e2c466d60a5ed984b,,S1,5,Spherical Lattice Vector Quantization in Neural Audio Coding,citas
+cf8fced1f446c554ca0c5608ae0a1131184212f6,2306.06546,S1,5;1,High-Fidelity Audio Compression with Improved RVQGAN,citas
+cffd23eda2947865051c430aa423bfd1c919e3eb,2609.24691,S1,5;1,What Makes a Good Medical Image Tokenizer? Rethinking Reconstruction and Generation in Medical Image Tokenization,citas
+d1175effbba9015274cb2dce0ccb48297faf1b0a,2511.11074,S1,5;4,Evaluating Latent Generative Paradigms for High-Fidelity 3D Shape Completion from a Single Depth Image,citas
+d182fb77592b5b7fddd1555d6bf4ec9ad583a145,,S1,5;3;4,Investigating continuous autoregressive generative speech enhancement,citas
+d2d492799406fcd8cffc320fdd4542cf4760626c,2609.02107,S1,5;1,"A Unified Rate-Distortion Perspective on Vector, Product, and Scalar Quantization",citas
+d3f4c938b5a31f82402ec838fc3f2458860f6f4b,2411.10175,S1,,The Surprising Ineffectiveness of Pre-Trained Visual Representations for Model-Based Reinforcement Learning,citas
+d62ba106b3a705915d77c577a4d3ff3d0d3f4405,2607.00917,S1,4,Valdi: Value Diffusion World Models,citas
+d886c464f6e03970d6fda82468ed445d347d38e6,2611.18740,S1,4;5,TyphoonWorld: A Residual Token World Model for Probabilistic Forecasting of Typhoon Imagery,citas
+d8e6ee480b6b3371bd9385ed05b8b915a87362b7,2206.05408,S1,4;3,Multi-instrument Music Synthesis with Spectrogram Diffusion,citas
+df78058806e4968da443f30a6e4c341ae6265171,2610.13909,S1,3,Revisiting Tabular Deep Regression: Objectives and the Limits of Global Early Stopping,citas
+dfee99d09d5b29ed155b9807e02142ada8cc4a3e,2409.12589,S1,5;3,Is tokenization needed for masked particle modeling?,citas
+e075577f6009b707439792696fd4f6a7ddc39145,2605.06388,S1,1,Reconstruction or Semantics? What Makes a Latent Space Useful for Robotic World Models,citas
+e0cee3927824a33bbcfd96320f8558d980fc7f06,2512.14697,S1,5;1,Spherical Leech Quantization for Visual Tokenization and Generation,citas
+e0da94d77fd5261aed50b69e7d3477deac4e16a8,2507.01756,S1,5;3;4,Rethinking Discrete Tokens: Treating Them as Conditions for Continuous Autoregressive Image Synthesis,citas
+e24b3f0b8b6c2e39b65853ccbe62953471c56d35,2611.27870,S1,3;4;5,Beyond Visual Fidelity: Comparing Categorical and Continuous World Models,citas
+e2ee98a543afeb7d386c0f54b53acd1843333ae1,2510.26299,S1,5;3,Modeling strategies for speech enhancement in the latent space of a neural audio codec,citas
+e520536c29a1236a52632274d1a72181dd73bf1f,2407.04939,S1,1;5,Balance of Number of Embedding and their Dimensions in Vector Quantization,citas
+e640ac2cc81fbb5e8a4c011f0269a7b158a829e9,2305.18601,S1,5;1,BRICS: Bi-level feature Representation of Image CollectionS,citas
+e93a9513f9f6f2f168b49651d0eca81fce291194,2409.11184,S1,1;5,LASERS: LAtent Space Encoding for Representations with Sparsity for Generative Modeling,citas
+e94f98a316ccba4ec09e890e7cbcbc8f0c89c064,2605.17085,S1,1;5,Taming Audio VAEs via Target-KL Regularization,citas
+e97e6739b2aa0691888a03fc23fbd23b423e9e24,2606.19408,S1,1,FlexLAM: Resolving the Bottleneck Trade-off in Latent Action Learning,citas
+e97e684f9cddf2f5c40953928aa36cbefc5a7046,2506.23589,S1,4,Transition Matching: Scalable and Flexible Generative Modeling,citas
+e992b3d0caa561230e3f67a9f6cc097d8067cd1b,2604.03850,S1,5,Collapse-Free Prototype Readout Layer for Transformer Encoders,citas
+e9c654ee88a5eb420061374bcdcbc505150015ff,2410.01150,S1,5,Restorative Speech Enhancement: A Progressive Approach Using SE and Codec Modules,citas
+ea6fc33de0c82add215415757946f1f31c074948,2403.03181,S1,5;4,Behavior Generation with Latent Actions,citas
+eaf7259cde05789eda280dacee2dac754ce8adc4,,S1,5;1,Discovering Latent Scientific Concepts through Discrete Representation Learning,citas
+ec45d056895fa042533441ca133f4741a764ed56,2503.07493,S1,5;2,V2Flow: Unifying Visual Tokenization and Large Language Model Vocabularies for Autoregressive Image Generation,citas
+ec81cfb3c35321a7aa1e4c0dfd1bbcf7c4b97ded,2412.08821,S1,3;4;5,Large Concept Models: Language Modeling in a Sentence Representation Space,citas
+ed009b7423dcfec47708fb5817ec4955e4265757,2211.10831,S1,3,Joint Embedding Predictive Architectures Focus on Slow Features,citas
+efda8f0db36322d157ec6f11582b1ce4d7fce5eb,2610.01842,S1,3,On the Divergence of Accuracy and Mechanism Consistency in Time Series World Models,citas
+f005116ddb524a4cc3df83b24a1d15bb3b4ef87a,2204.00616,S1,2;1,Simplicial Embeddings in Self-Supervised Learning and Downstream Classification,citas
+f21ebd7e4693950e1a740a18296c20feff33e7f1,2610.37626,S1,3;4,"Know, then Draw: A New Learning Paradigm for Visual Generation",citas
+f2ade71bf8cfdef0ac82d50ad9e99b6bb8aa076a,2405.21048,S1,5;4,Kaleido Diffusion: Improving Conditional Diffusion Models with Autoregressive Latent Modeling,citas
+f3808cbe83c7621297e3c2e09ff641c30b6a654e,2510.27688,S1,3;5;4,Continuous Autoregressive Language Models,citas
+f3e413644f45c84d8ca12ad248cd4dab856e344e,,S1,5,LiteSwitchCodec: Neural speech coding with token space quantization and causal U-Net for personalized real-time communications.,citas
+f46b5489b16f1c1409158f29943a9820be231691,2610.06250,S1,4,Generative World Models Enable Predictive Control of Laser Melt Pool Dynamics,citas
+f5f28da8545415bfaf640296da3ab3f1a5256d73,2612.37439,S1,1;2,BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering,citas
+fcd1d1f393025ae7d7ce11b960421d38fbdf319b,2109.14311,S1,4,Learning Dynamics Models for Model Predictive Agents,citas
+fedeffc0cbb81267f26c1e47f52ed7be2293da2f,2511.20565,S1,5,DINO-Tok: Adapting DINO for Visual Tokenizers,citas
+ff79fa8fdb4b2ca627357e8d79d707059e3abba0,2612.38630,S1,3,ERP-JEPA: A Latent World Model for Planning in Enterprise Software,citas
+03d3b8e2a746b4d375c0d0de9ea43d4a37f4b0bd,2301.08562,S2,5;6,Latent Autoregressive Source Separation,citas
+0561c4c325287bb3269d8c7dbd7b36943ebe653f,2410.12490,S2,5;2,Stabilize the Latent Space for Image Autoregressive Modeling: A Unified Perspective,citas
+08358229dd1d294d676b5eaaf2e4a1716697f9f2,2605.28360,S2,1;6,Prompt Codebooks: Discrete Compositional Optimization for Language Model Instruction Refinement,citas
+0c00ffa8b697ff54c2fe9487b9cdabb10ce96e4b,2509.22161,S2,5;2,Pushing Toward the Simplex Vertices: A Simple Remedy for Code Collapse in Smoothed Vector Quantization,citas
+1243ccec1a27112bd37d1891b152ad68be8e4777,2402.12275,S2,6,"WorldCoder, a Model-Based LLM Agent: Building World Models by Writing Code and Interacting with the Environment",citas
+143ad7cb2a5ea9e48a6c201f3cbd3192353be96d,,S2,5;2,World-Simulation as Pre-training for Scalable Dense Perception in Autonomous Driving,citas
+1933bb386dd5502c37a95507ba5ab7b61c1eaaf3,2510.02291,S2,2;5,Test-Time Anchoring for Discrete Diffusion Posterior Sampling,citas
+1be0ada1533d76caa7740a84c5859e5d0b17ce77,2508.11836,S2,6;5,Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video,citas
+220b6cbb22ae708f81de53c4059f39d7c43260c1,2501.03469,S2,5;2;3,Information-Maximized Soft Variable Discretization for Self-Supervised Image Representation Learning,citas
+22775e58932cdfbd273a2a835a22c5d86800a458,2211.15089,S2,2;4;5,Continuous diffusion for categorical data,citas
+2494ffe02d18b274d13f0e30136de6b92cbe1133,2509.22220,S2,5;6,StableToken: A Noise-Robust Semantic Speech Tokenizer for Resilient SpeechLLMs,citas
+30668e3f3025713020de2b1d838134c37b7d3ca0,2606.06832,S2,5;6,STRIPS-WM: Learning Grounded Propositional STRIPS-style World Models from Images,citas
+30f35c5965c02a9d0883a8e7e9e54b75c922631a,2510.04220,S2,2;3,MASC: Boosting Autoregressive Image Generation with a Manifold-Aligned Semantic Clustering,citas
+3d993282213b7435b6c1781632f19811d0ff86fe,,S2,2;4,Sphere-WM: Curved World Models with Riemannian Latent Planning and Zero-Gradient Surgery for Action-JEPAs,citas
+45b0f30ee83f324ccdffd608818ffb2d50de4a8f,2203.13055,S2,5;6,Bailando: 3D Dance Generation by Actor-Critic GPT with Choreographic Memory,citas
+4bba725b8b5c8decb44c8ec474b1cf9f48805119,2307.14988,S2,5;6,Incrementally-Computable Neural Networks: Efficient Inference for Dynamic Inputs,citas
+5063817d3bc0310b1f4c4ba94a872893f5854200,,S2,2;5,Whisper-GPT: A Hybrid Generative LLM For Speech And Music,citas
+507bff6b0f84428c4e9f95e4796eba16e9a6eeb6,2610.08085,S2,5;2,DirectSpeech2LLM: A Simple End-to-End Framework to Mitigate Prompt Overfitting in Speech-LLMs,citas
+515a21e90117941150923e559729c59f5fdade1c,1611.00712,S2,5;2,The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables,citas
+5e6c30e124f4661928d6f294081afa96585dc56b,2612.27569,S2,5;6,Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals,citas
+6b95d30414ff563a50f6ee27d7030d770df117fe,2209.06356,S2,6,Using Forwards-Backwards Models to Approximate MDP Homomorphisms,citas
+72c28ac0b267ea9dd66aaf9270295cf0284ab930,2310.05718,S2,5;2,EdVAE: Mitigating Codebook Collapse with Evidential Discrete Variational Autoencoders,citas
+7e61a0b2505d56fe59e69a8dd2ccdf30ffd6ea81,,S2,5;6,Learning Discrete World Models for Classical Planning Problems,citas
+86e606832d8a5bb7ee04040d983a71eceffab440,2409.16211,S2,5;2,MaskBit: Embedding-free Image Generation via Bit Tokens,citas
+8eba8b4a7827cf6ea1f81a86cfa96729070efa50,2512.18368,S2,6;1,Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation,citas
+90528739d89aa53dd6e082c46ed78fd5aeaec80a,2510.13704,S2,2;1,Simplicial Embeddings Improve Sample Efficiency in Actor-Critic Agents,citas
+975d141589b1ebd43b19c04cc1768384b5494878,2508.10719,S2,1;2,Exploiting Discriminative Codebook Prior for Autoregressive Image Generation,citas
+9bcabcdcb1acca7aff132762550b35e2524ab762,2606.32039,S2,5;2,GEAR: Guided End-to-End AutoRegression for Image Synthesis,citas
+9f6c1c8cd667d886d40bbd2ba9bb0d2e12ec7e5f,2411.06070,S2,5;6,GFT: Graph Foundation Model with Transferable Tree Vocabulary,citas
+a395d5003c76bffe9be981c70ab4cd39617c0b1f,2503.04900,S2,5;2,Extracting Symbolic Sequences from Visual Representations via Self-Supervised Learning,citas
+aef0abb23c0e1f2f619859923c5376a1927728ee,2110.14363,S2,5;6,VQ-GNN: A Universal Framework to Scale up Graph Neural Networks using Vector Quantization,citas
+b31b55028d0e4e07d1cacd0ef23fdffc8174c0dc,2506.23347,S2,5;2,CycleVAR: Repurposing Autoregressive Model for Unsupervised One-Step Image Translation,citas
+c359263b01276b6a949d1d18b12d2b233c7186cb,2604.23522,S2,5;6,Beyond Static Collision Handling: Adaptive Semantic ID Learning for Multimodal Recommendation at Industrial Scale,citas
+cda9a46194ca54397934e4094a1a64a9173913c4,2603.00632,S2,5;6,Stop Treating Collisions Equally: Qualification-Aware Semantic ID Learning for Recommendation at Industrial Scale,citas
+d32e3701cc6556d50084b2fa4cd85a737f2c10d9,2605.03413,S2,5;6,Learning to Theorize the World from Observation,citas
+d383946423823c90a1fda60f70042610b8c3ed4f,2509.22925,S2,2;5,Soft-Di[M]O: Improving One-Step Discrete Image Generation with Soft Embeddings,citas
+d427e7016a382c4be3ec22ee85c06b65b3983680,2212.11296,S2,5;6,Towards Neural Variational Monte Carlo That Scales Linearly with System Size,citas
+d49e734fcce949a834466a9a0dd3c03a034b3242,2607.27357,S2,5;2,Shared Semantic Codebook Distillation for Unpaired Cross-Modal Medical Classification,citas
+e7e575917a59cff8fb94307c5f085904a7ce2490,2506.13355,S2,5;2,Dirichlet-Constrained Variational Codebook Learning for Temporally Coherent Video Face Restoration,citas
+f2a2e8e70eef1d62d33d9f53523c54ae4b8744cc,2506.21022,S2,5;2;1,Instella-T2I: Pushing the Limits of 1D Discrete Latent Space Image Generation,citas
+f62efd36570dbbb6962c6fa1090e62d28c7c9b76,2605.16725,S2,6,Baba in Wonderland: Online Self-Supervised Dynamics Discovery for Executable World Models,citas
