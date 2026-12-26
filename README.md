@@ -104,7 +104,7 @@ Los reportes semanales y el apunte se compilan con [Typst](https://typst.app). P
 Algunas rutas de `hipercube/` son muy largas. Para evitar errores al clonar:
 
 ```bash
-git clone -c core.longpaths=true https://github.com/kevintegrales/Compositional-Learning-and-Wake-Sleep-Training-of-Neural-Networks.git
+git clone -c core.longpaths=true https://github.com/kevintegrales/compositional_learning.git
 ```
 
 ## Repositorios relacionados
