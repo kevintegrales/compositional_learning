@@ -34,7 +34,7 @@ flowchart TD
 
   A -->|"con texto"| L["291 leídos:<br/>¿qué hace con las piezas?"]
   A -->|"116 sin texto,<br/>48 por recorte"| Z["Pendientes"]
-  L -->|"con segunda revisión"| L1["28 comparaciones limpias,<br/>de 21 papers"]
+  L -->|"con segunda revisión"| L1["29 comparaciones limpias,<br/>de 22 papers"]
   L --> L2["Confundida:<br/>cambian varias cosas"]
   L --> L3["Solo uso:<br/>la usa, no la compara"]
   L --> L4["Nada:<br/>excluido con motivo"]
@@ -90,12 +90,12 @@ flowchart TD
     DI["Vía 2: 16 consultas<br/>352 papers nuevos"]
     CI --> PR["455 prioritarios"]
     DI --> PR
-    PR --> LE["291 leídos<br/>28 comparaciones limpias"]
+    PR --> LE["291 leídos<br/>29 comparaciones limpias"]
   end
   P1 -.->|"se responde con"| H
   P2 -.->|"se responde con"| DI
 
-  LE -->|"actualiza"| M2["Mapa ampliado:<br/>29 vértices usados, 6 provisionales<br/>13 aristas limpias"]
+  LE -->|"actualiza"| M2["Mapa ampliado:<br/>28 vértices usados, 7 provisionales<br/>14 aristas limpias"]
   M2 --> T["Tareas 2 a 5:<br/>validar bits → visualizar → tu revisión → elegir qué estudiar"]
 
   classDef hecho fill:#d9f2e0,stroke:#2e7d4f,color:#111

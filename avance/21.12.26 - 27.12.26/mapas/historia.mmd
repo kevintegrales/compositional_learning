@@ -30,19 +30,18 @@ flowchart TD
     DI["Vía 2: 16 consultas<br/>352 papers nuevos"]
     CI --> PR["455 prioritarios"]
     DI --> PR
-    PR --> LE["Lectura del texto"]
+    PR --> LE["291 leídos<br/>29 comparaciones limpias"]
   end
   P1 -.->|"se responde con"| H
   P2 -.->|"se responde con"| DI
 
-  LE -->|"actualiza"| M2["Mapa ampliado"]
+  LE -->|"actualiza"| M2["Mapa ampliado:<br/>28 vértices usados, 7 provisionales<br/>14 aristas limpias"]
   M2 --> T["Tareas 2 a 5:<br/>validar bits → visualizar → tu revisión → elegir qué estudiar"]
 
   classDef hecho fill:#d9f2e0,stroke:#2e7d4f,color:#111
   classDef curso fill:#fff3cd,stroke:#a67c00,color:#111
   classDef falta fill:#ececf6,stroke:#66668a,stroke-dasharray:4 3,color:#111
   classDef aviso fill:#fde2dd,stroke:#b5483a,color:#111
-  class CAP,RUB,B,R1,R2,W,W2,UN,MAPA,H,CI,DI,PR hecho
-  class LE curso
-  class M2,T falta
+  class CAP,RUB,B,R1,R2,W,W2,UN,MAPA,H,CI,DI,PR,LE,M2 hecho
+  class T falta
   class P1,P2 aviso

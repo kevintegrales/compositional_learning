@@ -163,3 +163,11 @@ De los `sí`, 200 son `S1` (el resumen anuncia una comparación). El lote 09 us�
 `sí`. El límite superior del 95 % para un `sí` perdido es cercano al 2 % de los descartados. Como `duda` también
 avanza, con el criterio del segundo modelo habrían pasado cerca de 84 de los 597 (14 %; intervalo del 95 %: 9 a 21 %). Ambos revisores son modelos
 Claude, así que pueden compartir errores.
+
+**Cierre de la lectura (26-12-2026).**
+- Se leyeron 291 artículos. El segundo revisor (Opus) juzgó 69 comparaciones en tres listas; una más la juzgó el orquestador.
+- Si dos revisiones asignan bits distintos a la misma condición, el vértice que sostienen queda provisional.
+- Se añadió el cruce con contextos, a petición del usuario: dos modelos etiquetaron por separado 460 trabajos con una lista cerrada
+  (`contextos/instrucciones.md`); coincidieron en el 95 % (kappa 0,94). Los desacuerdos cuentan en ambos contextos.
+- No se calculó la información nueva por nivel (sección 5): la búsqueda se detuvo por decisión práctica, no por saturación.
+- Reproducir: `evaluar_lectura.py`, `mapa_ampliado.py`, `cruce_contextos.py`, `a_pdf.py`.

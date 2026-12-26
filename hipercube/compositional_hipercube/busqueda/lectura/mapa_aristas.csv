@@ -4,6 +4,7 @@ arista,pieza,limpias_antes,limpias_nuevas,papers_nuevos,resultado_nuevas
 000000-001000,3,46,3,2502.02996;2502.08769,con la pieza: 3
 000000-010000,2,0,1,2204.00616,con la pieza: 1
 000000-100000,1,2,0,,
+000010-000011,6,0,1,s2_ae1be5096615,con la pieza: 1
 000010-010010,2,0,1,2505.10562,sin la pieza: 1
 001000-101000,1,0,1,2602.09764,empate o mixto: 1
 100000-100010,5,3,0,,

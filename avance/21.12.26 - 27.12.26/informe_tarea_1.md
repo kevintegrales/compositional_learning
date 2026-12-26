@@ -8,7 +8,7 @@
   noviembre. Sin ellos, **las 5 aristas limpias del informe se mantienen**.
 - Revisamos por título y resumen **2.849 candidatos nuevos**: descartamos 597 y quedan 2.252 para mirar su texto completo.
 - Ejecutamos además 16 consultas dirigidas a las piezas 2 y 6, y **leímos 291 papers**. Las aristas limpias pasan de 5 a
-  **13**. Los resultados y las opciones están en `resultados_y_opciones.md`.
+  **14**. Los resultados y las opciones están en `resultados_y_opciones.md`.
 - **El mapa ampliado va aparte:** no se mezcló con el corpus ni con las cifras del informe entregado.
 
 ## Palabras que uso
@@ -109,11 +109,11 @@ La vía de citas ampliaba sobre todo lo que ya conocíamos, así que agregamos 1
 | Controles escondidos que pasaron | 31 de 31 |
 | Prioritarios entre las dos vías | 455 |
 | Leídos / por recorte / sin texto | 291 / 48 / 116 |
-| Comparaciones con segunda revisión | 64 |
-| **Comparaciones limpias** | **28, de 21 papers** |
+| Comparaciones con segunda revisión | 70 |
+| **Comparaciones limpias** | **29, de 22 papers** |
 
 - **Recorte:** dejamos sin leer 48 papers de la vía de citas que no trataban las piezas 2 ni 6, para no alargar la búsqueda.
-- **Segunda revisión:** otro modelo volvió al texto en 63 de las 64 comparaciones. Rechazó más de la mitad de las que el primer lector
+- **Segunda revisión:** otro modelo volvió al texto en 69 de las 70 comparaciones. Rechazó más de la mitad de las que el primer lector
   creía de un solo cambio, casi siempre porque comparaban dos métodos completos.
 - **Sin calcular:** la información nueva por nivel del protocolo. Paramos por decisión práctica, no por saturación.
 
