@@ -128,6 +128,9 @@ y 6, con pocos candidatos por citas. Se ajustaron 4 de las 16 consultas simulán
 - La pauta de lectura pasa a su versión 2 tras un lote piloto de 12 artículos. Toda comparación que cambie un solo bit la vuelve a juzgar
   otro modelo (Opus), sin ver el veredicto del primero.
 - Resultados dirigidos sin arXiv: 108 de 214. Los que tienen copia abierta accesible se bajan aparte (`copias_abiertas.csv`).
+- **Recorte, por decisión del usuario de no complicar la búsqueda:** no se leen los lotes 6, 10, 12 y 15 de la vía de citas (48 artículos sin
+  las piezas 2 ni 6), que pasan a «guardado sin leer». Se decidió sin mirar esos lotes. No habrá más consultas ni niveles antes de
+  elegir una dirección.
 
 ## Resultados
 Ver `resumen_nivel1.md` y `procedencia.csv`.

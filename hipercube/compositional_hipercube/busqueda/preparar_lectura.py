@@ -47,11 +47,13 @@ def main():
         filas = sorted((r for r in csv.DictReader(f) if r["via"] == via or via == "abiertas" and not r["arxiv"]), key=turno)
     ent = BUS / "lectura" / "entrada"
     ent.mkdir(parents=True, exist_ok=True)
+    with open(BUS / "textos.csv", encoding="utf-8") as f:
+        fallidos = {r["s2"] for r in csv.DictReader(f) if r["estado"].startswith(("http", "no_es", "texto_"))}
     claves = []
     for r in filas:
         k = r["arxiv"].replace("/", "_") or ("s2_" + r["s2"][:12] if via == "abiertas" else "")
         ruta = BUS / "textos" / f"{k}.txt"
-        if not k or via == "abiertas" and not ruta.exists():
+        if not k or r["s2"] in fallidos or via == "abiertas" and not ruta.exists():
             continue
         claves.append(k)  # los lotes no dependen de cuántos textos se hayan bajado ya
         if ruta.exists():
