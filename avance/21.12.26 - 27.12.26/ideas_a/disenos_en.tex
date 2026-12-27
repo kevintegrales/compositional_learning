@@ -17,6 +17,26 @@ This table is our own judgment, made before having final results. It is not a me
 \bottomrule
 \end{tabularx}}
 
+\Needspace{8cm}
+\section{What the pilots taught us}
+We ran all seven ideas at small scale. Rather than telling which rule wins, the pilots tell \textbf{when} each one wins. Everything can be understood with two measures of the code:
+\emph{jitter}, how much the code of a single state changes, and \emph{separation}, how different the codes of two distinct states are.
+
+\diagramafijo{d8_hueco}{The tolerance $r$ must fit between jitter and separation. With $r$ to the left of the gap there are missed merges; to the right, false merges.}
+
+Idea 1 shows this sharply. In \emph{Keys}, the minimum separation is 3 or 4 level steps: tolerating 0, 1 or 2 gives the same success (96\%), and tolerating 4 sinks it. In \emph{Puzzle}, the minimum separation is 2:
+tolerating 0 or 1 solves 90\%, and tolerating 2 already drops to 30\%. Ideas 4, 5 and 6 show the other side: when jitter grows, \igual\ falls to the left of the gap and loses.
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{figuras/resumen_en.pdf}
+\caption{Advantage of \igual\ over \parecido\ (tolerance 2) in the three ideas for Complex A. Each point compares both rules within the same seed; bars are 95\% intervals with 5 seeds.}\end{figure}
+
+\textbf{Three consequences for the design.}
+\begin{itemize}
+\item \textbf{The question ``equal or similar?'' needs a condition.} With stable codes, \igual\ and a small tolerance are almost tied. The interesting part is how the answer changes when the code jitters, so that will be the main variable.
+\item \textbf{\igual\ has an advantage that is not about score}: there is no $r$ to choose. A badly chosen tolerance can be as bad as recognizing nothing.
+\item \textbf{Jitter and separation must be measured before comparing.} If they predict the best $r$ well, we will have a rule that is useful for other models, and not just a table of winners.
+\end{itemize}
+
 \Needspace{7cm}
 \section{The two experiments we propose}
 \subsection*{Simple A: ideas 1 and 2 together}

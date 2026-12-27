@@ -17,6 +17,26 @@ Esta tabla es un juicio nuestro, hecho antes de tener resultados definitivos. No
 \bottomrule
 \end{tabularx}}
 
+\Needspace{8cm}
+\section{Lo que enseñaron los pilotos}
+Corrimos las siete ideas en pequeño. Más que decir qué regla gana, los pilotos dicen \textbf{cuándo} gana cada una. Todo se entiende con dos medidas del código:
+el \emph{temblor}, cuánto cambia el código de un mismo estado, y la \emph{separación}, cuánto se distinguen los códigos de dos estados distintos.
+
+\diagramafijo{d8_hueco}{La tolerancia $r$ debe caber entre el temblor y la separación. Con $r$ a la izquierda del hueco hay fusiones perdidas; a la derecha, fusiones falsas.}
+
+En la idea 1 esto se ve con nitidez. En \emph{Llaves}, la separación mínima es de 3 o 4 pasos de nivel: tolerar 0, 1 o 2 da el mismo éxito (96\,\%), y tolerar 4 lo hunde. En \emph{Rompecabezas}, la separación mínima es 2:
+tolerar 0 o 1 resuelve 90\,\%, y tolerar 2 ya cae a 30\,\%. Las ideas 4, 5 y 6 muestran el otro lado: cuando el temblor crece, \igual\ queda a la izquierda del hueco y pierde.
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{figuras/resumen_es.pdf}
+\caption{Ventaja de \igual\ sobre \parecido\ (tolerancia 2) en las tres ideas de A complejo. Cada punto compara las dos reglas dentro de la misma semilla; las barras son intervalos del 95\,\% con 5 semillas.}\end{figure}
+
+\textbf{Tres consecuencias para el diseño.}
+\begin{itemize}
+\item \textbf{La pregunta «¿igual o parecido?» necesita una condición.} Con códigos estables, \igual\ y una tolerancia pequeña casi empatan. Lo interesante es cómo cambia la respuesta cuando el código tiembla, así que esa será la variable principal.
+\item \textbf{\igual\ tiene una ventaja que no es de puntaje}: no hay que elegir $r$. Una tolerancia mal elegida puede ser tan mala como no reconocer nada.
+\item \textbf{Hay que medir temblor y separación antes de comparar.} Si predicen bien el mejor $r$, tendremos una regla útil para otros modelos, y no solo una tabla de ganadores.
+\end{itemize}
+
 \Needspace{7cm}
 \section{Los dos experimentos que proponemos}
 \subsection*{A simple: ideas 1 y 2 juntas}

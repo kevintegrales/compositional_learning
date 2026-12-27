@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+  \newcommand{\loma}[4]{\fill[#1!22] plot[domain=-1:1,samples=40] ({#2+#3*\x},{#4*(1-\x*\x)^2}) -- cycle;\draw[#1,line width=1pt] plot[domain=-1:1,samples=40] ({#2+#3*\x},{#4*(1-\x*\x)^2});}
+  \foreach \s/\t/\c in {0/d8.estable/cBien,8.3/d8.inestable/cMal}{\begin{scope}[shift={(\s,0)}]
+    \node[tit,text=\c] at (3.3,2.55) {\tx{\t}};\draw[->,suave,line width=0.7pt] (0,0)--(6.9,0);\end{scope}}
+  \node[pie,anchor=north east] at (6.9,-0.2) {\tx{d8.eje}};
+  \loma{cParecido}{0.75}{0.7}{1.55}\loma{id7}{5.1}{1.35}{1.55}
+  \node[pie,text=cParecido!70!black] at (0.95,1.9) {\tx{d8.temblor}};\node[pie,text=id7] at (5.1,1.9) {\tx{d8.separa}};
+  \draw[cIgual,line width=1.6pt] (2.6,-0.12)--(2.6,1.5);\node[pie,text=cIgual] at (2.6,-0.4) {\tx{d8.cabe}};
+  \begin{scope}[shift={(8.3,0)}]
+    \loma{cParecido}{2.0}{1.95}{1.45}\loma{id7}{4.5}{1.8}{1.45}
+    \node[pie,text=cParecido!70!black] at (1.6,1.8) {\tx{d8.temblorc}};\node[pie,text=id7] at (4.9,1.8) {\tx{d8.separac}};
+    \draw[cIgual,line width=1.6pt,dashed] (3.2,-0.12)--(3.2,1.5);\node[pie,text=cMal] at (3.2,-0.4) {\tx{d8.nocabe}};
+  \end{scope}
+\end{tikzpicture}
