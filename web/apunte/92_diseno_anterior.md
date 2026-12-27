@@ -1,6 +1,10 @@
 ---
-titulo: Los dos experimentos definitivos
+titulo: El diseño anterior, solo para planificar
 ---
+
+## Por qué ya no es el principal
+
+Este fue el diseño del primer documento. Mide {{igual}} contra {{parecido}} mientras el agente **planifica**, sin sueño. El 27 de diciembre decidimos poner sueño-vigilia en el centro. Lo dejamos aquí porque sigue siendo la referencia de la parte despierta, y de él vienen el modelo, los mundos y los niveles de temblor.
 
 ## A simple: ideas 1 y 2 juntas
 

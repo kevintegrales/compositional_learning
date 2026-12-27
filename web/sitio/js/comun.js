@@ -19,10 +19,36 @@ $("header.barra").innerHTML = `<a class="marca" href="index.html" aria-label="Se
   if (s) { s.className = "band noche"; s.innerHTML = `<div class="sig"><div><p class="s" style="margin:0 0 6px">${CAP[pos + 1] ? "Sigue el hilo" : "Vuelve al principio"}</p><a class="g" href="${n[0]}.html">${n[1]}</a><p class="s" style="margin:8px 0 0">${n[2]}</p></div>${a ? `<a class="b" href="${a[0]}.html">Volver ${("a " + a[1].toLowerCase()).replace(/^a el /, "al ").replace(/^a inicio/, "al inicio")}</a>` : ""}</div>` } }
 { const f = $("footer"); if (f) f.innerHTML = `Investigación de pregrado sobre aprendizaje composicional y sueño-vigilia. Datos actualizados el ${window.RESUMEN ? new Date(RESUMEN.fecha).toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" }) : "—"}. Casi toda la lectura la hicieron modelos de lenguaje con controles; que no encontráramos un paper no significa que no exista.` }
 
-const tip = document.body.appendChild(Object.assign(document.createElement("div"), { id: "tip" }));
+/* Palabras que se explican al tocarlas. Se marca sola la primera aparición en cada bloque. [expresión, nombre, definición] */
+const GLO = [
+  ["evidencias? firmes?", "Evidencia firme", "Al menos un experimento usa esa combinación y pudimos responder las seis preguntas con el texto del paper. Si el paper es de la ampliación, además lo confirmó una segunda revisión. No dice que la combinación funcione bien."],
+  ["comparaci(?:ón|ones) limpias?", "Comparación limpia", "Dos versiones de un sistema que difieren en una sola pieza. Todo lo que se podía dejar igual quedó igual, así que la diferencia de resultado viene de esa pieza."],
+  ["modelos? de mundo", "Modelo de mundo", "Una red que aprende cómo cambia el mundo con cada acción. Con ella el agente puede imaginar qué pasaría antes de actuar."],
+  ["modelos de lenguaje", "Modelo de lenguaje", "Un programa como Claude o ChatGPT, que lee y escribe texto. Aquí se usaron para filtrar y leer papers."],
+  ["identidad exacta|igualdad exacta", "Identidad exacta", "El sistema comprueba si dos cosas son idénticas, no solo parecidas. Por ejemplo, para saber si ya visitó un lugar."],
+  ["discretizar?|discretizan", "Discretizar", "Cambiar un valor continuo, con infinitos decimales, por uno de una lista finita. Como pasar de «mide 1,7342 m» a «talla M»."],
+  ["sueño-vigilia", "Sueño-vigilia", "Una forma de aprender en dos turnos. En vigilia se aprende de lo que llega del mundo; en el sueño, sin datos nuevos, se aprende de lo imaginado o de recuerdos."],
+  ["dominios?", "Dominio", "La clase de problema que estudia un paper: imágenes, lenguaje, programas, control de un agente."],
+  ["temblor|tiembla", "Temblor", "Cuánto cambia el código de un mismo lugar de una vez a otra, por ruido en la imagen o por errores al imaginar."],
+  ["tolerancia|tolerar", "Tolerancia", "Cuánta diferencia entre dos códigos se acepta para considerarlos el mismo estado. Con tolerancia 0 deben ser iguales."],
+  ["semillas?", "Semilla", "El número que fija todo el azar de una corrida. Repetir con varias muestra si el resultado depende de la suerte."],
+  ["pilotos?", "Piloto", "Una prueba pequeña y rápida. Sirve para encontrar errores y elegir el diseño, no para sacar conclusiones."],
+  ["recompensas?", "Recompensa", "Los puntos que recibe el agente. Su objetivo es juntar la mayor cantidad."],
+  ["presupuesto", "Presupuesto", "Cuántas predicciones puede hacer el modelo antes de decidir. Es el mismo para todas las reglas."]];
+const glosar = () => { const U = "[^\\p{L}]", R = GLO.map(g => new RegExp(`(^|${U})(${g[0]})(?=$|${U})`, "iu")), papers = aqui == "busqueda";
+  for (const c of $$("main .band, main .ide")) { const vis = new Set(), pl = new Map(); if (c.matches(".band") && $(".ide", c)) continue;
+    for (const e of $$("p, li, td", c)) { if (e.closest("a,button,summary,label,.pest,[aria-live]")) continue; const d = e.closest("details:not([open])"), ya = d ? pl.get(d) || pl.set(d, new Set()).get(d) : vis;
+      const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT, n => n.parentElement.closest("a,button,code,summary,h2,h3,h4,.gl,.eti") ? 2 : 1), N = []; while (w.nextNode()) N.push(w.currentNode);
+      for (let n of N) GLO.forEach((g, i) => { if (ya.has(i) || vis.has(i) || papers && g[1] == "Semilla") return; const m = n.data.match(R[i]); if (!m) return; ya.add(i);
+        const t = n.splitText(m.index + m[1].length), r = t.splitText(m[2].length), s = document.createElement("span"); s.className = "gl"; s.tabIndex = 0; s.setAttribute("role", "button"); s.setAttribute("aria-describedby", "tip"); s.dataset.i = i; s.textContent = t.data; t.replaceWith(s);
+        if (r.data.trim()) N.push(r) }) } } };
+addEventListener("DOMContentLoaded", glosar);
+const tip = document.body.appendChild(Object.assign(document.createElement("div"), { id: "tip", role: "tooltip" }));
 const verTip = (e, h) => { tip.innerHTML = h; tip.style.display = "block"; const w = tip.offsetWidth, x = e.clientX + 16; tip.style.left = Math.max(8, x + w > innerWidth - 8 ? e.clientX - w - 12 : x) + "px"; tip.style.top = Math.max(8, Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8)) + "px" };
 const noTip = () => tip.style.display = "none";
 addEventListener("scroll", noTip, { passive: true });
+{ const abre = e => { const s = e.target.closest?.(".gl"); if (!s) { if (e.type == "click") noTip(); return } const g = GLO[s.dataset.i], q = s.getClientRects()[0]; verTip({ clientX: q.left - 16, clientY: q.bottom - 6 }, `<b>${g[1]}</b><br>${g[2]}`) }, sale = e => { if (e.target.closest?.(".gl")) noTip() };
+  for (const t of ["click", "mouseover", "focusin"]) document.addEventListener(t, abre); for (const t of ["mouseout", "focusout"]) document.addEventListener(t, sale); addEventListener("keydown", e => { if (e.key == "Escape") noTip(); if ((e.key == "Enter" || e.key == " ") && e.target.matches(".gl")) { e.preventDefault(); abre(e) } }) }
 
 /* Reglas de reconocimiento: nombre visible, qué hace y a qué familia pertenece (c1 igual, c2 parecido, c3 nuevas, gris controles) */
 const REGLA = { nada: ["nada", "Nunca reconoce un estado.", "gris"], igual: ["igual", "Los dos códigos deben coincidir en todo.", "c1"], "parecido 1": ["parecido, tolera 1", "Acepta una diferencia de 1.", "c2"], "parecido 2": ["parecido, tolera 2", "Acepta una diferencia de 2.", "c2"], "parecido 4": ["parecido, tolera 4", "Acepta una diferencia de 4.", "c2"],

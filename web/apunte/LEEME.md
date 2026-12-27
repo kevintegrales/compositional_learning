@@ -16,7 +16,8 @@ python3 web/generar_apunte.py            # además actualiza la página
 3. **Cada paper** responde tres cosas: qué hace, qué logra y qué deja abierto. Toda cifra lleva su lugar: tabla, figura o sección.
 4. **Un término nuevo** se explica al usarlo o en una nota al pie.
 5. **Los resultados** dicen cuántas semillas, contra qué se compara y cuánto puede variar. Si no alcanza para concluir, se dice así.
-6. **Una figura por idea difícil.** Mejor un dibujo sencillo que un párrafo largo.
+6. **Cada decisión lleva su porqué**: por qué ese mundo, ese número de semillas o ese control, y qué se pierde.
+7. **Una figura por idea difícil.** Mejor un dibujo sencillo que un párrafo largo.
 
 `A1.md` es el ejemplo de una idea completa; `PLANTILLA.md`, el esqueleto.
 

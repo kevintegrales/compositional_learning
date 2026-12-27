@@ -46,4 +46,4 @@ La igualdad exacta se usa al dormir sobre todo con **programas**. Con estados de
 
 ## Qué cambia en el plan
 
-Proponemos llevar la pregunta de A a la noche: medir {{igual}} contra {{parecido}} en las ideas que aprenden soñando, con un control que haga el mismo esfuerzo sin soñar. Es la idea [[S9]], y es una decisión del autor del proyecto.
+**Decidido el 27 de diciembre: sueño-vigilia va en el centro del experimento definitivo.** La pregunta sigue siendo {{igual}} o {{parecido}}, pero medida en lo que aprende dormido: el mapa ([[A19]]) y la libreta ([[A20]]). Otro agente hace el mismo esfuerzo despierto, para no confundir soñar con trabajar más. El diseño está al final, en «El experimento central».

@@ -20,6 +20,10 @@ Cada idea es un archivo de texto en `apunte/`. Cómo escribirlas: [`apunte/LEEME
 
 La página reúne el documento `avance/21.12.26 - 27.12.26/ideas_a/ideas_a_es.pdf`, con todas sus figuras, y las ideas posteriores. Desde ahora se amplía aquí; el pdf queda como estaba.
 
+## Palabras explicadas
+
+Las expresiones técnicas se explican al tocarlas. La lista está en `GLO`, en `sitio/js/comun.js`; cada página marca sola la primera aparición. Las ideas centrales se explican además en el texto, sin que haya que tocar nada.
+
 ## Actualizar los datos
 
 ```

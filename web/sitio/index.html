@@ -15,7 +15,7 @@
 <body data-p="index"><header class="barra"></header>
 <main>
 <section class="band campo port"><div><h1>¿Cuándo dos estados son el mismo?</h1>
-<p>Muchos modelos que imaginan el futuro convierten lo que ven en códigos. Esta investigación separa esa decisión en seis piezas, busca qué se ha probado con cada combinación y prueba una que casi nadie ha medido.</p>
+<p>Imagina un robot que recorre una casa. Para no dar vueltas, debe saber si ya estuvo en una pieza. Pero solo tiene su propio resumen de lo que vio, y ese resumen nunca sale idéntico. ¿Exige que sea igual, o le basta con que se parezca?</p><p>Esta investigación estudia esa pregunta en programas que aprenden a imaginar el futuro. Revisa qué se ha probado, busca qué falta y lo prueba en mundos pequeños.</p>
 <p style="margin-top:22px"><a class="b lleno" href="pregunta.html">Empezar por la pregunta</a> <a class="b" href="proximos.html">Ver en qué vamos</a></p></div>
 <svg id="cubo" role="img" aria-label="El hipercubo: 64 combinaciones de seis piezas, unidas cuando cambia una sola"></svg></section>
 <section class="band"><h2>Lo que sabemos hasta ahora</h2><div class="cifras" id="cif"></div>
@@ -25,10 +25,10 @@
 </main><section id="sigue"></section><footer></footer>
 <script src="datos/resumen.js"></script><script src="datos/bitacora.js"></script><script src="js/comun.js"></script>
 <script>{
-$("#cif").innerHTML = [[num(RESUMEN.papers), "papers leídos en cinco etapas"], [RESUMEN.usadas + "<small>de 64</small>", "combinaciones usadas por alguien, con evidencia firme"], [RESUMEN.aristas + "<small>de 192</small>", "cambios de una sola pieza que alguien comparó bien"], ["9", "ideas probadas en mundos pequeños"]].map(c => `<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
+$("#cif").innerHTML = [[num(RESUMEN.papers), "papers leídos en cinco etapas"], [RESUMEN.usadas + "<small>de 64</small>", "combinaciones que alguien usó, confirmadas en el texto de los papers"], [RESUMEN.aristas + "<small>de 192</small>", "cambios de una sola pieza que alguien comparó bien"], ["9", "ideas probadas en mundos pequeños"]].map(c => `<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
 $("#cap").innerHTML = CAP.slice(1).map(c => `<a href="${c[0]}.html"><b>${c[1]}</b><span>${c[2]}</span></a>`).join("");
 $("#t").innerHTML = [["Agosto y septiembre", "Lecturas", "DreamCoder, espacios de programas, autoencoders variacionales y aprendizaje de conceptos.", 1], ["Octubre", "El capítulo", "Al escribir sobre discretizar aparece la idea de separar la decisión en seis piezas.", 1], ["Noviembre", "El primer mapa", "79 papers codificados por piezas, y 93 más de sueño-vigilia.", 3], ["9 de diciembre", "El informe", "«¿Ayuda realmente discretizar?». La respuesta: depende de la pieza, y casi nadie las separa.", 3],
-  ["26 de diciembre", "Ampliar la búsqueda", "Una búsqueda que se puede repetir: 291 lecturas nuevas y una segunda revisión.", 2], ["27 de diciembre", "La apuesta", "Búsqueda corta sobre la dirección A y siete ideas probadas en pequeño.", 4], ["Ahora", "Elegir la regla", DATOS.ahora, 5]].map(x => `<li style="--c:var(--p${x[3]})"><span class="s">${x[0]}</span><b>${x[1]}</b><span>${esc(x[2])}</span></li>`).join("");
+  ["26 de diciembre", "Ampliar la búsqueda", "Una búsqueda que se puede repetir: 291 lecturas nuevas y una segunda revisión.", 2], ["27 de diciembre", "La apuesta", "Búsqueda corta sobre la dirección A y siete ideas probadas en pequeño.", 4], ["Ahora", "El sueño, al centro", DATOS.ahora, 5]].map(x => `<li style="--c:var(--p${x[3]})"><span class="s">${x[0]}</span><b>${x[1]}</b><span>${esc(x[2])}</span></li>`).join("");
 const L = new Set("000000-000001 000000-000100 000000-001000 000000-010000 000000-100000 000010-000011 000010-010010 001000-101000 100000-100010 100000-101000 100010-100011 100010-110010 101010-101110 101110-111110".split(" "));
 const U = new Set([...L].flatMap(x => x.split("-")).concat("001111 011100 011110 100001 100100 100111 101010 110011 110100 110110 111010 111011 111111 101110".split(" ")));
 const s = $("#cubo"), NS = "http://www.w3.org/2000/svg", V = [...Array(64).keys()].map(i => i.toString(2).padStart(6, "0")), el = t => s.appendChild(document.createElementNS(NS, t));

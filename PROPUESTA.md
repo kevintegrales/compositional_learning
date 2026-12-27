@@ -8,13 +8,13 @@
 
 ## 1. Las ideas y el orden sugerido
 
-**Primero, una corrección de rumbo.** La dirección A casi no usaba sueño-vigilia: la mayoría de sus ideas comparan estados al *planificar*, y eso no es soñar. Al contar qué piezas se usan mientras el sistema duerme, el hueco resultó mayor que el que habíamos marcado (6 de 24 combinaciones; ninguna de las dos puntas de A simple). Por eso proponemos llevar la misma pregunta, ¿igual o parecido?, a la noche. Detalle en `web/apunte/02_sueno_vigilia.md`.
+**Primero, una corrección de rumbo.** La dirección A casi no usaba sueño-vigilia: la mayoría de sus ideas comparan estados al *planificar*, y eso no es soñar. Al contar qué piezas se usan mientras el sistema duerme, el hueco resultó mayor que el que habíamos marcado (6 de 24 combinaciones; ninguna de las dos puntas de A simple). Por eso **el autor decidió poner sueño-vigilia en el centro del experimento definitivo**: la misma pregunta, ¿igual o parecido?, medida en lo que aprende dormido. Diseño en `web/apunte/91_experimento_central.md`; definición en `02_sueno_vigilia.md`.
 
 ### Ola 1: se puede partir ya, nada depende de nada
 | Idea | Qué es | Por qué primero |
 |---|---|---|
 | **S8** | Completar el mapa del sueño | Dice si el hueco es real. Es lectura, casi sin cómputo |
-| **S1** | ¿Soñar o solo practicar más? | Sin este control, ningún resultado de sueño se sostiene |
+| **S1** | ¿Soñar o solo practicar más? | Sin este control, ningún resultado de sueño se sostiene, tampoco el nuestro de la idea 3 |
 | **S5** | Botar los sueños malos | Barata, con una pista previa a favor |
 | **A10** | Predecir la regla ganadora antes de correr | La que más enseña si resulta |
 | **A11** | Aplazar en vez de descartar | Barata y ataca el error más caro |
@@ -23,7 +23,7 @@
 ### Ola 2: con lo que diga la primera
 | Idea | Espera a |
 |---|---|
-| **S9** La misma pregunta, de día y de noche (la candidata a experimento central) | S1, S8 y tu decisión |
+| **S9** La misma pregunta, de día y de noche (el ensayo general del experimento central) | S1 y S8 |
 | **S3** ¿Quién debe dormir? · **S2** ¿Qué tan buenos deben ser los sueños? | S1 |
 | **S7** De noche, inventar acciones · **S4** Memoria del sueño | nada; tienen más código nuevo |
 | **A13** Volver a mirar · **A14** Entrenar el código · **A17** De dónde sale el imán · **H2** Clasificar en vez de acercarse | nada; no caben en la primera ola |
@@ -34,7 +34,7 @@
 A12, A15, A16, A18, A21 · B2, B4, B5, B6, B7 · C3, C4, C5, C6 · S6 · H1, H3, H4.
 
 ### Al final
-**A19** y **A20**, los experimentos definitivos. Se corren una sola vez, con las semillas reservadas.
+**A19** y **A20**, las dos mitades del experimento central (el mapa y la libreta del sueño). Se corren una sola vez, con las semillas reservadas.
 
 **Cuántos a la vez.** Recomiendo de 4 a 6 hilos. Todos gastan del mismo límite de uso de la cuenta, y cada resultado hay que leerlo.
 
@@ -98,15 +98,17 @@ Si hace falta un paper nuevo: arXiv, Semantic Scholar u OpenReview. Se agrega co
 
 **Cómo explicarte una idea:** igual que en el apunte. Una situación concreta, qué problema muestra, qué se probó, qué salió, cuánto creerle. Si aparece un término nuevo, se explica ahí mismo.
 
+**En la web escribe para quien no sabe del tema:** cada expresión nueva se explica ahí mismo, y cada decisión lleva su motivo y lo que se pierde al tomarla. Un número sin su porqué está incompleto. Si no hubo un motivo fuerte, se dice que fue una elección práctica.
+
 **Al terminar cada ola**, el coordinador te entrega una página: las tres ideas más fructíferas y por qué, qué las derribaría, las que se cierran, y las decisiones que te tocan.
 
 ## 7. Reglas para poder creer los resultados
 
 Con casi 40 ideas, alguna ganará por suerte. Por eso:
 
-1. **Semillas.** 0–4 y 10–17 ya se usaron. Para ajustar: 0–4. Para comparar: 20–29. **Reservadas para el final: 100–109. Nadie las usa sin permiso del autor.**
+1. **Semillas.** 0–4 y 10–17 ya se usaron. Para ajustar: 0–4. Para comparar: 20–29. **Reservadas para el final: 100–149. Nadie las usa sin permiso del autor.**
 2. **Mismo trato.** Mismo modelo, mismas tareas y mismo presupuesto para todas las versiones. Si una hace más esfuerzo, hay un control que hace el mismo.
-3. **Sueños.** Todo resultado de sueño se compara con repasar lo vivido usando el mismo esfuerzo.
+3. **Sueños.** Todo resultado de sueño se compara con el mismo esfuerzo hecho despierto: repasar recuerdos reales o, si repasar no agrega nada, gastar esas predicciones al decidir.
 4. **Se informa la diferencia dentro de la misma semilla**, con su intervalo del 95 %. Un intervalo que apenas excluye el cero no declara ganadora a una regla.
 5. **Se cuenta cuántas cosas se probaron**, también las que no funcionaron.
 6. **Tres escalones:** piloto, comparación y confirmada. Solo lo confirmado se escribe como resultado.
@@ -158,6 +160,5 @@ web/sitio/figuras/<ID>_*.svg       sus figuras
 
 ## 10. Decisiones que esperan por ti
 
-1. ¿Ponemos sueño-vigilia en el centro del experimento definitivo (S9)? Lo recomendamos.
-2. ¿Qué reglas llegan al final? Proponemos «igual», tolerar 1 corrigiendo también la meta, la tolerancia automática y, solo sin azar, la siesta con el imán.
-3. Clasificar los diez papers de `avance/21.12.26 - 27.12.26/revision_10_papers.md`.
+1. ¿Qué reglas llegan al final? Con el sueño en el centro proponemos menos: «igual», una tolerancia fija y la tolerancia automática. La siesta con el imán quedaría fuera, porque cambia el modelo y no solo la regla.
+2. Clasificar los diez papers de `avance/21.12.26 - 27.12.26/revision_10_papers.md`.
