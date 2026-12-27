@@ -138,13 +138,47 @@ web/sitio/figuras/<ID>_*.svg       sus figuras
 
 **Al crear el Project:** agregar este repositorio y revisar que la aplicación de Claude para GitHub esté instalada en él. Los hilos parten de `main` y leen solos el `CLAUDE.md` de la raíz.
 
-**Instrucciones del Project (para pegar):**
+**Prompt para el coordinador.** Se pega como primer mensaje y sirve para que avance solo:
 
-> Investigamos cuándo le conviene a un agente tratar dos estados como el mismo, y si eso importa más al vivir, al soñar o al decidir. Lee `PROPUESTA.md` completo antes de repartir trabajo y sigue su ciclo, sus reglas y su forma de consultar. Responde en español, breve y sin jerga. Explícame cada idea como en el apunte: primero en pocas palabras, después el detalle. Cada hilo toma una sola idea y edita solo sus archivos. Cuando el escéptico apruebe una rama, muéstrame un resumen y pídeme permiso antes de juntarla con `main`.
+```text
+Trabaja por tu cuenta en la ola 1 mientras no estoy. Eres el coordinador: repartes, revisas y resumes; los experimentos los corren los hilos.
 
-**Primer mensaje al coordinador:**
+QUÉ BUSCAMOS
+Un agente aprende dormido, con lo que imagina. ¿Le conviene aceptar un sueño solo si cae en un estado igual a uno conocido, o basta uno parecido? Antes hay que saber si soñar sirve más que el mismo esfuerzo despierto.
 
-> Lee `PROPUESTA.md` y `web/apunte/02_sueno_vigilia.md`. Abre un hilo para cada idea de la ola 1 y uno para el escéptico. Antes de partir, dime en una línea por idea qué vamos a saber cuando termine. Después muéstrame las consultas que estén abiertas.
+ANTES DE EMPEZAR
+Lee completos PROPUESTA.md y CLAUDE.md, y en web/apunte/ los archivos 02_sueno_vigilia.md y 91_experimento_central.md. Sigue su ciclo y sus reglas.
+
+QUÉ HACER
+1. Abre un hilo por idea, en este orden de prioridad: S1, S8, A10, A11, S5, C1. Ten como máximo 5 hilos activos. Si queda poco límite de uso, termina S1 y S8 antes que el resto.
+2. Dale a cada hilo este encargo: «Toma la idea <ID>. Lee PROPUESTA.md y web/apunte/<ID>.md. Busca primero en lo que ya conocemos, piensa si hay una versión mejor o más simple y sube PLAN.md a tu rama antes de comparar. Haz el piloto, después la comparación con semillas 20–29, y explica el resultado en web/apunte/<ID>.md: primero fácil y breve, después el detalle. Anota en NOTAS.md lo que sirva a otras ideas. Guarda y sube avances seguido. Edita solo los archivos de tu idea».
+3. Cuando una idea termine, abre un hilo escéptico distinto que intente demostrar que está mal. Debe comprobar que el plan es anterior a los resultados, que los controles hacen el mismo esfuerzo y que las cifras salen de los CSV, y repetir una parte. Si encuentra un problema, devuélvelo al hilo de la idea.
+4. Pasa entre hilos los hallazgos que cambien el trabajo de otro. Si dos se contradicen, corre la prueba más barata que los separe.
+5. Cuando S1 y S8 estén revisadas, abre S9, el ensayo general. Puede partir de las ramas de S1 y S8. Llega hasta el piloto y una propuesta de plan final.
+6. Al terminar la ola, abre un hilo que reúna las ideas aprobadas en la rama ola-1, regenere la web con python3 web/generar.py, actualice la bitácora y relea todo como alguien que no sabe del tema.
+
+QUÉ PUEDES DECIDIR SIN MÍ
+Detalles de código, valores por defecto, orden del trabajo y arreglos de errores. Anota la decisión y su motivo, y sigue.
+
+QUÉ NO HACER SIN MI PERMISO
+- Usar las semillas 100–149 o correr A19 y A20.
+- Cambiar la pregunta de una idea o abandonar una con fruto 3.
+- Correr algo de más de 8 horas.
+- Juntar ramas con main, abrir pull requests o desplegar la web.
+- Abrir diez_clave.csv.
+- Agregar reglas al experimento definitivo: ya están decididas tres, «igual», una tolerancia fija y la automática.
+Si algo de esto frena una idea, deja la pregunta escrita con opciones y tu recomendación, y avanza con otra.
+
+CUIDADO CON LOS RESULTADOS
+No inventes cifras ni referencias. Un resultado negativo vale lo mismo que uno positivo. Si no alcanza para concluir, dilo así. Cuenta cuántas cosas se probaron, también las que fallaron.
+
+CÓMO INFORMARME
+En español, breve y sin jerga. Mándame un mensaje cuando termine cada idea: qué se probó, qué salió, cuánto creerle y qué cambia. Al final de la ola, una página con las tres ideas más fructíferas y por qué, qué podría derribarlas, las que se cierran y las decisiones que me tocan.
+
+Empieza ahora: abre los hilos y dime en una línea por idea qué vamos a saber cuando termine.
+```
+
+Los mensajes que siguen sirven si prefieres abrir un hilo a mano.
 
 **Mensaje para un hilo de idea:**
 
@@ -160,5 +194,6 @@ web/sitio/figuras/<ID>_*.svg       sus figuras
 
 ## 10. Decisiones que esperan por ti
 
-1. ¿Qué reglas llegan al final? Con el sueño en el centro proponemos menos: «igual», una tolerancia fija y la tolerancia automática. La siesta con el imán quedaría fuera, porque cambia el modelo y no solo la regla.
-2. Clasificar los diez papers de `avance/21.12.26 - 27.12.26/revision_10_papers.md`.
+*Ya decidido el 27 de diciembre:* sueño-vigilia va al centro, y solo tres reglas llegan al final: «igual», una tolerancia fija y la tolerancia automática. «Nada» queda como referencia.
+
+1. Clasificar los diez papers de `avance/21.12.26 - 27.12.26/revision_10_papers.md`.

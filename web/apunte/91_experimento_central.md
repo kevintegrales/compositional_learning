@@ -27,7 +27,7 @@ Por eso el experimento central incluye a un agente que gasta las mismas predicci
 | **Qué variamos** | Cuánto vivió: 400, 800 o 1.600 paseos | Cuánto tiembla el código: cuatro niveles |
 | **Medida principal** | Metas alcanzadas | Recompensa tras 10.000 sueños |
 
-La regla de la noche puede ser {{igual}}, una tolerancia fija elegida en el ajuste o la tolerancia automática. {{nada}} va como referencia. De día y al decidir, la regla queda fija en {{igual}}; esas otras dos perillas se mueven aparte, en [[S9]].
+La regla de la noche puede ser {{igual}}, una tolerancia fija elegida en el ajuste o la tolerancia automática. {{nada}} va como referencia. Son solo tres para que ninguna gane por suerte. La siesta con el imán quedó fuera porque cambia el modelo y no solo la regla. De día y al decidir, la regla queda fija en {{igual}}; esas otras dos perillas se mueven aparte, en [[S9]].
 
 ## Qué respuesta esperamos
 
