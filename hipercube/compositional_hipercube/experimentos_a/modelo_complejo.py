@@ -178,6 +178,8 @@ def real_de(canon, c):
         s = 0
         for j in range(len(c)):
             s += canon[i, j] != c[j]
+            if s >= m:
+                break
         if s < m:
             m, w = s, i
             if s == 0:

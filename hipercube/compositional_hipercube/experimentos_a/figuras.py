@@ -40,10 +40,11 @@ def medias(d, por, y, semilla="semilla"):
 def lineas(ax, d, x, y, regla, orden, lang, cat=False):
     m, e = medias(d, [regla, x], y)
     xs = sorted(d[x].unique())
-    for r in orden:
+    paso = .05 * (1 if cat else xs[1] - xs[0])      # un poco de separación: si no, las reglas que empatan se tapan
+    for i, r in enumerate(orden):
         if r in m.index.get_level_values(0):
             v = m[r].reindex(xs)
-            ax.errorbar(range(len(xs)) if cat else xs, v, e[r].reindex(xs), color=COL[r], marker=MAR[r], ms=3.6, lw=1.5, capsize=1.5, elinewidth=.8, label=nom(r, lang))
+            ax.errorbar((np.arange(len(xs)) if cat else np.array(xs)) + paso * (i - 2), v, e[r].reindex(xs), color=COL[r], marker=MAR[r], ms=3.6, lw=1.5, capsize=1.5, elinewidth=.8, label=nom(r, lang))
     if cat:
         ax.set_xticks(range(len(xs)), [f"{v:g}" for v in xs])
 
@@ -132,6 +133,49 @@ def idea3(lang):
     ax[2].yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1, 0))
     ax[2].set_ylim(bottom=0)
     cerrar(fig, 3, lang, *ax[0].get_legend_handles_labels())
+
+
+def idea4(lang):
+    d = pd.read_csv(RES / "idea4_arbol.csv")
+    c = d[d.planificador == "capas"]
+    fig, ax = plt.subplots(1, 4, figsize=(6.5, 2.35), sharey=True)
+    for a, u in zip(ax, sorted(c.ruido.unique())):
+        lineas(a, c[c.ruido == u], "presupuesto", "costo", "regla", REG, lang, cat=True)
+        e = c[c.ruido == u].groupby("semilla").estable.first().mean()
+        a.set(title=T(f"Código estable: {100 * e:.0f} %", f"Stable code: {100 * e:.0f}%", lang), xlabel=T("predicciones", "predictions", lang))
+        a.set_ylim(0)
+    ax[0].set_ylabel(T("recompensa perdida (menos es mejor)", "reward lost (less is better)", lang), fontsize=7.5)
+    cerrar(fig, 4, lang, *ax[0].get_legend_handles_labels())
+
+
+def idea5(lang):
+    d = pd.read_csv(RES / "idea5_curiosidad.csv")
+    d = d.assign(estable=d.groupby("ruido").estable.transform("mean"))
+    fig, ax = plt.subplots(1, 4, figsize=(6.5, 2.35), sharey=True)
+    ks = [25, 50, 100, 150]
+    for a, u in zip(ax, sorted(d.ruido.unique())):
+        g = d[d.ruido == u]
+        L = g.melt(id_vars=["semilla", "regla"], value_vars=[f"estados_{k}" for k in ks], var_name="k", value_name="n")
+        L["k"] = L.k.str[8:].astype(int)
+        lineas(a, L, "k", "n", "regla", REG, lang, cat=True)
+        a.set(title=T(f"Código estable: {100 * g.estable.iloc[0]:.0f} %", f"Stable code: {100 * g.estable.iloc[0]:.0f}%", lang), xlabel=T("pasos reales", "real steps", lang))
+        a.set_ylim(0)
+    ax[0].set_ylabel(T("estados distintos visitados", "distinct states visited", lang))
+    cerrar(fig, 5, lang, *ax[0].get_legend_handles_labels())
+
+
+def idea6(lang):
+    d = pd.read_csv(RES / "idea6_libreta.csv")
+    fig, ax = plt.subplots(1, 4, figsize=(6.5, 2.35), sharey=True)
+    for a, u in zip(ax, sorted(d.ruido.unique())):
+        g = d[d.ruido == u]
+        lineas(a, g, "suenos", "recompensa", "regla", REG + ["red"], lang, cat=True)
+        a.axhline(g.optimo.mean(), color="#2E7350", lw=1, ls=":")
+        a.set_xticks(range(g.suenos.nunique()), [f"{v // 1000}k" for v in sorted(g.suenos.unique())])
+        e = g.groupby("semilla").estable.first().mean()
+        a.set(title=T(f"Código estable: {100 * e:.0f} %", f"Stable code: {100 * e:.0f}%", lang), xlabel=T("sueños", "dreams", lang))
+    ax[0].set_ylabel(T("recompensa real", "real reward", lang))
+    cerrar(fig, 6, lang, *ax[0].get_legend_handles_labels())
 
 
 def idea7(lang):

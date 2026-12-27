@@ -18,7 +18,8 @@ def modelo(entrenar, mundo, **kw):
     kw = {**{n: q.default for n, q in inspect.signature(entrenar).parameters.items() if q.default is not q.empty}, **kw}
     k = json.dumps([entrenar.__module__, mundo.nombre, kw], sort_keys=True, default=str)
     f = MOD / (hashlib.md5(k.encode()).hexdigest()[:12] + ".pkl")
-    if not f.exists():
+    fuente = Path(inspect.getfile(entrenar)).stat().st_mtime
+    if not f.exists() or f.stat().st_mtime < fuente:       # como make: si el código del modelo cambió, se entrena de nuevo
         m = entrenar(mundo, **kw)
         t = f.with_suffix(f".{os.getpid()}")
         t.write_bytes(pickle.dumps(m))
