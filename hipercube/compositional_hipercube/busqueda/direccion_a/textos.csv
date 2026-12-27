@@ -3,7 +3,7 @@ fc0be9f66f79a432c33038fd019d6c2f6e8bd7a9,s2_fc0be9f66f79,Dataset Train Autoencod
 7e61a0b2505d56fe59e69a8dd2ccdf30ffd6ea81,s2_7e61a0b2505d,Learning Discrete World Models for Classical Planning Problems,sin_copia_abierta,
 398310500a2444b6ab69301ce8b444ead39246e8,s2_398310500a24,Act-to-Ground: A Framework for Symbol Grounding in Planning Domains,sin_copia_abierta,
 4b89eb1a8e9bbb58cfaae0de6159fb367a8c5c9f,s2_4b89eb1a8e9b,Learning Environment Simulators from Sparse Signals,sin_copia_abierta,
-74ddb06ed636d28b961f46b0508c7c8553ce7655,s2_74ddb06ed636,LatRec: Recognizing Goals in Latent Space (Student Abstract),bloqueado_o_caido <urlopen error Tunnel connection failed:,https://doi.org/10.1609/aaai.v34i10.7145
+74ddb06ed636d28b961f46b0508c7c8553ce7655,s2_74ddb06ed636,LatRec: Recognizing Goals in Latent Space (Student Abstract),ok,https://ojs.aaai.org/index.php/AAAI/article/download/7145/6999
 cc0be5668e190d717c7bc05d24fd0c48b1b89755,2602.04557,Textual Planning with Explicit Latent Transitions,ok,
 d5c624082a864675e7927936113eae7c4323af3d,s2_d5c624082a86,"Learning Action Models from Plan Traces with Disordered Actions, Parallel Actions, Noisy States",sin_copia_abierta,
 e782a130a61003e678c75116612b29a5d5e033c2,s2_e782a130a610,Generating symbolic action definitions from pairs of images: Applied to solving towers of Hanoi,sin_copia_abierta,
@@ -40,3 +40,152 @@ bb3aa8a27c09c8657088303c5acdf7217c4feec3,2206.03027,Learning Symbolic Operators:
 09dd4dfa8d8e934746f20f887d3e19cb7f8ed0a2,s2_09dd4dfa8d8e,Graphzero Agent: Monte Carlo Graph Search as Reasoning-As-A-Service for General Agentic Systems,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://ijsrem.com/download/graphzero-agent-monte-carlo-graph-search-as-reasoning-as-a-service-for-general-agentic-systems/fulltext.pdf
 c6d0dfe18d7de31d03c2b6cefa419e60f0fe2520,2603.08599,Bilevel Planning With Learned Symbolic Abstractions From Interaction Data,ok,
 5b14f64f2ff185afb771e252049c40f879459720,2502.21186,Scalable Decision-Making in Stochastic Environments through Learned Temporal Abstraction,ok,
+37269965fef4ac481122218efefbe5daf92e6eaa,2408.11816,Efficient Exploration and Discriminative World Model Learning with an Object-Centric Abstraction,ok,
+06d8d9c01e94f460ab93e0b148d8b9a973c45237,s2_06d8d9c01e94,G ROUNDING P LANNABLE L IFTED A CTION M ODELS FOR V ISUALLY G ROUNDED L OGICAL P REDICATES,sin_copia_abierta,
+6c703b32cf901d0f94d96d6ff88fc2c185f2c480,s2_6c703b32cf90,Neurosolver learning to solve Towers of Hanoi puzzles,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://doi.org/10.5220/0005600000280038
+fba7f7b8d606d1ef276a4f6256cdb5acfe37a337,1804.00062,Visual Robot Task Planning,ok,
+c656fed2ffbd9d73a7344a509a1ab360c6495861,s2_c656fed2ffbd,Motion planning in observations space with learned diffeomorphism models,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://authors.library.caltech.edu/34529/1/dptr1b_final.pdf
+baa2732b70122d8b83a27d8155d0889e065d5233,s2_baa2732b7012,Acquiring Process Knowledge in Hybrid Planning Domains using Machine Learning,sin_copia_abierta,
+ccb763d86e41fcfe36bfc0c5a4ed46f5ee0e7f90,s2_ccb763d86e41,Automatic Test Set Generation for Event-Driven Systems in the Absence of Specifications Combining Testing with Model Inference,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://itc.ktu.lt/index.php/ITC/article/download/21725/12640
+7f28f73edf0b716b0a398e4d5fb738e7c306296e,2612.06076,Exploration through Splicing,ok,
+adfc4a14e319bd4a49b88452c74b03d7ae4400eb,s2_adfc4a14e319,From Skills to Symbols: Learning Symbolic Representations for Abstract High-Level Planning,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://jair.org/index.php/jair/article/download/11175/26380
+1ace122b05d2874fc018a7f91519330ce912e4de,1907.08352,Representation Learning for Classical Planning from Partially Observed Traces,ok,
+8bcc5698dea2e07c6f26a9f377828c9532952316,s2_8bcc5698dea2,One-Shot Learning of PDDL Models from Natural Language Process Manuals,sin_copia_abierta,
+625d66a8a931b3c10248f5b78e3987a7c1e31dc4,s2_625d66a8a931,Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video,ok,https://arxiv.org/pdf/2508.11836
+848d10bd56a9af0010f8444f81944b2e95a8b215,2102.07456,Neuro-algorithmic Policies enable Fast Combinatorial Generalization,ok,
+04f6578eb504155b12a896d9d66b1fc4a3f03231,2007.00717,Adaptive Discretization for Model-Based Reinforcement Learning,ok,
+6cdd20aecd8f58970fd234c27b4564acfeac215e,s2_6cdd20aecd8f,Learning Task Constraints in Visual-Action Planning from Demonstrations,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://kth.diva-portal.org/smash/get/diva2:1616261/FULLTEXT01
+0503aea10be5711fde5ef21260ff6da7b96aa0ec,s2_0503aea10be5,Tabu search exploration for on-policy reinforcement learning,sin_copia_abierta,
+8085e0b4900fc83976632a68c6db510c7b0dca81,2007.05367,Evaluating the Apperception Engine,ok,
+92718337ffcb52c3a96732e38d621c36f86f26ba,s2_92718337ffcb,Self-Supervised Learning of Scene-Graph Representations for Robotic Sequential Manipulation Planning,ok,https://proceedings.mlr.press/v155/nguyen21b/nguyen21b.pdf
+de372f01786412509c4910be0c3364fb00ec8f31,s2_de372f017864,Worldlight: mastering regional traffic signal control with discrete world models,sin_copia_abierta,
+677f77915abbcdb05df3b68702e257f8175f345a,s2_677f77915abb,Unsupervised symbol emergence for supervised autonomy using multi-modal latent Dirichlet allocations,sin_copia_abierta,
+9133ac2da20ce1244e234cb12ad06fbedbb8c145,2604.19043,Learning Lifted Action Models from Unsupervised Visual Traces,ok,
+d5871cca89ead6c165b62719bc4f86d7864c53c9,2604.08685,RAMP: Hybrid DRL for Online Learning of Numeric Action Models,ok,
+e096213d820c67f49b409b67c0236e56d92a5946,s2_e096213d820c,Leveraging PDDL to Make Inscrutable Agents Interpretable: A Case for Post Hoc Symbolic Explanations for Sequential-Decision Making Problems,sin_copia_abierta,
+097c71968b5eaacec908f4d1ce1137a53dca8bdc,1909.05546,Learning First-Order Symbolic Representations for Planning from the Structure of the State Space,ok,
+b8f0417844523d788630bb28a600dfeb74914e2d,2002.12336,Hallucinative Topological Memory for Zero-Shot Visual Planning,ok,
+790d8c7a369b43508bfc2c065a07b5d60459cbd2,2503.21406,Neuro-Symbolic Imitation Learning: Discovering Symbolic Abstractions for Skill Learning,ok,
+58d7e42313a4952b4899a8553b93298559b99caa,s2_58d7e42313a4,Monte Carlo Tree Search with State Merging for Reinforcement Learning in Regular Decision Processes (Short paper),sin_copia_abierta,
+13907fdb40d572773c73b61b44de27aecd92a337,2610.04767,Flow Policies as Actions of Skill-Level World Models: Learned and Symbolic Abstractions for Long-Horizon Planning,ok,
+5bba40afef45134620196a4c285b79b307e19e8e,1810.07096,Incremental learning abstract discrete planning domains and mappings to continuous perceptions,ok,
+729e850a8abe828a241a32f933ffe165b486e917,2207.05018,Learning Temporally Extended Skills in Continuous Domains as Symbolic Actions for Planning,ok,
+f104566ae6e3ea53a1bf1543da89aa97a1c9fa1b,2309.00889,Discovering Predictive Relational Object Symbols With Symbolic Attentive Layers,ok,
+d4820d932fb26e184ecbfb032abcea75afb2f763,1906.08857,Deep neuroevolution of recurrent and discrete world models,ok,
+f637a52411f17caab9dde8736193e9def515cbbb,s2_f637a52411f1,Leveraging Episodic Memory to Improve World Models for Reinforcement Learning,sin_copia_abierta,
+f38d4487cf09062318bc697fd8ac22d439e19181,1912.05492,Neural-Symbolic Descriptive Action Model from Images: The Search for STRIPS,ok,
+ae4ba0fce7231f483030b8e6ce48df8562aa5423,s2_ae4ba0fce723,Addressing the Symbol Grounding Problem with Constraints in Neuro-Symbolic Planning (Short Paper),bloqueado_o_caido <urlopen error Tunnel connection failed:,https://iris.uniroma1.it/bitstream/11573/1729767/1/Barbin_Addressing_2024.pdf
+b1cce91dfe9d63e361fc3d650c6010356be116dd,2511.18203,SkillWrapper: Generative Predicate Invention for Task-level Robot Planning,ok,
+a5d801cf32e9155f35471e5261f6d96baee1983c,2011.12491,World Model as a Graph: Learning Latent Landmarks for Planning,ok,
+7c0bc8ccba26cebbf4b2a00ca306dd574ff8b896,s2_7c0bc8ccba26,Behavioral model identification and classification of multi-component systems,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://www.sciencedirect.com/science/article/pii/S016764231830039X/pdf
+a77fbc819edb667b8250973bb0a705c12ed50684,s2_a77fbc819edb,Incremental PDFA learning for conversational agents,sin_copia_abierta,
+0ab3f612db15a5a986d731283ca52e08058c9c44,2206.10680,Learning Neuro-Symbolic Skills for Bilevel Planning,ok,
+76f6a4f8a37f489067aa8e4b64599903b8708b4c,s2_76f6a4f8a37f,Improved Learning for Stochastic Timed Models by State-Merging Algorithms,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://hal.science/hal-01865285v1/file/NFM_2017.pdf
+595430cd0f39d6055dd5c36bb2f8e099efbc43c1,2108.11204,Subgoal Search For Complex Reasoning Tasks,ok,
+f1ccfb2b0fe4c783748b437a837a28cefc383f3e,s2_f1ccfb2b0fe4,Learning Operators with Ignore Effects for Bilevel Planning in Continuous Domains,ok,https://arxiv.org/pdf/2208.07737
+f70ef2da650e890b7baf44424ffe22077fd518f3,s2_f70ef2da650e,Learning Classical Planning Transition Functions by Deep Neural Networks,sin_copia_abierta,
+6c294f386fa3b8c6042f401488d345935d996ad9,s2_6c294f386fa3,A closed-loop architecture with knowledge-of-results feedback for neural-symbolic planning,sin_copia_abierta,
+3772cdcdbaccd8c118fc0870557d1bd9ee01a743,s2_3772cdcdbacc,Asking the Right Questions: Learning Interpretable Action Models Through Query Answering,ok,https://ojs.aaai.org/index.php/AAAI/article/download/17428/17235
+323a88d4def28a467b5f5e6375d284a0f21b500d,s2_323a88d4def2,Width-Based Planning and Active Learning for Atari,ok,http://arxiv.org/pdf/2109.15310
+121e87c3c8b2da37c7799080b531048fa08c2986,1903.01153,Learning STRIPS Action Models with Classical Planning,ok,
+d7e4b6c9b12c6993c1ce09ac6695bc1b53c9f486,2509.11233,TransZero: Parallel Tree Expansion in MuZero using Transformer Networks,ok,
+9d035e5cb170130308c21d2859aebc69352b6b6e,s2_9d035e5cb170,Learning a Transferable World Model by Reinforcement Agent in Deterministic Observable Grid-World Environments,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://itc.ktu.lt/index.php/ITC/article/download/915/2031
+1a42134ea9d5ac1bb230e8b09dd9b0bc7fbc33b2,2203.09634,Predicate Invention for Bilevel Planning,ok,
+6577d1b164a0fe7d7bf2508bd836d80093dcee66,2209.15457,Scheduling for Urban Air Mobility using Safe Learning,ok,
+954510ccab174be6713666214d2f53cbced59727,s2_954510ccab17,Agentic Domain Knowledge Acquisition with EM-guided Symbolic Learning,sin_copia_abierta,
+5523123a433e749d5403f19700be2d57aa7bc05f,s2_5523123a433e,Learning action models with minimal observability,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://www.sciencedirect.com/science/article/pii/S0004370218304259
+834c5812a51fa8dcad0ad7a581d6a568fe99f39d,1903.11277,Towards Stable Symbol Grounding with Zero-Suppressed State AutoEncoder,ok,
+a9719e68b0ade710816aacd20b07f54313e79c71,2501.00296,From Pixels to Predicates: Learning Symbolic World Models via Pretrained Vision-Language Models,ok,
+2fb56626e6c3014ad80220614e2b590c55d5e8ed,2108.09586,Learning Causal Models of Autonomous Agents using Interventions,ok,
+8b2b2d7476e11e650e301f29dcad22632523211d,2001.11457,STRIPS Action Discovery,ok,
+9a46505e124d6470e82eb3cc38803bbf0209d512,s2_9a46505e124d,Under review as a conference paper at ICLR 2017 # Exploration : A Study of Count-Based Exploration for Deep Reinforcement Learning,sin_copia_abierta,
+f96b477b9b93c42ffdd2cd8067cd604fd48b73c7,s2_f96b477b9b93,Learning a Symbolic Planning Domain through the Interaction with Continuous Environments,sin_copia_abierta,
+a59cbbcbc8190e0da75dfb33740e0698cc8e814b,1607.07489,Automatic Construction of Statechart-Based Anomaly Detection Models for Multi-Threaded Industrial Control Systems,ok,
+01bc9970cdceafe7a81fcd9acc95b82d6666c502,2105.14074,Learning Neuro-Symbolic Relational Transition Models for Bilevel Planning,ok,
+9766b84b3c1ce58a76d8358f41afaadcb7929aae,2505.08444,Extracting Visual Plans from Unlabeled Videos via Symbolic Guidance,ok,
+77212ddb48bfd64562d5f2ea7046e278cb0acff3,s2_77212ddb48bf,Learning action models from plan examples using weighted MAX-SAT,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://www.sciencedirect.com/science/article/pii/S0004370206001408/pdf
+e7fd62576c2af7b0279cf8780c2ecb75d182b2b6,s2_e7fd62576c2a,From Pixels to Predicates: Learning Symbolic World Models via Pretrained VLMs,ok,https://arxiv.org/pdf/2501.00296
+e8d0b7101de9530f358dffb84d75ea037b210d2f,2012.07464,Online Action Recognition,ok,
+76a80a2ad76f07b7cc1bcd9197f611a7201b5dcb,s2_76a80a2ad76f,Representation learning of scene images for task and motion planning,sin_copia_abierta,
+15b12b7a3eca672d407976abcf8d8b641fe8a25f,2210.01426,Continuous Monte Carlo Graph Search,ok,
+d3c5e330d06233bec16f63e2d0519d18de94bf69,2409.11756,Synthesizing Evolving Symbolic Representations for Autonomous Systems,ok,
+0eca090aebd6b5867c523e04df2b6347ee824eab,1905.04411,Learning Robotic Manipulation through Visual Planning and Acting,ok,
+d9cb686c0c48d271f6806efb5a494d738b585fa1,s2_d9cb686c0c48,Robust Neuro-Symbolic Goal and Plan Recognition,ok,https://ojs.aaai.org/index.php/AAAI/article/download/26408/26180
+b1dc5d98333fc72ed86cafe8442a29a1e6201e1c,s2_b1dc5d98333f,Online Learning of Numeric Action Models for Planning,sin_copia_abierta,
+8cb9bec2194fd3eefb22388d548153386f27ad9b,s2_8cb9bec2194f,Reliability-weighted mental simulation under model bias: a tabular study with a hippocampal-replay analogy,sin_copia_abierta,
+ebacaaaf6dbdc3ddcd767d7ec67893b1c1e85161,1902.08093,Unsupervised Grounding of Plannable First-Order Logic Representation from Images,ok,
+80c30e8d65e2d8e371752443453130656451ec34,s2_80c30e8d65e2,LG-H-PPO: offline hierarchical PPO for robot path planning on a latent graph,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1737238/pdf
+0ce18a17b57eff8f69fd41c0f7c821b3c8ac7fd3,s2_0ce18a17b57e,LatRec+: Learning-based Goal Recognition in Latent Space,sin_copia_abierta,
+46eaf6a0d377a970e0a143cdaa015049fb4785d2,2004.12850,Learning Neural-Symbolic Descriptive Planning Models via Cube-Space Priors: The Voyage Home (to STRIPS),ok,
+f6dbb6feea2122e7a9afe8e72910aaf9ffe68936,s2_f6dbb6feea21,Safe Learning of Multi-Agent Action Models from Concurrent Joint Action Observations,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://www.jair.org/index.php/jair/article/download/20494/27304
+462fc00c1f99596e17a08889d74b3ce9eeba7e50,s2_462fc00c1f99,Explaining Aha! moments in artificial agents through IKE-XAI: Implicit Knowledge Extraction for eXplainable AI,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://doi.org/10.1016/j.neunet.2022.08.002
+ca8d526f954e41947c7c7fef2f7013631c85e489,s2_ca8d526f954e,A review of machine learning for automated planning,sin_copia_abierta,
+db6965ab7ae91e7c81d5dc606861159f83bfd3a4,2106.04615,Vector Quantized Models for Planning,ok,
+5f6ac6e93b80fea6ec6f825428b5c5e727f01f1b,s2_5f6ac6e93b80,Kalman Based Finite State Controller for Partially Observable Domains,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://journals.sagepub.com/doi/pdf/10.5772/5723
+3829bde57cd531e1088ef9026956b1f88925ec73,2509.14460,Learning Discrete Abstractions for Visual Rearrangement Tasks Using Vision-Guided Graph Coloring,ok,
+fef56287ac9aa9e4c310eeddabade911516d0a08,2605.15975,Learning Bilevel Policies over Symbolic World Models for Long-Horizon Planning,ok,
+ab44363d16678f96d69b9e6029e36870ce002131,s2_ab44363d1667,Integration of Learning-Based Testing and Supervisory Control for Requirements Conformance of Black-Box Reactive Systems,sin_copia_abierta,
+fc8294a1b8243b90f79abe6c2939f778a2d609be,s2_fc8294a1b824,A study of count-based exploration and bonus for reinforcement learning,sin_copia_abierta,
+b4aa549517df3bd2ae130e9f8749e0b25039b65e,2411.14995,"Learning Lifted STRIPS Models from Action Traces Alone: A Simple, General, and Scalable Solution",ok,
+2a84e524a859450d0816e22ea6b981d448a7b5cc,s2_2a84e524a859,Learning Games from Videos Guided by Descriptive Complexity,ok,https://ojs.aaai.org/index.php/AAAI/article/download/8312/8171
+fd37d1df49a10563939ada900e408ea84a0d52c8,s2_fd37d1df49a1,Monte Carlo Tree Search with State Merging for Reinforcement Learning in Regular Decision Processes,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://ebooks.iospress.nl/pdf/doi/10.3233/FAIA240637
+52749926393576582648184349904577e2420077,s2_527499263935,Improving Test Suites Via a Novel Testing with Model Learning Approach,sin_copia_abierta,
+a28e0a7f9ad66dec1e28150bd51954cffe3add42,s2_a28e0a7f9ad6,Model-based reinforcement learning and navigation in animals and machines,sin_copia_abierta,
+cd63b72f2d25f9c1c2b0b30ba7ee94863375ff1a,s2_cd63b72f2d25,Pheromone-Based Planning Strategies in Dyna-Q Learning,sin_copia_abierta,
+a0c5d8025a9dc5621ce4d2ebe21ccdd0745760a8,s2_a0c5d8025a9d,Exploration in relational domains for model-based reinforcement learning,sin_copia_abierta,
+79bb70120a5130e991baed5db881d3d78e0bc105,2109.06737,Comparing Reconstruction- and Contrastive-based Models for Visual Task Planning,ok,
+9acfbdf8fe21cf662c46da4e3f9bb326774fc19e,2204.08327,Automatic encoding and repair of reactive high-level tasks with learned abstract representations,ok,
+1da237446e7c7ae415f1fa53f522ec61d7627f39,2402.11871,From Real World to Logic and Back: Learning Generalizable Relational Concepts For Long Horizon Robot Planning,ok,
+ac9a254f1ab18cd5a4a8fbcb2de50039353b0b5d,2502.08697,Bilevel Learning for Bilevel Planning,ok,
+7f5c0f0d4a7f48c0e560a48d503e9ef447dd6565,2611.22470,Escaping Latent Traps by Remembering: Training-Free Episodic Kernel Repulsion for World-Model Planning,ok,
+0367b1f4541e5e603539548d5801c062a7f25d96,s2_0367b1f4541e,Learning Discrete World Models for Heuristic Search,ok,https://rlj.cs.umass.edu/2024/papers/RLJ_RLC_2024_225.pdf
+b5c874157271b49e25cfd43b6a3da438f008c2f8,1811.10097,Planning in Dynamic Environments with Conditional Autoregressive Models,ok,
+6b010fe429202527e9de72d9c84dd9e5b4d46645,s2_6b010fe42920,Learning Environment Simulators from Sparse Signals by Yonadav Goldwasser Shavit,sin_copia_abierta,
+67b950f8d31e1b5dfed49993ef4d809e3bf0cc2c,2206.04384,Value Memory Graph: A Graph-Structured World Model for Offline Reinforcement Learning,ok,
+ee4b02d49dc9a4238d68ef953ae00aa10eba17f6,2107.00110,Classical Planning in Deep Latent Space,ok,
+9355c5aa03727989f6e4164854864d221c556752,s2_9355c5aa0372,From Data-based to Model-based AI: Representation Learning for Planning ( RLeap ) ∗ (Long version),sin_copia_abierta,
+958d071eb0ae8a2569693016e96f6ff9936b2c70,2204.11902,Learning First-Order Symbolic Planning Representations That Are Grounded,ok,
+11316519c9e9ae2952da534442f83cb876586f88,s2_11316519c9e9,Neurosolver: Neuromorphic General Problem Solver,sin_copia_abierta,
+f8f2f2d1c94d94bce3a0a13eecb5cd2930bfe972,s2_f8f2f2d1c94d,Acquiring planning domain models using LOCM,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://eprints.hud.ac.uk/id/eprint/9052/1/LOCM_KER_author_version.pdf
+df2d4a8f14a71779d4bc35e6bdd5a3aca27d1f14,2207.05259,Language-Based Causal Representation Learning,ok,
+63b1eaa9e1b337b3be494251402ecf61de3fb2f5,s2_63b1eaa9e1b3,"Beyond Imitation: Neuroscience-Inspired Architectures for Reasoning, Memory, and Abstraction",bloqueado_o_caido <urlopen error Tunnel connection failed:,https://ijcesen.com/index.php/ijcesen/article/download/4177/1319
+19109674f776ecaeafa4986b984c0b09dba319c6,2203.02583,Online Learning of Reusable Abstract Models for Object Goal Navigation,ok,
+11efcae035cd070928f2d9435ea67c2b1bde596b,2612.12052,Implicit-Euler Value Iteration: Long-Horizon Planning via Stable Integration of the Bellman Residual Flow,ok,
+afdefde836930f08aebe675b0a9b739c16f94302,2308.04867,Learning Type-Generalized Actions for Symbolic Planning,ok,
+2788d8e272f4cc77dd21eb091df4aee9e26e34d7,1910.02227,Making sense of sensory input,ok,
+128156830ca4860644b6c471cfeb038aaa36a4ca,s2_128156830ca4,Artificial Intelligence and Machine Learning for Autonomous Agents that Learn to Plan and Operate in Unpredictable Dynamic Environments,ok,https://ojs.aaai.org/index.php/AAAI/article/download/17856/17661
+d042e82b57d2d2738e84470172d7bb4389700dfe,s2_d042e82b57d2,Stable Planning through Aligned Representations in Model-Based Reinforcement Learning,sin_copia_abierta,
+02fb5dccae0391d7ccc68580f97492d0bc57c5b7,s2_02fb5dccae03,End-to-end action model learning from demonstration in collaborative robotics,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://www.sciencedirect.com/science/article/pii/S0921889025001575/pdf
+5bded00b7ab94e1bb5ea7b1e3ccf896b47a7d3fe,2005.05712,Goal Recognition over Imperfect Domain Models,ok,
+d4cc991c48c2a94d31ac69e245217bb96c3b028e,2103.02554,Enabling Visual Action Planning for Object Manipulation Through Latent Space Roadmap,ok,
+9ae7ede584a1f12b5536295ec5fa57bfe5f400cc,2612.12812,Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization,ok,
+62d8897cc1c3470a88cac1ba43dc2331ca4ae9a8,s2_62d8897cc1c3,Building Internal Maps of a Mobile Robot,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://doi.org/10.5772/5998
+33c667389794cac93c66f61cc40cfaed5c3e72df,1210.4889,Learning STRIPS Operators from Noisy and Incomplete Observations,ok,
+e85576244eb058bda9b5d436e5855917ce41678c,s2_e85576244eb0,Neuro-Symbolic Learning of Lifted Action Models from Visual Traces,ok,https://ojs.aaai.org/index.php/ICAPS/article/download/31528/33688
+73967eac599697f9030558be1d556bb242c1d219,s2_73967eac5996,Lifted action models learning from partial traces,sin_copia_abierta,
+b18abbfa69f6ab1ab0c058660b24b1d0a28cf401,2612.09464,Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation,ok,
+7bc7aafef5197a8235309d955eb4daad6679c90d,2410.23156,VisualPredicator: Learning Abstract World Models with Neuro-Symbolic Predicates for Robot Planning,ok,
+15e93695d5485c6a9d989e00552ebf3353e4198a,s2_15e93695d548,Automatic Cross-domain Task Plan Transfer by Caching Abstract Skills,sin_copia_abierta,
+df6a6af35d38436ff5e71cbeeb7a25590efefaa4,s2_df6a6af35d38,Discrete Predictive Representation for Long-horizon Planning,sin_copia_abierta,
+86979d3d4568d7b42f9bac293d1aba84e879807b,1705.00154,Classical Planning in Deep Latent Space: Bridging the Subsymbolic-Symbolic Boundary,ok,
+dc02fb02f9ba3d561ab3ac7b831b776bbc75fe9e,2110.06149,Planning from Pixels in Environments with Combinatorially Hard Search Spaces,ok,
+1be0ada1533d76caa7740a84c5859e5d0b17ce77,2508.11836,Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video,ok,
+424cf0cdf8015640ab36d80cd15f92476aac46b8,s2_424cf0cdf801,Inventing Relational State and Action Abstractions for Effective and Efficient Bilevel Planning,ok,https://arxiv.org/pdf/2203.09634
+f21f838b6f9de3dbdbfb3026b90da35f1b687415,2306.17204,Learning Environment Models with Continuous Stochastic Dynamics,ok,
+746da334ad86916dd772a4dc7604f865491df035,s2_746da334ad86,A Comprehensive Framework for Learning Declarative Action Models,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://www.jair.org/index.php/jair/article/download/13073/26822
+8758ebd1c1223f218e473f9524ef406e58b9d4f5,2404.09631,Action Model Learning with Guarantees,ok,
+48e43bb9d4843e9c9e0599d85dde3121989de01a,s2_48e43bb9d484,Learning First-Order Symbolic Planning Representations from Plain Graphs,ok,http://arxiv.org/pdf/1909.05546
+9090c0d302eb6f310c55ae95b360c6606717a366,2012.13037,SPOTTER: Extending Symbolic Planning Operators through Targeted Reinforcement Learning,ok,
+7d39412a630ae8eec1957eec242c53976a7ba9d4,2603.25903,Emergent Neural Automaton Policies: Learning Symbolic Structure from Visuomotor Trajectories,ok,
+53a84773cff775ef1aa1a4ad3777d993efb0be15,s2_53a84773cff7,Constructing Symbolic Representations for High-Level Planning,ok,https://ojs.aaai.org/index.php/AAAI/article/download/9004/8863
+d81cc4487a7beaabf903869cca4a90a376dd1c8f,1903.05937,Incremental Learning of Discrete Planning Domains from Continuous Perceptions,ok,
+0ff7de37890c9c6b64f0815b15a1a56e6e7e6790,1908.09800,Learning Action Models from Disordered and Noisy Plan Traces,ok,
+10bc377509b542d55eac209c4b4529e82c1121f1,2211.15666,Learning Visual Planning Models from Partially Observed Images,ok,
+9dbfe15981311081db7ae576690ed81c1badba92,s2_9dbfe1598131,On-line Learning of Planning Domains from Sensor Data in PAL: Scaling up to Large State Spaces,ok,https://ojs.aaai.org/index.php/AAAI/article/download/17409/17216
+de37e90f023e0ac170c940b8afc38fbebf963291,2605.18627,Learning Lifted Action Models from Traces with Minimal Information About Actions and States,ok,
+30668e3f3025713020de2b1d838134c37b7d3ca0,2606.06832,STRIPS-WM: Learning Grounded Propositional STRIPS-style World Models from Images,ok,
+dfa2c37a7dbcd738e7d6a84caecc0febec67e46e,s2_dfa2c37a7dbc,Model-Based Reinforcement Learning with State Abstraction: A Survey,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://repository.tudelft.nl/file/File_fe3321ce-61ae-4b9d-ac3e-b5d2934bdc29
+10816bd6fa3eed4a1862eeb32ba7fe989ad9ffa4,s2_10816bd6fa3e,Planning and learning to perceive in partially unknown environments,sin_copia_abierta,
+9ce01bace005e9c28ce1ceb7962f738408a2a713,s2_9ce01bace005,Learning Symbolic Action Definitions from Unlabelled Image Pairs,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://figshare.com/articles/conference_contribution/Learning_Symbolic_Action_Definitions_from_Unlabelled_Image_Pairs/25177751
+3d26cb1b3aa1a54561c7df60b408e3583093c94a,s2_3d26cb1b3aa1,Learning physically-instantiated game play through visual observation,sin_copia_abierta,
+7f9d124ea52d49ad3f6ddf306572ec74b569bdb9,2610.25600,Vector-Quantized World Model: Latent Feedback Motion Planning for Robot Manipulation,ok,

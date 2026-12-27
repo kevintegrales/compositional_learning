@@ -28,3 +28,8 @@ Se anotan los seis bits con y sin la operación, y si la tarea es de control con
 mostrar con una cita literal.
 
 **5. Decidir.** Con un `precedente` en control, la idea se cambia. Sin él, se dice «no encontrado con esta búsqueda».
+
+## Notas de la ejecución
+- Cribado: pasaron 190 de 702; los dos lectores coincidieron en el 90 % (kappa 0,73).
+- Textos: 111 de 190. Se buscaron en arXiv, en la copia abierta de Semantic Scholar y en las que indica OpenAlex. OpenReview pide una
+  verificación humana para descargar, así que no se intentó más. Los 79 restantes están en `textos.csv`.
