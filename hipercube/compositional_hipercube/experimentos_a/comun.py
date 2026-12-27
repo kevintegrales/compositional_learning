@@ -41,6 +41,7 @@ def paralelo(f, trabajos, n=4):
         os.environ[v] = "1"
     os.environ["XLA_FLAGS"] = "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
     import multiprocessing as mp
+    n = int(os.environ.get("PROCESOS", n))
     with mp.get_context("spawn").Pool(n, maxtasksperchild=4) as p:
         for i, r in enumerate(p.imap_unordered(f, trabajos)):
             print(f"{i + 1}/{len(trabajos)}", flush=True)
