@@ -20,19 +20,24 @@ Novelty, cost and risk are our own judgment, made before the pilots; they are no
 \Needspace{8cm}
 \section{What the pilots taught us}
 We ran all seven ideas at small scale. Rather than telling which rule wins, the pilots tell \textbf{when} each one wins. Everything can be understood with two measures of the code:
-\emph{jitter}, how much the code of a single state changes, and \emph{separation}, how different the codes of two distinct states are.
+\emph{jitter}, how much the code of a single state changes (because of noise in the photo or mistakes of the model when imagining), and \emph{separation}, how different the codes of two distinct states are.
 
 \diagramafijo{d8_hueco}{The tolerance $r$ must fit between jitter and separation. With $r$ to the left of the gap there are missed merges; to the right, false merges.}
 
-Idea 1 shows this sharply. In \emph{Keys}, the minimum separation is 3 or 4 level steps: tolerating 0, 1 or 2 gives the same success (96\%), and tolerating 4 sinks it. In \emph{Puzzle}, the minimum separation is 2:
-tolerating 0 or 1 solves 90\%, and tolerating 2 already drops to 30\%. Ideas 4, 5 and 6 show the other side: when jitter grows, \igual\ falls to the left of the gap and loses.
+Idea 1 shows the three possible cases:
+\begin{itemize}
+\item \textbf{Wide gap and almost no jitter: a tie.} In \emph{Keys} the minimum separation is 3 or 4 level steps; tolerating 0, 1 or 2 gives the same success (96\%), and tolerating 4 sinks it. In \emph{Puzzle} the minimum separation is 2; tolerating 0 or 1 solves 90\%, and tolerating 2 already drops to 30\%.
+\item \textbf{A gap with some jitter: a small tolerance wins.} This happens with the model that learned from little data, which sometimes imagines a code that is almost right.
+\item \textbf{No gap: they all lose.} With a lot of noise the minimum separation drops to 0, that is, there are different states with the same code.
+\end{itemize}
+Ideas 4, 5 and 6 show an in-between case. There the separation is a single slot, so any tolerance merges some neighboring state. Even so, when the code jitters a lot, tolerating pays off: merging neighbors costs less than recognizing almost nothing.
 
 \begin{figure}[H]\centering\includegraphics[width=\linewidth]{figuras/resumen_en.pdf}
 \caption{Advantage of \igual\ over \parecido\ (tolerance 2) in the three ideas for Complex A. Each point compares both rules within the same seed; bars are 95\% intervals with 5 seeds.}\end{figure}
 
 \textbf{Three consequences for the design.}
 \begin{itemize}
-\item \textbf{The question ``equal or similar?'' needs a condition.} With stable codes, \igual\ and a small tolerance are almost tied. The interesting part is how the answer changes when the code jitters, so that will be the main variable.
+\item \textbf{The question ``equal or similar?'' needs a condition.} Without jitter, \igual\ and a small tolerance are almost tied. The interesting part is how the answer changes when the code jitters, so that will be the main variable.
 \item \textbf{\igual\ has an advantage that is not about score}: there is no $r$ to choose. A badly chosen tolerance can be as bad as recognizing nothing.
 \item \textbf{Jitter and separation must be measured before comparing.} If they predict the best $r$ well, we will have a rule that is useful for other models, and not just a table of winners.
 \end{itemize}
@@ -50,7 +55,7 @@ tolerating 0 or 1 solves 90\%, and tolerating 2 already drops to 30\%. Ideas 4, 
 Model & Encoder with rounding by levels (FSQ) and dynamics by regression. It is trained once per seed\footnotemark\ and frozen.\\
 Worlds & \emph{Keys} (640 states) and \emph{Puzzle} (181,440 states), with noisy images.\\
 What we compare & Rule when visiting: \nada, $r=0$, 1, 2 and 4. The goal rule stays fixed at \igual\ and is crossed separately (idea 2).\\
-What we vary & \textbf{Jitter}, with four levels of noise. Separately and one at a time, code size and amount of data.\\
+What we vary & \textbf{Jitter}, by training the model with 3,000, 6,000, 12,000 and 200,000 transitions: with less data it imagines worse. Separately, image noise and code size, to see where the gap closes.\\
 Prior prediction & With tuning images we measure jitter and separation, and \textbf{write down which $r$ should win} before planning. Then we check how often we were right.\\
 Controls & Same model, same tasks, same cap on predictions. The $r$ of \parecido\ is chosen on tuning tasks, different from the test ones.\\
 Main measure & Fraction of tasks whose plan reaches the goal in the real world.\\
@@ -59,6 +64,7 @@ Repetitions & 10 new seeds, different from those of the pilot, and 100 tasks per
 \end{tabularx}}
 \footnotetext{Seed: a number that fixes all the randomness of a run. Repeating with several seeds shows whether the result depends on luck.}
 
+\Needspace{6.5cm}
 \begin{resalte}[cBien]
 \textbf{Criterion set after the pilot and before the experiment.} At each level of jitter we compare \igual\ with the best \parecido\ (chosen on the tuning tasks), subtracting successes on the same tasks and seeds, with a 95\% interval\footnotemark.
 \begin{itemize}

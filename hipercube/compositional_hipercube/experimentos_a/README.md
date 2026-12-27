@@ -22,6 +22,7 @@ El modelo se entrena una vez por semilla y se congela. Todas las reglas usan ese
 | `idea5_curiosidad.py` | Curiosidad que cuenta visitas | A complejo |
 | `idea6_libreta.py` | Valores soñados anotados en una libreta | A complejo |
 | `idea7_partes.py` | Igualdad por partes, con código ya dado | puente |
+| `resumen.py` | Junta las ideas 4, 5 y 6: cuánto gana «igual» según la estabilidad del código | – |
 | `figuras.py` | Dibuja los resultados para el documento, en español e inglés | – |
 
 Para repetir todo: `pip install -r requisitos.txt` y `bash correr_todo.sh`. Cada programa acepta `prueba` para una corrida corta.

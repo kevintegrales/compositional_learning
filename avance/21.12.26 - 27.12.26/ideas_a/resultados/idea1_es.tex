@@ -1,0 +1,4 @@
+Los dos primeros cuadros usan 5 semillas; los otros, 3. \textbf{Reconocer es indispensable}: sin lista de visitados, no se alcanza ninguna de las metas a 8 pasos o más. \textbf{\igual\ y una tolerancia pequeña empatan} cuando el modelo está bien entrenado: 96\,\% en \emph{Llaves} y 90\,\% en \emph{Rompecabezas}. Una tolerancia
+grande funde estados distintos y lo arruina todo.
+
+\textbf{El parecido ayuda cuando el modelo aprendió con pocos datos}: con 6.000 transiciones, tolerar 1 sube el éxito de 67 a 81\,\%, y subió en las tres semillas. \textbf{Con mucho ruido no gana nadie}, al revés de lo que esperábamos: el codificador llega a dar el mismo código a estados distintos, y ninguna regla puede separarlos.

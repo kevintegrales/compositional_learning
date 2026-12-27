@@ -1,0 +1,4 @@
+The first two panels use 5 seeds; the others, 3. \textbf{Recognizing is essential}: without a list of visited states, none of the goals 8 or more steps away is reached. \textbf{\igual\ and a small tolerance tie} when the model is well trained: 96\% in \emph{Keys} and 90\% in \emph{Puzzle}. A large tolerance
+merges different states and ruins everything.
+
+\textbf{Similarity helps when the model learned from little data}: with 6,000 transitions, tolerating 1 raises success from 67 to 81\%, and it rose in all three seeds. \textbf{With a lot of noise nobody wins}, contrary to what we expected: the encoder ends up giving the same code to different states, and no rule can tell them apart.

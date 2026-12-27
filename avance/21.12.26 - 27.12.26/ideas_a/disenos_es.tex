@@ -20,19 +20,24 @@ Novedad, costo y riesgo son un juicio nuestro, hecho antes de los pilotos; no so
 \Needspace{8cm}
 \section{Lo que enseñaron los pilotos}
 Corrimos las siete ideas en pequeño. Más que decir qué regla gana, los pilotos dicen \textbf{cuándo} gana cada una. Todo se entiende con dos medidas del código:
-el \emph{temblor}, cuánto cambia el código de un mismo estado, y la \emph{separación}, cuánto se distinguen los códigos de dos estados distintos.
+el \emph{temblor}, cuánto cambia el código de un mismo estado (por ruido en la foto o por errores del modelo al imaginar), y la \emph{separación}, cuánto se distinguen los códigos de dos estados distintos.
 
 \diagramafijo{d8_hueco}{La tolerancia $r$ debe caber entre el temblor y la separación. Con $r$ a la izquierda del hueco hay fusiones perdidas; a la derecha, fusiones falsas.}
 
-En la idea 1 esto se ve con nitidez. En \emph{Llaves}, la separación mínima es de 3 o 4 pasos de nivel: tolerar 0, 1 o 2 da el mismo éxito (96\,\%), y tolerar 4 lo hunde. En \emph{Rompecabezas}, la separación mínima es 2:
-tolerar 0 o 1 resuelve 90\,\%, y tolerar 2 ya cae a 30\,\%. Las ideas 4, 5 y 6 muestran el otro lado: cuando el temblor crece, \igual\ queda a la izquierda del hueco y pierde.
+En la idea 1 se ven los tres casos posibles:
+\begin{itemize}
+\item \textbf{Hueco amplio y casi sin temblor: empate.} En \emph{Llaves} la separación mínima es de 3 o 4 pasos de nivel; tolerar 0, 1 o 2 da el mismo éxito (96\,\%), y tolerar 4 lo hunde. En \emph{Rompecabezas} la separación mínima es 2; tolerar 0 o 1 resuelve 90\,\%, y tolerar 2 ya cae a 30\,\%.
+\item \textbf{Hueco con algo de temblor: gana una tolerancia pequeña.} Pasa con el modelo que aprendió con pocos datos, que a veces imagina un código casi correcto.
+\item \textbf{Sin hueco: pierden todas.} Con mucho ruido la separación mínima llega a 0, es decir, hay estados distintos con el mismo código.
+\end{itemize}
+Las ideas 4, 5 y 6 muestran un caso intermedio. Allí la separación es de una sola casilla, así que toda tolerancia funde algún estado vecino. Aun así, cuando el código tiembla mucho, tolerar compensa: fundir vecinos cuesta menos que no reconocer casi nada.
 
 \begin{figure}[H]\centering\includegraphics[width=\linewidth]{figuras/resumen_es.pdf}
 \caption{Ventaja de \igual\ sobre \parecido\ (tolerancia 2) en las tres ideas de A complejo. Cada punto compara las dos reglas dentro de la misma semilla; las barras son intervalos del 95\,\% con 5 semillas.}\end{figure}
 
 \textbf{Tres consecuencias para el diseño.}
 \begin{itemize}
-\item \textbf{La pregunta «¿igual o parecido?» necesita una condición.} Con códigos estables, \igual\ y una tolerancia pequeña casi empatan. Lo interesante es cómo cambia la respuesta cuando el código tiembla, así que esa será la variable principal.
+\item \textbf{La pregunta «¿igual o parecido?» necesita una condición.} Sin temblor, \igual\ y una tolerancia pequeña casi empatan. Lo interesante es cómo cambia la respuesta cuando el código tiembla, así que esa será la variable principal.
 \item \textbf{\igual\ tiene una ventaja que no es de puntaje}: no hay que elegir $r$. Una tolerancia mal elegida puede ser tan mala como no reconocer nada.
 \item \textbf{Hay que medir temblor y separación antes de comparar.} Si predicen bien el mejor $r$, tendremos una regla útil para otros modelos, y no solo una tabla de ganadores.
 \end{itemize}
@@ -50,7 +55,7 @@ tolerar 0 o 1 resuelve 90\,\%, y tolerar 2 ya cae a 30\,\%. Las ideas 4, 5 y 6 m
 Modelo & Codificador con redondeo por niveles (FSQ) y dinámica por regresión. Se entrena una vez por semilla\footnotemark\ y se congela.\\
 Mundos & \emph{Llaves} (640 estados) y \emph{Rompecabezas} (181.440 estados), con imágenes ruidosas.\\
 Lo que comparamos & Regla al visitar: \nada, $r=0$, 1, 2 y 4. La regla de la meta queda fija en \igual\ y se cruza aparte (idea 2).\\
-Lo que variamos & \textbf{El temblor}, con cuatro niveles de ruido. Aparte y de a uno, el tamaño del código y la cantidad de datos.\\
+Lo que variamos & \textbf{El temblor}, entrenando el modelo con 3.000, 6.000, 12.000 y 200.000 transiciones: con menos datos imagina peor. Aparte, el ruido de la imagen y el tamaño del código, para ver dónde se cierra el hueco.\\
 Predicción previa & Con imágenes de ajuste medimos temblor y separación, y \textbf{anotamos qué $r$ debería ganar} antes de planificar. Después vemos cuántas veces acertamos.\\
 Controles & Mismo modelo, mismas tareas, mismo tope de predicciones. El $r$ de \parecido\ se elige en tareas de ajuste, distintas de las de prueba.\\
 Medida principal & Fracción de tareas cuyo plan llega a la meta en el mundo real.\\
@@ -59,6 +64,7 @@ Repeticiones & 10 semillas nuevas, distintas de las del piloto, y 100 tareas por
 \end{tabularx}}
 \footnotetext{Semilla: número que fija todo el azar de una corrida. Repetir con varias semillas muestra si el resultado depende de la suerte.}
 
+\Needspace{6.5cm}
 \begin{resalte}[cBien]
 \textbf{Criterio fijado después del piloto y antes del experimento.} En cada nivel de temblor comparamos \igual\ con el mejor \parecido\ (elegido en las tareas de ajuste), restando éxitos en las mismas tareas y semillas, con un intervalo\footnotemark\ del 95\,\%.
 \begin{itemize}

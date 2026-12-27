@@ -89,10 +89,12 @@ def idea1(lang):
         s = pd.concat([pd.read_csv(b), d[d.mundo == "llaves"]])
         s = s[s.meta == "igual"]
         base = s[s.exp == "reglas"]
-        for a, q, t, x in ((ax[2], "ruido", T("Llaves: más ruido", "Keys: more noise", lang), T("ruido de la imagen", "image noise", lang)),
-                           (ax[3], "d", T("Llaves: código más largo", "Keys: longer code", lang), T("casillas del código", "code length", lang))):
+        for a, q, t, x in ((ax[2], "n_trans", T("Llaves: pocos datos", "Keys: little data", lang), T("transiciones vistas", "transitions seen", lang)),
+                           (ax[3], "ruido", T("Llaves: más ruido", "Keys: more noise", lang), T("ruido de la imagen", "image noise", lang))):
             lineas(a, pd.concat([s[s.exp == q], base[base.semilla < 3]]), q, "exito", "visto", REG, lang, cat=True)
             a.set(title=t, xlabel=x)
+            if q == "n_trans":
+                a.set_xticks(range(4), ["3k", "6k", "12k", "200k"])
             pct(a)
     cerrar(fig, 1, lang, *ax[0].get_legend_handles_labels())
 
