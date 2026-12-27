@@ -99,14 +99,14 @@ Toda regla para reconocer estados puede fallar de dos maneras. Aflojar la perill
 De ahí sale nuestra \textbf{hipótesis general}: \igual\ debería convenir cuando los códigos son estables, y \parecido\ cuando el ruido o los errores del modelo los hacen
 variar. No lo damos por cierto: es lo que los experimentos deben confirmar o desmentir.
 
-\subsection*{El tamaño del código manda}
+\subsection*{El tamaño del código puede decidirlo todo}
 Si el código tiene muchas casillas, basta que falle una para que dos estados iguales dejen de coincidir. Hay evidencia directa de esto en el área de exploración: en \emph{\#Exploration},
 un agente que cuenta códigos tiende a mejorar al afinar el código hasta 256 bits y se desploma con 512, cuando casi todo le parece nuevo.
 
 \diagramafijo{tamano}{Izquierda: datos de Tang et al. (2017), suplemento, tabla 5 (Frostbite, 50 millones de pasos). Derecha: cálculo nuestro, $p^n$, suponiendo que las casillas fallan de forma independiente.}
 
 Otro dato en la misma línea: un agente que anotaba lo que veía se reencontró con estados exactamente iguales entre un 10\,\% y un 60\,\% de las veces en cinco juegos de Atari, pero menos de
-un 0,1\,\% en un mundo 3D (Blundell et al., 2016, §4.1 y §4.2). Por eso los dos diseños finales varían el tamaño del código, y la idea 7 busca una salida cuando es grande.
+un 0,1\,\% en un mundo 3D (Blundell et al., 2016, §4.1 y §4.2). Por eso los dos diseños finales varían el tamaño del código, y la idea 7 busca una salida si la igualdad completa deja de aparecer.
 
 \begin{resalte}[id4]
 \textbf{Un aviso para A complejo.} En DreamerV2 el estado no es solo el código discreto $z$: también incluye una memoria continua $h$ con el resumen de lo ocurrido. Dos momentos con el mismo $z$ pueden tener

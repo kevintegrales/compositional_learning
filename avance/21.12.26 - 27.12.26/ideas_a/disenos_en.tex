@@ -40,7 +40,7 @@ tolerating 0 or 1 solves 90\%, and tolerating 2 already drops to 30\%. Ideas 4, 
 \Needspace{7cm}
 \section{The two experiments we propose}
 \subsection*{Simple A: ideas 1 and 2 together}
-\textbf{Question.} In a discrete, deterministic world model, does recognizing states by exact equality solve more goals than recognizing them by similarity, with the same budget?
+\textbf{Question.} When planning with a discrete, deterministic model, when is it better to demand exact equality and when is similarity enough? Can we know before trying, by measuring jitter and separation?
 
 \diagrama[0.97\linewidth]{d8_simple}{The design of Simple A. Everything that goes in is common to the three versions.}
 
@@ -49,20 +49,21 @@ tolerating 0 or 1 solves 90\%, and tolerating 2 already drops to 30\%. Ideas 4, 
 \toprule
 Model & Encoder with rounding by levels (FSQ) and dynamics by regression. It is trained once per seed\footnotemark\ and frozen.\\
 Worlds & \emph{Keys} (640 states) and \emph{Puzzle} (181,440 states), with noisy images.\\
-What we compare & Rule when visiting × rule when arriving: \nada\ (only when visiting), $r=0$, 1, 2 and 4.\\
-What we vary separately & Code size, image noise and amount of data, one at a time. This maps out \emph{where} each rule wins.\\
+What we compare & Rule when visiting: \nada, $r=0$, 1, 2 and 4. The goal rule stays fixed at \igual\ and is crossed separately (idea 2).\\
+What we vary & \textbf{Jitter}, with four levels of noise. Separately and one at a time, code size and amount of data.\\
+Prior prediction & With tuning images we measure jitter and separation, and \textbf{write down which $r$ should win} before planning. Then we check how often we were right.\\
 Controls & Same model, same tasks, same cap on predictions. The $r$ of \parecido\ is chosen on tuning tasks, different from the test ones.\\
 Main measure & Fraction of tasks whose plan reaches the goal in the real world.\\
-Supporting measures & Predictions used, false merges, missed merges, stability of the code.\\
-Repetitions & 10 seeds and 100 tasks per seed, split between near and distant goals.\\\bottomrule
+Supporting measures & Predictions used, false merges, missed merges.\\
+Repetitions & 10 new seeds, different from those of the pilot, and 100 tasks per seed.\\\bottomrule
 \end{tabularx}}
 \footnotetext{Seed: a number that fixes all the randomness of a run. Repeating with several seeds shows whether the result depends on luck.}
 
 \begin{resalte}[cBien]
-\textbf{Criterion set before looking.} We compare \igual\ with the best \parecido\ (chosen on the tuning tasks), subtracting successes on the same tasks and seeds, with a 95\% interval\footnotemark.
+\textbf{Criterion set after the pilot and before the experiment.} At each level of jitter we compare \igual\ with the best \parecido\ (chosen on the tuning tasks), subtracting successes on the same tasks and seeds, with a 95\% interval\footnotemark.
 \begin{itemize}
-\item \textbf{They need to be equal} if the interval lies entirely above $+5$ points.
-\item \textbf{Similarity is better} if it lies entirely below $-5$ points.
+\item \textbf{Demanding equality pays off} if the interval lies entirely above $+5$ points.
+\item \textbf{Similarity pays off} if it lies entirely below $-5$ points.
 \item \textbf{It makes no difference} if it lies entirely between $-5$ and $+5$ points.
 \item \textbf{Not enough to conclude} in any other case, and it is reported as such.
 \end{itemize}
@@ -70,25 +71,27 @@ Repetitions & 10 seeds and 100 tasks per seed, split between near and distant go
 \footnotetext{Confidence interval: a range of values compatible with the data. We compute it by resampling seeds and tasks many times.}
 
 \subsection*{Complex A: idea 4, with idea 6 as a second test}
-\textbf{Question.} When the future involves chance and there is reward, does grouping the sampled outcomes by exact equality lead to better decisions than grouping them by similarity?
+\textbf{Question.} When the future involves chance and there is reward, does the best rule for joining repeated futures change with jitter in the same way as in Simple A?
 
 {\small\sffamily
 \begin{tabularx}{\linewidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.3cm}X@{}}
 \toprule
 Model & Code made of several multiple-choice questions, delivered as ticked options, trained with cross-entropy and sampled when imagining. \textbf{The whole state is discrete}: no continuous memory.\\
-World & \emph{Slippery}: a grid with slips, coins and traps. The amount of chance can be turned up or down.\\
-What we compare & \nada, \igual\ and \parecido\ when grouping outcomes in the tree, all with the same cap on new branches.\\
-What we vary separately & Number of simulations per decision, level of chance and code size.\\
-Main measure & Average real reward per episode, summarized over all simulation budgets.\\
-Supporting measures & Depth of the tree, error in the frequency of each outcome, fraction of codes that correspond to no real state.\\
-Second test & The same frozen model with the dream notebook (idea 6). If both tests agree, the conclusion does not depend on a single algorithm.\\
-Repetitions and criterion & 10 seeds. The same criterion as in Simple A, with a margin of 5\% of the distance between the random agent and the best possible one.\\\bottomrule
+World & \emph{Slippery}: a grid with slips, coins and traps.\\
+Planner & \textbf{Layered map of futures}: it compares each sample with all the states already drawn. Monte Carlo tree search is reported separately, because in the pilot it did not tell the rules apart.\\
+What we compare & \nada, \igual\ and \parecido\ ($r=1,2,4$), with the same samples and the same predictions.\\
+What we vary & \textbf{Jitter}, with the four levels of the pilot (stability near 100, 94, 45 and 11\%). Separately, code size.\\
+Main measure & Reward lost per episode compared with the best possible decision, with 800 predictions.\\
+Supporting measures & False and missed merges, depth, fraction of codes that correspond to no real state.\\
+Second test & The same frozen model with the dream notebook (idea 6) after 10,000 dreams, next to a reference network. If both tests agree, the conclusion does not depend on a single algorithm.\\
+Repetitions and criterion & 10 new seeds. The same criterion as in Simple A, with a margin of 5\% of the distance between the random agent and the best possible one (0.17 of reward).\\\bottomrule
 \end{tabularx}}
 
 \subsection*{In what order}
 \begin{enumerate}
 \item \textbf{Simple A in \emph{Keys}.} There all the states are known and every error can be counted.
-\item \textbf{The map of conditions}: size, noise and data. It is the most useful result, because it says when each rule is better and not just which one won.
-\item \textbf{Complex A with a small code.} If \igual\ does not help even there, there is no point in enlarging it.
-\item \textbf{Complex A with a large code and \emph{equal by parts}} (idea 7), if \igual\ works at small size and switches off as it grows.
+\item \textbf{Simple A in \emph{Puzzle}.} It checks whether the gap rule also holds with 181,440 states.
+\item \textbf{Complex A with the layered map.} If the pattern repeats, the conclusion no longer depends on the world being deterministic.
+\item \textbf{Complex A with the notebook.} It is the most direct link with wake-sleep, together with the day-and-night map of idea 3.
 \end{enumerate}
+Idea 7 remains as an extension: in the pilot, comparing by parts helped, but a network that looks at the same parts generalized better.

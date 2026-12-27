@@ -42,9 +42,9 @@ También hay una razón de fondo para dudar de la igualdad: si cada casilla se s
 
 \begin{experimento}
 \campo{Mundo.}{\emph{Resbalón}: una cuadrícula con monedas y trampas donde a veces el agente resbala y termina en otra casilla.}
-\campo{Qué cambia.}{Cómo se agrupan los resultados sorteados dentro del árbol: \nada, \igual\ o \parecido. Las tres versiones usan el mismo tope de ramas nuevas por nodo, para que \nada\ también pueda profundizar.}
-\campo{Qué medimos.}{Recompensa real según el número de simulaciones; profundidad del árbol; error al estimar la frecuencia de cada resultado.}
-\campo{Qué esperamos.}{Que con pocas simulaciones reconocer resultados importe mucho y que, con muchas, la ventaja se reduzca.}
+\campo{Qué cambia.}{Cómo se agrupan los resultados sorteados dentro del árbol: \nada, \igual\ o \parecido. Las tres versiones sacan la misma cantidad de sorteos y gastan las mismas predicciones.}
+\campo{Qué medimos.}{Recompensa perdida frente a la mejor decisión posible, según las predicciones gastadas; profundidad del árbol; error al estimar la frecuencia de cada resultado.}
+\campo{Qué esperamos.}{Que con pocas predicciones reconocer resultados importe mucho y que, con muchas, la ventaja se reduzca.}
 \campo{Qué nos haría cambiar de idea.}{Que \nada\ iguale a las demás con el mismo presupuesto.}
 \campo{Código.}{\cod{idea4\_arbol.py}}
 \end{experimento}

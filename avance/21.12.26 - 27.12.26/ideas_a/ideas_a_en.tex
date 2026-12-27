@@ -99,14 +99,14 @@ Any rule for recognizing states can fail in two ways. Loosening the knob reduces
 From this comes our \textbf{general hypothesis}: \igual\ should be better when codes are stable, and \parecido\ when noise or model errors make them
 vary. We do not take it for granted: it is what the experiments must confirm or refute.
 
-\subsection*{Code size decides}
+\subsection*{Code size can decide everything}
 If the code has many slots, it only takes one of them to fail for two equal states to stop matching. There is direct evidence of this in the area of exploration: in \emph{\#Exploration},
 an agent that counts codes tends to improve as the code is made finer up to 256 bits, and collapses with 512, when almost everything looks new to it.
 
 \diagramafijo{tamano}{Left: data from Tang et al. (2017), supplement, Table 5 (Frostbite, 50 million steps). Right: our own calculation, $p^n$, assuming that slots fail independently.}
 
 Another data point along the same lines: an agent that wrote down what it saw came across exactly equal states again between 10\% and 60\% of the time in five Atari games, but less than
-0.1\% of the time in a 3D world (Blundell et al., 2016, §4.1 and §4.2). That is why both final designs vary the size of the code, and idea 7 looks for a way out when it is large.
+0.1\% of the time in a 3D world (Blundell et al., 2016, §4.1 and §4.2). That is why both final designs vary the size of the code, and idea 7 looks for a way out if full equality stops showing up.
 
 \begin{resalte}[id4]
 \textbf{A warning for Complex A.} In DreamerV2 the state is not just the discrete code $z$: it also includes a continuous memory $h$ with a summary of what happened. Two moments with the same $z$ can have

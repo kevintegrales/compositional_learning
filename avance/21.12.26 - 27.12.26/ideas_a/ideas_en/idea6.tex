@@ -39,7 +39,7 @@ values down in a notebook}. If two dreams reach the same code, the second one ma
 \diagrama[0.95\linewidth]{d6_sueno}{The notebook during sleep. The rule comes into play every time it is read.}
 
 \begin{experimento}
-\campo{What changes.}{How the value of the dreamed state is read: it is not read (\nada), an identical row (\igual), or the closest row up to distance $r$ (\parecido). As an external reference, a neural critic.}
+\campo{What changes.}{How the value of the dreamed state is read: it is not read (\nada), an identical row (\igual), or the average of the rows up to distance $r$ (\parecido). As an external reference, a neural critic.}
 \campo{What we measure.}{Real reward by number of dreamed steps; fraction of reads that find a row.}
 \campo{What we expect.}{That \igual\ learns faster if the model almost always lands on known states, and that \parecido\ helps when the notebook is nearly empty.}
 \campo{What would change our mind.}{That the neural critic learns just as fast: the notebook would add nothing.}

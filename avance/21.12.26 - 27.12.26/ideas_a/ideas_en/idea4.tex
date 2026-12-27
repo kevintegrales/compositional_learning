@@ -42,9 +42,9 @@ There is also a deeper reason to doubt equality: if each slot is sampled separat
 
 \begin{experimento}
 \campo{World.}{\emph{Slippery}: a grid with coins and traps where the agent sometimes slips and ends up in another cell.}
-\campo{What changes.}{How the sampled outcomes are grouped inside the tree: \nada, \igual\ or \parecido. The three versions use the same cap on new branches per node, so that \nada\ can also go deeper.}
-\campo{What we measure.}{Real reward by number of simulations; depth of the tree; error in estimating the frequency of each outcome.}
-\campo{What we expect.}{That with few simulations recognizing outcomes matters a lot and that, with many, the advantage shrinks.}
+\campo{What changes.}{How the sampled outcomes are grouped inside the tree: \nada, \igual\ or \parecido. The three versions draw the same number of samples and spend the same predictions.}
+\campo{What we measure.}{Reward lost compared with the best possible decision, by number of predictions spent; depth of the tree; error in estimating the frequency of each outcome.}
+\campo{What we expect.}{That with few predictions recognizing outcomes matters a lot and that, with many, the advantage shrinks.}
 \campo{What would change our mind.}{That \nada\ matches the others with the same budget.}
 \campo{Code.}{\cod{idea4\_arbol.py}}
 \end{experimento}

@@ -3,3 +3,6 @@ con códigos estables, \igual\ y \parecido\ con tolerancia 1 o 2 quedan muy cerc
 
 \textbf{Una advertencia importante.} Primero probamos el árbol Monte Carlo clásico y allí las reglas \emph{no} se distinguieron. La diferencia aparece en otro planificador, que agregamos después de ver eso: dibuja
 los futuros capa por capa y compara cada sorteo con \emph{todos} los estados ya dibujados. El experimento definitivo debe confirmarlo con semillas nuevas.
+
+\textbf{El tamaño, por sí solo, no apagó la igualdad.} En una corrida aparte con ruido medio (estabilidad entre 76 y 94\,\%), pasar de 16 a 32 y 64 casillas no empeoró a \igual: perdió 0,49, 0,49 y 0,39. El código que sí falló fue el de 8 casillas, demasiado chico para distinguir
+todos los estados.

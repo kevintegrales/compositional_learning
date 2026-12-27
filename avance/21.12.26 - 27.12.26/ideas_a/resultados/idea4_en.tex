@@ -3,3 +3,6 @@ with stable codes, \igual\ and \parecido\ with tolerance 1 or 2 are very close; 
 
 \textbf{An important warning.} We first tried classic Monte Carlo tree search, and there the rules could \emph{not} be told apart. The difference appears in another planner, which we added after seeing that: it draws
 the futures layer by layer and compares each sample with \emph{all} the states already drawn. The final experiment must confirm it with new seeds.
+
+\textbf{Size alone did not switch equality off.} In a separate run with medium noise (stability between 76 and 94\%), going from 16 to 32 and 64 slots did not hurt \igual: it lost 0.49, 0.49 and 0.39. The code that did fail was the one with 8 slots, too small to tell
+all the states apart.
