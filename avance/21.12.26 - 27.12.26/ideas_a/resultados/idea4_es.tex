@@ -1,0 +1,5 @@
+Cinco semillas; las barras son el error estándar. \textbf{Reconocer sirve}: con el código más estable, \igual\ pierde 0,41 de recompensa y \nada\ pierde 1,29 (con 800 predicciones). \textbf{La mejor tolerancia depende de la estabilidad}:
+con códigos estables, \igual\ y \parecido\ con tolerancia 1 o 2 quedan muy cerca; cuando el código cambia más de la mitad de las veces, \igual\ se queda atrás.
+
+\textbf{Una advertencia importante.} Primero probamos el árbol Monte Carlo clásico y allí las reglas \emph{no} se distinguieron. La diferencia aparece en otro planificador, que agregamos después de ver eso: dibuja
+los futuros capa por capa y compara cada sorteo con \emph{todos} los estados ya dibujados. El experimento definitivo debe confirmarlo con semillas nuevas.

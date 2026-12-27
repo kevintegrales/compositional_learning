@@ -68,7 +68,7 @@ def cerrar(fig, n, lang, h=None, l=None, cols=6):
     else:
         fig.tight_layout(w_pad=1.6)
     SAL.mkdir(parents=True, exist_ok=True)
-    fig.savefig(SAL / (f"resumen_{lang}.pdf" if n == "umen" else f"res_idea{n}_{lang}.pdf"))
+    fig.savefig(SAL / (f"resumen_{lang}.pdf" if n == "umen" else f"res_idea{n}_{lang}.pdf"), transparent=True)
     plt.close(fig)
 
 

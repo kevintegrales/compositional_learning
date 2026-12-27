@@ -1,0 +1,5 @@
+Five seeds; bars show the standard error. \textbf{Recognizing helps}: with the most stable code, \igual\ loses 0.41 of reward and \nada\ loses 1.29 (with 800 predictions). \textbf{The best tolerance depends on stability}:
+with stable codes, \igual\ and \parecido\ with tolerance 1 or 2 are very close; when the code changes more than half of the time, \igual\ falls behind.
+
+\textbf{An important warning.} We first tried classic Monte Carlo tree search, and there the rules could \emph{not} be told apart. The difference appears in another planner, which we added after seeing that: it draws
+the futures layer by layer and compares each sample with \emph{all} the states already drawn. The final experiment must confirm it with new seeds.
