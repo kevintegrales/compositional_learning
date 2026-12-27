@@ -1,6 +1,6 @@
 /* Piezas que comparten todas las páginas: el hilo de capítulos, el dibujo de los códigos y los gráficos de barras. */
 const CAP = [["index", "Inicio", "La portada y el resumen"], ["pregunta", "La pregunta", "Qué cambia cuando un modelo discretiza"], ["busqueda", "La búsqueda", "Cómo reunimos y revisamos los papers"], ["mapa", "El mapa", "64 combinaciones y todo lo que se ha comparado"],
-  ["huecos", "Los huecos", "Dónde casi nadie ha mirado"], ["apuesta", "La apuesta", "¿Iguales o parecidos?"], ["ideas", "Las ideas", "Nueve pruebas y lo que mostraron"], ["proximos", "Lo que viene", "En qué va el modelo y qué falta"]];
+  ["huecos", "Los huecos", "Dónde casi nadie ha mirado"], ["apuesta", "La apuesta", "¿Iguales o parecidos?"], ["ideas", "Las ideas", "Nueve pruebas y lo que mostraron"], ["apunte", "El apunte", "Cada idea explicada desde cero, con sus figuras"], ["proximos", "Lo que viene", "En qué va el modelo y qué falta"]];
 const PZ = [["Capacidad", "¿El código es compacto?", "un código compacto"], ["Geometría", "¿Se entrega como índice, y no como vector?", "entregado como índice"], ["Pérdida", "¿Aprende clasificando?", "aprendido por clasificación"],
   ["Modos", "¿Conserva varias alternativas?", "con varios futuros posibles"], ["Redondeo", "¿Lo que avanza se ajusta a un código válido?", "redondeado en cada paso"], ["Identidad", "¿Comprueba si dos cosas son iguales?", "con comprobación de igualdad"]];
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];

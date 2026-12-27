@@ -1,0 +1,163 @@
+# Propuesta: muchas ideas en paralelo
+
+27 de diciembre de 2026. Cómo trabajar con varios agentes a la vez en un Project de Claude, qué ideas hay y en qué orden conviene tomarlas.
+
+- **Las ideas** están explicadas una por una en la web, página «El apunte» (`web/sitio/apunte.html`). Cada una es un archivo en `web/apunte/`. Aquí solo está el orden y la forma de trabajar.
+- Hoy hay **47**: 9 con resultados y 38 por probar.
+- Todo «vale la pena» es una conjetura nuestra.
+
+## 1. Las ideas y el orden sugerido
+
+**Primero, una corrección de rumbo.** La dirección A casi no usaba sueño-vigilia: la mayoría de sus ideas comparan estados al *planificar*, y eso no es soñar. Al contar qué piezas se usan mientras el sistema duerme, el hueco resultó mayor que el que habíamos marcado (6 de 24 combinaciones; ninguna de las dos puntas de A simple). Por eso proponemos llevar la misma pregunta, ¿igual o parecido?, a la noche. Detalle en `web/apunte/02_sueno_vigilia.md`.
+
+### Ola 1: se puede partir ya, nada depende de nada
+| Idea | Qué es | Por qué primero |
+|---|---|---|
+| **S8** | Completar el mapa del sueño | Dice si el hueco es real. Es lectura, casi sin cómputo |
+| **S1** | ¿Soñar o solo practicar más? | Sin este control, ningún resultado de sueño se sostiene |
+| **S5** | Botar los sueños malos | Barata, con una pista previa a favor |
+| **A10** | Predecir la regla ganadora antes de correr | La que más enseña si resulta |
+| **A11** | Aplazar en vez de descartar | Barata y ataca el error más caro |
+| **C1** | El banco de las seis perillas | Destraba B, C y parte de H |
+
+### Ola 2: con lo que diga la primera
+| Idea | Espera a |
+|---|---|
+| **S9** La misma pregunta, de día y de noche (la candidata a experimento central) | S1, S8 y tu decisión |
+| **S3** ¿Quién debe dormir? · **S2** ¿Qué tan buenos deben ser los sueños? | S1 |
+| **S7** De noche, inventar acciones · **S4** Memoria del sueño | nada; tienen más código nuevo |
+| **A13** Volver a mirar · **A14** Entrenar el código · **A17** De dónde sale el imán · **H2** Clasificar en vez de acercarse | nada; no caben en la primera ola |
+| **B1**, **B3** El mismo código de dos formas, y barajado | mejor con C1, pero pueden partir solas |
+| **C2** El cubo completo | C1 |
+
+### Ola 3: si las anteriores dan motivo
+A12, A15, A16, A18, A21 · B2, B4, B5, B6, B7 · C3, C4, C5, C6 · S6 · H1, H3, H4.
+
+### Al final
+**A19** y **A20**, los experimentos definitivos. Se corren una sola vez, con las semillas reservadas.
+
+**Cuántos a la vez.** Recomiendo de 4 a 6 hilos. Todos gastan del mismo límite de uso de la cuenta, y cada resultado hay que leerlo.
+
+## 2. Quién hace qué
+
+| Papel | Cuántos | Qué hace | Qué no hace |
+|---|---|---|---|
+| **Coordinador** | 1, la conversación principal del Project | Reparte ideas, lleva mensajes entre hilos, junta ramas, mantiene la bitácora y te resume | No corre experimentos |
+| **Hilo de idea** | Uno por idea | El ciclo completo de la sección 3 | No toca archivos de otras ideas |
+| **Escéptico** | 1, distinto del que hizo la idea | Intenta derribar cada resultado antes de que se anuncie | No arregla: devuelve observaciones |
+| **Buscador** | 1, al terminar cada ola | Revisa lo que ya leímos y propone ideas nuevas o mezclas | No agrega más de tres ideas por ola |
+| **Editor del apunte** | 1, al terminar cada ola | Relee la web entera, incluido el contenido que venía del pdf: errores, partes difíciles, figuras que faltan | No cambia resultados ni cifras sin la fuente |
+
+## 3. El ciclo de cada idea
+
+1. **Entender.** Leer su ficha en `web/apunte/`, `01_lo_minimo.md` y `02_sueno_vigilia.md`. Escribir en tres líneas qué decidiría el resultado.
+2. **Buscar en lo que ya conocemos.** Antes de programar, mirar las fuentes de la sección 4. Se anota en `NOTAS.md` qué se encontró y qué no.
+3. **Mejorar la idea.** ¿Hay una versión más simple? ¿Algo de otra idea sirve aquí? ¿Qué control la podría arruinar? Hasta tres variantes; se elige una y se dice por qué.
+4. **Escribir el plan** (`PLAN.md`) **antes de correr**: qué cambia, controles, medida principal, predicción y cuándo se abandona. Se sube a la rama, y esa fecha es la prueba.
+5. **Piloto**, menos de una hora. Sirve para encontrar errores y estimar el tiempo. Se puede cambiar todo, y cada cambio se anota.
+6. **Comparación** con semillas nuevas y sin tocar nada más.
+7. **Revisión del escéptico.** Vuelve a correr una parte y busca una explicación aburrida: más cómputo, más parámetros, un error, suerte.
+8. **Explicarla.** Actualizar su página del apunte: primero fácil y breve, después los paneles con papers, figura y resultados.
+9. **Avisar.** Mensaje corto al coordinador: qué salió, cuánto creerle, a qué otras ideas afecta y qué haría ahora.
+
+Una idea que falla se cierra igual que una que funciona: con su explicación, y con estado `no ayudó`.
+
+## 4. Lo que ya conocemos
+
+| Para saber… | Mirar en `hipercube/compositional_hipercube/` |
+|---|---|
+| Qué hacen los papers cercanos a A | `experimentos_a/fichas_papers/`, `busqueda/direccion_a/fichas_*.jsonl` |
+| Qué dicen los demás papers leídos | `busqueda/lectura/fichas/`, `extraccion/` |
+| Quién ha soñado, con qué y para qué | `sueno_vigilia/fichas/D0.md` a `D8.md`, `sueno_vigilia/extraccion/`, `sueno_vigilia/cruce/` |
+| Qué comparaciones existen | `busqueda/lectura/mapa_aristas.csv`, `comparaciones.csv` |
+| Qué combinaciones se usan y dónde | `busqueda/contextos/cruce.csv`, `rubrica/vertices.csv`, `fichas/<bits>.md` |
+| Qué ya se intentó buscar | `logs/busquedas.md`, `busqueda/direccion_a/consultas.csv` |
+| Cómo se define cada pieza (manda sobre la intuición) | `rubrica/rubrica.md` |
+| Qué resultados propios hay | `experimentos_a/resultados/`, `experimentos_a/README.md` |
+
+Si hace falta un paper nuevo: arXiv, Semantic Scholar u OpenReview. Se agrega con enlace y ubicación de cada cifra. **Lo pendiente más importante:** leer Stochastic MuZero antes de decir que la idea del árbol con azar es nueva.
+
+## 5. Cómo conversan
+
+- **Por el coordinador.** Los hilos le informan y él reenvía lo que le sirve a otro. La documentación de Projects no describe mensajes directos entre hilos, así que no conviene depender de ellos.
+- **Por el repositorio.** En `NOTAS.md`, una sección **«Para otras ideas»**: hallazgos, errores en código común, una mezcla que valdría probar. El coordinador la lee al juntar cada rama.
+- **Desacuerdos.** Si dos hilos llegan a conclusiones opuestas, el coordinador pide a cada uno la prueba que haría cambiar de idea al otro, y se corre la más barata.
+
+## 6. Cuándo preguntarte
+
+**Sí, y esperar la respuesta:**
+- cambiar la pregunta de una idea o abandonar una de promesa 3;
+- pasar algo al experimento definitivo o usar las semillas reservadas;
+- correr más de 8 horas;
+- una duda de criterio que la rúbrica no resuelve;
+- dos caminos razonables que llevan a trabajos distintos.
+
+**No:** detalles de programación, valores por defecto, orden interno del trabajo. Se decide, se anota y se sigue.
+
+**Cómo:** una pregunta por vez, en palabras simples, con las opciones, qué recomienda el agente y qué hará mientras espera. Además se escribe en `consulta:` de la ficha, para que aparezca en la web.
+
+**Cómo explicarte una idea:** igual que en el apunte. Una situación concreta, qué problema muestra, qué se probó, qué salió, cuánto creerle. Si aparece un término nuevo, se explica ahí mismo.
+
+**Al terminar cada ola**, el coordinador te entrega una página: las tres ideas más fructíferas y por qué, qué las derribaría, las que se cierran, y las decisiones que te tocan.
+
+## 7. Reglas para poder creer los resultados
+
+Con casi 40 ideas, alguna ganará por suerte. Por eso:
+
+1. **Semillas.** 0–4 y 10–17 ya se usaron. Para ajustar: 0–4. Para comparar: 20–29. **Reservadas para el final: 100–109. Nadie las usa sin permiso del autor.**
+2. **Mismo trato.** Mismo modelo, mismas tareas y mismo presupuesto para todas las versiones. Si una hace más esfuerzo, hay un control que hace el mismo.
+3. **Sueños.** Todo resultado de sueño se compara con repasar lo vivido usando el mismo esfuerzo.
+4. **Se informa la diferencia dentro de la misma semilla**, con su intervalo del 95 %. Un intervalo que apenas excluye el cero no declara ganadora a una regla.
+5. **Se cuenta cuántas cosas se probaron**, también las que no funcionaron.
+6. **Tres escalones:** piloto, comparación y confirmada. Solo lo confirmado se escribe como resultado.
+7. **Nunca se inventa** una cifra ni una referencia. «No lo encontramos» no es «no existe».
+
+## 8. Dónde va cada cosa
+
+```
+hipercube/compositional_hipercube/experimentos/<ID>/
+    PLAN.md        antes de correr
+    NOTAS.md       qué se buscó, qué se cambió, «Para otras ideas»
+    *.py           código propio; importa de experimentos_a/ sin modificarlo
+    resultados/    CSV con una fila por semilla y condición
+web/apunte/<ID>.md                 la explicación
+web/sitio/figuras/<ID>_*.svg       sus figuras
+```
+
+- Cada hilo trabaja en su rama, que parte de `main`, y edita **solo** sus carpetas y su ficha.
+- `experimentos_a/` está congelado. Si tiene un error, se avisa al coordinador: lo arregla uno solo.
+- Solo el coordinador sube `web/sitio/datos/` y `avance/bitacora/datos.js`, con `python3 web/generar.py`.
+- Los modelos entrenados no se suben. Si pesan poco y otro los necesita, se sube el comando que los rehace.
+- `diez_clave.csv` no se abre ni se cita: el autor aún no clasifica esos diez papers.
+
+**Máquina.** Cada sesión en la nube tiene la suya, de unos 4 núcleos y 16 GB según la documentación. Se apaga si queda quieta, así que las corridas largas guardan resultados por partes y se retoman. Para instalar: `pip install -r hipercube/compositional_hipercube/experimentos_a/requisitos.txt`.
+
+## 9. Para partir
+
+**Al crear el Project:** agregar este repositorio y revisar que la aplicación de Claude para GitHub esté instalada en él. Los hilos parten de `main` y leen solos el `CLAUDE.md` de la raíz.
+
+**Instrucciones del Project (para pegar):**
+
+> Investigamos cuándo le conviene a un agente tratar dos estados como el mismo, y si eso importa más al vivir, al soñar o al decidir. Lee `PROPUESTA.md` completo antes de repartir trabajo y sigue su ciclo, sus reglas y su forma de consultar. Responde en español, breve y sin jerga. Explícame cada idea como en el apunte: primero en pocas palabras, después el detalle. Cada hilo toma una sola idea y edita solo sus archivos. Cuando el escéptico apruebe una rama, muéstrame un resumen y pídeme permiso antes de juntarla con `main`.
+
+**Primer mensaje al coordinador:**
+
+> Lee `PROPUESTA.md` y `web/apunte/02_sueno_vigilia.md`. Abre un hilo para cada idea de la ola 1 y uno para el escéptico. Antes de partir, dime en una línea por idea qué vamos a saber cuando termine. Después muéstrame las consultas que estén abiertas.
+
+**Mensaje para un hilo de idea:**
+
+> Toma la idea <ID>. Lee `PROPUESTA.md` y `web/apunte/<ID>.md`, y sigue el ciclo de la sección 3. Primero entrégame `PLAN.md` y lo que encontraste en lo que ya conocemos. No corras la comparación hasta que el plan esté en tu rama.
+
+**Mensaje para el escéptico:**
+
+> Revisa la idea <ID> como si quisieras demostrar que está mal. Comprueba que el plan es anterior a los resultados, que los controles hacen el mismo esfuerzo y que las cifras del apunte salen de los CSV. Repite una parte. Termina con: se sostiene, se sostiene con reservas o no se sostiene, y por qué.
+
+**Mensaje para el buscador y el editor:**
+
+> Terminó la ola <N>. Buscador: revisa las secciones «Para otras ideas» y las fuentes de la sección 4, y propón hasta tres ideas o mezclas nuevas con `web/apunte/PLANTILLA.md`. Editor: relee toda la web como alguien que llega por primera vez, marca lo que no se entiende, comprueba las cifras contra su fuente y propone cambios.
+
+## 10. Decisiones que esperan por ti
+
+1. ¿Ponemos sueño-vigilia en el centro del experimento definitivo (S9)? Lo recomendamos.
+2. ¿Qué reglas llegan al final? Proponemos «igual», tolerar 1 corrigiendo también la meta, la tolerancia automática y, solo sin azar, la siesta con el imán.
+3. Clasificar los diez papers de `avance/21.12.26 - 27.12.26/revision_10_papers.md`.

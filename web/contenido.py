@@ -76,6 +76,7 @@ PASOS = {
     ],
     "pasos": [
         {"id": "idea8", "t": "Terminar la comparación de A simple", "d": "Faltan las últimas corridas de la idea 8. Con ella tendremos el orden final de las reglas nuevas.", "g": 1, "q": "Solo cómputo"},
+        {"id": "ola1", "t": "Probar muchas ideas en paralelo", "d": "Hay 38 ideas por probar. La primera tanda son seis, y tres tratan de sueño-vigilia: comprobar si el hueco del sueño es real, comparar soñar con practicar lo mismo sin soñar y botar los sueños malos.", "g": 2, "q": "Varios agentes a la vez"},
         {"id": "regla", "t": "Elegir las reglas finalistas", "d": "Quedarse con pocas. Las candidatas son igual, tolerar 1 corrigiendo también la meta, la tolerancia automática y, solo sin azar, la siesta con el imán. Menos comparaciones hacen más confiable el resultado.", "g": 1, "q": "Una decisión nuestra"},
         {"id": "leer", "t": "Cerrar las lecturas pendientes", "d": "Leer Stochastic MuZero, que es cercano a la versión con azar, y completar la revisión humana de diez papers.", "g": 2, "q": "Lectura humana"},
         {"id": "plan", "t": "Fijar el plan definitivo", "d": "Dejar por escrito el método, la medida principal y el criterio para decidir, antes de ver un resultado nuevo.", "g": 1, "q": "Depende de las finalistas"},

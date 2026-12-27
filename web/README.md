@@ -1,6 +1,6 @@
 # Web de la investigación
 
-Sitio estático en `sitio/`: ocho páginas que siguen un solo hilo. No necesita compilación ni dependencias; para verlo basta abrir `sitio/index.html`.
+Sitio estático en `sitio/`: nueve páginas que siguen un solo hilo. No necesita compilación ni dependencias; para verlo basta abrir `sitio/index.html`.
 
 | Página | Qué muestra |
 |---|---|
@@ -11,7 +11,14 @@ Sitio estático en `sitio/`: ocho páginas que siguen un solo hilo. No necesita 
 | `huecos.html` | Combinaciones poco exploradas por dominio, con las prometedoras marcadas |
 | `apuesta.html` | La dirección A |
 | `ideas.html` | Las nueve ideas y sus resultados |
+| `apunte.html` | Cada idea explicada desde cero, con figuras y paneles que se abren |
 | `proximos.html` | Progreso del modelo, próximos pasos y decisiones |
+
+## Ampliar el apunte
+
+Cada idea es un archivo de texto en `apunte/`. Cómo escribirlas: [`apunte/LEEME.md`](apunte/LEEME.md). `python3 web/generar_apunte.py revisar` comprueba que estén bien.
+
+La página reúne el documento `avance/21.12.26 - 27.12.26/ideas_a/ideas_a_es.pdf`, con todas sus figuras, y las ideas posteriores. Desde ahora se amplía aquí; el pdf queda como estaba.
 
 ## Actualizar los datos
 

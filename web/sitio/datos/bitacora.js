@@ -1,7 +1,7 @@
 // Bitácora del modelo. Para actualizar la página basta cambiar este archivo.
 const DATOS = {
-  actualizado: "2026-12-27T20:20:00Z",
-  ahora: "Terminaron las pruebas de reglas nuevas. Toca elegir cuáles pasan al experimento definitivo.",
+  actualizado: "2026-12-27T21:10:00Z",
+  ahora: "Hay 38 ideas nuevas listas para probar en paralelo. Toca decidir si sueño-vigilia pasa al centro del experimento.",
   pasos: [
     ["Pregunta", "listo", "Revisamos papers hasta encontrar qué falta por medir."],
     ["Diseño", "listo", "Una perilla decide cuándo dos estados son «el mismo»."],
@@ -28,6 +28,9 @@ const DATOS = {
   ],
   // [fecha, decisión, por qué, "vigente" | "cambiada" | "abierta"]
   decisiones: [
+    ["2026-12-27", "¿Ponemos sueño-vigilia en el centro del experimento definitivo?", "La mayoría de las ideas de A planifican, y planificar no es soñar. Al contar qué piezas se usan durante el sueño, aparecen solo 6 de 24 combinaciones. Lo recomendamos.", "abierta"],
+    ["2026-12-27", "Probar muchas ideas en paralelo con varios agentes", "Cada idea tiene su archivo, su plan escrito antes de correr y una revisión aparte. Las semillas 100 a 109 quedan reservadas para el final.", "vigente"],
+    ["2026-12-27", "Seguir el apunte en la web y no en el pdf", "Así cada idea se amplía sin rehacer el documento: primero en pocas palabras y después el detalle.", "vigente"],
     ["2026-12-27", "¿Qué reglas pasan al experimento definitivo?", "Ninguna gana con azar y sin azar. Proponemos igual, tolerar 1 corrigiendo la meta, la tolerancia automática y, solo sin azar, la siesta con el imán.", "abierta"],
     ["2026-12-27", "¿Dejamos fuera el voto de tres y mirar las consecuencias?", "Lo proponemos: el voto no compensa correr tres modelos, y mirar las consecuencias quedó un poco por debajo de «igual».", "abierta"],
     ["2026-12-27", "Dejar por escrito cómo elegiremos la mejor idea, antes de correr", "Las reglas quedaron fijas tras el ajuste. Cada una se compara con «igual» y con la mejor tolerancia fija, que es la rival más dura.", "vigente"],

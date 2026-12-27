@@ -19,6 +19,7 @@ B, U = H / "busqueda", H / "auditoria" / "hipercubos" / "orig_union_completo"
 A, RES = B / "direccion_a", H / "experimentos_a" / "resultados"
 SAL = AQUI / "sitio" / "datos"
 sys.path[:0] = [str(B), str(AQUI)]
+import generar_apunte  # noqa: E402
 from contenido import APUESTAS, IDEAS, NOTAS_HUECO, PASOS  # noqa: E402
 from cruce_contextos import MISMO  # noqa: E402
 from mapa_ampliado import correcciones, jl  # noqa: E402
@@ -155,7 +156,7 @@ def mapa():
             if fin and "?" not in fin and not (sigue and "?" not in crudo):
                 uso(k, fin, 4, "p", "r" if k in rev[fin] else "p", g)
     for b, ks in rev.items():      # confirmados por la segunda revisión que no estaban en las fichas con ese código
-        for k in ks:
+        for k in sorted(ks):
             if (k, b, False) not in X and k in idx:
                 uso(k, b, 4, "r")
             elif k in idx and X[(k, b, False)][5] == "p":
@@ -188,7 +189,7 @@ def mapa():
 
     for r in contr:
         if r["eje"] == "piezas" and r["dist_min"] in "01" and int(r["dist_max"]) >= 1:
-            for ar in candidatas(r["bits_a"], r["bits_b"]):
+            for ar in sorted(candidatas(r["bits_a"], r["bits_b"])):
                 comp(r["paper_id"], ar, P[idx[r["paper_id"]]]["e"], int(r["limpia"] == "sí"), grupo(r["locus"]), r, r["bits_a"], r["bits_b"], r["resultado"], r["metrica"], r["valor_a"], r["valor_b"],
                      r["contexto_a"], r["contexto_b"], r["ubicacion"], r["confusores"])
     hechas = set()
@@ -198,7 +199,7 @@ def mapa():
         comp(k, arista(j["bits_a"], j["bits_b"]), 4, 1, grupo(q["locus_a"]), q, j["bits_a"], j["bits_b"], j["resultado"], q["metrica"], q["valor_a"], q["valor_b"], q["a"], q["b"], j["ubicacion"], "")
     for r in leer(B / "lectura" / "comparaciones.csv"):
         if (r["clave"], r["bits_a"], r["bits_b"]) not in hechas and r["clave"] in idx and not P[idx[r["clave"]]]["o"]:
-            for ar in candidatas(r["bits_a"], r["bits_b"]):
+            for ar in sorted(candidatas(r["bits_a"], r["bits_b"])):
                 comp(r["clave"], ar, P[idx[r["clave"]]]["e"], 0, grupo(r["locus"]), r, r["bits_a"], r["bits_b"], r["resultado"], r["metrica"], r["valor_a"], r["valor_b"], r["desc_a"], r["desc_b"], r["ubicacion"], r["confusores"])
     finales = {k for k, v in E.items() if any(c[2] for c in v)}
     esperadas = {r["arista"] for r in leer(B / "lectura" / "mapa_aristas.csv")}
@@ -313,6 +314,8 @@ def main():
     SAL.mkdir(parents=True, exist_ok=True)
     r = {**mapa(), **huecos(), "fecha": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
     ideas()
+    if not generar_apunte.main():
+        sys.exit(1)
     shutil.copy(RAIZ / "avance" / "bitacora" / "datos.js", SAL / "bitacora.js")
     guardar("pasos.js", "PASOS", PASOS)
     guardar("resumen.js", "RESUMEN", r)

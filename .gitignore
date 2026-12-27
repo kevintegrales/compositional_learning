@@ -14,3 +14,6 @@ Week 10/epub/libro.html
 *.out
 *.run.xml
 *.toc
+
+# Python
+__pycache__/
