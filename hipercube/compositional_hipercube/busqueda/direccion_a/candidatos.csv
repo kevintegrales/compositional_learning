@@ -1,0 +1,703 @@
+s2,arxiv,titulo,vias
+0046968c2f9364612adf4d46b4d7c4cbda4e89ed,2611.28078,Adversarial Attacks Expose Path-Dependent Failures in Discrete Medical Image Tokenizers,pendiente
+0059b0a3692e9a8978146537806a365539ba8260,,On Chip Fast Cluster Convergence and Reduced Complexity Scheme for Vector Quantizers,F5
+00a4b940d6e994c1e2301a61a673bd47729e76fe,2609.38169,STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization,F4
+00c367427d9135209d84008e6cb5e90f0adba881,2304.09116,NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers,pendiente
+00f43d099eef2c036b0043bc9a2865b157ecb2ed,2404.07934,Goal Recognition via Linear Programming,Latplan:citations
+012bb91110bd5fc95f64d32e3addc2d54e7cead3,,Vector quantization of wavelet coefficients for super-high-definition image,F5
+0176403044d7bd74f3cea3cf0a27f85a0855a59b,2505.12404,Hyperbolic Residual Quantization: Discrete Representations for Data with Latent Hierarchies,pendiente
+01bc9970cdceafe7a81fcd9acc95b82d6666c502,2105.14074,Learning Neuro-Symbolic Relational Transition Models for Bilevel Planning,Latplan:citations;STRIPS-WM:references
+01dc0b3f735caf8fe0a9d2160158e9aee7b83eae,,Probabilistic Geometry-based Manifold Calibration for Robust Point-Cloud Representation Learning,pendiente
+0202b127a65974a73cd3fe71949aa9477648f0a7,2610.04651,GS-Codec: A Gaussian-Splatting Bottleneck for Neural Audio Coding,pendiente
+02be98339098fe370906ede76ae74eba6f71b308,,Adaptive AV2 In-loop Filtering via Guided Neural Model with Vectorized Quantization,pendiente
+02ea85d38f3c35187b9a4153864827f3eaadabeb,2611.29395,BQDNA: Multi-Head Binary Spherical Quantization for Genomic Sequence Modeling,pendiente
+02fb5dccae0391d7ccc68580f97492d0bc57c5b7,,End-to-end action model learning from demonstration in collaborative robotics,Latplan:citations
+0367b1f4541e5e603539548d5801c062a7f25d96,,Learning Discrete World Models for Heuristic Search,Latplan:citations
+048177052b3a272ca15fb2344149501c57b986c6,,A Step Towards Global Counterfactual Explanations: Approximating the Feature Space Through Hierarchical Division and Graph Search,F1
+049b6e2c053d289c6e9f15cd9562836cdeece2c2,2306.08121,Better Generalization with Semantic IDs: A Case Study in Ranking for Recommendations,pendiente
+04f2fe450d61b903809742f405896ddae36e2d5e,,An integrated circuit design for pruned tree-search vector quantization encoding with an off-chip controller,F5
+04f6578eb504155b12a896d9d66b1fc4a3f03231,2007.00717,Adaptive Discretization for Model-Based Reinforcement Learning,F3
+0503aea10be5711fde5ef21260ff6da7b96aa0ec,,Tabu search exploration for on-policy reinforcement learning,pendiente
+0529d32254a10195ab45e3f04e823113b284c074,2106.05387,Eye of the Beholder: Improved Relation Generalization for Text-based Reinforcement Learning Agents,Latplan:citations
+0539535989147bc7033f4a34931c7b8e17f1c650,1712.01208,The Case for Learned Index Structures,F2
+056b7cf2db7672d39200bc399f87f06e02163d51,1911.05071,Experience-Embedded Visual Foresight,STRIPS-WM:references
+059c6f5f41700418fcfc3561c76ec64045f6ccb2,,Library learning for structured object concepts,pendiente
+05a1216f1c7edc01c1afdd3d26686e3b7c4f9ba9,,NetGlyph: Representation Learning to generate Network Traffic with Transformers,pendiente
+05aa215a67640678e03ac583a8b5657d4ace2006,,Advances in Cognitive Systems,Latplan:references
+05c9d5c180521c59068093018b6876033568901c,,Unsupervised learning of object affordances for planning in a mobile manipulation platform,pendiente
+06977d818c40e670c72226f4a3872827acb8d2f0,,Genome classification with deep learning using heuristic algorithms for hyper-parameter optimization,pendiente
+06d8d9c01e94f460ab93e0b148d8b9a973c45237,,G ROUNDING P LANNABLE L IFTED A CTION M ODELS FOR V ISUALLY G ROUNDED L OGICAL P REDICATES,Latplan:citations
+06fb4000ba03b09f43d5505bede9855bbf1b15c8,,Using Self-Attention LSTMs to Enhance Observations in Goal Recognition,Latplan:citations
+0767c2e1c4148fbb18103aa3ae15e5949aed5e46,,Automated Planning: Theory and Practice,STRIPS-WM:references
+082545b27c7205bb2306c79fac3eb38fa7b6fecd,,One-vs-One classification for deep neural networks,pendiente
+08cb018b8af6261bd2c13955fb03d867cb092c82,,The Symbol Grounding Problem Has Been Solved : Or Maybe Not ?,Latplan:references
+090517637edd8291d7839786375e8aae7a594ec2,,Sadroid: A Deep Classification Model For Android Malware Detection Based On Semantic Analysis,pendiente
+097c71968b5eaacec908f4d1ce1137a53dca8bdc,1909.05546,Learning First-Order Symbolic Representations for Planning from the Structure of the State Space,Latplan:citations;STRIPS-WM:references
+099a19ded8fa29c0b094587e1690b4750c9300b5,2208.07737,Learning Efficient Abstract Planning Models that Choose What to Predict,Latplan:citations
+09dd4dfa8d8e934746f20f887d3e19cb7f8ed0a2,,Graphzero Agent: Monte Carlo Graph Search as Reasoning-As-A-Service for General Agentic Systems,pendiente
+0a1355e822c8305b5ad7fccfa262b363ae8ac962,,Adaptive Bitrate Quantization Scheme Without Codebook for Learned Image Compression,pendiente
+0ab3f612db15a5a986d731283ca52e08058c9c44,2206.10680,Learning Neuro-Symbolic Skills for Bilevel Planning,STRIPS-WM:references
+0b694e8e7f36f0d3ba7183d5babadb31ae220067,,Learning to Act for Perceiving in Partially Unknown Environments,Latplan:citations
+0b8ef454e35c9fb6c3c6050d2d79e295ff2a7ac7,,Count-Based Exploration via Embedded State Space for Deep Reinforcement Learning,pendiente
+0c5f9f85015819473870bd73e51f4bd7b9070fe8,2602.04215,OAT: Ordered Action Tokenization,pendiente
+0ce18a17b57eff8f69fd41c0f7c821b3c8ac7fd3,,LatRec+: Learning-based Goal Recognition in Latent Space,Latplan:citations
+0dc17b935fff3ad7fbbd0b50f24716fc5558d7fe,1808.05249,LSTM-Based Goal Recognition in Latent Space,Latplan:citations
+0e00df5915c1c58d01c1e0f81b6045cf9f64aaf3,2406.15132,Younger: The First Dataset for Artificial Intelligence-Generated Neural Network Architecture,F1
+0eca090aebd6b5867c523e04df2b6347ee824eab,1905.04411,Learning Robotic Manipulation through Visual Planning and Acting,Latplan:citations
+0f2f7a191334d6883ad24fed1f123dec4015d12f,2310.13576,Tree Search in DAG Space with Model-based Reinforcement Learning for Causal Discovery,F1
+0f4d6a16c2d8bae0af2be4c41044acbe55f95809,,Improving Adversarial Robustness of DNNs via Margin-Based Label Encoding,pendiente
+0ff7de37890c9c6b64f0815b15a1a56e6e7e6790,1908.09800,Learning Action Models from Disordered and Noisy Plan Traces,Latplan:citations
+10555df8f6126cec1da0013454f39e895c69d665,,Parameter Adaptive Contrastive Hashing for multimedia retrieval,pendiente
+10816bd6fa3eed4a1862eeb32ba7fe989ad9ffa4,,Planning and learning to perceive in partially unknown environments,Latplan:citations
+10bc377509b542d55eac209c4b4529e82c1121f1,2211.15666,Learning Visual Planning Models from Partially Observed Images,Latplan:citations
+10d85561e4aafc516d10064f30dff05b41f70afe,,[Et al].,Latplan:references
+11316519c9e9ae2952da534442f83cb876586f88,,Neurosolver: Neuromorphic General Problem Solver,Latplan:references
+11efcae035cd070928f2d9435ea67c2b1bde596b,2612.12052,Implicit-Euler Value Iteration: Long-Horizon Planning via Stable Integration of the Bellman Residual Flow,F3
+121e87c3c8b2da37c7799080b531048fa08c2986,1903.01153,Learning STRIPS Action Models with Classical Planning,Latplan:citations
+128156830ca4860644b6c471cfeb038aaa36a4ca,,Artificial Intelligence and Machine Learning for Autonomous Agents that Learn to Plan and Operate in Unpredictable Dynamic Environments,F3
+1296d02c4e0fcc58b84676082721707a5dea3c18,,Online Collective Matrix Factorization Hashing for Large-Scale Cross-Media Retrieval,F2
+12d7ee59ef73e711393dc0400545bbeb4d6e8868,,Flexible Abstraction Heuristics for Optimal Sequential Planning,Latplan:references
+13907fdb40d572773c73b61b44de27aecd92a337,2610.04767,Flow Policies as Actions of Skill-Level World Models: Learned and Symbolic Abstractions for Long-Horizon Planning,pendiente
+13bac2ea3da158e357bb1ce247208d789d27a4a6,2605.26089,Channel-wise Vector Quantization,pendiente
+13f352f3ffcbeb0f0e21c072dd1d5ba11fdb2ce3,,Efficient Sparse Representation for Learning With High-Dimensional Data,pendiente
+143ad7cb2a5ea9e48a6c201f3cbd3192353be96d,,World-Simulation as Pre-training for Scalable Dense Perception in Autonomous Driving,pendiente
+1513edd39515e2865888e49d53d70dd9ced38bed,,DeepSAT: An EDA-Driven Learning Framework for SAT,F1
+1533e7bfc4342fb7d9bde3567d921f2b5b63d4c1,,LCC-SL: Learning-Centric Compression for Communication-Efficient Split Learning,pendiente
+154fe9eba41c43f43ed2e41cac3f5959dc358fb7,,Taxonomy Construction of Unseen Domains via Graph-based Cross-Domain Knowledge Transfer,F1
+15b12b7a3eca672d407976abcf8d8b641fe8a25f,2210.01426,Continuous Monte Carlo Graph Search,F1
+15e93695d5485c6a9d989e00552ebf3353e4198a,,Automatic Cross-domain Task Plan Transfer by Caching Abstract Skills,Latplan:citations
+1613455d5f51d2951500e6f699071eed06484bae,1801.03354,Planning with Pixels in (Almost) Real Time,Latplan:citations
+162d958ff885f1462aeda91cd72582323fd6a1f4,,Gradient-based learning applied to document recognition,Latplan:references
+1635e0450dd0e24036314a228df75bfbd611919d,2610.04445,World Requirement Model: Learning Requirement-Change Consequences from Typed Artifact Graphs,F2
+179fb364b40591d8c23d8b5cb41db5400cc6e138,,Deep Learning- based Network Intrusion Detection System,pendiente
+181214fd7dff29b086c78fdc7af50fb84cf4a310,,Relationship between Literature & Politics in Selected Malay Novels,F1
+19109674f776ecaeafa4986b984c0b09dba319c6,2203.02583,Online Learning of Reusable Abstract Models for Object Goal Navigation,Latplan:citations
+19222fd6ba454e38a999c8c67c1296e86ac62186,,Latent Spatiotemporal Video Diffusion Transformer Under Sora AI Limits (Object Permanence Violation Rate),F2
+1931f9bedc86c20914512e032f1cd4ebd8aac357,,A common framework for learning causality,Latplan:citations
+1a3363093623d9979b65bc850290f5dc6e5fb4dd,,International Conference on Automated Planning and Scheduling (ICAPS 2004),Latplan:references
+1a42134ea9d5ac1bb230e8b09dd9b0bc7fbc33b2,2203.09634,Predicate Invention for Bilevel Planning,Latplan:citations
+1ac83930462d98e869ebbf8dcbdd2a7430da6e81,2603.07039,Self-Supervised Multi-Modal World Model with 4D Space-Time Embedding,F2
+1ace122b05d2874fc018a7f91519330ce912e4de,1907.08352,Representation Learning for Classical Planning from Partially Observed Traces,Latplan:citations
+1be0ada1533d76caa7740a84c5859e5d0b17ce77,2508.11836,Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video,F3
+1c2798c03a118a0624262581a5638e6c57eaf452,,"Trust, but verify: model-based exploration in sparse reward environments",F1
+1c8b9e72bf66c81c857b9faa948a14276fda08ae,1607.08181,Psychologically inspired planning method for smart relocation task,F1
+1cbeb69f21d1881fd9975ae98fa4cdd27a707bb2,,Learning Protein Structure Representations through Joint-Embedding Prediction,pendiente
+1d3b4bd9b04c83c8ff7e75bc951b98d263f05bd1,2406.14294,DASB - Discrete Audio and Speech Benchmark,pendiente
+1d844bb8b556a795115144e0264b44d7f68b841a,,Learning classifiers from only positive and unlabeled data,Latplan:references
+1da237446e7c7ae415f1fa53f522ec61d7627f39,2402.11871,From Real World to Logic and Back: Learning Generalizable Relational Concepts For Long Horizon Robot Planning,STRIPS-WM:references
+1e4c1dd2e48ebabc5933aeb2be901258e41192bb,2605.03782,What You Think is What You See: Driving Exploration in VLM Agents via Visual-Linguistic Curiosity,F1
+1f675e8ffb9b669b0f5aeb5ae5bcb292f49d90f0,,Stacked Deep Learning Ensemble Framework for IoT Network Intrusion Detection,pendiente
+20a1afa80ba1ecc069e389b1e36904a7017834a5,,Document vector representations for feature extraction in multi-stage document ranking,F2
+21aa677729947a63903bc01b5f196ee69eb60863,,Active Learning of Symbolic Automata for Reactive Programs via Dynamic Symbolic Mapper,F3
+221aa3be55a4ead8fc2aa83b12aac370bfba72f5,,A Formal Basis for the Heuristic Determination of Minimum Cost Paths,Latplan:references
+225ab689f41cef1dc18237ef5dab059a49950abf,1705.05363,Curiosity-Driven Exploration by Self-Supervised Prediction,STRIPS-WM:references
+22c4390edb6cf6532eaf9362f2d13a219f95694f,2106.07487,pix2rule: End-to-end Neuro-symbolic Rule Learning,Latplan:citations
+22fd82b0fd5a7a4d0348b73dec7b4b6f256325db,,Detecting Changes in Loop Behavior for Active Learning,F3
+23400ea8f828584be1bc38cfa17abe5e198527a7,2502.13006,"Integrating Reinforcement Learning, Action Model Learning, and Numeric Planning for Tackling Complex Tasks",Latplan:citations
+2390f86c6cb070e9d4116f670b9064ff8815ff19,2606.09936,"One Lens, Many Worlds : A Capability-Typed Interface for World-Model Interpretability",F4
+23ae8ec521f15c2be14169de766bf6940df51ad4,,Modeling Modbus TCP for intrusion detection,F3
+23d29d67af61dfdad2a5708d1e5505b2bd542cef,,VCSAP: Online reinforcement learning exploration method based on visitation count of state-action pairs,pendiente
+245bc5360f15a5eab5bb37fe297158eb6af7fe41,,Autochemistry: A New Research Paradigm Based on Artificial Intelligence and Big Data,Latplan:citations
+257150acc04b95ac610ace827e930c007f261920,,Privacy-Conscious Cross-Payer Identity Resolution at Scale: Bloom Filter Encoding and Distributed Graph Clustering,F2
+258ff5ca0e26eff922d87f1d9b98bef547130644,,Towards optimal path computation in a simplicial complex,F5
+25b7fb36889d13360069f41a88195ae8d44f5366,,Rethinking Sleep Staging: Tapping the Potential of Novel Label Encoding Beyond Network Designs,pendiente
+25bc06b508b2c63b9faf77881e528530b147b988,2206.14176,DayDreamer: World Models for Physical Robot Learning,STRIPS-WM:references
+2652ef7d60ef3fe83200066ab07db20d5a7f14be,2605.02603,Counterfactual Reasoning in Automated Planning,Latplan:citations
+268b8f10a45e71f63daab6403bb453da31ae28a7,,Melting of Peridotite to 140 Gigapascals,Latplan:references
+26b7b0ebe0e489d84120dab733726b7842ea6cb3,,LITS: An Optimized Learned Index for Strings,F2
+2788d8e272f4cc77dd21eb091df4aee9e26e34d7,1910.02227,Making sense of sensory input,Latplan:citations
+278c713959aa19194beb27930b947c91d392809c,2407.11556,LITS: An Optimized Learned Index for Strings (An Extended Version),F2
+27aa6cb033202eb19624a646a89f4d9f9a1ac368,,Network search,F1
+2894584f72e738979977b59ad56c21846aa27e38,,Action Model Learning from Noisy Traces: a Probabilistic Approach,Latplan:citations
+29232ff5aa884ea0f1bcda7c32e23ccd1dd6f7c0,1411.0030,A* Sampling,Latplan:references
+295672ca7e19be9fc06baf3745c4a6a4f15bcf83,2401.01123,Symbolic Manipulation Planning With Discovered Object and Relational Predicates,Latplan:citations
+29ce6382a3d42f05d2a52c30fad671b2745568db,,Correction to: Extracting automata from recurrent neural networks using queries and counterexamples (extended version),pendiente
+29e944711a354c396fad71936f536e83025b6ce0,1611.01144,Categorical Reparameterization with Gumbel-Softmax,Latplan:references
+29ed0fc57d9b79badfa249fb77b755b24693e6f1,,Learning General and Efficient Representations of Novel Games Through Interactive Instruction,Latplan:references
+2a11954f2be12e6e87ea12b2b3cf0f8a7183952d,,DiscHAR: A Discrete Approach to Enhance Human Activity Recognition in Cyber Physical Systems: Smart Homes,pendiente
+2a84e524a859450d0816e22ea6b981d448a7b5cc,,Learning Games from Videos Guided by Descriptive Complexity,Latplan:references
+2a858f8cc3b78df3c015ba2f46f2920799c8b442,,"Optimizing formulation of raw materials, polymer type, filler size, and process temperature in wood polymer composites using deep learning-enhanced digital twin",pendiente
+2b3933248f9d81bbca57cfc208e3768a9de367b3,2608.14753,AuditLock: Pre-Specified Verification Audits for Synthetic Tabular Data Releases,F2
+2cc1b7730eda857bf2cfa4f6ea791ad5d2712434,,"The Large-Scale Strategic Network of a Tokyo Industrial District: Small-World, Scale-Free, or Depth Hierarchy?",F1
+2d288d4a788d83d9f6460b3c766704206c8fc404,,Grounding LTLf Specifications in Images,Latplan:citations
+2d301671a2e1d0c74f16e8ddd7343c9c0b368270,2110.12589,Complete Test of Synthesised Safety Supervisors for Robots and Autonomous Systems,F3
+2dc5ea85a9ef72ae9d4c1f6de113364c8e385cf9,,Actions as PROLOG programs,F1
+2fb56626e6c3014ad80220614e2b590c55d5e8ed,2108.09586,Learning Causal Models of Autonomous Agents using Interventions,Latplan:citations
+2fbea511f497d7c67006bd0971badeaeaa57479b,2611.29662,Grounded in Contact: Reducing Floating and Interpenetration Artifacts with Multimodal Skill-Effect Models,F1
+305dd8cc9fe46a0ac643edfcaeff3ce3148a6109,2407.00590,Evaluating Learned Indexes for External-Memory Joins,F2
+30668e3f3025713020de2b1d838134c37b7d3ca0,2606.06832,STRIPS-WM: Learning Grounded Propositional STRIPS-style World Models from Images,F1;F3
+323a88d4def28a467b5f5e6375d284a0f21b500d,,Width-Based Planning and Active Learning for Atari,Latplan:citations
+326c1ae715eff71ac260b98c19ebfe8eeb6bbb5d,,An empirical comparison of popular algorithms for learning gene networks,F1
+32f68eace59112ba62b3be45589f4d2f241dd278,,Tensor Program Superoptimization through Cost-Guided Symbolic Program Synthesis,pendiente
+330836be2834d7e2fd910e3be8e7e084f4acc5c1,2208.01021,Deep Multi-Object Symbol Learning with Self-Attention Based Predictors,Latplan:citations
+333736f748c6c5a38528c05ba34ed3d527bf230e,,Blockchain Empowered Asynchronous Federated Learning for Secure Data Sharing in Internet of Vehicles,F1
+33c667389794cac93c66f61cc40cfaed5c3e72df,1210.4889,Learning STRIPS Operators from Noisy and Incomplete Observations,Latplan:references
+340f48901f72278f6bf78a04ee5b01df208cc508,,Human-level control through deep reinforcement learning,Latplan:references
+347dcf6df5e0f5f8a51433fdbfc5edac8213708b,,Generative Learning of Dynamic Structures using Spanning Arborescence Sets,F1
+34eea121bd7a0de9b4295201ff1b5c66b0451dff,,Open-Ended Library Learning in Unsupervised Program Synthesis,pendiente
+34f25a8704614163c4095b3ee2fc969b60de4698,,Dropout: a simple way to prevent neural networks from overfitting,Latplan:references
+352e78b6159a83270797bfffb6956efa36d0bd69,,Hierarchical Quantized Cross-modal Masked Autoencoders for Audio-Visual Emotion Recognition,pendiente
+36f69a01f692ace8b2bf1841cccf144daec9e73a,,COMPLEXITY RESULTS FOR SAS+ PLANNING,Latplan:references
+37269965fef4ac481122218efefbe5daf92e6eaa,2408.11816,Efficient Exploration and Discriminative World Model Learning with an Object-Centric Abstraction,F2
+376355b4456fd220cbe1ae0f6348db5243d89f3c,,Doc2hash: Learning Discrete Latent variables for Documents Retrieval,pendiente
+3772cdcdbaccd8c118fc0870557d1bd9ee01a743,,Asking the Right Questions: Learning Interpretable Action Models Through Query Answering,Latplan:citations
+37cb0b70504a14b32ec639d02e858c261e435547,,"Specters of social antagonism: the cultural psychodynamics of dream aggression among the Tzotzil Maya of San Juan Chamula (Chiapas, Mexico)",F1
+3829bde57cd531e1088ef9026956b1f88925ec73,2509.14460,Learning Discrete Abstractions for Visual Rearrangement Tasks Using Vision-Guided Graph Coloring,STRIPS-WM:references
+3915ee9ca84ee05cce60e13dd726e70e76f36427,,SAR image data compression for an on-line archive system,F5
+398310500a2444b6ab69301ce8b444ead39246e8,,Act-to-Ground: A Framework for Symbol Grounding in Planning Domains,Latplan:citations
+398a0625e8707a0b41ac58eaec51e8feb87dd7cb,2010.03768,ALFWorld: Aligning Text and Embodied Environments for Interactive Learning,Latplan:citations
+3a3e9648ccc800ce91fac33f426022e1ca3374d0,2508.14239,A Distributed Learned Hash Table,F2
+3a3f3b27c44eda4c6a1f4971aecf75d6347e9937,,The Impact of Internal Factors on Deep Neural Network Learning in Simple Data Tasks,pendiente
+3a618e9bec6ddb7c6e8a3a4e3a5a601c3018286d,,Learned Bloom-filter for the efficient name lookup in Information-Centric Networking,F2
+3aacd616f0293fcbae828682418c96e588349c6e,,Adaptive Bayesian Networks : Exploratory Overview,F1
+3bc6ade1b4e668d0b176703f6a49d6143b355610,,Learning a Planning Domain Model From Natural Language Process Manuals,Latplan:citations
+3c28023cdda1b1b00ea24b5b4cd5925c5f8b4f47,2609.23753,OnlineWM: Causality-Aware Active Online Learning for Effective World Modeling,F1
+3d04e7f5ff1bd01c975ba277ad9585911fb7bce9,,Integrated World Modeling Theory (IWMT) Implemented: Towards Reverse Engineering Consciousness with the Free Energy Principle and Active Inference,F4
+3d26cb1b3aa1a54561c7df60b408e3583093c94a,,Learning physically-instantiated game play through visual observation,Latplan:references
+3d75ecbac9df3c3cb1dcb08bb77af949c4bb3d7a,,State Aggregation in Monte Carlo Tree Search,pendiente
+3d993282213b7435b6c1781632f19811d0ff86fe,,Sphere-WM: Curved World Models with Riemannian Latent Planning and Zero-Gradient Surgery for Action-JEPAs,pendiente
+3dbed469040a19fb934541c22e0630734e599d58,,Upper confidence bound for efficient exploration in deep reinforcement learning,pendiente
+3dd7257fb34a39f7ad05634153306d206fd76593,,Inductive Inference From Latent Generative Factors,Latplan:citations
+3ddc24f653541dac0ba08b7dc2633dd3396e5a1a,2006.05398,Deep Visual Reasoning: Learning to Predict Action Sequences for Task and Motion Planning from an Initial Scene Image,STRIPS-WM:references
+3e75084ad3b2acf9456183562936ca12e88e6419,,Concept Emergence from Complex Sensory Data: A Connectionist Model,Latplan:citations
+3f3009f1cf99ab4fc3f3f4f24112dedc4dfca1f4,,Applying Importance Sampling to MCTS for Mahjong,pendiente
+3f3314633ffde46a5eb20069d2f6dd2d96c0642d,,One-Hot Vector-Based Sparse Vector Transmission for Short Packet URLLC,pendiente
+40409c873d9259c1b04a22624ed4820305783381,,"Trust, but Verify: Alleviating Pessimistic Errors in Model-Based Exploration",F1
+407e6010ddb1ab470b81cfd097902872e0bea516,,Travel Mode Choice Prediction Using Deep Neural Networks With Entity Embeddings,pendiente
+409ce14680180ccd8d37f95e669d578ec740ea18,,Towards More Likely Models for AI Planning,Latplan:citations
+419bede6ee312577239d5a0fdcd707d052526c0c,2107.01464,When Are Learned Models Better Than Hash Functions?,F2
+424561d8585ff8ebce7d5d07de8dbf7aae5e7270,1506.01497,Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks,Latplan:references
+424cf0cdf8015640ab36d80cd15f92476aac46b8,,Inventing Relational State and Action Abstractions for Effective and Efficient Bilevel Planning,Latplan:citations
+42e8e3cb6b7038e162e7ae3d4c71841f7040894a,,Optimize the Combination of Categorical Variable Encoding and Deep Learning Technique for the Problem of Prediction of Vietnamese Student Academic Performance,pendiente
+43a7121905e2e94ce080a8ac732212ae1ddcecd7,,A proof-of-concept intelligent computational framework for data analysis in plasma science,F2
+43dae27a87bcf53ecaaff0cac6bd31a3fd17e95b,,Leveraging Vector-Quantized Variational Autoencoder Inner Metrics for Anomaly Detection,pendiente
+4418e6deeab55d59b6b4e9d71e176de76d81c329,,Enhancing Model Checking in Markov Decision Processes Using Deep Q-Learning: A Comparative Analysis of State and Action Encoding Strategies,pendiente
+449216d5a1086c2ea4f6c7db2e11eeb70f2caf26,1903.01385,Optimizing Object-based Perception and Control by Free-Energy Principle,Latplan:citations
+44a5ccbed0d1f5fc5391d0dfe50a69a92d960d47,1811.06678,The Potential of Learned Index Structures for Index Compression,F2
+4545358c54c90dc5d5eb8f11a3c610b3eda88b55,2110.09514,Discovering and Achieving Goals via World Models,F1
+462fc00c1f99596e17a08889d74b3ce9eeba7e50,,Explaining Aha! moments in artificial agents through IKE-XAI: Implicit Knowledge Extraction for eXplainable AI,pendiente
+4691ffb9aaf3a6f17adcae09e77180242ae07d3a,,The Neural Substrates of Deterministic Decision-making,F4
+46eaf6a0d377a970e0a143cdaa015049fb4785d2,2004.12850,Learning Neural-Symbolic Descriptive Planning Models via Cube-Space Priors: The Voyage Home (to STRIPS),Latplan:citations;STRIPS-WM:references
+47412b5b82db95bce92aa7b225cf355d69f83f59,,A Survey on Inductive Learning,F3
+480623cb2c3742dd2eded57224a50dc3607f5af1,,On-Line Learning of Multi-Valued Decision Diagrams,F3
+4839f34a2abfb658e0445e8032058503bcb0cc2d,1812.01818,Photo-Realistic Blocksworld Dataset,Latplan:citations
+4860d2b5d44139d85b296b4cc782fa78addbc86f,,Chess,F2
+48c094d98d8deebe73bb0e0b0910aa98cd35bace,,Sample-based tree search with fixed and adaptive state abstractions,pendiente
+48e43bb9d4843e9c9e0599d85dde3121989de01a,,Learning First-Order Symbolic Planning Representations from Plain Graphs,Latplan:citations
+4ada483a76af33c6ee4a0a0577339403c7634068,2602.23996,Accelerating Masked Image Generation by Learning Controlled Latent Dynamics,F4
+4b275ae1fc1405246a578a9a7a298611bf2fe528,,A Learned Bloom Filter-Assisted Scheme for Packet Classification in Software-Defined Networking,F2
+4b2fd9c0a76511c40888ccd31e9dce684407d95f,2610.31194,Inside-JEPA: From Prediction to Relational Grounding in Latent World Models,Latplan:citations
+4b89eb1a8e9bbb58cfaae0de6159fb367a8c5c9f,,Learning Environment Simulators from Sparse Signals,Latplan:citations
+4b94970db215012f81df42723a981512e4a560ed,2008.11649,Discrete Word Embedding for Logical Natural Language Understanding,Latplan:citations
+4c2a0d0aeb5410b196e11524ab253d8854497f41,2512.08411,Prismatic World Model: Learning Compositional Dynamics for Planning in Hybrid Systems,Latplan:citations
+4ca15761fd5a34b270c68dfaa64936ceda02657f,,Complete Solution of the Eight-Puzzle and the Benefit of Node Ordering in IDA,Latplan:references
+4caa70a7768d4cd9712c57759b06c05501b890f0,,Edge Computing-Based Vector Quantized Semantic Communication System for Wireless Image Transmission,pendiente
+4d98ce60f4f8ed822503b8d13b0605f8c5d74ca7,,Gaussian Processes for Regression,Latplan:references
+4de42de8f5422b2e8ba362cd59f95be257623bfd,,Search-Based Translations for Tensor Operations,pendiente
+4dfc52a7321a7a15d5d70bf5bbe6d907012f8aed,,GraphPool: A High Performance Data Management For 3D Simulations,F2
+4e0437a8bfd9d5fd9ca1197dbec31d8f514821eb,,Rapid Onboard Trajectory Design for Autonomous Spacecraft in Multibody Systems,F5
+4f1c78be584ec646b0bc9fac81a54120d7a33ad2,,Boosted Curriculum Multi-View Hashing for Multimedia Retrieval,F2
+4f59f4ae335653b105adfe2fffec4cf77336e781,,Prediction of CRISPR-Cas9 on-target activity based on a hybrid neural network,pendiente
+4f718099f81910885cc09c90c709daab1dc3b89c,,Fast Three-Axis Constrained Attitude Pathfinding and Visualization Using Minimum Distortion Parameterizations,F5
+4f8d648c52edf74e41b0996128aa536e13cc7e82,,Deep learning,Latplan:references
+5031a204dff95c9d2faa4de4cff58dd1960873a6,,Towards bridging the neuro-symbolic gap: deep deductive reasoners,Latplan:citations
+509fdf0f98c48a2c35832f23a10f6ab610599b8b,,ginSODA: massive parallel integration of stiff ODE systems on GPUs,F2
+515a21e90117941150923e559729c59f5fdade1c,1611.00712,The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables,Latplan:references
+519fb3bef5351314c30a92fce6a457871577c063,,Parallel Search of Strongly Ordered Game Trees Contents Introduction 1. Sequential Search Algorithms 2. Enhancements to Alpha-beta Searching 2.1 Aspiration Search 2.2 Transposition Table 2.3 Killer Heuristic 2.4 Iterative Deepening 2.5 Other Searching Techniques 3. Approaches to Parallel Tree Search,pendiente
+52749926393576582648184349904577e2420077,,Improving Test Suites Via a Novel Testing with Model Learning Approach,F1
+52749daa17359ea8be3c8c3e89567a5d20c1782b,,Count-Based Curiosity for Robust Reinforcement Learning Control in Drift-Perturbed Photonic Systems,pendiente
+5324eaaaeadb229a6681e1720dff37a0b2a77ce2,,Unsupervised Novelty Characterization in Physical Environments Using Qualitative Spatial Relations,Latplan:citations
+533214fbe2ff4d2532b050a9c2dbffaa9f356eec,,AAAI Conference on Artificial Intelligence,Latplan:references
+535b3d2d052c4c6d8a7e72e5e7b575aa39bb8b0f,1109.6051,The Fast Downward Planning System,Latplan:references
+53a84773cff775ef1aa1a4ad3777d993efb0be15,,Constructing Symbolic Representations for High-Level Planning,Latplan:references;STRIPS-WM:references
+540a9c55b19e5a425fc9eaf1c9a297ec6aba85d6,2607.00031,Joint Discovery of Object and Action Symbols through Effect Prediction for Robotic Manipulation Planning,Latplan:citations
+5426fec049187e4dbc32e953de75fb2b43dcd15a,,Purely Declarative Action Descriptions are Overrated: Classical Planning with Simulators,Latplan:references
+54d04b43d98da4d015b348c97366926c23a5fd2f,,On Robust LPC-spectrum Coding and Vector Quantization,F5
+54d47af5a99eb31ce0d9b38edd0d03022be34841,,Robotics and autonomous systems,Latplan:references
+5523123a433e749d5403f19700be2d57aa7bc05f,,Learning action models with minimal observability,Latplan:citations
+553fbd6a5e663f7800992b81704414f6bf0ae905,,Adaptive exploration strategy in reinforcement learning based on Q-values and environmental cognition,pendiente
+55ca165fa6091973674b12ea8fa3f1a3a1e50a6d,,Sample-Based Tree Search with Fixed and Adaptive State Abstractions,pendiente
+566c345cdee27efce945671fe214fdc1037b2ceb,2307.03853,Teach Me How to Learn: A Perspective Review towards User-centered Neuro-symbolic Learning for Robotic Surgical Systems,Latplan:citations
+56e6485a960d0ef54d965de3b7060fac67c912d9,1910.02919,Multi-step Greedy Policies in Model-Free Deep Reinforcement Learning,F3
+571b0750085ae3d939525e62af510ee2cee9d5ea,1606.03498,Improved Techniques for Training GANs,Latplan:references
+57292368d696005f2045d00d2fbc318aa37b14f7,,A Survey on Goal Recognition as Planning,Latplan:citations
+578fc829c171408667faac3058545a78319a2c4b,,"Advances in Web-age information management : 5th International Conference, WAIM 2004, Dalian, China, July 15-17, 2004 : proceedings",F4
+58114dcf26856e2db8a4703a0e8c320987b0c6a8,,Planning Domain Generation from Natural Language Step-by-Step Instructions,Latplan:citations
+58d7e42313a4952b4899a8553b93298559b99caa,,Monte Carlo Tree Search with State Merging for Reinforcement Learning in Regular Decision Processes (Short paper),pendiente
+59233c7e3a8ea3afe6f81e79ca376b21ae97d6ab,,QoS-aware secure transaction framework for internet of things using blockchain mechanism,F2
+5928926c1489778ebf087f4218b2c52c01f94d45,,Opening the AI Black Box: Distilling Machine-Learned Algorithms into Code,F3
+593f6d57978a5ac949b70520089320516b7f962d,,Critiques of End-to-End Vision: A Case for Retrieval-Augmented Object Identification (RAOI),F2
+593fcc14d49489b7febbbe274c87169ed375fb6e,,Tactical Intelligence Tools for Distributed Agile Control of Air Operations,F3
+595430cd0f39d6055dd5c36bb2f8e099efbc43c1,2108.11204,Subgoal Search For Complex Reasoning Tasks,Latplan:citations
+59868c5ea87595e848b59db90a2e8b70265283e3,,"A Unifying Perspective of Plan, Activity, and Intent Recognition",Latplan:citations
+59aa6d69f2acd9d68907a180cccb1e05b7297fbe,,Landmarks Revisited,Latplan:references
+5a511c15ff3b3e2875b4d2d3c5ab278af8071440,2412.11270,Monte Carlo tree search with spectral expansion for planning with dynamical systems,F5
+5b14f64f2ff185afb771e252049c40f879459720,2502.21186,Scalable Decision-Making in Stochastic Environments through Learned Temporal Abstraction,F5
+5b7a5a276fecdb02d19ae91f23336c9be7df36ea,,Operation-Valency and the Cost of Coordination [ Extended,F2
+5bba40afef45134620196a4c285b79b307e19e8e,1810.07096,Incremental learning abstract discrete planning domains and mappings to continuous perceptions,Latplan:citations
+5bded00b7ab94e1bb5ea7b1e3ccf896b47a7d3fe,2005.05712,Goal Recognition over Imperfect Domain Models,Latplan:citations
+5c4431cf4cf64101a4689f88ddb5a0b53dd816fc,,Weighted Automata for Speech and Text Processing in NLP,pendiente
+5c4bb681fe5cb159b0d577b784fa52c952871e17,2205.13745,On EDA-Driven Learning for SAT Solving,F1
+5ea9d99c9bc6eb0c7a111ab35b0c923180a42dfc,2211.15589,Inapplicable Actions Learning for Knowledge Transfer in Reinforcement Learning,Latplan:citations
+5f5dc5b9a2ba710937e2c413b37b053cd673df02,1312.6114,Auto-Encoding Variational Bayes,Latplan:references
+5f6ac6e93b80fea6ec6f825428b5c5e727f01f1b,,Kalman Based Finite State Controller for Partially Observable Domains,F3
+5f8f2b05ed9850b2facedb7cf97a0bcef991dee8,,Tokenized and continuous embedding compressions of protein sequence and structure,pendiente
+60206791c17d8db0d723ade974462070ff708652,,"Scalable, Fast, and Low-Memory Table Lookups for Network Applications With One CRC-8",F2
+618f0284465a8f2b4e979f0213227b7c51816565,2402.05110,Opening the AI black box: program synthesis via mechanistic interpretability,F3
+61b337a04a575dae917288ad400b21c551cd1664,,Projection Exploration for Multi-agent Reinforcement Learning,pendiente
+62104cf5bc55fe87bb9a194cb11f792ca48e0c3c,,A Bateson-Inspired Model for the Generation of Semantic Concepts from Sensory Data,Latplan:citations
+625b39fe793c8d58d100f4d7e4395bbd065f1774,,Poster: Distributed Learned Hash Table,F2
+625d66a8a931b3c10248f5b78e3987a7c1e31dc4,,Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video,F3
+628af4719e4ffc2b0d390d362f759d2a760b83a6,,ginSODA: massive parallel integration of stiff ODE systems on GPUs,F2
+62a02be4b7b2fec698c89dc06c151865a9a5b929,,Extracting Context-Free Grammars from Recurrent Neural Networks using Tree-Automata Learning and A* Search,pendiente
+62c22f4ce7f431e1e0e574d0508fc8496cb1cbe3,2406.09949,Neural Concept Binder,Latplan:citations
+62c34c0340cb2651782db2c41a280e7652f700a5,,F2CENet: Single-Image Object Counting Based on Block Co-Saliency Density Map Estimation,F2
+62d8897cc1c3470a88cac1ba43dc2331ca4ae9a8,,Building Internal Maps of a Mobile Robot,F3
+631bdd4b42f6fd602cddc03cdbaf97930db73f67,2304.06522,"Dynamics-Based Intrinsic Signal Model for High-Dimensional, Small-Sample Data",F1
+6363e06a6e3276e7df4dac2f12959a3f2c3874c6,,Inductive Program Synthesis Guided by Observational Program Similarity,pendiente
+636d66785fc7d73709c45536226a63bdca84b58e,,Generative AI for CI/CD: Automating Terraform/Pipeline Generation,pendiente
+638aa3c23c5176ad18ebfee62f5b91f8e6a48f05,,Codebook Based Antenna Configuration: A New Network Planning Paradigm for mmWave Mobile Communication Systems,F5
+63b1eaa9e1b337b3be494251402ecf61de3fb2f5,,"Beyond Imitation: Neuroscience-Inspired Architectures for Reasoning, Memory, and Abstraction",F4
+64a418a61bc7e427fd33980764759db646e48ceb,,Learned Index ( a ) B-Tree,F2
+6545b8ea634b33745f51d1e7323a5c4e1019d44d,,Determining the Number of Non-Spurious Arcs in a Learned DAG Model,F1
+6577d1b164a0fe7d7bf2508bd836d80093dcee66,2209.15457,Scheduling for Urban Air Mobility using Safe Learning,F3
+66ad2fbc8b73242a889699868611fcf239e3435d,1406.5298,Semi-supervised Learning with Deep Generative Models,Latplan:references
+677f77915abbcdb05df3b68702e257f8175f345a,,Unsupervised symbol emergence for supervised autonomy using multi-modal latent Dirichlet allocations,Latplan:citations
+67b950f8d31e1b5dfed49993ef4d809e3bf0cc2c,2206.04384,Value Memory Graph: A Graph-Structured World Model for Offline Reinforcement Learning,F3
+68129985673306d5201a2afd83f0e0cd00ba592a,,Fuzzy-enhanced model-based reinforcement learning control for underactuated ship-mounted crane systems under periodic marine oscillations,F3
+685ccd3d1ce5afc0dbf06d3f34624dc069f3e044,2106.13229,Model-Based Reinforcement Learning via Latent-Space Collocation,Latplan:citations
+69a44de3fdff01bc92cd74fc5f1c8df4e92e564b,,Knowledge Graphs: A Practical Review of the Research Landscape,Latplan:citations
+6a42cbe70af6a10f519112de14cddca13e54352e,,NSVQ: Noise Substitution in Vector Quantization for Machine Learning,pendiente
+6afe9c187bb2ad7e49433dd22e9665d91c95923e,,"Machine learning and knowledge discovery in databases : European conference, ECML PKDD 2008, Antwerp, Belgium, September 15-19, 2008 : proceedings",F2
+6b010fe429202527e9de72d9c84dd9e5b4d46645,,Learning Environment Simulators from Sparse Signals by Yonadav Goldwasser Shavit,Latplan:citations
+6b2081257e353fed673b90b66a68992800b96ff2,,Architectures and integrated circuits for real time vector quantization of images,F5
+6be75784b08da1b7a88c36bdd1f89b261cccf78c,,Handbook of Dynamic System Modeling,F3
+6c294f386fa3b8c6042f401488d345935d996ad9,,A closed-loop architecture with knowledge-of-results feedback for neural-symbolic planning,Latplan:citations
+6c703b32cf901d0f94d96d6ff88fc2c185f2c480,,Neurosolver learning to solve Towers of Hanoi puzzles,Latplan:references
+6cdd20aecd8f58970fd234c27b4564acfeac215e,,Learning Task Constraints in Visual-Action Planning from Demonstrations,Latplan:citations
+6d694b4f5e48b2cc5dde692dff0f928390708917,,Neural-symbolic integration and the Semantic Web,Latplan:citations
+6d846a7601c4be41034b9316d7c256f639085d9f,2206.04114,Deep Hierarchical Planning from Pixels,STRIPS-WM:references
+6df442bad70beecdb046ebf585d90cc638d03810,2611.18761,"Frame First, Decode Once: Object-Centric Coordinates and Single-Pass Decoding for System-1 World Models",F4
+6e103f45ce2f653fd7aafcf67afa80c39130294f,,Statistical Theory of Extreme Values and Some Practical Applications : A Series of Lectures,Latplan:references
+6eaace21a6301cb1b451f80103453aff916adb9d,,Learning Heuristic Estimates for Planning in Grid Domains by Cellular Simultaneous Recurrent Networks,Latplan:citations
+6f2bcbd064d21777e985315c93cb68493a269242,,Symbolic Reasoning in Latent Space: Classical Planning as an Example,pendiente
+6f440d995cdd764eca9efb82c082aef2d3ff6ae7,,"AI 2003 : advances in artificial intelligence : 16th Australian Conference on AI, Perth, Australia, December 3-5, 2003 : proceedings",F3
+6f5d48558145caa4582690e1c81bc30f85f761cb,2407.16220,ODGR: Online Dynamic Goal Recognition,Latplan:citations
+704336048e9884b351ea3914fe693e55e57ed72f,,Fuzzy Approximation for Convergent Model-Based Reinforcement Learning,F3
+711f8bab3a62d065625862e7b6de98755a016128,,Elastic Monte Carlo Tree Search,pendiente
+713bf335895f27fa0f08a3366cb9f74ad8523d01,2209.02650,Learning Interpretable Temporal Properties from Positive Examples Only,F3
+717e2d2aae145394bdbb2d42ca3540d623a0d8cd,,Coexistence and Acceptance as a Means of Global Peace: The Case of Malaysia,F1
+727e56bffb058421fb883ef625181cc706d8207f,,Work-In-Progress: DEEC-VD: A Hybrid Energy Utilization Cluster-Based Routing Protocol for WSN for Application in IoT,F5
+72804cc1b21555d4f48b2557f5c2d73c717cb7c9,,Cinema Performing Trauma,F1
+729e850a8abe828a241a32f933ffe165b486e917,2207.05018,Learning Temporally Extended Skills in Continuous Domains as Symbolic Actions for Planning,Latplan:citations
+73967eac599697f9030558be1d556bb242c1d219,,Lifted action models learning from partial traces,Latplan:citations
+73f5802be138d36af9bd8a9e892fd486378b3fd6,,AN Approach Based on Contrastive Learning and Vector Quantization to the Unsupervised Land-Cover Segmentation of Multimodal Images,pendiente
+7430ef7606dcefc53d5ec4858e15ea50b20d782f,,OPTIMIZING VIRAL DNA SEQUENCE CLASSIFICATION WITH DEEP LEARNING AND GENETIC ALGORITHMS,pendiente
+746da334ad86916dd772a4dc7604f865491df035,,A Comprehensive Framework for Learning Declarative Action Models,Latplan:citations
+7493c1c81a800f955fe534119b5caad9d9306c80,2003.09529,Imagination-Augmented Deep Learning for Goal Recognition,Latplan:citations
+74d88af48a3401c92d3c43e12c051c39eb0f98ae,2611.13215,"Counting Under Disagreement: Dollar-Weighted Measurement, Selective Machine Labelling and Budgeted Human Review from Disagreeing AI Readers of Administrative Text",F5
+74ddb06ed636d28b961f46b0508c7c8553ce7655,,LatRec: Recognizing Goals in Latent Space (Student Abstract),Latplan:citations
+7506fb7c611d6b9e332e3e77f05bff8b48c9da0c,,"The Large-Scale Network of a Tokyo Industrial District : Small-World , Scale-Free , or Depth Hierarchy ? June 2006",F1
+755d1beaf9d53f1975d907cc31cbe918d5c799c2,2505.13181,Efficient Speech Language Modeling via Energy Distance in Continuous Latent Space,pendiente
+767ab4201f6df34ce8620cdaa9ff91bc58046043,,Parrot Hashing: Fast and Low-Memory Table Lookups for Network Applications With One CRC-8,F2
+7681ff4444cf907506b662cc14a5ed5bd041abab,,Unsupervised fabric defect detection algorithm based on vector quantization and feature distance,pendiente
+76a80a2ad76f07b7cc1bcd9197f611a7201b5dcb,,Representation learning of scene images for task and motion planning,Latplan:citations
+76f6a4f8a37f489067aa8e4b64599903b8708b4c,,Improved Learning for Stochastic Timed Models by State-Merging Algorithms,F1
+76faf52b50a7e3e05eaf007658b16d7c9211b58f,,Cyber Security And The Evolution Of Intrusion Detection Systems,F1
+77212ddb48bfd64562d5f2ea7046e278cb0acff3,,Learning action models from plan examples using weighted MAX-SAT,Latplan:references
+7820b170e68dc3e8454035ebc46675c2376474ac,,Joint Shortest-Path Routing and Beam Selection with Shared-Channel Feedback: Regret Bounds Independent of Codebook Size,F5
+782d3b145b45020f82710e6da3b19080e4523095,,Distributed game-tree search using transposition table driven work scheduling,pendiente
+784ee73d5363c711118f784428d1ab89f019daa5,,Hybrid computing using a neural network with dynamic external memory,Latplan:references
+78ac1bcf18e7d660644749948dda26d5c76929db,1811.04132,Reasoning over RDF Knowledge Bases using Deep Learning,Latplan:citations
+790d8c7a369b43508bfc2c065a07b5d60459cbd2,2503.21406,Neuro-Symbolic Imitation Learning: Discovering Symbolic Abstractions for Skill Learning,Latplan:citations
+798db15e5839b6ebf1f57c0dbf79aad8e27bf370,,Kgent: Kernel Extensions Large Language Model Agent,pendiente
+79a8a35d095c3a6629099310a01efaf39d6bb932,,Don Quixote: A Myth for Our Time?,F1
+79bb70120a5130e991baed5db881d3d78e0bc105,2109.06737,Comparing Reconstruction- and Contrastive-based Models for Visual Task Planning,STRIPS-WM:references
+7a23da2c14f9355dd63a434b62cf5b28aeebc305,,“Neural” computation of decisions in optimization problems,Latplan:references
+7a87551dec0231d0ea1fa9cb29da67a85c719360,,Vlsi Architectures And Implementation Of Predictive Tree-searched Vector Quantizes For Real-time Video Compression,F5
+7acd1bc2a592f84d5c02421e3d66f54a101eeef2,,Performance Evaluation of Feature Encoding Methods in Network Traffic Prediction Using Recurrent Neural Networks,pendiente
+7bc7aafef5197a8235309d955eb4daad6679c90d,2410.23156,VisualPredicator: Learning Abstract World Models with Neuro-Symbolic Predicates for Robot Planning,STRIPS-WM:references
+7c0bc8ccba26cebbf4b2a00ca306dd574ff8b896,,Behavioral model identification and classification of multi-component systems,F1;F3
+7c0d1d31d4fde6ef4df835bdfd9aa4b61bfc10c8,2505.13372,Exploiting Symbolic Heuristics for the Synthesis of Domain-Specific Temporal Planning Guidance using Reinforcement Learning,Latplan:citations
+7c1f7b4b57b36fcec7199d60added8cc223a7a30,1106.0675,The FF Planning System: Fast Plan Generation Through Heuristic Search,Latplan:references
+7d39412a630ae8eec1957eec242c53976a7ba9d4,2603.25903,Emergent Neural Automaton Policies: Learning Symbolic Structure from Visuomotor Trajectories,Latplan:citations
+7d55fb540dbe4e6a7e1049ccaf45e88010cb063a,,Evaluating Variational Autoencoders for Enhancing McEliece Post-Quantum Cryptography: Learned Key Generation and Public-Key Compression for Secure Communication,F2
+7d7f1d7093a575a66726e3103622b0907354d7c0,,Multi-camera-based multi-objective positioning tracking method and system,F5
+7d8d1bd3b6a6728383aa18b8d9ae2609f49ec0c0,2003.12353,Planning with Brain-inspired AI,Latplan:citations
+7d93fc09350b5047bdeb6804b3336d7edca86200,2111.08824,The Case for Learned In-Memory Joins,F2
+7e4a51aa87a52152d3eba4eb1bf1cd6f23055976,,Robust and Flexible Discrete Hashing for Cross-Modal Similarity Search,F2
+7e61a0b2505d56fe59e69a8dd2ccdf30ffd6ea81,,Learning Discrete World Models for Classical Planning Problems,Latplan:citations;pendiente
+7f28f73edf0b716b0a398e4d5fb738e7c306296e,2612.06076,Exploration through Splicing,F1
+7f5c0f0d4a7f48c0e560a48d503e9ef447dd6565,2611.22470,Escaping Latent Traps by Remembering: Training-Free Episodic Kernel Repulsion for World-Model Planning,F1
+7f9cde5c9eaf97d1a65b2f84a21955f1072fada6,,Monte carlo tree search com detecção de transposições e inferência probabilística para o jogo de cartas copas,pendiente
+7f9d124ea52d49ad3f6ddf306572ec74b569bdb9,2610.25600,Vector-Quantized World Model: Latent Feedback Motion Planning for Robot Manipulation,F5
+802aa95e1ca2df9614af7c96b94a5d3de4bafbe0,,An enhanced full rate speech coder for digital cellular applications,F5
+8085e0b4900fc83976632a68c6db510c7b0dca81,2007.05367,Evaluating the Apperception Engine,Latplan:citations
+80c30e8d65e2d8e371752443453130656451ec34,,LG-H-PPO: offline hierarchical PPO for robot path planning on a latent graph,pendiente
+813a16796dd3229613b586bc729b04ce1245361a,2109.14718,Grounding Predicates through Actions,Latplan:citations
+825a5cdded1dfcebb575947d4aba1216719447b3,,Enhancing Monte Carlo Tree Search for Playing Hearthstone,pendiente
+827cad310770343252dd0f2f20c1635a053bdf32,2303.12822,Co-Speech Gesture Synthesis using Discrete Gesture Token Learning,pendiente
+829510ad6f975c939d589eeb01a3cf6fc6c8ce4d,1502.04681,Unsupervised Learning of Video Representations using LSTMs,Latplan:references
+834c5812a51fa8dcad0ad7a581d6a568fe99f39d,1903.11277,Towards Stable Symbol Grounding with Zero-Suppressed State AutoEncoder,Latplan:citations
+843959ffdccf31c6694d135fad07425924f785b1,,Extracting and composing robust features with denoising autoencoders,Latplan:references
+846aedd869a00c09b40f1f1f35673cb22bc87490,,Mastering the game of Go with deep neural networks and tree search,Latplan:references
+848d10bd56a9af0010f8444f81944b2e95a8b215,2102.07456,Neuro-algorithmic Policies enable Fast Combinatorial Generalization,Latplan:citations
+84928c8a24a185d05aa677c2beecea3100a8c803,,Landmarks,Latplan:references
+85008d202ca6e4751c440d086097cfd581d7bb95,,A memory efficient graph kernel,F2
+85269ce21de6c63394c6e7d3471febeb341edaa4,,Value-driven behavior generation for an autonomous mobile ground robot,F1
+8678d49a82020773dfe1e8b5fa789aa927ffcdcb,,Algorithm-Directed Exploration for Model-Based Reinforcement Learning in Factored MDPs,F1
+86909dafe2f0c4bab76a3947551b8517fa8e497d,2611.02626,Neural Integral Control Barrier Functions for Agile Collision Avoidance,F2
+86979d3d4568d7b42f9bac293d1aba84e879807b,1705.00154,Classical Planning in Deep Latent Space: Bridging the Subsymbolic-Symbolic Boundary,F5
+869cd60e0fe1c0ae5e93854f218bb33eaa45c1d4,2103.00589,Learning Symbolic Operators for Task and Motion Planning,STRIPS-WM:references
+86ebd20dc1ab8efe1a21628cf0b95c98d9f8b0bf,,Transformer-based World Model Systems with Context-Aware Representations for Continuous Visual Control,F4
+8758ebd1c1223f218e473f9524ef406e58b9d4f5,2404.09631,Action Model Learning with Guarantees,STRIPS-WM:references
+8793fe225d7c0f1054990c36a2e76fd7e19999bb,,Discrete Representation Learning for Multivariate Time Series,pendiente
+88af2c818b86e02a2fbbf7022d1b1a0c9a76d629,,Considerations for handling updates in learned index structures,F2
+88c9abaedb1997b0b3cd52362d48289f4f04f8fd,,Synthesizing Libraries of Programs with Auxiliary Functions,pendiente
+895379ffe39b6ebac63d9ecae115b68900a88dc7,,Heuristic Goal Recognition in Incomplete Domain Models,Latplan:citations
+8995b12a886a177e98b83e6e1ae2f1eda3df20ef,,The 1998 AI Planning Systems Competition,Latplan:references
+8a46424a0f6216b51efcbc996ecf87bc72a036d3,,Autochemistry: A Research Paradigm Based on Artificial Intelligence and Big Data,Latplan:citations
+8a9cae9d690433c1cf2211d5cb803d8face4e7c6,,End-to-End Autonomous Exploration with Deep Reinforcement Learning and Intrinsic Motivation,pendiente
+8ab96b075268c3ca190ab3e33ee44e3351f15c13,,Classification of Dna-Protein Interactions Based on Protein Structure and Sequence Using Convolution Neural Networks and Encoding Techniques,pendiente
+8b2b2d7476e11e650e301f29dcad22632523211d,2001.11457,STRIPS Action Discovery,Latplan:citations
+8b4f468f73afd2c1520670efd52286c77d3c4b89,,P-MCGS: Parallel Monte Carlo Acyclic Graph Search,pendiente
+8bcc5698dea2e07c6f26a9f377828c9532952316,,One-Shot Learning of PDDL Models from Natural Language Process Manuals,Latplan:citations
+8c2f27d24aa578dfb672a2a890caad2fe6592804,,Two Decades of Automated AI Planning Methods in Construction and Fabrication: a Systematic Review,Latplan:citations
+8cb9bec2194fd3eefb22388d548153386f27ad9b,,Reliability-weighted mental simulation under model bias: a tabular study with a hippocampal-replay analogy,F3
+8cf83c619423a1504f26495d5f6a495054c46462,1606.07419,Learning to Poke by Poking: Experiential Learning of Intuitive Physics,STRIPS-WM:references
+8e1319e38ef787b36daba381d64633778cde8ad7,,Evolution of Intrusion Detection Systems,F1
+8ebe503b2c38c19d06b7805638b9042d92e1697c,2608.07809,CausalNav: Reliability-Certified Causal World Models for Control under Physical-Parameter Shift,F3
+8f329b4d67270ce8f5165bcd45879e2666cb6d91,,Optimized Fertilizer Dispensing for Sustainable Agriculture Through Secured IoT-Blockchain Framework,pendiente
+8f92b4ea04758df2acfb49bd46a4cde923c3ddcb,1610.00696,Deep visual foresight for planning robot motion,STRIPS-WM:references
+9090c0d302eb6f310c55ae95b360c6606717a366,2012.13037,SPOTTER: Extending Symbolic Planning Operators through Targeted Reinforcement Learning,Latplan:citations
+90b5249c01ae05db099305b1014c0a6a89f80e29,,Learned Indices for String Keys with Optimized Performance and O(N) Space Cost,F2
+90d71b9d600dc378d6f0e8721a3fecf3fccb9dfc,1911.12247,Contrastive Learning of Structured World Models,STRIPS-WM:references
+9133ac2da20ce1244e234cb12ad06fbedbb8c145,2604.19043,Learning Lifted Action Models from Unsupervised Visual Traces,Latplan:citations
+923f98fd24ac2ccbaa376966a10be2989cc10419,,On the consistency of hierarchical supervision in discrete-event systems,F3
+925e732de079b8cedc618c09b5301ff074a3d8b7,,Efficient Implementation of Pattern Database Heuristics for Classical Planning,Latplan:references
+92718337ffcb52c3a96732e38d621c36f86f26ba,,Self-Supervised Learning of Scene-Graph Representations for Robotic Sequential Manipulation Planning,Latplan:citations
+92cd7b1edea3bfffea123d6d9216ec9b6965686a,,A Verified Compositional Algorithm for AI Planning,Latplan:citations
+9301c1a431bf408d2507a79e9e25c126318aab4e,2312.12891,MinePlanner: A Benchmark for Long-Horizon Planning in Large Minecraft Worlds,Latplan:citations
+9355c5aa03727989f6e4164854864d221c556752,,From Data-based to Model-based AI: Representation Learning for Planning ( RLeap ) ∗ (Long version),Latplan:citations
+947ba158444873e912a5a26c196ec26c555101c7,,Purely Declarative Action Representations are Overrated : Classical Planning with Simulators,Latplan:references
+953424dadb0edea7720091fe9d4c67ab370b0260,,Natural Computing,Latplan:references
+954510ccab174be6713666214d2f53cbced59727,,Agentic Domain Knowledge Acquisition with EM-guided Symbolic Learning,Latplan:citations
+958d071eb0ae8a2569693016e96f6ff9936b2c70,2204.11902,Learning First-Order Symbolic Planning Representations That Are Grounded,Latplan:citations
+95c88d83d182c03cde693b34baa57c57e5673da8,,A hybrid approach to learning Bayesian networks with dependency constraints,F1
+9658a63505b98be3506ad37f85cdd860305d7aa2,2605.07736,Online Goal Recognition using Path Signature and Dynamic Time Warping,Latplan:citations
+96c4da8a942e688d8397039287fb95df82f428f7,,An Efficient DHT Routing Protocol with Small-world Features for Structured P2P Network,F2
+9766b84b3c1ce58a76d8358f41afaadcb7929aae,2505.08444,Extracting Visual Plans from Unlabeled Videos via Symbolic Guidance,Latplan:citations
+97c4d28fa1acac00c75b631a3f381cd365629f3a,,Reprocess,Latplan:citations
+982561a5525e715323108a13d4bc28395309b0af,,"D2HT: The Best of Both Worlds, Integrating RPS and DHT",F2
+98273abd3ebf45923eeab0bd326c970a6f2b6ffe,,Discovering and Achieving Goals with World Models,F1
+984fa11614219c0ee977f07790ff6e3f25f1807c,,Generating Stereophonic Music with Single-Stage Language Models,pendiente
+995c5f5e62614fcb4d2796ad2faab969da51713e,1502.03167,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,Latplan:references
+998efec04e3f85e087a09c49d1752f7801e50427,,Can Learned Models Replace Hash Functions?,F2
+999ee09833a90bacb725fde35160da82b116b431,,Generation of symbolic models for semi-autonomous systems using extended transition state machines,F3
+99afde62091cc3e60b9ea17ac516e744e9436b7c,,Characterizing Input-sensitivity in Tightly-Coupled Collaborative Graph Algorithms,F1
+99dd73d727afbd8dff3d8fc4dfadd778ed2f04c5,2612.30257,STANCE: Contact-Routed World Models for Differentiable Humanoid Control,F1
+9a46505e124d6470e82eb3cc38803bbf0209d512,,Under review as a conference paper at ICLR 2017 # Exploration : A Study of Count-Based Exploration for Deep Reinforcement Learning,pendiente
+9acfbdf8fe21cf662c46da4e3f9bb326774fc19e,2204.08327,Automatic encoding and repair of reactive high-level tasks with learned abstract representations,Latplan:citations
+9ae11e038ca5d775cfc51eabdd4f084e066f82ff,,Explicit Model Checking Based on Integer Pointer and Fibonacci Hash,F2
+9ae7ede584a1f12b5536295ec5fa57bfe5f400cc,2612.12812,Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization,STRIPS-WM:citations
+9bb6aa2c1e662ffa39a01e516832b6f5e2b8e807,,Robotics and Autonomous Systems,Latplan:references
+9c4ef2af60b1b228dd74cb96e0faf8c33efd98f0,2306.11434,Plausibility-Based Heuristics for Latent Space Classical Planning,Latplan:citations
+9cd80a501ea586086f614f08667e7ed7533a1204,2110.15245,From Machine Learning to Robotics: Challenges and Opportunities for Embodied Intelligence,Latplan:citations
+9ce01bace005e9c28ce1ceb7962f738408a2a713,,Learning Symbolic Action Definitions from Unlabelled Image Pairs,Latplan:citations
+9d035e5cb170130308c21d2859aebc69352b6b6e,,Learning a Transferable World Model by Reinforcement Agent in Deterministic Observable Grid-World Environments,F1
+9dbfe15981311081db7ae576690ed81c1badba92,,On-line Learning of Planning Domains from Sensor Data in PAL: Scaling up to Large State Spaces,Latplan:citations
+9ec3176b35a716f58724688ce4018e7e1302b47c,,Hierarchical Multi-label Classification using Fully Associative Ensemble Learning,F1
+9ee8dd53066080a9c7c64f641259be05747012b9,,Efficient Intrusion Detection System Data Preprocessing Using Deep Sparse Autoencoder with Differential Evolution,pendiente
+9efb64f20ab1f157ca9f4050d4aaacf6c3f9b2b2,2004.04136,CURL: Contrastive Unsupervised Representations for Reinforcement Learning,STRIPS-WM:references
+9f1d14d70bbd8653fe1edd2a95900dab3d433256,,Molecular similarity for machine learning in drug development,F2
+9f6e6b85b045012db1a52042921ba1d98b006a89,,Hash-GS: Anchor-Based 3D Gaussian Splatting with Multi-Resolution Hash Encoding for Efficient Scene Reconstruction,F2
+9f71775a2102dbb15788fd8d710edd8e8670720a,,Self-Supervised Variational Autoencoders with Diffusion Priors for Controllable Generation of High-Fidelity Educational Diagrams,pendiente
+9fe4656d4429167b1eeb9528b4210a035e698443,,Empirical Comparison of Negamax with Alpha-Beta Pruning and Monte Carlo Tree Search for Mobile Chess AI on Flutter,pendiente
+a099007e5d9155fc4166b7e6c187d147c78a88a1,1911.10074,Cost-Based Goal Recognition Meets Deep Learning,Latplan:citations
+a0c5d8025a9dc5621ce4d2ebe21ccdd0745760a8,,Exploration in relational domains for model-based reinforcement learning,F2
+a0eb11455d64f77e07fcd6dbd5e39ba21a73cca4,2604.18701,Curiosity-Critic: Cumulative Prediction Error Improvement as a Tractable Intrinsic Reward for World Model Training,F2
+a1298c7b53b0afc02a3995a6cd0d80e27797e2e8,,Refining Process Descriptions from Execution Data in Hybrid Planning Domain Models,Latplan:citations
+a28e0a7f9ad66dec1e28150bd51954cffe3add42,,Model-based reinforcement learning and navigation in animals and machines,F4
+a4547bfff293c17396fd63d276aa5c67ba605624,,Effective Use of Transposition Tables in Stochastic Game Tree Search,pendiente
+a58502ee5fe41bd373126d611972df5af899b91d,1812.01217,Set Cross Entropy: Likelihood-based Permutation Invariant Loss Function for Probability Distributions,Latplan:citations
+a59cbbcbc8190e0da75dfb33740e0698cc8e814b,1607.07489,Automatic Construction of Statechart-Based Anomaly Detection Models for Multi-Threaded Industrial Control Systems,F3
+a5d801cf32e9155f35471e5261f6d96baee1983c,2011.12491,World Model as a Graph: Learning Latent Landmarks for Planning,F1
+a686a649510e347e00d83e9fc4ce6d2442df7a84,,Model-free Automated Planning Using Neural Networks,Latplan:citations
+a6c070bb9edb3087f3d947c6da97a19287f558b6,2309.05787,Adaptive User-centered Neuro-symbolic Learning for Multimodal Interaction with Autonomous Systems,Latplan:citations
+a6d9c4cf3213f8d79b34a88919190f8d3e2326d9,1607.07009,A Search Algorithm for Simplicial Complexes,F5
+a77fbc819edb667b8250973bb0a705c12ed50684,,Incremental PDFA learning for conversational agents,F1
+a7bdba9e018a36c185cadace541e44da16b6e2cb,,Detecting Duplicate States Is Worth It in Narrative Planning with Belief,pendiente
+a89b263a386683758ca74b531c509c069733b5dd,,Comparing Graph-Based Algorithms to Generate Test Cases from Finite State Machines,F1
+a8ca1a776cfa4ee5da5f57eb11ef6d7890783a7f,,Product code vector quantisation and hidden Markov modelling in isolated word recognition,pendiente
+a8cd4764e2b41915c95476ac3f2d711c7c15cfca,2512.23541,Act2Goal: From World Model To General Goal-conditioned Policy,F2
+a8e496010724dea6ebe532a31d2f0bbd21562400,,64 Kbit/s video coding equipment using adaptive tree-search vector quantization,F5
+a9573bb8d53dbfc4723d4169f973b5c4bb6cfb00,,Survival prediction model for right-censored data based on improved composite quantile regression neural network.,pendiente
+a9719e68b0ade710816aacd20b07f54313e79c71,2501.00296,From Pixels to Predicates: Learning Symbolic World Models via Pretrained Vision-Language Models,Latplan:citations
+a9b062ab852c0fe760741a4e1aea495eacab780f,,International Joint Conference on Artificial Intelligence (IJCAI),Latplan:references
+a9b782eca4a3bfb87629311cfbe474821c48cc84,,VQ-DCR: Vector-Quantized Disentangled Item Cold-Start Recommendation,pendiente
+aa7c99a18d02816a4dacbacbddb80449fd7e13db,,Review,Latplan:references
+aac416cfc677a3010c781740266571ced33f0294,,Operation-valency and the cost of coordination,F2
+ab44363d16678f96d69b9e6029e36870ce002131,,Integration of Learning-Based Testing and Supervisory Control for Requirements Conformance of Black-Box Reactive Systems,F3
+abd08e482d830ad942620c3ec8b3170518866788,2301.08502,Plan To Predict: Learning an Uncertainty-Foreseeing Model for Model-Based Reinforcement Learning,F1
+abda4a27b5a6df702c1a18308e509af1c94d4fee,,Learning heuristic functions for large state spaces,Latplan:references
+ac73ff83796b7010df138dbd777fbaca894411e8,2603.02765,Next Embedding Prediction Makes World Models Stronger,pendiente
+ac9a254f1ab18cd5a4a8fbcb2de50039353b0b5d,2502.08697,Bilevel Learning for Bilevel Planning,Latplan:citations
+acc1a412c6c20c3d6df99a7f4bbf878aab46fba5,,Israel,Latplan:references
+ad243ad12117badbe96de6e819ba726c12a04e86,,A Comparison of Different State Representations for Reinforcement Learning Based Variable Speed Limit Control,pendiente
+ad98d8ccbeb6c8f987f0d36073b2fb2e02ba5526,,Seeing Through a “Nuclear” Glass Darkly: Envisioning Irreversible Nuclear Disarmament in the Middle East,F1
+adfc4a14e319bd4a49b88452c74b03d7ae4400eb,,From Skills to Symbols: Learning Symbolic Representations for Abstract High-Level Planning,STRIPS-WM:references
+ae35e9d47cc2db815ccd4346d4df462fce953960,,Problem solving with reinforcement learning,F3
+ae4ba0fce7231f483030b8e6ce48df8562aa5423,,Addressing the Symbol Grounding Problem with Constraints in Neuro-Symbolic Planning (Short Paper),Latplan:citations;pendiente
+aedd54ba4e91e9769fde59534a61dc5faec2d68e,2410.21403,Unveiling the Role of Expert Guidance: A Comparative Analysis of User-centered Imitation Learning and Traditional Reinforcement Learning,Latplan:citations
+afadb23eec37dd9487a3eecfce90a89499e49afd,,Hierarchical Multilabel Classification with Optimal Path Prediction,F1
+afdefde836930f08aebe675b0a9b739c16f94302,2308.04867,Learning Type-Generalized Actions for Symbolic Planning,Latplan:citations
+b03db538b711cd6ae6899ef28c06a466e8a807ae,2110.01515,A Review of the Gumbel-max Trick and its Extensions for Discrete Stochasticity in Machine Learning,Latplan:citations
+b0c7256025f847d2712c0f6a68f1899631713ebb,,Extracting automata from recurrent neural networks using queries and counterexamples (extended version),pendiente
+b15e6e2b1d81bc110f8fc98c3caf2e25e2512539,2406.06525,Autoregressive Model Beats Diffusion: Llama for Scalable Image Generation,pendiente
+b188055cc295ca845d18118413c65936a5a30605,,Cyclic Spectral Modeling for Unsupervised Unit Discovery into Voice Conversion with Excitation and Waveform Modeling,pendiente
+b18abbfa69f6ab1ab0c058660b24b1d0a28cf401,2612.09464,Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation,STRIPS-WM:citations
+b1cce91dfe9d63e361fc3d650c6010356be116dd,2511.18203,SkillWrapper: Generative Predicate Invention for Task-level Robot Planning,STRIPS-WM:references
+b1dc5d98333fc72ed86cafe8442a29a1e6201e1c,,Online Learning of Numeric Action Models for Planning,Latplan:citations
+b1e185a7fc85391360b5891f08526b86b11e6477,2506.12358,Relative Entropy Regularized Reinforcement Learning for Efficient Encrypted Policy Synthesis,F3
+b28d224ee3172504f87e11936b22b5d058b334c6,2602.20550,The Finite Primitive Basis Theorem for Computational Imaging: Formal Foundations of the OperatorGraph Representation,F1
+b2b372e2f0ecdad5cb8c1fe19e1f73284d705500,,Grid Representation in Neural Networks for Automated Planning,Latplan:citations
+b3002a8b4a772a31243a9b4b3fb38e7ac7ac3927,,LatRec: Recognizing Goals in Latent Space,Latplan:citations
+b353261e491fa2d1e1883e9e844a3c00cfe9a7be,2611.35314,ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion,F4
+b35e73736c0c716f3b5b87e5fc7aadd85b89da87,,Solving Large-Scale Planning Problems by Decomposition and Macro Generation,Latplan:references
+b48599b10fa5b52dd870381320c50246f8512586,,VLSI implementation of a tree searched vector quantizer,F5
+b4aa549517df3bd2ae130e9f8749e0b25039b65e,2411.14995,"Learning Lifted STRIPS Models from Action Traces Alone: A Simple, General, and Scalable Solution",Latplan:citations
+b5b29efc311b1b62d144394e1be412d1303379cd,,Real time implementation of pruned tree search vector quantization,F5
+b5c874157271b49e25cfd43b6a3da438f008c2f8,1811.10097,Planning in Dynamic Environments with Conditional Autoregressive Models,F5
+b61c8c7906e94239a3c66c205ec1a1c7c5ca9ddc,2609.33497,Hamiltonian JEPA: Action-Conditioned World Models with an Inherited Control State,F1
+b6b8a1b80891c96c28cc6340267b58186157e536,1504.00702,End-to-End Training of Deep Visuomotor Policies,STRIPS-WM:references
+b6e974f020caf5c03881ccf8dfe962ce0bc0d4d7,,Three-Axis Constrained Attitude Pathfinding and Visualization: Charting a Course on Higher-Dimensional Maps,F5
+b6f74d970088140f053af583a73a19d59f0657ad,2609.26425,QuantWM: Temporally Consistent 2-Bit KV Cache Quantization for Video World Models,F4
+b8081e72222dbefcafa5066c56e8daf3a9ad526f,,Neural networks for model-free and scale-free automated planning,Latplan:citations
+b8f0417844523d788630bb28a600dfeb74914e2d,2002.12336,Hallucinative Topological Memory for Zero-Shot Visual Planning,Latplan:citations
+b96ca32cf466118aaf6c5eed4b52a12829a60e63,,Latent space policy search for robotics,Latplan:references
+ba612200366e6050cced2d119abcda7a21a039a5,,The Concurrent Learned Indexes for Multicore Data Storage,F2
+ba6d808abbf2829c4a686a0348d24d99e8605b1c,2608.12476,Governed Persistent Memory: Source-Bound State Semantics and Fail-Closed Release for Long-Horizon Agents,F2
+baa2732b70122d8b83a27d8155d0889e065d5233,,Acquiring Process Knowledge in Hybrid Planning Domains using Machine Learning,Latplan:citations
+badf5d00486111d936b056e52f13c26c1bbbd573,2411.04983,DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning,STRIPS-WM:references
+bb3aa8a27c09c8657088303c5acdf7217c4feec3,2206.03027,Learning Symbolic Operators: A Neurosymbolic Solution for Autonomous Disassembly of Electric Vehicle Battery,Latplan:citations
+bb4999ad9bb6d24a9a9dd863fad312c5b0018fa9,,Multi-step Greedy Reinforcement Learning Algorithms,F3
+bb6b0d8e3f75363f7fa55acf53b7bc716b23d71d,,Towards Explainable Decision Making with Neural Program Synthesis and Library Learning,pendiente
+bbbea39101e6a7f7693f8ea604ab0a384f24d0cd,,Building a controllable expressive speech synthesis system with multiple emotion strengths,pendiente
+bbc741b7929613f1480b65e1d3480b2597eb83ca,2510.18315,Higher Embedding Dimension Creates a Stronger World Model for a Simple Sorting Task,F1
+bd0aebc0abab4ba927c8733edeffb069163e8d8d,2508.19098,CLEAR: Continuous Latent Autoregressive Modeling for High-quality and Low-latency Speech Synthesis,pendiente
+bd329bf01486955f2e561c865615f70d1d838fc8,2612.17213,Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version),Latplan:citations
+be99a9564255d6856aeea40e47979472a7917f3a,,Meta-heuristics : theory & applications,F5
+bf0770a63487abf537e7a5caeec002dd016cc952,,Analysis of Learning Heuristic Estimates for Grid Planning with Cellular Simultaneous Recurrent Networks,Latplan:citations
+bf19a1417009469a7b738db48fddd1dc6b592430,,"Generalised interaction mining: probabilistic, statistical and vectorised methods in high dimensional or uncertain databases",F2
+bf299851d033ce8245b1c433949dd52219d82742,,PDDL Planning with Natural Language-Based Scene Understanding for UAV-UGV Cooperation,Latplan:citations
+bfede1c02c7faaeef5c93f7a71f4b1fcd3c8d248,,Efficient Search by Tentatively Pruning Objects from Planning Tasks,Latplan:citations
+c0360ba128a6865c1fe41b4402c98c84a3e27fcf,2311.13720,Can LLMs Fix Issues with Reasoning Models? Towards More Likely Models for AI Planning,Latplan:citations
+c081d9b0c196de80f78832ccac05fa5aada5be6c,,Dynamic / ME-JEPA v2.0.0-rc1: Audited World-Model Runtime and Verified Training-Corpus Artifact,F2
+c0c7483b9071f1e5884762780280b83b9cc05e72,,Small world models and a compact routing scheme,F1
+c0de41482848616957400d1ad6865ad23eedeae8,,Разновидности Текстовой Динамики В Свете Феномена Признаковости В Повести Ф. М. Достоевского «Двойник» (Статья Первая),F1
+c15db5320652f4c068144181880cc11005d50f8a,2404.07826,On the Sample Efficiency of Abstractions and Potential-Based Reward Shaping in Reinforcement Learning,Latplan:citations
+c169dc3ab1eeef31248c5fd7e21c1280c0d502e3,,Of Dreamers and the Damned: A Posthuman Reading on Two Divergent Cinematic Journeys,F1
+c1e7b17d33c82f049eb13b5a492a8f25532fc965,,VoroNet: A scalable object network based on Voronoi tessellations,F2
+c2058050f66c75c7696a2ab073e40ec0d7f1abd7,2612.24638,Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control,F1
+c205b013e2868782e1887c4e382d1f108ddfde46,,A Diptych of Eidetic Imagery and an Acoustic Essay on Time: The Road to Damascus and The First Eastern Dream by Ivana Stefanovic´,F1
+c2618cd6f5ca9b3b80822de8189fcc677a70cae7,,Goal distance estimation for automated planning using neural networks and support vector machines,Latplan:references
+c27d2a0e6174a383144f835dc757971218930427,,O PEN -E NDED D REAMER : A N U NSUPERVISED D IVERSITY - ORIENTED N EUROSYMBOLIC L EARNER,pendiente
+c30495d44b183f3c12e57ce99d2007372c11d389,2307.16549,DiffProsody: Diffusion-Based Latent Prosody Generation for Expressive Speech Synthesis With Prosody Conditional Adversarial Training,pendiente
+c40bcef329db875fa727454ffea53dc716a8f8c6,2510.18457,Vision Foundation Models Can Be Good Tokenizers for Latent Diffusion Models,pendiente
+c423ddbd62c50be698ee612d5e3b9b61cf6bace3,2604.27792,MotuBrain: An Advanced World Action Model for Robot Control,F4
+c4563e929d9db6a71b500ffb2dae9e1611651bad,,Neural Symbol Grounding with Multi-Layer Attention for Robot Task Planning,Latplan:citations
+c4a253defc0a046e447b62c540a5e87231541b04,,VLSI Implementation of a Tree Searched Quantizer Vector,F5
+c53619774898ecc731176b21916fb2223fd54570,,VoroNet : A scalable object network based on Voronoi tessellations 0,F2
+c547e1f79e6039d05c5ae433a36612d7f8e4d3f5,,STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving,STRIPS-WM:references
+c57293882b2561e1ba03017902df9fc2f289dea2,2204.06125,Hierarchical Text-Conditional Image Generation with CLIP Latents,pendiente
+c5ba5d36f92d86585038a45436e061235d894946,,Framer: Planning Models from Natural Language Action Descriptions,Latplan:references
+c5d631f42700d9157774c4e11409ff8bdbf7578c,2502.01084,Continuous Autoregressive Modeling with Stochastic Monotonic Alignment for Speech Synthesis,pendiente
+c656fed2ffbd9d73a7344a509a1ab360c6495861,,Motion planning in observations space with learned diffeomorphism models,F1
+c660442b3c2adf87bc7cce5b50358878ce429069,,Continuous Masked Diffusion for Autonomous Driving,pendiente
+c68796f833a7151f0a63d1d1608dc902b4fdc9b6,,GENERATIVE ADVERSARIAL NETS,Latplan:references
+c698e0aada2154f15305de0da54bcc8755b3e8a7,2507.09834,Generative Audio Language Modeling with Continuous-valued Tokens and Masked Next-Token Prediction,pendiente
+c6bf37c47eabc93b552130bd052fe8d3d90c8a27,2207.07611,Position Prediction as an Effective Pretraining Strategy,pendiente
+c6d0dfe18d7de31d03c2b6cefa419e60f0fe2520,2603.08599,Bilevel Planning With Learned Symbolic Abstractions From Interaction Data,Latplan:citations
+c6d43785ec14ccca29d45f1c380979554f409d50,,Volume 3,Latplan:references
+c731d28cf882d849b36ddd7a4855b709205c94cf,2605.17916,PanoWorld: A Generative Spatial World Model for Consistent Whole-House Panorama Synthesis,F4
+c7c603e4dfde4dac7bea5e62fb5755e54fe0859e,,A Practical Solution to Handling Randomness and Imperfect Information in Monte Carlo Tree Search,pendiente
+c86e421a185b7e46d80a03568ad40c39c1899242,2406.08416,TokSing: Singing Voice Synthesis based on Discrete Tokens,pendiente
+c878a2c678365d86187a1201f5a22e14bf770966,,A Preliminary Study on BERT applied to Automated Planning,Latplan:citations
+c8c04ed972d38e2326a53d322a6f2d7e0f8218c1,1511.05644,Adversarial Autoencoders,Latplan:references
+c904a9bdaaf1ec3bd7a15d8a2cdc2e0448997457,,RLTE: Reinforcement Learning for Traffic-Engineering,F5
+c9abdd0f363f1ea53b478257158dc775b9618298,2211.08321,Simulated mental imagery for robotic task planning,Latplan:citations
+c9e99a58212eece69c3cd7e31143ef15cdb58f70,,IEEE Transactions,Latplan:references
+ca070974f4942d100893066e08efac8a00b9410b,,"The symbol grounding problem has been solved, so what’s next?",Latplan:references
+ca1b1c36001fe1b0db0e661a14ee15c71c6dbad3,2609.00002,HyperWorld: Hypergraph-Structured State Serialization Improves Learned Textual World Models,F4
+ca287d36e8e8cd45b3950d1a9c23642a2cecb27e,2610.42149,Latent Reasoning in Continuous Space for Unified Multimodal Models,pendiente
+ca8d526f954e41947c7c7fef2f7013631c85e489,,A review of machine learning for automated planning,Latplan:references
+cacaf260c81e5313ec3bd8339b14945249749ff2,,A Planning Heuristic Based on Causal Graph Analysis,Latplan:references
+cbfbb3375537101d87680a19e381d93ad25ed15a,,Diagnosing and Improving Vector-Quantization-Based Blind Image Restoration,pendiente
+cc0be5668e190d717c7bc05d24fd0c48b1b89755,2602.04557,Textual Planning with Explicit Latent Transitions,Latplan:citations
+cc365d5308afe974c632d03a93379b9d9383661d,,Off-Policy Reinforcement Learning for $H_\infty$ Control of Linear Discrete-Time Systems With Network-Induced Dropouts,F3
+ccb763d86e41fcfe36bfc0c5a4ed46f5ee0e7f90,,Automatic Test Set Generation for Event-Driven Systems in the Absence of Specifications Combining Testing with Model Inference,F1
+ccbf006bc3dff3d3e5b1387ba2efffdac3ab089a,2609.16056,Managing Action Preconditions in Neuro-Symbolic RL: Three Placement Strategies for Embodied Agents,Latplan:citations
+cd5e25c299468822540ae79e2c466d60a5ed984b,,Spherical Lattice Vector Quantization in Neural Audio Coding,pendiente
+cd63b72f2d25f9c1c2b0b30ba7ee94863375ff1a,,Pheromone-Based Planning Strategies in Dyna-Q Learning,F1
+cdf50f42fb4cc4fb1afd41813a7192babd005d88,,Domain Model Acquisition in the Presence of Static Relations in the LOP System,Latplan:references
+cecc867f9525a2f247b0b4386aa7473d9fa1854d,2204.08479,Inductive Biases for Object-Centric Representations in the Presence of Complex Textures,Latplan:citations
+ced1ed8a50cffcf5ed57ce4cf5584c97a8c74d96,1909.13072,Regression Planning Networks,Latplan:citations
+cedeae611e05f0a8a9604a3cc4757ebacbf4da45,,The EWM Lattice and Its Worlds,F2
+cf2f3f8405e359b89dcfaeade7699b15999ce4c8,,"Fatalistic first-order computation, free will delusion and conscious experience",F3
+cf5cf758f1b00214d70e34f8a57813557dc03e17,1412.6980,Adam: A Method for Stochastic Optimization,Latplan:references
+cfe5b2cea67d8c788d4251280361157d954a00c0,2511.01107,SLAP: Shortcut Learning for Abstract Planning,Latplan:citations
+d042e82b57d2d2738e84470172d7bb4389700dfe,,Stable Planning through Aligned Representations in Model-Based Reinforcement Learning,Latplan:citations
+d0ad26b1445c342cf110bcfe7eb3685de0bb8867,,"AI 2004: Advances in Artificial Intelligence, 17th Australian Joint Conference on Artificial Intelligence, Cairns, Australia, December 4-6, 2004, Proceedings",F5
+d1175effbba9015274cb2dce0ccb48297faf1b0a,2511.11074,Evaluating Latent Generative Paradigms for High-Fidelity 3D Shape Completion from a Single Depth Image,pendiente
+d182fb77592b5b7fddd1555d6bf4ec9ad583a145,,Investigating continuous autoregressive generative speech enhancement,pendiente
+d1a4bd5b7491c289c3de096390c83e8737ea921a,,"Advances in Web-age information management : 5th International Conference, WAIM 2004, Dalian, China, July 15-17, 2004 : proceedings",F4
+d29199276f0d679a3c40fc11c450e2ba6415c060,,Object-Based Goal Recognition Using Real-World Data,Latplan:citations
+d2b2e5fee60d927bbbd5e4a8dfe95e68dd1d3e0f,,Explainability Insights to Cellular Simultaneous Recurrent Neural Networks for Classical Planning,Latplan:citations
+d2c733e34d48784a37d717fe43d9e93277a8c53e,,ImageNet: A large-scale hierarchical image database,Latplan:references
+d2e4360507ea00f5660ed13b1cea72d8cab2f964,2612.15740,SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation,F4
+d33721d02ef67fd3a212c186790ff80536a87797,2207.05808,Look-ups are not (yet) all you need for deep learning inference,F2
+d3aa8d3a64b5503f9b71720b55bdc325843ba0c2,,Data Compression For Eos On-board Sar Processor,F5
+d3c3a7a0efbaea70c6b7bb632133b0b08329f37d,,Towards Adaptive User-centered Neuro-symbolic Learning for Multimodal Interaction with Autonomous Systems,Latplan:citations
+d3c5e330d06233bec16f63e2d0519d18de94bf69,2409.11756,Synthesizing Evolving Symbolic Representations for Autonomous Systems,Latplan:citations
+d459c7f00c68321fb9797144dc811e0304fe4232,1907.13627,Disentangled Relational Representations for Explaining and Learning from Demonstration,Latplan:citations
+d4820d932fb26e184ecbfb032abcea75afb2f763,1906.08857,Deep neuroevolution of recurrent and discrete world models,Latplan:citations
+d48d6920bba53cbf719a5e2a2e49a4d90120d5b4,2505.10202,VQ-Logits: Compressing the Output Bottleneck of Large Language Models via Vector Quantized Logits,pendiente
+d4cc991c48c2a94d31ac69e245217bb96c3b028e,2103.02554,Enabling Visual Action Planning for Object Manipulation Through Latent Space Roadmap,STRIPS-WM:references
+d4e858557d9c15a07a9ce87a202e409374bf0e1a,,Learning Delete-Relaxation Heuristics over Hypergraphs,Latplan:citations
+d5871cca89ead6c165b62719bc4f86d7864c53c9,2604.08685,RAMP: Hybrid DRL for Online Learning of Numeric Action Models,Latplan:citations
+d59b2c442d924afd1dfd6040d328ec4c524df2cc,,Self-organization of virtual odorant receptors inspired by insect olfaction,pendiente
+d5c624082a864675e7927936113eae7c4323af3d,,"Learning Action Models from Plan Traces with Disordered Actions, Parallel Actions, Noisy States",Latplan:citations
+d62ba106b3a705915d77c577a4d3ff3d0d3f4405,2607.00917,Valdi: Value Diffusion World Models,pendiente
+d719447d008c5330597d9d440ec418ccde868a29,1911.10134,A Transfer Learning Method for Goal Recognition Exploiting Cross-Domain Spatial Features,Latplan:citations
+d728e1c8602b5546b9ea077b407d0193c7ed8aa7,,Library learning for neurally-guided Bayesian program induction,pendiente
+d79ba65f8560c25dae5a58ab2072076fe3a88e24,,The Knowledge Acquisition Bottleneck: Time for Reassessment?,Latplan:references
+d7e4b6c9b12c6993c1ce09ac6695bc1b53c9f486,2509.11233,TransZero: Parallel Tree Expansion in MuZero using Transformer Networks,F2
+d81cc4487a7beaabf903869cca4a90a376dd1c8f,1903.05937,Incremental Learning of Discrete Planning Domains from Continuous Perceptions,Latplan:citations
+d886c464f6e03970d6fda82468ed445d347d38e6,2611.18740,TyphoonWorld: A Residual Token World Model for Probabilistic Forecasting of Typhoon Imagery,pendiente
+d8e6ee480b6b3371bd9385ed05b8b915a87362b7,2206.05408,Multi-instrument Music Synthesis with Spectrogram Diffusion,pendiente
+d9cb686c0c48d271f6806efb5a494d738b585fa1,,Robust Neuro-Symbolic Goal and Plan Recognition,Latplan:citations
+da40abf66a805f97964c42c7639f459d8bad36ff,2105.05330,Neuro-symbolic artificial intelligence,Latplan:citations
+da51e98c36af0b2b1112ed66cafdb239b91cbaf0,,Landmark-Enhanced Heuristics for Goal Recognition in Incomplete Domain Models,Latplan:citations
+da636a271efafcbc0ff68425e0976cf77a1b0652,,"Parallel problem solving from nature-PPSN V : 5th International Conference, Amsterdam, The Netherlands, September 27-30, 1998 : proceedings",F3
+da741827ab6f5bf9762d30b91fd2409ac9e0e272,2301.05832,World models and predictive coding for cognitive and developmental robotics: frontiers and challenges,Latplan:citations
+da90077d46c7d2b8a4d5c9ba0bbf804c790d172b,,"Coordination of Multirobot Teams and Groups in Constrained Environments: Models, Abstractions, and Control Policies",F5
+db6965ab7ae91e7c81d5dc606861159f83bfd3a4,2106.04615,Vector Quantized Models for Planning,F5
+dba05b3fbb312395c683df52f9ab5528c5daae9b,,Integration of Random Forest Classifiers and Deep Convolutional Neural Networks for Classification and Biomolecular Modeling of Cancer Driver Mutations,pendiente
+dba83e57fb824107501aa7cdd615fc9715b3a8a8,,Effective Exploration via Intrinsic Motivation in Reinforcement Learning,pendiente
+dbb3c8e18fa7a4b2627d4df5b80f50a3b7f6111f,2508.21449,Learning Lifted Action Models From Traces of Incomplete Actions and States,Latplan:citations
+dc02fb02f9ba3d561ab3ac7b831b776bbc75fe9e,2110.06149,Planning from Pixels in Environments with Combinatorially Hard Search Spaces,Latplan:citations;STRIPS-WM:references
+dc77319c837c17e9f572385f801c1bb0c9ca73f6,,Fully automatic data collection for neuro-symbolic task planning for mobile robot navigation,Latplan:citations
+dd68f268c88005c5b281147e0d775bd80a92d73a,2012.09126,Planning From Pixels in Atari With Learned Symbolic Representations,Latplan:citations
+de372f01786412509c4910be0c3364fb00ec8f31,,Worldlight: mastering regional traffic signal control with discrete world models,F5
+de37e90f023e0ac170c940b8afc38fbebf963291,2605.18627,Learning Lifted Action Models from Traces with Minimal Information About Actions and States,Latplan:citations
+de4b9bc12ddb6b9f6090c032ef5c6290bd64ef36,,Artificial Intelligence,Latplan:references
+df2d4a8f14a71779d4bc35e6bdd5a3aca27d1f14,2207.05259,Language-Based Causal Representation Learning,Latplan:citations
+df6a6af35d38436ff5e71cbeeb7a25590efefaa4,,Discrete Predictive Representation for Long-horizon Planning,Latplan:citations
+df77e09a1dd9079cb03ceb4932f3f90c4a47bb85,,"Redefining Grey-Box Deobfuscation through Context-Aware Program Synthesis, and Application to MBA",pendiente
+df78058806e4968da443f30a6e4c341ae6265171,2610.13909,Revisiting Tabular Deep Regression: Objectives and the Limits of Global Early Stopping,pendiente
+dfa2c37a7dbcd738e7d6a84caecc0febec67e46e,,Model-Based Reinforcement Learning with State Abstraction: A Survey,F1
+dfee99d09d5b29ed155b9807e02142ada8cc4a3e,2409.12589,Is tokenization needed for masked particle modeling?,pendiente
+e009c8cb76f17138bb74e3d5b2c65f130dbd40d2,,Recurrent Adaptive Classifier Ensemble for Handling Recurring Concept Drifts,F1
+e075577f6009b707439792696fd4f6a7ddc39145,2605.06388,Reconstruction or Semantics? What Makes a Latent Space Useful for Robotic World Models,pendiente
+e08ad4fffbdd27d759ff2f1d8874e54577f270f8,,Continuous Latent Search for Combinatorial Optimization,Latplan:citations
+e096213d820c67f49b409b67c0236e56d92a5946,,Leveraging PDDL to Make Inscrutable Agents Interpretable: A Case for Post Hoc Symbolic Explanations for Sequential-Decision Making Problems,Latplan:citations
+e0cd2a2623fb81af6a8c502aa85c61642504d7ce,,Reduced order homogenization of thermoelastic materials with strong temperature dependence and comparison to a machine-learned model,F3
+e0da94d77fd5261aed50b69e7d3477deac4e16a8,2507.01756,Rethinking Discrete Tokens: Treating Them as Conditions for Continuous Autoregressive Image Synthesis,pendiente
+e11299f940a1200cda23039b95807e94a1ba417e,,One-shot learning by inverting a compositional causal process,Latplan:references
+e168d0e171ce6863cc17a9eedf0c21a414e21f9c,,Big Data for LITTLE Cores Combining Learning and Control for Mobile Energy Efficiency,F2
+e1900a1160522750ac60ba24fb71cdaaae4ce456,,"Advances in Hybrid Information Technology, First International Conference, ICHIT 2006, Jeju Island, Korea, November 9-11, 2006, Revised Selected Papers",F5
+e24b3f0b8b6c2e39b65853ccbe62953471c56d35,2611.27870,Beyond Visual Fidelity: Comparing Categorical and Continuous World Models,pendiente
+e26f5517a6ff40529b297af26b771f46a3a1dee6,1911.13101,Learning Domain-Independent Planning Heuristics with Hypergraph Networks,Latplan:citations
+e2e12a2afc8139ec80f2da85c6d8b8b9c9d7f3ac,,"Advances in Machine Learning: Nearest Neighbour Search, Learning to Optimize and Generative Modelling",F2
+e2ee98a543afeb7d386c0f54b53acd1843333ae1,2510.26299,Modeling strategies for speech enhancement in the latent space of a neural audio codec,pendiente
+e340541a3008062dd5c36347cd4ac1f379390168,,A Survey on Model-Free Goal Recognition,Latplan:citations
+e352f9092f7699f7ade585b43487beded50e417b,,BQ-LSH: Binary Quantization Outperforms Deep Learning for Network Anomaly Detection,F2
+e571c9b03f9f18139fefe7c56245d2d8fd1a5bf0,,Synthesizing structured CAD models with equality saturation and inverse transformations,pendiente
+e5baf9a1c0b60a2600cff176d40ef3ff6ec40a4e,,"Landmarks, Critical Paths and Abstractions: What's the Difference Anyway?",Latplan:references
+e6df20fc683933a1bfd120476281ed32af3ef2c3,,DDoS Attacks Detection and Classification based on Deep Learning Model,pendiente
+e6e6da82a45728da81dadd50d03a59ca0eea7185,,Synthesis of Search Heuristics for Temporal Planning via Reinforcement Learning,Latplan:citations
+e705b38f072bba25ad6c0d0e561d276228194c34,,An Admissible Heuristic for SAS+ Planning Obtained from the State Equation,Latplan:references
+e70ddc7d43cfd242e03d96cc113ff9f6b35a7ddb,1803.02208,Discovering Underlying Plans Based on Shallow Models,Latplan:citations
+e7279317242d5751e98fdab5cc716f66119e7777,,Bottom-Up Synthesis of Memory Mutations with Separation Logic (Artifact),pendiente
+e782a130a61003e678c75116612b29a5d5e033c2,,Generating symbolic action definitions from pairs of images: Applied to solving towers of Hanoi,Latplan:citations
+e7cc480f97dcee3e777e1dac640d69fc22160e16,,A Survey of Crowdsourcing Systems,Latplan:references
+e7fd62576c2af7b0279cf8780c2ecb75d182b2b6,,From Pixels to Predicates: Learning Symbolic World Models via Pretrained VLMs,Latplan:citations;STRIPS-WM:references
+e85576244eb058bda9b5d436e5855917ce41678c,,Neuro-Symbolic Learning of Lifted Action Models from Visual Traces,Latplan:citations;STRIPS-WM:references
+e85581ec659561ad405470197c6f9741c31513b5,,Incremental micro-UAV motion replanning for exploring unknown environments,F1
+e8b043ad476b62365ca0ce2cb12fc24b46f3f932,,"æSIP: μArch-Aware ASIP-ISA Co-Design via Program Synthesis, Equality Saturation, and External Don't Cares",pendiente
+e8d0b7101de9530f358dffb84d75ea037b210d2f,2012.07464,Online Action Recognition,Latplan:citations
+e97e6739b2aa0691888a03fc23fbd23b423e9e24,2606.19408,FlexLAM: Resolving the Bottleneck Trade-off in Latent Action Learning,pendiente
+e97e684f9cddf2f5c40953928aa36cbefc5a7046,2506.23589,Transition Matching: Scalable and Flexible Generative Modeling,pendiente
+e992b3d0caa561230e3f67a9f6cc097d8067cd1b,2604.03850,Collapse-Free Prototype Readout Layer for Transformer Encoders,pendiente
+e9c654ee88a5eb420061374bcdcbc505150015ff,2410.01150,Restorative Speech Enhancement: A Progressive Approach Using SE and Codec Modules,pendiente
+ea387d81b909ff9b4a73a92b8a2f38183ee6537e,,John Wesley and Samuel Johnson: A Tale of Three Coincidences,F2
+ea6fc33de0c82add215415757946f1f31c074948,2403.03181,Behavior Generation with Latent Actions,pendiente
+eab952cb0bcf6dafe269c71110a0fc7054ce8d3e,2610.23010,What Makes a Good Symbol for Hybrid Discrete-Continuous Planning?,Latplan:citations
+eaf7259cde05789eda280dacee2dac754ce8adc4,,Discovering Latent Scientific Concepts through Discrete Representation Learning,pendiente
+eb52abb13d10ad4bf0fb3f3b425cc681938e70ee,,Value iteration under the constraint of vector quantization for improving compressed state-action maps,F5
+eb76781932d4cdc241f1d739f7a6e3d34a4eec87,2309.15505,Finite Scalar Quantization: VQ-VAE Made Simple,STRIPS-WM:references
+eb9243a3b98a819539ad57b7b4f05b969510d075,,New types of deep neural network learning for speech recognition and related applications: an overview,Latplan:references
+ebacaaaf6dbdc3ddcd767d7ec67893b1c1e85161,1902.08093,Unsupervised Grounding of Plannable First-Order Logic Representation from Images,Latplan:citations
+ec1a763ded558b4db018ee7b3a71e786ab94e836,,A Machine Learning Approach to Databases Indexes,F2
+ec1d7e0479233c22dcfbeb9ee7ff0f157b2b94f2,,Biological Cybernetics,Latplan:references
+ec81cfb3c35321a7aa1e4c0dfd1bbcf7c4b97ded,2412.08821,Large Concept Models: Language Modeling in a Sentence Representation Space,pendiente
+ec94e6ff845ba179dd813ebaac755a8ddf0f6bdc,,"EurAsia-ICT 2002: Information and Communication Technology : First EurAsian Conference Shiraz, Iran, October 29-31, 2002 Proceedings",F5
+eca95f1c8d7b9c0c8c2544b87f9fa40ec558388a,,Learning tractable Bayesian networks in the space of elimination orders,F1
+ece3a80c1f33f39acc9c26f369c60ab4ac7bf037,2509.25282,Toward Causal-Visual Programming: Enhancing Agentic Reasoning in Low-Code Environments,F1
+ed009b7423dcfec47708fb5817ec4955e4265757,2211.10831,Joint Embedding Predictive Architectures Focus on Slow Features,pendiente
+ee4b02d49dc9a4238d68ef953ae00aa10eba17f6,2107.00110,Classical Planning in Deep Latent Space,Latplan:citations;STRIPS-WM:references
+ee57e4d7a125f4ca8916284a857c3760d7d378d3,2301.08243,Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture,STRIPS-WM:references
+ee6b7cb6bb42f91d43468a1d0c10cc654d8dc7f5,2505.02970,"A Fully Data-Driven Value Iteration for Stochastic LQR: Convergence, Robustness, and Stability",F3
+ee821d43b33422e635e00c8bd04319636ecc528d,,Northumbria Research Link,Latplan:citations
+ef34818ad7562698e102f8ecc41c6f6a8b4a519a,,A Novelty-Centric Agent Architecture for Changing Worlds,Latplan:citations
+ef71311c8737b5562d81844364b9d7a4b5b5384e,,"Advances in Soft Computing: 19th Mexican International Conference on Artificial Intelligence, MICAI 2020, Mexico City, Mexico, October 12–17, 2020, Proceedings, Part I",Latplan:citations
+efda8f0db36322d157ec6f11582b1ce4d7fce5eb,2610.01842,On the Divergence of Accuracy and Mechanism Consistency in Time Series World Models,pendiente
+f077547180a66ff7efdd627611cf6d26232caf98,2610.32414,When Does Dynamics Randomization Test Context Inference?,F1
+f07daaeda72512d2c58c56e9f0d8080b9908528a,,The Comparison of Some Version of Linear Vector Quantization (LVQ) for Vitamin and Mineral Deficiency Early Detection,pendiente
+f09177fa0fb5916a6b82d5b7a9afbc3a860e4b92,,A socio-ecological framework supporting catchment-scale water resource stewardship,F1
+f104566ae6e3ea53a1bf1543da89aa97a1c9fa1b,2309.00889,Discovering Predictive Relational Object Symbols With Symbolic Attentive Layers,Latplan:citations
+f1ccfb2b0fe4c783748b437a837a28cefc383f3e,,Learning Operators with Ignore Effects for Bilevel Planning in Continuous Domains,Latplan:citations
+f21ebd7e4693950e1a740a18296c20feff33e7f1,2610.37626,"Know, then Draw: A New Learning Paradigm for Visual Generation",pendiente
+f21f838b6f9de3dbdbfb3026b90da35f1b687415,2306.17204,Learning Environment Models with Continuous Stochastic Dynamics,F3
+f2ade71bf8cfdef0ac82d50ad9e99b6bb8aa076a,2405.21048,Kaleido Diffusion: Improving Conditional Diffusion Models with Autoregressive Latent Modeling,pendiente
+f2b5b3d24535cca9511f56ce57f7b362d57b9cb1,2602.02283,Choice-Model-Assisted Q-learning for Delayed-Feedback Revenue Management,F3
+f2fe00d6b8796f79c93614072137d931f82cb7d0,,A Two Dimensional Clustering Search Protocol for Peer-to-Peer Networks,F2
+f34900bb3e315c6afaaa27e08b7d42d4297f8126,2106.10354,High-level features for resource economy and fast learning in skill transfer,Latplan:citations
+f3808cbe83c7621297e3c2e09ff641c30b6a654e,2510.27688,Continuous Autoregressive Language Models,pendiente
+f38d4487cf09062318bc697fd8ac22d439e19181,1912.05492,Neural-Symbolic Descriptive Action Model from Images: The Search for STRIPS,Latplan:citations
+f3e413644f45c84d8ca12ad248cd4dab856e344e,,LiteSwitchCodec: Neural speech coding with token space quantization and causal U-Net for personalized real-time communications.,pendiente
+f42b865e20e61a954239f421b42007236e671f19,,GradientBased Learning Applied to Document Recognition,Latplan:references
+f46b5489b16f1c1409158f29943a9820be231691,2610.06250,Generative World Models Enable Predictive Control of Laser Melt Pool Dynamics,pendiente
+f482928b6ca75634b6c4890acf2ad5160c14e813,,Symbolic Relation Networks for Reinforcement Learning,Latplan:citations
+f4cf4246f3882aa6337e9c05d5675a3b8463a32e,1912.01734,ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks,Latplan:citations
+f4d6dcd0082fae03f253576b5565b14759d632d3,2611.05897,FWIK: Multi-Waypoint IK Selection via Lookahead Graph Search,F1
+f5821548720901c89b3b7481f7500d7cd64e99bd,,Auto-association by multilayer perceptrons and singular value decomposition,Latplan:references
+f637a52411f17caab9dde8736193e9def515cbbb,,Leveraging Episodic Memory to Improve World Models for Reinforcement Learning,pendiente
+f67be57fc413abf852bc5df41d7415478c47df7d,2112.01918,"Heuristic Search Planning with Deep Neural Networks using Imitation, Attention and Curriculum Learning",Latplan:citations
+f69e5d57798d08ef4b08d66617cfcda2343f07aa,2406.15850,Learning Abstract World Model for Value-preserving Planning with Options,Latplan:citations
+f6dbb6feea2122e7a9afe8e72910aaf9ffe68936,,Safe Learning of Multi-Agent Action Models from Concurrent Joint Action Observations,Latplan:citations
+f70ef2da650e890b7baf44424ffe22077fd518f3,,Learning Classical Planning Transition Functions by Deep Neural Networks,Latplan:citations
+f7878c8823f8a49a2c43e5a09aa5d015699ab471,,Problems Related to Causal Reasoning in Equilibrium Models,F1
+f847356cf1bc678cf4b6d3fcc35e73f41ce082e1,1807.10366,Robot Motion Planning in Learned Latent Spaces,STRIPS-WM:references
+f8f2f2d1c94d94bce3a0a13eecb5cd2930bfe972,,Acquiring planning domain models using LOCM,Latplan:references
+f90cb69337f9f65eb50d7a22c1f1f377ca22fd2a,,Integrating Discrete Word-Level Style Variations into Non-Autoregressive Acoustic Models for Speech Synthesis,pendiente
+f933c01b79f78594ad636f14b2afd68cdaa51ddb,2605.13282,Differentiable Learning of Lifted Action Schemas for Classical Planning,Latplan:citations
+f9666ca7c7b1422a5b2276be74ccec3a97f97834,,Disjoint pattern database heuristics,Latplan:references
+f96b477b9b93c42ffdd2cd8067cd604fd48b73c7,,Learning a Symbolic Planning Domain through the Interaction with Continuous Environments,Latplan:citations
+f99f6f9d2c8793afa34eaf82787b375fa6a5f21f,,A Deep Learning Approach for Viral DNA Sequence Classification using Genetic Algorithm,pendiente
+f9d91645e1f93b17bdc6f54079eccecb3e1cbd6a,,"Computer Vision - ECCV'90, First European Conference on Computer Vision, Antibes, France, April 23-27, 1990, Proceedings",F2
+fa31dd72183e18f37ecdfde510676239b3836b07,1908.01362,ASNets: Deep Learning for Generalised Planning,Latplan:citations
+fa6786bd22a1eb67a4e1f28719103ba0e0c2398d,2301.06054,Planning for Learning Object Properties,Latplan:citations
+fb57a70ca3c19e0887365620a2f816e9765dde64,,A Veriﬁed Compositional Algorithm for AI Planning,Latplan:citations
+fba7f7b8d606d1ef276a4f6256cdb5acfe37a337,1804.00062,Visual Robot Task Planning,STRIPS-WM:references
+fc0be9f66f79a432c33038fd019d6c2f6e8bd7a9,,Dataset Train Autoencoder Encoder Decoder Actions Encoder ActionLearner,Latplan:citations
+fc17a89d0bfd259b4458660c6a286b5cb4ca5cc0,,Control-Flow Deobfuscation using Trace-Informed Compositional Program Synthesis,pendiente
+fc8294a1b8243b90f79abe6c2939f778a2d609be,,A study of count-based exploration and bonus for reinforcement learning,pendiente
+fcd1d1f393025ae7d7ce11b960421d38fbdf319b,2109.14311,Learning Dynamics Models for Model Predictive Agents,pendiente
+fd37d1df49a10563939ada900e408ea84a0d52c8,,Monte Carlo Tree Search with State Merging for Reinforcement Learning in Regular Decision Processes,pendiente
+fd963ea665e7a6e49753652dc7efe5affba5feb0,,DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning,pendiente
+fea3e63c97c7292dc6fbcb3ffe7131eb54053986,1811.04551,Learning Latent Dynamics for Planning from Pixels,STRIPS-WM:references
+fedeffc0cbb81267f26c1e47f52ed7be2293da2f,2511.20565,DINO-Tok: Adapting DINO for Visual Tokenizers,pendiente
+fef56287ac9aa9e4c310eeddabade911516d0a08,2605.15975,Learning Bilevel Policies over Symbolic World Models for Long-Horizon Planning,Latplan:citations
+ff79fa8fdb4b2ca627357e8d79d707059e3abba0,2612.38630,ERP-JEPA: A Latent World Model for Planning in Enterprise Software,pendiente
+ffce62f409e0b95c3c283ebd9af994ba2d3ce247,2612.35525,TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models,F4

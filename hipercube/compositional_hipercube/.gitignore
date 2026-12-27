@@ -11,3 +11,7 @@ busqueda/cribado/**/entrada_*.jsonl
 busqueda/cribado/lote01_entrada.jsonl
 busqueda/cribado/lote01_revision_humana.csv
 busqueda/lectura/entrada/
+# resúmenes de terceros: se regeneran con buscar.py
+busqueda/direccion_a/*.json.gz
+busqueda/direccion_a/entrada_*
+busqueda/direccion_a/extractos/
