@@ -55,13 +55,20 @@ def pct(ax, tope=1.0):
 
 
 def cerrar(fig, n, lang, h=None, l=None, cols=6):
+    if lang == "es":       # coma decimal
+        for a in fig.axes:
+            if isinstance(a.yaxis.get_major_formatter(), matplotlib.ticker.ScalarFormatter):
+                a.yaxis.set_major_formatter(lambda v, _: f"{v:g}".replace(".", ",").replace("-", "−"))
+            x = [t.get_text().replace(".", ",") for t in a.get_xticklabels()]
+            if isinstance(a.xaxis.get_major_formatter(), matplotlib.ticker.FixedFormatter):
+                a.set_xticks(a.get_xticks(), x)
     if h:
         fig.legend(h, l, loc="lower center", ncol=cols, fontsize=7.5, handlelength=1.6, columnspacing=1.3)
         fig.tight_layout(rect=(0, .08, 1, 1), w_pad=1.6)
     else:
         fig.tight_layout(w_pad=1.6)
     SAL.mkdir(parents=True, exist_ok=True)
-    fig.savefig(SAL / f"res_idea{n}_{lang}.pdf")
+    fig.savefig(SAL / (f"resumen_{lang}.pdf" if n == "umen" else f"res_idea{n}_{lang}.pdf"))
     plt.close(fig)
 
 
@@ -96,15 +103,15 @@ def idea2(lang):
     M = ["igual", "parecido 1", "parecido 2", "parecido 4"]
     d["falsa"] = ((d.hallo == 1) & (d.exito == 0)).astype(int)
     k = 0
-    for w, t in (("llaves", T("Llaves", "Keys", lang)), ("rompecabezas", T("Rompecabezas", "Puzzle", lang))):
-        for y, tt, mapa in (("exito", T("llega", "arrives", lang), "Blues"), ("falsa", T("cree llegar", "false arrival", lang), "Oranges")):
+    for w, t in (("llaves", T("Llaves", "Keys", lang)), ("rompecabezas", T("Rompec.", "Puzzle", lang))):
+        for y, tt, mapa in (("exito", T("llega (%)", "arrives (%)", lang), "Blues"), ("falsa", T("cree llegar (%)", "false arrival (%)", lang), "Oranges")):
             g = d[d.mundo == w].pivot_table(index="visto", columns="meta", values=y).reindex(index=REG, columns=M)
             a = ax[k]
             a.imshow(g, cmap=mapa, vmin=0, vmax=1.15, aspect="auto")
             for i in range(5):
                 for j in range(4):
                     a.text(j, i, f"{100 * g.iloc[i, j]:.0f}", ha="center", va="center", fontsize=7.5, color="white" if g.iloc[i, j] > .6 else "#22262B")
-            a.set_title(f"{t}: {tt} (%)", fontsize=8)
+            a.set_title(f"{t}: {tt}", fontsize=7.5)
             a.set_xticks(range(4), [nom(x, lang).split()[-1] if " " in x else nom(x, lang) for x in M])
             a.set_yticks(range(5), [nom(x, lang) for x in REG] if k == 0 else [])
             a.grid(False), a.tick_params(length=0)
@@ -178,6 +185,30 @@ def idea6(lang):
     cerrar(fig, 6, lang, *ax[0].get_legend_handles_labels())
 
 
+def resumen(lang):
+    """Las tres ideas de A complejo juntas: ¿quién gana según la estabilidad del código?"""
+    from resumen import tablas
+    fig, ax = plt.subplots(1, 3, figsize=(6.5, 2.2))
+    tit = {4: T("4 · Árbol (recompensa)", "4 · Tree (reward)", lang), 5: T("5 · Curiosidad (estados)", "5 · Curiosity (states)", lang),
+           6: T("6 · Libreta (recompensa)", "6 · Notebook (reward)", lang)}
+    for a, (k, t) in zip(ax, tablas().items()):
+        t = t.sort_values("estable", ascending=False)
+        x = np.arange(len(t))
+        a.axhline(0, color="#22262B", lw=.8)
+        lo, hi = (t.dif - t.ic).min(), (t.dif + t.ic).max()
+        m = .12 * (hi - lo)
+        a.axhspan(0, hi + m, color=COL["igual"], alpha=.08, lw=0)
+        a.axhspan(lo - m, 0, color=COL["parecido"], alpha=.10, lw=0)
+        a.errorbar(x, t.dif, t.ic, color="#22262B", marker="o", ms=4, lw=0, elinewidth=1.2, capsize=2.5)
+        a.set(title=tit[k], xlabel=T("estabilidad del código", "code stability", lang), ylim=(lo - m, hi + m), xlim=(-.5, len(t) - .5))
+        a.set_xticks(x, [f"{100 * v:.0f}" + T(" %", "%", lang) for v in t.estable])
+        a.grid(axis="x", visible=False)
+    ax[0].set_ylabel(T("igual menos parecido 2", "equal minus similar 2", lang))
+    ax[0].text(.97, .95, T("gana igual", "equal wins", lang), transform=ax[0].transAxes, ha="right", va="top", color=COL["igual"], weight="bold", fontsize=7.5)
+    ax[0].text(.03, .05, T("gana parecido", "similar wins", lang), transform=ax[0].transAxes, color="#99520F", weight="bold", fontsize=7.5)
+    cerrar(fig, "umen", lang)
+
+
 def idea7(lang):
     d = pd.read_csv(RES / "idea7_partes.csv")
     d["r"] = np.where(d.clave == "completo", "completo", d.regla)
@@ -203,7 +234,7 @@ def idea7(lang):
 
 
 if __name__ == "__main__":
-    for n, f in sorted((k, v) for k, v in globals().items() if k.startswith("idea")):
+    for n, f in sorted((k, v) for k, v in globals().items() if k.startswith("idea") or k == "resumen"):
         for lang in ("es", "en"):
             try:
                 f(lang)

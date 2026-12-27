@@ -211,9 +211,13 @@ def correr(t):
 
 if __name__ == "__main__":
     from idea4_arbol import correr      # así numba guarda sus compilados con el nombre del módulo y no con «__main__»
-    pr = "prueba" in sys.argv
+    modo = sys.argv[1] if len(sys.argv) > 1 else "arbol"
+    pr = modo == "prueba"
     REGLAS = [("capas", "todos", r, p) for p in ((200,) if pr else (200, 800, 2400)) for r in (None, 0, 1, 2, 4)]
-    REGLAS += [("mcts", a, r, 200 if pr else 800) for a, r in (("hijos", None), ("hijos", 0), ("hijos", 2), ("nivel", 0), ("nivel", 2))]
-    T = [dict(G=16, K=8, ruido=u, semilla=s, reglas=REGLAS, episodios=24)
-         for s in range(1 if pr else 5) for u in ((0.3, 0.4) if pr else (0.2, 0.3, 0.35, 0.4))]
-    guardar("idea4_prueba.csv" if pr else "idea4_arbol.csv", [f for r in paralelo(correr, T, n=2) for f in r])
+    if modo == "tamano":       # mismo ruido, código con más o menos casillas
+        T = [dict(G=g, K=8, ruido=0.3, semilla=s, reglas=REGLAS, episodios=24) for g in (8, 32, 64) for s in range(5)]
+    else:
+        REGLAS += [("mcts", a, r, 200 if pr else 800) for a, r in (("hijos", None), ("hijos", 0), ("hijos", 2), ("nivel", 0), ("nivel", 2))]
+        T = [dict(G=16, K=8, ruido=u, semilla=s, reglas=REGLAS, episodios=24)
+             for s in range(1 if pr else 5) for u in ((0.3, 0.4) if pr else (0.2, 0.3, 0.35, 0.4))]
+    guardar(f"idea4_{modo}.csv", [f for r in paralelo(correr, T, n=2) for f in r])
