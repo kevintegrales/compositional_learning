@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bitácora del modelo</title>
+<meta name="claude:search" content="Bitácora de un proyecto de investigación sobre modelos de mundo: en qué paso va, qué se está corriendo, qué se decidió y por qué, y qué mostraron los pilotos. Se lee y se filtra por decisiones vigentes, cambiadas o abiertas. Una línea gruesa como de metro muestra las etapas. También: registro de decisiones, diario de avance.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#f2f2f0);--sub:light-dark(#555,#b3b6bb);--line:light-dark(#d9d9d9,#343a43);--a:light-dark(#0a5cff,#6ea0ff);--n:light-dark(#d96a00,#ffa23e);--g:light-dark(#8a8a8a,#8b919a);--amb:#ffb400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+section,header{padding:clamp(28px,4vw,56px) max(5vw,16px)}section>*,header>*{max-width:1240px;margin-inline:auto}
+section{border-top:1px solid var(--line)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin-block:0 14px;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin-block:0 22px;font-weight:800}h3{font-size:18px;line-height:1.25;margin:0 0 4px}
+p{margin-block:0 10px}.big{font-size:19px;max-width:62ch;margin-inline:0}header .w{display:block}small,.s{font-size:14px;color:var(--sub)}
+ol,ul{list-style:none;padding:0;margin-block:0}
+.ruta{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:40px}
+.ruta li{position:relative;padding:44px 12px 0 0}
+.ruta li::before{content:"";position:absolute;top:10px;left:0;right:0;height:12px;background:var(--line)}
+.ruta li:last-child::before{right:calc(100% - 24px)}
+.ruta li::after{content:"";position:absolute;top:0;left:0;width:32px;height:32px;border-radius:50%;background:var(--bg);border:7px solid var(--line)}
+.ruta .listo::before{background:var(--a)}.ruta .listo::after{border-color:var(--a)}
+.ruta .ahora::after{border-color:var(--ink);background:var(--amb)}
+.ruta b{display:block;font-size:18px}.ruta .ahora em{display:inline-block;background:var(--amb);color:#111;font-style:normal;font-weight:600;font-size:14px;padding:1px 8px;margin-bottom:4px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:26px 36px}
+.et{font-size:14px;font-weight:600;white-space:nowrap}.et::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--g)}
+.corriendo::before,.en-prueba::before,.abierta::before{background:var(--amb)}.vigente::before,.listo-r::before,.sirve::before{background:var(--a)}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+#dec li{display:grid;grid-template-columns:110px minmax(0,1fr) 100px;gap:4px 20px;padding:16px 0;border-top:1px solid var(--line)}
+#dec p{max-width:70ch;margin:0}#dec .cambiada-f h3{text-decoration:line-through;color:var(--sub)}
+.b{display:grid;grid-template-columns:92px minmax(0,1fr) 48px;gap:8px;align-items:center;margin-top:8px;font-size:15px}.b i{display:block;height:20px}.b span:last-child{font-weight:600;text-align:right}
+@media(max-width:860px){.ruta{grid-template-columns:1fr}.ruta li{padding:2px 0 22px 50px}.ruta li::before{top:0;bottom:0;left:10px;right:auto!important;width:12px;height:auto}.ruta li:last-child::before{bottom:calc(100% - 20px)}#dec li{grid-template-columns:minmax(0,1fr) auto}#dec li div{grid-column:1/-1;grid-row:2}}
+</style></head><body>
+<header><h1>Bitácora del modelo</h1><p class="big w" id="ahora"></p><p class="s w" id="act"></p><ol class="ruta" id="ruta"></ol></header>
+<section><h2>Qué se está corriendo</h2><div class="g" id="cor"></div></section>
+<section><h2>Ideas nuevas para reconocer un estado</h2><div class="g" id="nue"></div></section>
+<section><h2>Decisiones y sus razones</h2><div class="fil" id="fil"></div><ul id="dec"></ul></section>
+<section><h2>Lo que mostraron los pilotos</h2><div class="g" id="res"></div></section>
+<section><h2>Lo que todavía no podemos afirmar</h2><ul id="lim"></ul></section>
+<script src="datos.js"></script>
+<script>{
+const $=i=>document.getElementById(i),D=DATOS,cl=x=>x.replace(/ /g,"-"),et=x=>`<span class="et ${cl(x)}">${x}</span>`;
+$("ahora").textContent=D.ahora;
+$("act").textContent="Actualizada el "+new Date(D.actualizado).toLocaleString("es",{dateStyle:"long",timeStyle:"short"});
+$("ruta").innerHTML=D.pasos.map(([t,e,d])=>`<li class="${e}"><b>${t}</b>${e=="ahora"?"<em>Estamos aquí</em><br>":""}<span class="s">${d}</span></li>`).join("");
+$("cor").innerHTML=D.corridas.map(([t,e,d])=>`<div><h3>${t}</h3>${et(e)}<p class="s">${d}</p></div>`).join("");
+$("nue").innerHTML=D.nuevas.map(([t,d,e])=>`<div><h3>${t}</h3><p>${d}</p>${et(e)}</div>`).join("");
+const F=["todas","vigente","cambiada","abierta"],N=["Todas","Vigentes","Cambiadas","Abiertas"];
+const ver=f=>{$("fil").innerHTML=F.map((x,i)=>`<button id="f-${x}" aria-pressed="${x==f}">${N[i]} (${D.decisiones.filter(d=>x=="todas"||d[3]==x).length})</button>`).join("");
+F.forEach(x=>$("f-"+x).onclick=()=>{ver(x);$("f-"+x).focus()});
+$("dec").innerHTML=D.decisiones.filter(d=>f=="todas"||d[3]==f).map(([a,t,p,e])=>`<li class="${e}-f"><span class="s">${new Date(a+"T12:00").toLocaleDateString("es",{day:"numeric",month:"short"})}</span><div><h3>${t}</h3><p>${p}</p></div>${et(e)}</li>`).join("")};
+ver("todas");
+$("res").innerHTML=D.resultados.map(r=>`<div><h3>${r.t}</h3><p class="s">${r.n}</p>${r.b.map(([x,v,c])=>`<div class="b"><span>${x}</span><i style="width:${v}%;background:var(--${c})"></i><span>${v} %</span></div>`).join("")}</div>`).join("");
+$("lim").innerHTML=D.limites.map(x=>`<li><p>${x}</p></li>`).join("");
+}</script></body></html>
