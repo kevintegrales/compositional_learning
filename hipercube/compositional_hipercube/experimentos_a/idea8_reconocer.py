@@ -4,7 +4,8 @@ Misma búsqueda, mismas tareas y mismo tope de predicciones que la idea 1. Solo 
     igual, parecido 1, parecido 2    las reglas de siempre
     automatica     elige sola la tolerancia, midiendo temblor y separación en la experiencia de entrenamiento
     casillas       aprende cuánto pesa cada casilla del código: las que tiemblan pesan menos
-    iman           lleva cada código imaginado al recuerdo más frecuente que tenga cerca; después exige igualdad
+    iman 1, 2      lleva cada código imaginado al recuerdo más frecuente que tenga cerca; después exige igualdad
+    iman auto      el mismo imán, con el alcance que elige `automatica`
     consecuencias  dos códigos cercanos son el mismo si la mayoría de sus futuros a un paso son iguales
     voto           tres dinámicas predicen y decide la mediana (`voto pagado` cuenta las tres predicciones)
     siesta         antes de planificar, la dinámica practica desde sus propias predicciones torcidas, atadas a un recuerdo
@@ -154,25 +155,28 @@ def _llenar(memo, h, c):
 
 # ---------- Lo que se aprende de la experiencia ----------
 
-def pares(c, zs, a, zt, zt2, rng):
-    """Diferencias por casilla. Iguales: lo imaginado contra lo visto. Distintos: antes contra después, y dos recuerdos al azar."""
-    dif = lambda x, y: np.abs(x.astype(int) - y.astype(int))
-    ig = dif(c.siguiente(zs, a), zt2)
-    di = np.concatenate([dif(zs, zt), dif(zt, zt[rng.permutation(len(zt))])])
-    return ig, di[di.sum(1) > 0]          # si no cambió nada, quizá la acción chocó con un muro
+def pares(ig, foto, paso, azar):
+    """Diferencias por casilla: `ig` y `foto` entre códigos del mismo estado; `paso`, antes contra después; `azar`, dos recuerdos cualquiera.
+    Parte de los pasos no mueve nada (chocan con un muro): por la forma del temblor en `foto` se estima cuántos, y se les quita ese peso."""
+    n, f = paso.sum(1), np.bincount(foto.sum(1), minlength=paso.shape[1] * 4 + 1)
+    c = np.bincount(n, minlength=len(f))
+    quieto = np.minimum(1, c[0] * f / max(f[0], 1) / np.maximum(c, 1))
+    di, q = np.concatenate([paso, azar]), np.r_[1 - quieto[n], np.ones(len(azar))]
+    b = (di.sum(1) > 0) & (q > 0)
+    return ig, di[b], q[b] / q[b].sum()
 
 
-def tolerancia(ig, di):
+def tolerancia(ig, di, q):
     """La r que menos se equivoca. Una fusión falsa pesa 10 veces más: en una búsqueda cada código se compara con muchos."""
     x, y = ig.sum(1), di.sum(1)
-    return int(np.argmin([(x > r).mean() + 10 * (y <= r).mean() for r in range(5)]))
+    return int(np.argmin([(x > r).mean() + 10 * q[y <= r].sum() for r in range(5)]))
 
 
-def pesos(ig, di, pasos=3000, tasa=0.05):
+def pesos(ig, di, qd, pasos=3000, tasa=0.05):
     """Regresión logística con pesos no negativos: P(distintos) = s(w·dif - b). Devuelve w escalado para que el umbral sea 1."""
     X = np.concatenate([ig, di]).astype(float)
     y = np.r_[np.zeros(len(ig)), np.ones(len(di))]
-    q = np.where(y == 0, 1 / len(ig), 10 / len(di))
+    q = np.r_[np.full(len(ig), 1 / len(ig)), 10 * qd]
     q /= q.sum()
     w, b, mw, mb = np.ones(X.shape[1]), 2.0, 0, 0
     vw, vb = 0, 0
@@ -185,7 +189,7 @@ def pesos(ig, di, pasos=3000, tasa=0.05):
     return w / b
 
 
-def otra_dinamica(mundo, base, modo, semilla, k=0, pasos=3000, **kw):
+def otra_dinamica(mundo, base, modo, semilla, k=0, pasos=3000, R=1, **kw):
     """Entrena de nuevo solo la dinámica. voto: desde cero con otra partida; estudio y siesta: continúa la que había."""
     import jax
     import jax.numpy as jnp
@@ -201,10 +205,10 @@ def otra_dinamica(mundo, base, modo, semilla, k=0, pasos=3000, **kw):
     else:
         p, tasa = m["p"]["din"], 5e-4
     if modo == "siesta":
-        # sueño: imaginar un paso, buscar el recuerdo que más se parece (a 2 o menos) y aprender desde ahí lo que pasó de verdad
+        # sueño: imaginar un paso, buscar el recuerdo que más se parece (a R o menos) y aprender desde ahí lo que pasó de verdad
         orden = rng.permutation(len(s))[:60_000]
         zi = c.siguiente(zs[orden], a[orden])
-        j = _recuerdo(zi, zs[orden], 2)
+        j = _recuerdo(zi, zs[orden], R)
         b = j >= 0
         X, A, Y = zi[b], a[orden][j[b]], zt[orden][j[b]]
         r = -(-len(s) // max(len(X), 1))
@@ -255,15 +259,17 @@ def correr(t):
     m = MUNDOS[t["mundo"]]()
     base = {k: t[k] for k in ("d", "L", "ruido", "n_trans", "semilla", "parches")}
     c, nA, t0 = Congelado(modelo(entrenar, m, **base)), m.n_acc, time.time()
-    otra = lambda modo, k=0: Congelado(otra_dinamica(m, base, modo, t["semilla"], k, entrenar=entrenar))
+    otra = lambda modo, k=0: Congelado(otra_dinamica(m, base, modo, t["semilla"], k, R=r, entrenar=entrenar))
     rng = np.random.default_rng(77 + t["semilla"])
     s, a, u = experiencia(m, base)
     zs, zt = codigos(c, m, s, t["ruido"], rng), codigos(c, m, u, t["ruido"], rng)
     zt2 = codigos(c, m, u[:20_000], t["ruido"], rng)
-    ig, di = pares(c, zs[:20_000], a[:20_000], zt[:20_000], zt2, rng)
-    r, w = tolerancia(ig, di), pesos(ig, di)
+    dif, z1 = lambda x, y: np.abs(x.astype(int) - y.astype(int)), zt[:20_000]
+    e = pares(dif(c.siguiente(zs[:20_000], a[:20_000]), zt2), dif(z1, zt2), dif(zs[:20_000], z1), dif(z1, z1[rng.permutation(len(z1))]))
+    r, w = min(tolerancia(*e), 2), pesos(*e)
     uno, idem = np.ones(t["d"]), lambda z: z
     im = {R: Iman(np.concatenate([zs, zt]), t["L"], R) for R in (1, 2)}
+    im[0] = idem
     v = [c, otra("voto", 1), otra("voto", 2)]
     voto = lambda z, a: np.median(np.stack([x.siguiente(z, a) for x in v]), 0).astype(np.uint8)
     si, es = otra("siesta"), otra("estudio")
@@ -271,10 +277,11 @@ def correr(t):
     R = {"igual": (c.siguiente, idem, uno, 0, 0, 1), "parecido 1": (c.siguiente, idem, uno, 1, 0, 1), "parecido 2": (c.siguiente, idem, uno, 2, 0, 1),
          "automatica": (c.siguiente, idem, uno, r, 0, 1), "casillas": (c.siguiente, idem, w, 1, 0, 1),
          "iman 1": (lambda z, a: im[1](c.siguiente(z, a)), im[1], uno, 0, 0, 1), "iman 2": (lambda z, a: im[2](c.siguiente(z, a)), im[2], uno, 0, 0, 1),
+         "iman auto": (lambda z, a: im[r](c.siguiente(z, a)), im[r], uno, 0, 0, 1),
          "consecuencias": (c.siguiente, idem, uno, 4, nA // 2, 1),
          "voto": (voto, idem, uno, 0, 0, 1), "voto pagado": (voto, idem, uno, 0, 0, 3),
          "siesta": (si.siguiente, idem, uno, 0, 0, 1), "estudio": (es.siguiente, idem, uno, 0, 0, 1),
-         "siesta + iman 2": (lambda z, a: im[2](si.siguiente(z, a)), im[2], uno, 0, 0, 1),
+         "siesta + iman 1": (lambda z, a: im[1](si.siguiente(z, a)), im[1], uno, 0, 0, 1),
          "siesta + parecido 1": (si.siguiente, idem, uno, 1, 0, 1)}
     S = rng.choice(m.inicios, 3000)
     A = rng.integers(0, nA, 3000)

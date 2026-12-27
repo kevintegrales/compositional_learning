@@ -15,7 +15,7 @@ import numpy as np
 
 from comun import guardar, modelo, paralelo
 from idea4_arbol import B, T_EP
-from idea8_reconocer import pesos, tolerancia
+from idea8_reconocer import pares, pesos, tolerancia
 from modelo_complejo import Congelado, entrenar, muestrear, real_de, sembrar
 from reglas import _cerca_dif, _dif
 
@@ -137,18 +137,18 @@ def preparar(c, m, t, rng):
     s, a = rng.choice(m.inicios, 20_000), rng.integers(0, m.n_acc, 20_000)
     u, _ = m.paso_r(s, a, rng)
     zs, zu, zu2 = c.mirar(s, rng), c.mirar(u, rng), c.mirar(u, rng)      # dos fotos seguidas del mismo momento
-    ig, d1, d2 = zu != zu2, zs != zu, zu != zu[rng.permutation(len(zu))]
-    di = np.concatenate([d1, d2])
-    di = di[di.any(1)]
+    e = pares(zu != zu2, zu != zu2, zs != zu, zu != zu[rng.permutation(len(zu))])
     M, q = np.unique(np.concatenate([zs, zu]), axis=0, return_counts=True)
     M = M[np.argsort(-q, kind="stable")][:3000]
     F, r = huella(c.P, M, m.n_acc, t["K"], 40)
-    # tope de la familia: cuánto difieren las huellas de dos fotos del mismo momento (percentil 90)
+    # tope de la familia: cuánto difieren las huellas de dos fotos del mismo momento (la mediana)
     pos = {x.tobytes(): i for i, x in enumerate(M)}
     par = [(pos[x.tobytes()], pos[y.tobytes()]) for x, y in zip(zu[:6000], zu2[:6000]) if x.tobytes() in pos and y.tobytes() in pos]
     par = [p for p in par if p[0] != p[1]]
-    tope = float(np.quantile([_lejos(F, r, i, j) for i, j in par], 0.9)) if len(par) > 20 else 0.5
-    return tolerancia(ig, di), pesos(ig, di), M, _iman(M, 2), _iman(M, 4), _agrupar(M, F, r, 8, tope)
+    tope = float(np.quantile([_lejos(F, r, i, j) for i, j in par], 0.5)) if len(par) > 20 else 0.5
+    if "ver" in t:
+        print(t["ruido"], t["semilla"], len(M), len(par), np.round(np.quantile([_lejos(F, r, i, j) for i, j in par] or [0], [.1, .5, .9]), 2), tope, np.round(np.quantile([_lejos(F, r, i, j) for i in range(150) for j in range(i) if (M[i] != M[j]).sum() <= 4] or [0], [0, .02, .1, .5]), 2), flush=True)
+    return tolerancia(*e), pesos(*e), M, _iman(M, 2), _iman(M, 4), _agrupar(M, F, r, 8, tope)
 
 
 @nb.njit(cache=True)
