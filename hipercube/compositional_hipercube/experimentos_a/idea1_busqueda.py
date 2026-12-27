@@ -14,7 +14,7 @@ from comun import guardar, modelo, paralelo
 from reglas import _buscar, _clave, nombre
 
 
-@nb.njit(cache=True)
+@nb.njit
 def _procesar(Z, zg, capa, nA, M, idx, r, r_meta, sig, real, padre, acc, vistos, n, falsas, perdidas):
     """Recorre los hijos en orden. Devuelve (hijo que llegó a la meta o -1, predicciones usadas, n, falsas, perdidas)."""
     for i in range(len(Z)):

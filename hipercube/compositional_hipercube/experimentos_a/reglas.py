@@ -21,7 +21,7 @@ def _cerca(M, n, c, r):
     for i in range(n):
         s = 0
         for j in range(c.shape[0]):
-            s += abs(int(M[i, j]) - int(c[j]))
+            s += abs(np.int64(M[i, j]) - np.int64(c[j]))     # sin signo la resta daría la vuelta
             if s >= mejor:
                 break
         if s < mejor:

@@ -1,0 +1,168 @@
+"""Figuras de resultados para el documento, en español e inglés. Uso: python figuras.py [carpeta de salida]"""
+import sys
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("pdf")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from matplotlib import font_manager
+
+from comun import AQUI, RES
+
+SAL = Path(sys.argv[1]) if len(sys.argv) > 1 else AQUI.parents[2] / "avance" / "21.12.26 - 27.12.26" / "ideas_a" / "figuras"
+for f in ("/usr/share/texlive/texmf-dist/fonts/truetype/paratype/ptsans", "/usr/share/fonts"):
+    for x in Path(f).rglob("PTS*F.ttf") if Path(f).exists() else []:
+        font_manager.fontManager.addfont(x)
+plt.rcParams.update({"font.family": ["PT Sans", "DejaVu Sans"], "font.size": 8, "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#8A929A",
+                     "axes.labelcolor": "#22262B", "text.color": "#22262B", "xtick.color": "#66707A", "ytick.color": "#66707A", "axes.linewidth": .7, "pdf.fonttype": 42,
+                     "axes.titlesize": 8.5, "axes.titleweight": "bold", "axes.titlelocation": "left", "legend.frameon": False, "axes.grid": True, "grid.color": "#ECEEEF", "axes.axisbelow": True})
+COL = {"nada": "#8A929A", "igual": "#1F5F8B", "parecido 1": "#F0B070", "parecido 2": "#D9822B", "parecido 4": "#99520F", "parecido": "#D9822B", "red": "#6A5A94"}
+MAR = {"nada": "s", "igual": "o", "parecido 1": "^", "parecido 2": "v", "parecido 4": "D", "parecido": "v", "red": "P"}
+EN = {}
+
+
+def T(es, en, lang):
+    return es if lang == "es" else en
+
+
+def nom(r, lang):
+    return r if lang == "es" else r.replace("nada", "none").replace("igual", "equal").replace("parecido", "similar").replace("red", "network")
+
+
+def medias(d, por, y, semilla="semilla"):
+    """Media y error estándar entre semillas (cada semilla es un modelo distinto)."""
+    m = d.groupby([*por, semilla])[y].mean().groupby(por)
+    return m.mean(), m.sem()
+
+
+def lineas(ax, d, x, y, regla, orden, lang, cat=False):
+    m, e = medias(d, [regla, x], y)
+    xs = sorted(d[x].unique())
+    for r in orden:
+        if r in m.index.get_level_values(0):
+            v = m[r].reindex(xs)
+            ax.errorbar(range(len(xs)) if cat else xs, v, e[r].reindex(xs), color=COL[r], marker=MAR[r], ms=3.6, lw=1.5, capsize=1.5, elinewidth=.8, label=nom(r, lang))
+    if cat:
+        ax.set_xticks(range(len(xs)), [f"{v:g}" for v in xs])
+
+
+def pct(ax, tope=1.0):
+    ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1, 0))
+    ax.set_ylim(-.02 * tope, 1.04 * tope)
+
+
+def cerrar(fig, n, lang, h=None, l=None, cols=6):
+    if h:
+        fig.legend(h, l, loc="lower center", ncol=cols, fontsize=7.5, handlelength=1.6, columnspacing=1.3)
+        fig.tight_layout(rect=(0, .08, 1, 1), w_pad=1.6)
+    else:
+        fig.tight_layout(w_pad=1.6)
+    SAL.mkdir(parents=True, exist_ok=True)
+    fig.savefig(SAL / f"res_idea{n}_{lang}.pdf")
+    plt.close(fig)
+
+
+REG = ["nada", "igual", "parecido 1", "parecido 2", "parecido 4"]
+
+
+def idea1(lang):
+    d = pd.read_csv(RES / "idea1_reglas.csv")
+    d = d[d.meta == "igual"]
+    b = RES / "idea1_barrido.csv"
+    fig, ax = plt.subplots(1, 4 if b.exists() else 2, figsize=(6.5, 2.35))
+    for a, (w, t) in zip(ax, (("llaves", T("Llaves", "Keys", lang)), ("rompecabezas", T("Rompecabezas", "Puzzle", lang)))):
+        lineas(a, d[d.mundo == w], "pasos", "exito", "visto", REG, lang)
+        a.set(title=t, xlabel=T("pasos hasta la meta", "steps to the goal", lang))
+        pct(a)
+    ax[0].set_ylabel(T("planes que llegan de verdad", "plans that really arrive", lang))
+    if b.exists():
+        s = pd.concat([pd.read_csv(b), d[d.mundo == "llaves"]])
+        s = s[s.meta == "igual"]
+        base = s[s.exp == "reglas"]
+        for a, q, t, x in ((ax[2], "ruido", T("Llaves: más ruido", "Keys: more noise", lang), T("ruido de la imagen", "image noise", lang)),
+                           (ax[3], "d", T("Llaves: código más largo", "Keys: longer code", lang), T("casillas del código", "code length", lang))):
+            lineas(a, pd.concat([s[s.exp == q], base[base.semilla < 3]]), q, "exito", "visto", REG, lang, cat=True)
+            a.set(title=t, xlabel=x)
+            pct(a)
+    cerrar(fig, 1, lang, *ax[0].get_legend_handles_labels())
+
+
+def idea2(lang):
+    d = pd.read_csv(RES / "idea1_reglas.csv")
+    fig, ax = plt.subplots(1, 4, figsize=(6.5, 2.2), gridspec_kw={"width_ratios": [1, 1, 1, 1]})
+    M = ["igual", "parecido 1", "parecido 2", "parecido 4"]
+    d["falsa"] = ((d.hallo == 1) & (d.exito == 0)).astype(int)
+    k = 0
+    for w, t in (("llaves", T("Llaves", "Keys", lang)), ("rompecabezas", T("Rompecabezas", "Puzzle", lang))):
+        for y, tt, mapa in (("exito", T("llega", "arrives", lang), "Blues"), ("falsa", T("cree llegar", "false arrival", lang), "Oranges")):
+            g = d[d.mundo == w].pivot_table(index="visto", columns="meta", values=y).reindex(index=REG, columns=M)
+            a = ax[k]
+            a.imshow(g, cmap=mapa, vmin=0, vmax=1.15, aspect="auto")
+            for i in range(5):
+                for j in range(4):
+                    a.text(j, i, f"{100 * g.iloc[i, j]:.0f}", ha="center", va="center", fontsize=7.5, color="white" if g.iloc[i, j] > .6 else "#22262B")
+            a.set_title(f"{t}: {tt} (%)", fontsize=8)
+            a.set_xticks(range(4), [nom(x, lang).split()[-1] if " " in x else nom(x, lang) for x in M])
+            a.set_yticks(range(5), [nom(x, lang) for x in REG] if k == 0 else [])
+            a.grid(False), a.tick_params(length=0)
+            a.set_xlabel(T("regla de la meta", "goal rule", lang))
+            for s in a.spines.values():
+                s.set_visible(False)
+            k += 1
+    ax[0].set_ylabel(T("regla de visitados", "visited rule", lang))
+    cerrar(fig, 2, lang)
+
+
+def idea3(lang):
+    d = pd.read_csv(RES / "idea3_mapa.csv")
+    b = d[d.ruido == .1]
+    fig, ax = plt.subplots(1, 3, figsize=(6.5, 2.35))
+    for a, s, t in ((ax[0], 0, T("Solo de día", "Day only", lang)), (ax[1], 1, T("Día y noche", "Day and night", lang))):
+        lineas(a, b[b.sueno == s], "paseos", "exito", "regla", REG, lang, cat=True)
+        a.set(title=t, xlabel=T("paseos vividos", "walks experienced", lang))
+        pct(a)
+    ax[0].set_ylabel(T("metas alcanzadas", "goals reached", lang))
+    m = b[b.sueno == 1].drop_duplicates(["paseos", "semilla", "regla"]).copy()
+    m = m[m.sonadas > 0]
+    m["fallo"] = 1 - m.sonadas_bien / m.sonadas
+    lineas(ax[2], m, "paseos", "fallo", "regla", REG, lang, cat=True)
+    ax[2].set(title=T("Flechas soñadas falsas", "False dreamed arrows", lang), xlabel=T("paseos vividos", "walks experienced", lang))
+    ax[2].yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1, 0))
+    ax[2].set_ylim(bottom=0)
+    cerrar(fig, 3, lang, *ax[0].get_legend_handles_labels())
+
+
+def idea7(lang):
+    d = pd.read_csv(RES / "idea7_partes.csv")
+    d["r"] = np.where(d.clave == "completo", "completo", d.regla)
+    d = d[~((d.clave == "completo") & (d.regla != "parecido"))]
+    fig, ax = plt.subplots(1, 3, figsize=(6.5, 2.35))
+    nomb = {"igual": T("partes, igual", "parts, equal", lang), "parecido 1": T("partes, parecido 1", "parts, similar 1", lang), "red": T("red que mira partes", "network on parts", lang),
+            "completo": T("cuadro entero, parecido", "whole board, similar", lang)}
+    c, mk = {**COL, "completo": "#8A929A"}, {**MAR, "completo": "s"}
+    b = d[d.ruido == .2]
+    for a, g, x, t, xl in ((ax[0], b[b.cajas == 2], "n", T("Pocas cajas (como al aprender)", "Few boxes (as in training)", lang), T("transiciones vistas", "transitions seen", lang)),
+                           (ax[1], b[b.cajas == 12], "n", T("12 cajas (nunca visto)", "12 boxes (never seen)", lang), T("transiciones vistas", "transitions seen", lang)),
+                           (ax[2], d[(d.n == 1000) & (d.cajas == 6)], "ruido", T("6 cajas: más ruido", "6 boxes: more noise", lang), T("ruido de la imagen", "image noise", lang))):
+        m, e = medias(g, ["r", x], "tablero_ok")
+        xs = sorted(g[x].unique())
+        for r in nomb:
+            a.errorbar(range(len(xs)), m[r].reindex(xs), e[r].reindex(xs), color=c[r], marker=mk[r], ms=3.6, lw=1.5, capsize=1.5, elinewidth=.8, label=nomb[r])
+        a.set_xticks(range(len(xs)), [f"{v:g}" for v in xs])
+        a.set(title=t, xlabel=xl)
+        a.title.set_fontsize(8)
+        pct(a)
+    ax[0].set_ylabel(T("tableros predichos sin error", "boards predicted without error", lang))
+    cerrar(fig, 7, lang, *ax[0].get_legend_handles_labels(), cols=4)
+
+
+if __name__ == "__main__":
+    for n, f in sorted((k, v) for k, v in globals().items() if k.startswith("idea")):
+        for lang in ("es", "en"):
+            try:
+                f(lang)
+                print(n, lang, "lista")
+            except FileNotFoundError as e:
+                print(n, "sin datos:", e.filename)

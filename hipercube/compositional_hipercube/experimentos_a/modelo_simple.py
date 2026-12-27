@@ -60,8 +60,8 @@ def codificar(p, x, L):
 
 
 def predecir(p, z, a, L, n_acc):
-    y = jnp.tanh(red(p["din"], jnp.concatenate([z, jax.nn.one_hot(a, n_acc)], -1)))
-    return redondear(y, L), y
+    y = red(p["din"], jnp.concatenate([z, jax.nn.one_hot(a, n_acc)], -1))      # sin tanh: si no, cuesta llegar a los niveles extremos
+    return redondear(jnp.clip(y, -1, 1), L), y
 
 
 def _err(a, b):

@@ -143,7 +143,7 @@ class Resbalon(Tabla):
 
     Con probabilidad 0,8 el paso sale como se pidió y con 0,1 a cada lado. `tri[s, a]` guarda los tres resultados posibles; `sig`, el previsto.
     """
-    nombre, n_acc, P_RES, T = "resbalon", 4, np.array([0.8, 0.1, 0.1]), 25
+    nombre, n_acc, P_RES, T = "resbalon", 4, np.array([0.8, 0.1, 0.1]), 20
 
     def __init__(self):
         g = RESBALON
@@ -185,6 +185,16 @@ class Resbalon(Tabla):
                     ver.add(int(t))
                     pila.append(int(t))
         self.inicios = np.array(sorted(ver))
+        # los episodios parten en una casilla al azar sin trampa, con las tres monedas por recoger
+        self.partidas = np.array([s for s in self.inicios if s % 8 == 0 and letra[libres[s // 8]] in ".S"])
+
+    def optimo(self, T):
+        """V[k, s]: lo máximo que se puede ganar en promedio con k pasos por delante; Qk[k, s, a]: lo mismo si el primer paso es a."""
+        V, Q = [np.zeros(len(self.sig))], [None]
+        for _ in range(T):
+            Q.append(((self.rec + V[-1][self.tri]) * self.P_RES).sum(-1))
+            V.append(Q[-1].max(1))
+        return V, Q
 
     def paso(self, s, a, rng=None):
         return self.paso_r(s, a, rng)[0]
