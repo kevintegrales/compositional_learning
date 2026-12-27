@@ -1,0 +1,352 @@
+n,decision,nota
+0,no,no combina ambos requisitos
+2,no,no combina ambos requisitos
+4,no,no combina ambos requisitos
+6,no,no combina ambos requisitos
+8,no,no combina ambos requisitos
+10,no,no combina ambos requisitos
+12,no,no combina ambos requisitos
+14,no,no combina ambos requisitos
+16,duda,teorías de dominio aprendidas con autoencoder; búsqueda plausible
+18,no,no combina ambos requisitos
+20,no,no combina ambos requisitos
+22,no,no combina ambos requisitos
+24,no,no combina ambos requisitos
+26,no,no combina ambos requisitos
+28,no,no combina ambos requisitos
+30,no,no combina ambos requisitos
+32,no,no combina ambos requisitos
+34,no,no combina ambos requisitos
+36,no,falta modelo de estado siguiente
+38,no,no combina ambos requisitos
+40,no,no combina ambos requisitos
+42,duda,búsqueda en árbol con abstracciones de estado; modelo incierto
+44,no,no combina ambos requisitos
+46,no,no combina ambos requisitos
+48,no,no combina ambos requisitos
+50,duda,autómata simbólico aprendido de programas; no entorno claro
+52,no,no combina ambos requisitos
+54,duda,modelos simbólicos como máquina de estados de transición
+56,duda,grafo de búsqueda Monte Carlo; modelo aprendido plausible
+58,no,no combina ambos requisitos
+60,no,no combina ambos requisitos
+62,no,no combina ambos requisitos
+64,no,no combina ambos requisitos
+66,duda,modelo de mundo y línea base de conteo de visitas
+68,no,no combina ambos requisitos
+70,no,no combina ambos requisitos
+72,no,no combina ambos requisitos
+74,no,no combina ambos requisitos
+76,no,no combina ambos requisitos
+78,no,no combina ambos requisitos
+80,no,no combina ambos requisitos
+82,no,no combina ambos requisitos
+84,no,no combina ambos requisitos
+86,no,falta modelo de estado siguiente
+88,duda,efectos de acciones aprendidos y encadenamiento hacia delante
+90,no,no combina ambos requisitos
+92,duda,modelo STRIPS aprendido de trazas; búsqueda plausible
+94,no,no combina ambos requisitos
+96,no,no combina ambos requisitos
+98,si,grafo de búsqueda y MCTS sobre modelo aprendido
+100,no,falta modelo de estado siguiente
+102,no,no combina ambos requisitos
+104,si,Latplan con búsqueda best-first en espacio latente
+106,no,no combina ambos requisitos
+108,no,no combina ambos requisitos
+110,duda,operadores abstractos aprendidos y búsqueda sobre estados abstractos
+112,no,no combina ambos requisitos
+114,no,no combina ambos requisitos
+116,no,no combina ambos requisitos
+118,duda,modelo de dominio aprendido de trazas; planificación plausible
+120,no,no combina ambos requisitos
+122,duda,reglas simbólicas aprendidas convertidas a PDDL
+124,no,no combina ambos requisitos
+126,no,no combina ambos requisitos
+128,no,falta modelo de estado siguiente
+130,duda,red planifica hacia atrás sobre estados simbólicos
+132,no,falta modelo de estado siguiente
+134,duda,matriz de transición latente aprendida para planificar
+136,no,no combina ambos requisitos
+138,no,falta operación por igualdad de estados
+140,duda,transición latente discreta y MCTS; fusión incierta
+142,no,no combina ambos requisitos
+144,no,no combina ambos requisitos
+146,no,no combina ambos requisitos
+148,duda,modelos de acción levantados aprendidos desde imágenes
+150,si,transiciones aprendidas como nodos y búsqueda de rutas
+152,duda,modelo generativo de futuros con árbol Monte Carlo
+154,no,no combina ambos requisitos
+156,no,no combina ambos requisitos
+158,duda,inferencia de modelo por fusión de estados
+160,no,no combina ambos requisitos
+162,no,falta modelo de estado siguiente
+164,no,falta operación por igualdad de estados
+166,duda,representación simbólica aprendida para planificar sobre conjuntos de estados
+168,no,no combina ambos requisitos
+170,no,no combina ambos requisitos
+172,no,no combina ambos requisitos
+174,no,no combina ambos requisitos
+176,no,no combina ambos requisitos
+178,no,no combina ambos requisitos
+180,no,no combina ambos requisitos
+182,no,falta modelo de estado siguiente
+184,no,no combina ambos requisitos
+186,duda,red predice costes y resuelve camino más corto
+188,no,no combina ambos requisitos
+190,no,no combina ambos requisitos
+192,no,no combina ambos requisitos
+194,no,no combina ambos requisitos
+196,no,no combina ambos requisitos
+198,no,no combina ambos requisitos
+200,duda,búsqueda tabú requiere memoria de estados; modelo incierto
+202,duda,teoría causal predictiva; detección de estados repetidos plausible
+204,no,falta modelo de estado siguiente
+206,duda,modelo latente discreto con MCTS en espacio latente
+208,duda,símbolos aprendidos predicen resultados para planificación simbólica
+210,no,no combina ambos requisitos
+212,duda,modelo de acciones numérico aprendido para planificar
+214,no,no combina ambos requisitos
+216,no,no combina ambos requisitos
+218,no,no combina ambos requisitos
+220,duda,PDDL para explicar agentes; modelo aprendido plausible
+222,si,modelo simbólico inferido desde grafo de estados
+224,no,falta modelo de estado siguiente
+226,no,no combina ambos requisitos
+228,no,no combina ambos requisitos
+230,duda,abstracciones simbólicas aprendidas y planificación simbólica
+232,duda,MCTS con fusión de estados; modelo aprendido plausible
+234,no,no combina ambos requisitos
+236,no,no combina ambos requisitos
+238,no,no combina ambos requisitos
+240,no,no combina ambos requisitos
+242,duda,predicción de efectos con símbolos discretos aprendidos
+244,no,no combina ambos requisitos
+246,no,falta modelo de estado siguiente
+248,no,no combina ambos requisitos
+250,no,no combina ambos requisitos
+252,no,no combina ambos requisitos
+254,no,no combina ambos requisitos
+256,duda,planificación neurosimbólica con anclaje de símbolos
+258,no,falta operación por igualdad de estados
+260,no,no combina ambos requisitos
+262,duda,predicados aprendidos para planificación a nivel de tarea
+264,no,no combina ambos requisitos
+266,no,no combina ambos requisitos
+268,no,no combina ambos requisitos
+270,no,no combina ambos requisitos
+272,no,falta operación por igualdad de estados
+274,duda,aprendizaje de autómatas con fusión de estados desde trazas
+276,no,no combina ambos requisitos
+278,no,no combina ambos requisitos
+280,duda,operadores aprendidos y planificación con búsqueda
+282,duda,fusión de estados para aprender modelos estocásticos
+284,no,no combina ambos requisitos
+286,no,no combina ambos requisitos
+288,no,no combina ambos requisitos
+290,no,falta modelo de estado siguiente
+292,duda,función de transición aprendida para planificación clásica
+294,no,falta modelo de estado siguiente
+296,no,no combina ambos requisitos
+298,no,falta operación por igualdad de estados
+300,no,no combina ambos requisitos
+302,no,no combina ambos requisitos
+304,no,no combina ambos requisitos
+306,no,no combina ambos requisitos
+308,no,no combina ambos requisitos
+310,no,falta operación por igualdad de estados
+312,no,falta modelo de estado siguiente
+314,no,no combina ambos requisitos
+316,duda,aprende modelos de acción STRIPS planificando
+318,no,no combina ambos requisitos
+320,no,no combina ambos requisitos
+322,no,falta operación por igualdad de estados
+324,duda,modelo de mundo en rejilla determinista; igualdad plausible
+326,no,no combina ambos requisitos
+328,no,no combina ambos requisitos
+330,no,no combina ambos requisitos
+332,no,no combina ambos requisitos
+334,no,no combina ambos requisitos
+336,no,no combina ambos requisitos
+338,no,falta operación por igualdad de estados
+340,no,no combina ambos requisitos
+342,no,no combina ambos requisitos
+344,si,autoencoder de estados estables para planificación Latplan
+346,no,no combina ambos requisitos
+348,no,no combina ambos requisitos
+350,no,no combina ambos requisitos
+352,no,no combina ambos requisitos
+354,duda,modelo causal de agente aprendido mediante consultas
+356,no,no combina ambos requisitos
+358,no,falta modelo de estado siguiente
+360,no,no combina ambos requisitos
+362,no,falta modelo de estado siguiente
+364,no,no combina ambos requisitos
+366,no,no combina ambos requisitos
+368,no,no combina ambos requisitos
+370,si,grafo de transiciones simbólico aprendido para planificar
+372,no,no combina ambos requisitos
+374,no,falta modelo de estado siguiente
+376,duda,modelos de acción aprendidos de planes
+378,duda,modelo de mundo simbólico con planificación por búsqueda
+380,duda,acciones STRIPS aprendidas desde transiciones observadas
+382,no,no combina ambos requisitos
+384,si,búsqueda Monte Carlo en grafo con dinámica aprendida
+386,no,falta modelo de estado siguiente
+388,no,no combina ambos requisitos
+390,no,no combina ambos requisitos
+392,no,no combina ambos requisitos
+394,duda,modelo generativo imagina planes visuales
+396,duda,modelo numérico de acciones aprendido en línea
+398,no,falta operación por igualdad de estados
+400,no,no combina ambos requisitos
+402,duda,modelo tabular con repetición mental
+404,no,no combina ambos requisitos
+406,no,falta operación por igualdad de estados
+408,si,predicados latentes de autoencoder compatibles con planificador clásico
+410,si,grafo latente de transiciones para planificación jerárquica
+412,no,no combina ambos requisitos
+414,no,no combina ambos requisitos
+416,no,no combina ambos requisitos
+418,no,no combina ambos requisitos
+420,no,no combina ambos requisitos
+422,no,falta operación por igualdad de estados
+424,no,no combina ambos requisitos
+426,no,no combina ambos requisitos
+428,duda,modelos de acción aprendidos de transiciones observadas
+430,no,no combina ambos requisitos
+432,duda,revisión de aprendizaje para planificación automática
+434,duda,autómata como modelo de mundo sobre creencias
+436,duda,modelos de mundo simbólicos para planificación larga
+438,no,no combina ambos requisitos
+440,duda,modelo STRIPS aprendido desde trazas y grafos
+442,no,no combina ambos requisitos
+444,duda,reglas de juego aprendidas y luego búsqueda
+446,si,MCTS fusiona estados equivalentes aprendiendo el modelo
+448,duda,aprendizaje por refuerzo basado en modelo para navegación
+450,no,no combina ambos requisitos
+452,no,no combina ambos requisitos
+454,duda,Dyna-Q con feromonas; memoria por estado plausible
+456,duda,representaciones de estado aprendidas para planificación visual
+458,no,no combina ambos requisitos
+460,no,no combina ambos requisitos
+462,no,falta operación por igualdad de estados
+464,no,no combina ambos requisitos
+466,no,no combina ambos requisitos
+468,no,no combina ambos requisitos
+470,no,falta operación por igualdad de estados
+472,no,no combina ambos requisitos
+474,no,no combina ambos requisitos
+476,si,modelo de mundo latente con memoria de estados visitados
+478,no,no combina ambos requisitos
+480,duda,modelos de mundo discretos para búsqueda heurística (solo título)
+482,no,falta operación por igualdad de estados
+484,no,no combina ambos requisitos
+486,duda,simuladores de entorno aprendidos; uso de igualdad incierto
+488,no,no combina ambos requisitos
+490,no,no combina ambos requisitos
+492,si,Latplan: modelo de transición latente y planificación
+494,no,no combina ambos requisitos
+496,no,no combina ambos requisitos
+498,no,falta operación por igualdad de estados
+500,duda,Neurosolver sin resumen; grafo de estados plausible
+502,no,no combina ambos requisitos
+504,no,no combina ambos requisitos
+506,no,no combina ambos requisitos
+508,no,no combina ambos requisitos
+510,duda,adquisición de modelos de dominio desde trazas
+512,no,no combina ambos requisitos
+514,no,no combina ambos requisitos
+516,duda,memoria direccionable por contenido y modelos de mundo
+518,no,no combina ambos requisitos
+520,si,máquina de estados aprendida y reutilizada al reconocer estados
+522,no,falta operación por igualdad de estados
+524,no,no combina ambos requisitos
+526,no,no combina ambos requisitos
+528,no,no combina ambos requisitos
+530,no,no combina ambos requisitos
+532,no,no combina ambos requisitos
+534,no,no combina ambos requisitos
+536,no,no combina ambos requisitos
+538,duda,teoría causal predictiva; repetición de estados plausible
+540,no,no combina ambos requisitos
+542,no,no combina ambos requisitos
+544,si,autómata de dinámica aprendido y planificación sobre estados abstractos
+546,no,no combina ambos requisitos
+548,no,no combina ambos requisitos
+550,no,no combina ambos requisitos
+552,no,no combina ambos requisitos
+554,no,no combina ambos requisitos
+556,no,no combina ambos requisitos
+558,no,no combina ambos requisitos
+560,no,no combina ambos requisitos
+562,no,no combina ambos requisitos
+564,duda,función de transición aproximada desde observaciones
+566,no,falta operación por igualdad de estados
+568,no,falta modelo de estado siguiente
+570,no,no combina ambos requisitos
+572,no,no combina ambos requisitos
+574,no,no combina ambos requisitos
+576,no,no combina ambos requisitos
+578,no,no combina ambos requisitos
+580,no,no combina ambos requisitos
+582,duda,función de transición aprendida para reglas STRIPS
+584,no,no combina ambos requisitos
+586,no,falta operación por igualdad de estados
+588,no,no combina ambos requisitos
+590,no,falta operación por igualdad de estados
+592,no,no combina ambos requisitos
+594,duda,modelos de acción levantados desde trazas parciales
+596,no,no combina ambos requisitos
+598,no,no combina ambos requisitos
+600,no,no combina ambos requisitos
+602,no,falta operación por igualdad de estados
+604,no,no combina ambos requisitos
+606,no,no combina ambos requisitos
+608,si,Latplan: función sucesora aprendida y búsqueda en grafo
+610,si,grafo latente con reidentificación de estados
+612,duda,modelo de mundo extraído como autómata finito
+614,no,no combina ambos requisitos
+616,no,falta modelo de estado siguiente
+618,duda,abstracciones inventadas para planificación por dos niveles
+620,no,no combina ambos requisitos
+622,no,falta modelo de estado siguiente
+624,no,no combina ambos requisitos
+626,no,no combina ambos requisitos
+628,no,falta modelo de estado siguiente
+630,no,no combina ambos requisitos
+632,duda,representaciones simbólicas aprendidas desde grafos (solo título)
+634,no,no combina ambos requisitos
+636,no,no combina ambos requisitos
+638,no,no combina ambos requisitos
+640,no,no combina ambos requisitos
+642,no,no combina ambos requisitos
+644,no,no combina ambos requisitos
+646,no,no combina ambos requisitos
+648,no,no combina ambos requisitos
+650,no,no combina ambos requisitos
+652,no,no combina ambos requisitos
+654,no,no combina ambos requisitos
+656,si,aprende estados discretos y función de transición incrementalmente
+658,no,falta modelo de estado siguiente
+660,no,no combina ambos requisitos
+662,no,no combina ambos requisitos
+664,no,no combina ambos requisitos
+666,duda,modelos de acción aprendidos de trazas ruidosas
+668,si,modelo de transición latente con planificador clásico
+670,no,falta operación por igualdad de estados
+672,no,no combina ambos requisitos
+674,no,no combina ambos requisitos
+676,no,no combina ambos requisitos
+678,no,no combina ambos requisitos
+680,no,no combina ambos requisitos
+682,no,no combina ambos requisitos
+684,no,no combina ambos requisitos
+686,no,no combina ambos requisitos
+688,no,no combina ambos requisitos
+690,no,no combina ambos requisitos
+692,duda,abstracción de estados en refuerzo basado en modelo
+694,no,no combina ambos requisitos
+696,no,no combina ambos requisitos
+698,no,no combina ambos requisitos
+700,duda,aprende a jugar observando; modelo y búsqueda plausibles

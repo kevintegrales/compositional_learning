@@ -1,0 +1,352 @@
+n,decision,nota
+1,no,Falta claramente modelo de transición o igualdad de estados
+3,duda,Título sugiere autoencoder con acciones aprendidas
+5,no,Falta claramente modelo de transición o igualdad de estados
+7,no,Falta claramente modelo de transición o igualdad de estados
+9,duda,Modelo de mundo discreto para planificación; igualdad plausible
+11,no,Falta claramente modelo de transición o igualdad de estados
+13,duda,Anclaje de símbolos en planificación; plausible
+15,duda,Simulador aprendido; uso de igualdad plausible
+17,duda,Transición latente aprendida y estado real más cercano
+19,no,Falta claramente modelo de transición o igualdad de estados
+21,no,Falta claramente modelo de transición o igualdad de estados
+23,no,Falta claramente modelo de transición o igualdad de estados
+25,no,Falta claramente modelo de transición o igualdad de estados
+27,no,Falta claramente modelo de transición o igualdad de estados
+29,no,Falta claramente modelo de transición o igualdad de estados
+31,no,Falta claramente modelo de transición o igualdad de estados
+33,no,Falta claramente modelo de transición o igualdad de estados
+35,no,Falta claramente modelo de transición o igualdad de estados
+37,duda,Modelo de acciones aprendido; búsqueda del planificador plausible
+39,duda,Definiciones de acciones desde imágenes; planificación plausible
+41,no,Falta claramente modelo de transición o igualdad de estados
+43,duda,Aprende esquemas de acción; planificación plausible
+45,no,Autómata desde RNN sin predecir entorno
+47,duda,Símbolos binarios aprendidos y planificación
+49,duda,Modelo de dominio aprendido y planificador numérico
+51,no,Falta claramente modelo de transición o igualdad de estados
+53,duda,Exploración basada en modelo; conteos plausibles
+55,no,Falta claramente modelo de transición o igualdad de estados
+57,no,Falta claramente modelo de transición o igualdad de estados
+59,duda,Aprende modelo de acciones; búsqueda plausible
+61,no,Falta claramente modelo de transición o igualdad de estados
+63,no,Falta claramente modelo de transición o igualdad de estados
+65,duda,Planificación neurosimbólica desde imágenes
+67,no,Falta claramente modelo de transición o igualdad de estados
+69,no,Falta claramente modelo de transición o igualdad de estados
+71,no,Falta claramente modelo de transición o igualdad de estados
+73,no,Falta claramente modelo de transición o igualdad de estados
+75,duda,Operadores aprendidos y búsqueda simbólica
+77,no,Falta claramente modelo de transición o igualdad de estados
+79,no,Falta claramente modelo de transición o igualdad de estados
+81,no,Falta claramente modelo de transición o igualdad de estados
+83,no,Falta claramente modelo de transición o igualdad de estados
+85,no,Falta claramente modelo de transición o igualdad de estados
+87,no,Falta claramente modelo de transición o igualdad de estados
+89,no,Falta claramente modelo de transición o igualdad de estados
+91,no,Falta claramente modelo de transición o igualdad de estados
+93,duda,Símbolos binarios con predicción de efectos y planificación discreta
+95,no,Falta claramente modelo de transición o igualdad de estados
+97,no,Falta claramente modelo de transición o igualdad de estados
+99,no,Falta claramente modelo de transición o igualdad de estados
+101,duda,Modelo de mundo con topología discreta y geodésicas
+103,no,Falta claramente modelo de transición o igualdad de estados
+105,no,Falta claramente modelo de transición o igualdad de estados
+107,no,Falta claramente modelo de transición o igualdad de estados
+109,no,Falta claramente modelo de transición o igualdad de estados
+111,no,Falta claramente modelo de transición o igualdad de estados
+113,no,Falta claramente modelo de transición o igualdad de estados
+115,duda,Reconocimiento de metas en espacio latente; solo título
+117,duda,Embedding binario como reglas de transición para planificador
+119,no,Falta claramente modelo de transición o igualdad de estados
+121,no,Equivalencia observacional sin modelo de entorno
+123,no,Falta claramente modelo de transición o igualdad de estados
+125,no,Falta claramente modelo de transición o igualdad de estados
+127,duda,Modelo de mundo y metas; solo título
+129,duda,Q-learning tabular con modelo parcial calibrado
+131,no,Falta claramente modelo de transición o igualdad de estados
+133,duda,RL basado en modelo factorizado con exploración
+135,si,Latplan: transiciones latentes discretas aprendidas y planificación con búsqueda
+137,duda,Fusión de estados equivalentes en MCGS; transición aprendida dudosa
+139,duda,Reglas simbólicas y modelos de efecto aprendidos con búsqueda
+141,no,Falta claramente modelo de transición o igualdad de estados
+143,no,Falta claramente modelo de transición o igualdad de estados
+145,si,Modelo de mundo abstracto aprendido y recompensa por conteo
+147,no,Falta claramente modelo de transición o igualdad de estados
+149,no,Falta claramente modelo de transición o igualdad de estados
+151,no,Falta claramente modelo de transición o igualdad de estados
+153,no,Falta claramente modelo de transición o igualdad de estados
+155,duda,Aprende conocimiento de procesos para planificación; solo título
+157,no,Falta claramente modelo de transición o igualdad de estados
+159,no,Falta claramente modelo de transición o igualdad de estados
+161,duda,Planificador con modelo de mundo y unión de trayectorias
+163,no,Falta claramente modelo de transición o igualdad de estados
+165,no,Falta claramente modelo de transición o igualdad de estados
+167,no,Falta claramente modelo de transición o igualdad de estados
+169,duda,Modelo de dominio aprendido para planificación
+171,no,Falta claramente modelo de transición o igualdad de estados
+173,no,Falta claramente modelo de transición o igualdad de estados
+175,no,Falta claramente modelo de transición o igualdad de estados
+177,no,Falta claramente modelo de transición o igualdad de estados
+179,no,Falta claramente modelo de transición o igualdad de estados
+181,duda,Aprende modelos PDDL; planificación plausible
+183,no,Falta claramente modelo de transición o igualdad de estados
+185,duda,Modelo de mundo como autómata programado
+187,no,Transposiciones sin modelo de transición aprendido
+189,no,Falta claramente modelo de transición o igualdad de estados
+191,si,Modelo aprendido y conteos de visitas sobre partición de estados
+193,duda,Planificación en espacio latente aprendido; grafo plausible
+195,no,Falta claramente modelo de transición o igualdad de estados
+197,no,Falta claramente modelo de transición o igualdad de estados
+199,no,Falta claramente modelo de transición o igualdad de estados
+201,no,Falta claramente modelo de transición o igualdad de estados
+203,no,Falta claramente modelo de transición o igualdad de estados
+205,duda,Representación de grafos de escena para planificación; solo título
+207,no,Falta claramente modelo de transición o igualdad de estados
+209,duda,Predicción de estados y modelo de acciones aprendido
+211,no,Falta claramente modelo de transición o igualdad de estados
+213,no,Falta claramente modelo de transición o igualdad de estados
+215,no,Falta claramente modelo de transición o igualdad de estados
+217,no,Falta claramente modelo de transición o igualdad de estados
+219,no,Falta claramente modelo de transición o igualdad de estados
+221,no,Planificador clásico sin modelo aprendido
+223,no,Falta claramente modelo de transición o igualdad de estados
+225,duda,Memoria topológica en grafo con conectividad aprendida
+227,no,Falta claramente modelo de transición o igualdad de estados
+229,no,Falta claramente modelo de transición o igualdad de estados
+231,no,Transposiciones con reglas conocidas
+233,duda,Modelo de mundo con códigos discretos y búsqueda
+235,si,Aprende estados nuevos y transiciones y planifica sobre ellos
+237,no,Falta claramente modelo de transición o igualdad de estados
+239,no,Falta claramente modelo de transición o igualdad de estados
+241,duda,Modelo hacia delante simbólico discreto usado para planificar
+243,no,Falta claramente modelo de transición o igualdad de estados
+245,duda,Modelos de mundo discretos; planificación latente mencionada
+247,no,Falta claramente modelo de transición o igualdad de estados
+249,no,Falta claramente modelo de transición o igualdad de estados
+251,no,Falta claramente modelo de transición o igualdad de estados
+253,duda,Memoria episódica para modelos de mundo; solo título
+255,duda,Sucesor neuronal y PDDL aprendido desde imágenes
+257,no,Falta claramente modelo de transición o igualdad de estados
+259,no,Falta claramente modelo de transición o igualdad de estados
+261,no,Falta claramente modelo de transición o igualdad de estados
+263,no,Falta claramente modelo de transición o igualdad de estados
+265,no,Falta claramente modelo de transición o igualdad de estados
+267,duda,Grafo de hitos latentes aprendido para planificar
+269,no,Falta claramente modelo de transición o igualdad de estados
+271,no,Falta claramente modelo de transición o igualdad de estados
+273,no,Falta claramente modelo de transición o igualdad de estados
+275,no,Falta claramente modelo de transición o igualdad de estados
+277,duda,Aprendizaje incremental de autómata probabilístico; solo título
+279,no,Falta claramente modelo de transición o igualdad de estados
+281,no,Transposiciones sin modelo aprendido
+283,no,Falta claramente modelo de transición o igualdad de estados
+285,no,Falta claramente modelo de transición o igualdad de estados
+287,si,Generador aprendido de submetas con búsqueda best-first sobre grafo
+289,duda,Aprende operadores para planificación binivel; solo título
+291,no,Falta claramente modelo de transición o igualdad de estados
+293,no,Falta claramente modelo de transición o igualdad de estados
+295,duda,Planificación neurosimbólica en lazo cerrado; solo título
+297,no,Falta claramente modelo de transición o igualdad de estados
+299,no,Falta claramente modelo de transición o igualdad de estados
+301,no,Falta claramente modelo de transición o igualdad de estados
+303,no,Falta claramente modelo de transición o igualdad de estados
+305,no,Falta claramente modelo de transición o igualdad de estados
+307,no,Falta claramente modelo de transición o igualdad de estados
+309,no,Falta claramente modelo de transición o igualdad de estados
+311,duda,Aprende modelo interpretable del agente; planificación plausible
+313,duda,Planificación por anchura y aprendizaje activo; solo título
+315,no,Falta claramente modelo de transición o igualdad de estados
+317,no,Falta claramente modelo de transición o igualdad de estados
+319,no,Falta claramente modelo de transición o igualdad de estados
+321,no,Falta claramente modelo de transición o igualdad de estados
+323,no,Falta claramente modelo de transición o igualdad de estados
+325,no,Falta claramente modelo de transición o igualdad de estados
+327,no,Falta claramente modelo de transición o igualdad de estados
+329,duda,Predicados aprendidos y búsqueda abstracta
+331,no,Falta claramente modelo de transición o igualdad de estados
+333,no,Falta claramente modelo de transición o igualdad de estados
+335,duda,Modelo aprendido de MDP explorado con MCTS
+337,duda,Modelos de acción simbólicos aprendidos desde texto
+339,no,Falta claramente modelo de transición o igualdad de estados
+341,duda,Aprende modelos STRIPS; planificación plausible
+343,no,Falta claramente modelo de transición o igualdad de estados
+345,no,Falta claramente modelo de transición o igualdad de estados
+347,no,Falta claramente modelo de transición o igualdad de estados
+349,no,Falta claramente modelo de transición o igualdad de estados
+351,duda,Modelo simbólico aprendido y planificación por búsqueda
+353,no,Falta claramente modelo de transición o igualdad de estados
+355,no,Falta claramente modelo de transición o igualdad de estados
+357,duda,Aprende acciones STRIPS; planificación plausible
+359,no,Falta claramente modelo de transición o igualdad de estados
+361,no,Falta claramente modelo de transición o igualdad de estados
+363,duda,Aprende dominio simbólico por interacción; solo título
+365,duda,Autómata y cadena de Markov aprendidos del tráfico
+367,duda,Modelos de transición neurosimbólicos con planificación
+369,no,Falta claramente modelo de transición o igualdad de estados
+371,no,Falta claramente modelo de transición o igualdad de estados
+373,no,Falta claramente modelo de transición o igualdad de estados
+375,no,Falta claramente modelo de transición o igualdad de estados
+377,no,Falta claramente modelo de transición o igualdad de estados
+379,no,Falta claramente modelo de transición o igualdad de estados
+381,duda,Representación de escenas para planificación; solo título
+383,no,Falta claramente modelo de transición o igualdad de estados
+385,no,Falta claramente modelo de transición o igualdad de estados
+387,no,Falta claramente modelo de transición o igualdad de estados
+389,no,Falta claramente modelo de transición o igualdad de estados
+391,duda,Representación PPDDL aprendida y planificación
+393,no,Falta claramente modelo de transición o igualdad de estados
+395,duda,Modelos de dominio aprendidos para reconocer planes
+397,no,Falta claramente modelo de transición o igualdad de estados
+399,no,Falta claramente modelo de transición o igualdad de estados
+401,no,Falta claramente modelo de transición o igualdad de estados
+403,no,Falta claramente modelo de transición o igualdad de estados
+405,no,Falta claramente modelo de transición o igualdad de estados
+407,no,Falta claramente modelo de transición o igualdad de estados
+409,no,Falta claramente modelo de transición o igualdad de estados
+411,no,Falta claramente modelo de transición o igualdad de estados
+413,no,Falta claramente modelo de transición o igualdad de estados
+415,no,Falta claramente modelo de transición o igualdad de estados
+417,no,Falta claramente modelo de transición o igualdad de estados
+419,no,Falta claramente modelo de transición o igualdad de estados
+421,no,Falta claramente modelo de transición o igualdad de estados
+423,duda,Reconocimiento de metas en espacio latente; solo título
+425,si,Transiciones discretas aprendidas de imágenes y búsqueda heurística
+427,no,Transposiciones sin modelo aprendido
+429,duda,Autómata extraído de RNN sobre Torres de Hanói
+431,no,Falta claramente modelo de transición o igualdad de estados
+433,duda,Transiciones latentes discretas con MCTS
+435,duda,Abstracciones discretas en grafo para planificar
+437,duda,Pruebas con aprendizaje de modelos; solo título
+439,duda,Exploración por conteo; modelo aprendido plausible
+441,no,Falta claramente modelo de transición o igualdad de estados
+443,no,Falta claramente modelo de transición o igualdad de estados
+445,no,Falta claramente modelo de transición o igualdad de estados
+447,duda,Aprende autómata del sistema fusionando estados
+449,no,Falta claramente modelo de transición o igualdad de estados
+451,no,Falta claramente modelo de transición o igualdad de estados
+453,no,Falta claramente modelo de transición o igualdad de estados
+455,duda,RL basado en modelo relacional con exploración
+457,no,Falta claramente modelo de transición o igualdad de estados
+459,no,Falta claramente modelo de transición o igualdad de estados
+461,duda,Símbolos aprendidos codificados en lógica para síntesis
+463,no,Falta claramente modelo de transición o igualdad de estados
+465,no,Falta claramente modelo de transición o igualdad de estados
+467,duda,Modelos de mundo lógicos aprendidos para planificar
+469,no,Falta claramente modelo de transición o igualdad de estados
+471,no,Falta claramente modelo de transición o igualdad de estados
+473,no,Falta claramente modelo de transición o igualdad de estados
+475,duda,Predicados neuronales aprendidos para planificación binivel
+477,no,Falta claramente modelo de transición o igualdad de estados
+479,no,Falta claramente modelo de transición o igualdad de estados
+481,duda,Modelo autorregresivo discreto con MCTS
+483,no,Falta claramente modelo de transición o igualdad de estados
+485,no,Falta claramente modelo de transición o igualdad de estados
+487,no,Falta claramente modelo de transición o igualdad de estados
+489,no,Falta claramente modelo de transición o igualdad de estados
+491,si,Modelo de mundo como grafo de estados con iteración de valor
+493,no,Falta claramente modelo de transición o igualdad de estados
+495,no,Falta claramente modelo de transición o igualdad de estados
+497,duda,Aprendizaje de representaciones para planificar; solo título
+499,duda,Aprende modelos de planificación desde imágenes analizadas
+501,no,Falta claramente modelo de transición o igualdad de estados
+503,no,Falta claramente modelo de transición o igualdad de estados
+505,no,Falta claramente modelo de transición o igualdad de estados
+507,no,Falta claramente modelo de transición o igualdad de estados
+509,no,Falta claramente modelo de transición o igualdad de estados
+511,no,Falta claramente modelo de transición o igualdad de estados
+513,no,Falta claramente modelo de transición o igualdad de estados
+515,si,Aprende modelo causal a partir del grafo finito de estados
+517,no,Falta claramente modelo de transición o igualdad de estados
+519,no,Falta claramente modelo de transición o igualdad de estados
+521,no,Falta claramente modelo de transición o igualdad de estados
+523,no,Falta claramente modelo de transición o igualdad de estados
+525,no,Falta claramente modelo de transición o igualdad de estados
+527,duda,Iteración de valor con modelo de dinámica aprendido
+529,no,Autómata desde RNN sin predecir entorno
+531,duda,Acciones simbólicas generalizadas aprendidas y planificación
+533,no,Falta claramente modelo de transición o igualdad de estados
+535,no,Falta claramente modelo de transición o igualdad de estados
+537,no,Falta claramente modelo de transición o igualdad de estados
+539,no,Falta claramente modelo de transición o igualdad de estados
+541,no,Falta claramente modelo de transición o igualdad de estados
+543,no,Falta claramente modelo de transición o igualdad de estados
+545,no,Falta claramente modelo de transición o igualdad de estados
+547,no,Falta claramente modelo de transición o igualdad de estados
+549,duda,Planificación con representaciones en RL basado en modelo
+551,no,Falta claramente modelo de transición o igualdad de estados
+553,no,Falta claramente modelo de transición o igualdad de estados
+555,no,Falta claramente modelo de transición o igualdad de estados
+557,duda,Aprende modelo de acciones desde demostración
+559,no,Falta claramente modelo de transición o igualdad de estados
+561,no,Falta claramente modelo de transición o igualdad de estados
+563,no,Falta claramente modelo de transición o igualdad de estados
+565,no,Falta claramente modelo de transición o igualdad de estados
+567,no,Falta claramente modelo de transición o igualdad de estados
+569,si,Grafo latente que agrupa estados similares para planificar
+571,no,Falta claramente modelo de transición o igualdad de estados
+573,no,Falta claramente modelo de transición o igualdad de estados
+575,no,Falta claramente modelo de transición o igualdad de estados
+577,no,Falta claramente modelo de transición o igualdad de estados
+579,duda,Modelo de mundo latente combinado con planificación simbólica
+581,duda,Mapa topológico como máquina de estados
+583,duda,Modelos de acción aprendidos desde trazas visuales
+585,no,Falta claramente modelo de transición o igualdad de estados
+587,no,Falta claramente modelo de transición o igualdad de estados
+589,no,Falta claramente modelo de transición o igualdad de estados
+591,no,Falta claramente modelo de transición o igualdad de estados
+593,no,Falta claramente modelo de transición o igualdad de estados
+595,si,Códigos discretos aprendidos y modelo STRIPS con planificación
+597,duda,Modelos de mundo abstractos con predicados aprendidos
+599,duda,Caché de habilidades abstractas; solo título
+601,no,Falta claramente modelo de transición o igualdad de estados
+603,no,Falta claramente modelo de transición o igualdad de estados
+605,duda,Representación predictiva discreta para planificar; solo título
+607,no,Falta claramente modelo de transición o igualdad de estados
+609,no,Falta claramente modelo de transición o igualdad de estados
+611,no,Falta claramente modelo de transición o igualdad de estados
+613,no,Falta claramente modelo de transición o igualdad de estados
+615,no,Falta claramente modelo de transición o igualdad de estados
+617,no,Falta claramente modelo de transición o igualdad de estados
+619,no,Falta claramente modelo de transición o igualdad de estados
+621,si,Autómata MDP aprendido sobre estados abstraídos por agrupamiento
+623,duda,Marco para aprender modelos de acción
+625,duda,Aprende modelo de transición simbólico
+627,no,Falta claramente modelo de transición o igualdad de estados
+629,no,Falta claramente modelo de transición o igualdad de estados
+631,no,Falta claramente modelo de transición o igualdad de estados
+633,no,Falta claramente modelo de transición o igualdad de estados
+635,duda,Descubre operadores simbólicos con RL
+637,no,Falta claramente modelo de transición o igualdad de estados
+639,duda,Máquina de Mealy aprendida como planificador
+641,no,Falta claramente modelo de transición o igualdad de estados
+643,duda,Construye símbolos para planificación; transición aprendida plausible
+645,no,Falta claramente modelo de transición o igualdad de estados
+647,no,Falta claramente modelo de transición o igualdad de estados
+649,no,Falta claramente modelo de transición o igualdad de estados
+651,no,Falta claramente modelo de transición o igualdad de estados
+653,no,Falta claramente modelo de transición o igualdad de estados
+655,no,Falta claramente modelo de transición o igualdad de estados
+657,no,Falta claramente modelo de transición o igualdad de estados
+659,no,Falta claramente modelo de transición o igualdad de estados
+661,no,Falta claramente modelo de transición o igualdad de estados
+663,no,Falta claramente modelo de transición o igualdad de estados
+665,no,Falta claramente modelo de transición o igualdad de estados
+667,no,Falta claramente modelo de transición o igualdad de estados
+669,si,Aprende grafo de transiciones entre estados y busca en él
+671,duda,Aprende modelos STRIPS desde trazas
+673,no,Falta claramente modelo de transición o igualdad de estados
+675,no,Falta claramente modelo de transición o igualdad de estados
+677,si,Grafo abstracto de transiciones aprendido y planificación sobre predicados
+679,no,Falta claramente modelo de transición o igualdad de estados
+681,no,Falta claramente modelo de transición o igualdad de estados
+683,no,Falta claramente modelo de transición o igualdad de estados
+685,no,Falta claramente modelo de transición o igualdad de estados
+687,no,Falta claramente modelo de transición o igualdad de estados
+689,no,Falta claramente modelo de transición o igualdad de estados
+691,no,Falta claramente modelo de transición o igualdad de estados
+693,no,Falta claramente modelo de transición o igualdad de estados
+695,no,Falta claramente modelo de transición o igualdad de estados
+697,duda,Percepción aprendida en agente que planifica simbólicamente
+699,duda,Aprende acciones desde pares de imágenes
+701,si,Predictor latente VQ y búsqueda discreta de camino más corto

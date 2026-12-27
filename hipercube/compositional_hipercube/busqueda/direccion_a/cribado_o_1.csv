@@ -1,0 +1,352 @@
+n,decision,nota
+0,no,otro tema; no aparece la combinación
+2,no,otro tema; no aparece la combinación
+4,no,otro tema; no aparece la combinación
+6,no,otro tema; no aparece la combinación
+8,no,otro tema; no aparece la combinación
+10,no,otro tema; no aparece la combinación
+12,no,otro tema; no aparece la combinación
+14,no,otro tema; no aparece la combinación
+16,duda,dominio aprendido con autocodificador; igualdad no mencionada
+18,no,otro tema; no aparece la combinación
+20,no,otro tema; no aparece la combinación
+22,no,otro tema; no aparece la combinación
+24,no,otro tema; no aparece la combinación
+26,no,otro tema; no aparece la combinación
+28,no,otro tema; no aparece la combinación
+30,no,otro tema; no aparece la combinación
+32,no,otro tema; no aparece la combinación
+34,no,otro tema; no aparece la combinación
+36,no,igualdad o conteo sin modelo de transición aprendido
+38,no,otro tema; no aparece la combinación
+40,no,otro tema; no aparece la combinación
+42,duda,abstracción de estados en árbol; modelo aprendido no consta
+44,no,otro tema; no aparece la combinación
+46,no,otro tema; no aparece la combinación
+48,no,otro tema; no aparece la combinación
+50,no,otro tema; no aparece la combinación
+52,no,otro tema; no aparece la combinación
+54,no,otro tema; no aparece la combinación
+56,duda,búsqueda en grafo acíclico; modelo aprendido no consta
+58,no,otro tema; no aparece la combinación
+60,no,otro tema; no aparece la combinación
+62,no,otro tema; no aparece la combinación
+64,no,otro tema; no aparece la combinación
+66,duda,modelo de mundo aprendido; conteo de visitas solo como comparación
+68,no,otro tema; no aparece la combinación
+70,no,otro tema; no aparece la combinación
+72,no,otro tema; no aparece la combinación
+74,no,otro tema; no aparece la combinación
+76,no,otro tema; no aparece la combinación
+78,no,otro tema; no aparece la combinación
+80,no,modelo aprendido sin operación de igualdad entre estados
+82,no,otro tema; no aparece la combinación
+84,no,otro tema; no aparece la combinación
+86,no,otro tema; no aparece la combinación
+88,duda,efectos aprendidos con encadenamiento hacia delante; repetidos no mencionados
+90,no,otro tema; no aparece la combinación
+92,no,modelo aprendido sin operación de igualdad entre estados
+94,no,otro tema; no aparece la combinación
+96,no,otro tema; no aparece la combinación
+98,si,modelo aprendido con búsqueda en grafo y bucles falsos
+100,duda,cuenta códigos binarios; modelo de transición no mencionado
+102,no,otro tema; no aparece la combinación
+104,duda,modelo LatPlan aprendido con búsqueda primero el mejor; repetidos no mencionados
+106,no,otro tema; no aparece la combinación
+108,no,otro tema; no aparece la combinación
+110,duda,operadores aprendidos y búsqueda abstracta; repetidos no mencionados
+112,no,otro tema; no aparece la combinación
+114,no,otro tema; no aparece la combinación
+116,no,otro tema; no aparece la combinación
+118,no,modelo aprendido sin operación de igualdad entre estados
+120,no,otro tema; no aparece la combinación
+122,duda,reglas simbólicas aprendidas y planificación PDDL; repetidos no mencionados
+124,no,otro tema; no aparece la combinación
+126,no,otro tema; no aparece la combinación
+128,no,otro tema; no aparece la combinación
+130,no,modelo aprendido sin operación de igualdad entre estados
+132,no,igualdad o conteo sin modelo de transición aprendido
+134,si,símbolos aprendidos con matriz de transición de estados
+136,no,otro tema; no aparece la combinación
+138,no,modelo aprendido sin operación de igualdad entre estados
+140,duda,transición latente aprendida con MCTS discreto; fusión no mencionada
+142,no,otro tema; no aparece la combinación
+144,no,otro tema; no aparece la combinación
+146,no,otro tema; no aparece la combinación
+148,duda,solo título; modelos de acción aprendidos y planificables
+150,si,nodos por estado y mapa de transiciones aprendido
+152,duda,modelo generativo aprendido con MCTS; fusión no mencionada
+154,duda,solo título; modelos aprendidos y planificación en observaciones
+156,no,otro tema; no aparece la combinación
+158,duda,infiere autómata fusionando estados; sistema de software y no entorno
+160,no,otro tema; no aparece la combinación
+162,no,otro tema; no aparece la combinación
+164,no,modelo aprendido sin operación de igualdad entre estados
+166,duda,representación simbólica aprendida para planificar; repetidos no mencionados
+168,no,otro tema; no aparece la combinación
+170,no,otro tema; no aparece la combinación
+172,no,otro tema; no aparece la combinación
+174,no,otro tema; no aparece la combinación
+176,no,otro tema; no aparece la combinación
+178,no,otro tema; no aparece la combinación
+180,no,otro tema; no aparece la combinación
+182,no,igualdad o conteo sin modelo de transición aprendido
+184,no,otro tema; no aparece la combinación
+186,no,otro tema; no aparece la combinación
+188,no,otro tema; no aparece la combinación
+190,no,otro tema; no aparece la combinación
+192,no,otro tema; no aparece la combinación
+194,no,otro tema; no aparece la combinación
+196,no,modelo aprendido sin operación de igualdad entre estados
+198,no,otro tema; no aparece la combinación
+200,no,otro tema; no aparece la combinación
+202,no,otro tema; no aparece la combinación
+204,no,igualdad o conteo sin modelo de transición aprendido
+206,duda,modelo de mundo discreto con MCTS latente; fusión no mencionada
+208,no,otro tema; no aparece la combinación
+210,no,otro tema; no aparece la combinación
+212,duda,modelo de acción numérico aprendido y planificador; repetidos no mencionados
+214,no,otro tema; no aparece la combinación
+216,no,otro tema; no aparece la combinación
+218,no,otro tema; no aparece la combinación
+220,no,otro tema; no aparece la combinación
+222,duda,aprende modelo desde el grafo de estados; igualdad implícita
+224,no,otro tema; no aparece la combinación
+226,no,otro tema; no aparece la combinación
+228,no,otro tema; no aparece la combinación
+230,duda,abstracción simbólica aprendida y planificación; repetidos no mencionados
+232,duda,solo título; MCTS con fusión de estados en aprendizaje por refuerzo
+234,no,otro tema; no aparece la combinación
+236,no,otro tema; no aparece la combinación
+238,no,otro tema; no aparece la combinación
+240,no,otro tema; no aparece la combinación
+242,duda,símbolos discretos aprendidos por efectos; búsqueda no mencionada
+244,no,igualdad o conteo sin modelo de transición aprendido
+246,no,otro tema; no aparece la combinación
+248,no,otro tema; no aparece la combinación
+250,no,otro tema; no aparece la combinación
+252,no,otro tema; no aparece la combinación
+254,no,otro tema; no aparece la combinación
+256,no,otro tema; no aparece la combinación
+258,no,modelo aprendido sin operación de igualdad entre estados
+260,no,otro tema; no aparece la combinación
+262,duda,predicados aprendidos y planificación completa; repetidos no mencionados
+264,no,otro tema; no aparece la combinación
+266,no,otro tema; no aparece la combinación
+268,no,otro tema; no aparece la combinación
+270,no,otro tema; no aparece la combinación
+272,no,modelo aprendido sin operación de igualdad entre estados
+274,no,igualdad o conteo sin modelo de transición aprendido
+276,no,otro tema; no aparece la combinación
+278,no,otro tema; no aparece la combinación
+280,duda,operadores aprendidos y planificación binivel; repetidos no mencionados
+282,no,igualdad o conteo sin modelo de transición aprendido
+284,no,otro tema; no aparece la combinación
+286,no,otro tema; no aparece la combinación
+288,no,otro tema; no aparece la combinación
+290,no,otro tema; no aparece la combinación
+292,duda,solo título; función de transición aprendida con redes
+294,no,igualdad o conteo sin modelo de transición aprendido
+296,no,otro tema; no aparece la combinación
+298,no,modelo aprendido sin operación de igualdad entre estados
+300,no,otro tema; no aparece la combinación
+302,no,otro tema; no aparece la combinación
+304,no,otro tema; no aparece la combinación
+306,no,otro tema; no aparece la combinación
+308,no,otro tema; no aparece la combinación
+310,no,modelo aprendido sin operación de igualdad entre estados
+312,no,igualdad o conteo sin modelo de transición aprendido
+314,no,otro tema; no aparece la combinación
+316,no,modelo aprendido sin operación de igualdad entre estados
+318,no,otro tema; no aparece la combinación
+320,no,otro tema; no aparece la combinación
+322,no,modelo aprendido sin operación de igualdad entre estados
+324,duda,solo título; modelo de mundo aprendido en cuadrícula
+326,no,otro tema; no aparece la combinación
+328,no,otro tema; no aparece la combinación
+330,no,otro tema; no aparece la combinación
+332,no,otro tema; no aparece la combinación
+334,no,otro tema; no aparece la combinación
+336,no,otro tema; no aparece la combinación
+338,no,otro tema; no aparece la combinación
+340,no,otro tema; no aparece la combinación
+342,no,otro tema; no aparece la combinación
+344,duda,estados proposicionales aprendidos y espacio de estados; igualdad plausible
+346,no,otro tema; no aparece la combinación
+348,no,otro tema; no aparece la combinación
+350,no,otro tema; no aparece la combinación
+352,no,otro tema; no aparece la combinación
+354,no,otro tema; no aparece la combinación
+356,no,otro tema; no aparece la combinación
+358,no,otro tema; no aparece la combinación
+360,no,otro tema; no aparece la combinación
+362,duda,solo título; exploración por conteo y modelo no consta
+364,no,otro tema; no aparece la combinación
+366,no,otro tema; no aparece la combinación
+368,no,otro tema; no aparece la combinación
+370,si,grafo simbólico de transiciones extraído de vídeos
+372,no,otro tema; no aparece la combinación
+374,no,igualdad o conteo sin modelo de transición aprendido
+376,no,modelo aprendido sin operación de igualdad entre estados
+378,duda,modelo simbólico aprendido con planificador de búsqueda; repetidos no mencionados
+380,no,otro tema; no aparece la combinación
+382,no,otro tema; no aparece la combinación
+384,si,agrupa estados similares en grafo y usa dinámica aprendida
+386,no,otro tema; no aparece la combinación
+388,no,otro tema; no aparece la combinación
+390,no,otro tema; no aparece la combinación
+392,no,otro tema; no aparece la combinación
+394,no,modelo aprendido sin operación de igualdad entre estados
+396,duda,modelo de acción numérico aprendido y planificación; repetidos no mencionados
+398,no,modelo aprendido sin operación de igualdad entre estados
+400,no,otro tema; no aparece la combinación
+402,duda,solo título; simulación con modelo tabular
+404,no,otro tema; no aparece la combinación
+406,no,otro tema; no aparece la combinación
+408,duda,estados proposicionales aprendidos para planificador; repetidos no mencionados
+410,duda,grafo latente discreto; modelo de transición aprendido no claro
+412,no,otro tema; no aparece la combinación
+414,no,otro tema; no aparece la combinación
+416,no,modelo aprendido sin operación de igualdad entre estados
+418,no,otro tema; no aparece la combinación
+420,no,otro tema; no aparece la combinación
+422,no,modelo aprendido sin operación de igualdad entre estados
+424,no,otro tema; no aparece la combinación
+426,no,otro tema; no aparece la combinación
+428,duda,modelo de acción aprendido usado para planificar; repetidos no mencionados
+430,no,otro tema; no aparece la combinación
+432,no,otro tema; no aparece la combinación
+434,duda,modelo de mundo como autómata finito; aprendizaje no claro
+436,no,modelo aprendido sin operación de igualdad entre estados
+438,no,otro tema; no aparece la combinación
+440,no,modelo aprendido sin operación de igualdad entre estados
+442,no,otro tema; no aparece la combinación
+444,duda,reglas del juego aprendidas y juego posterior; tabla no mencionada
+446,duda,MCTS que fusiona estados; modelo aprendido no explícito
+448,duda,solo título; modelo aprendido y navegación
+450,no,otro tema; no aparece la combinación
+452,no,otro tema; no aparece la combinación
+454,duda,solo título; Dyna-Q aprende modelo y conteo es plausible
+456,duda,espacio latente para planificación visual; grafo no mencionado
+458,no,otro tema; no aparece la combinación
+460,no,otro tema; no aparece la combinación
+462,no,modelo aprendido sin operación de igualdad entre estados
+464,no,otro tema; no aparece la combinación
+466,no,otro tema; no aparece la combinación
+468,no,otro tema; no aparece la combinación
+470,no,modelo aprendido sin operación de igualdad entre estados
+472,no,otro tema; no aparece la combinación
+474,no,otro tema; no aparece la combinación
+476,si,modelo de mundo latente con memoria de estados visitados
+478,no,otro tema; no aparece la combinación
+480,duda,solo título; modelo de mundo discreto con búsqueda heurística
+482,no,modelo aprendido sin operación de igualdad entre estados
+484,no,otro tema; no aparece la combinación
+486,no,modelo aprendido sin operación de igualdad entre estados
+488,no,otro tema; no aparece la combinación
+490,no,otro tema; no aparece la combinación
+492,duda,Latplan aprende modelo y planifica en latente; repetidos no mencionados
+494,no,otro tema; no aparece la combinación
+496,no,otro tema; no aparece la combinación
+498,no,modelo aprendido sin operación de igualdad entre estados
+500,no,otro tema; no aparece la combinación
+502,no,otro tema; no aparece la combinación
+504,no,otro tema; no aparece la combinación
+506,no,otro tema; no aparece la combinación
+508,no,otro tema; no aparece la combinación
+510,no,modelo aprendido sin operación de igualdad entre estados
+512,no,otro tema; no aparece la combinación
+514,no,otro tema; no aparece la combinación
+516,duda,modelo de mundo y memoria direccionable; combinación genérica
+518,no,otro tema; no aparece la combinación
+520,si,máquina de estados aprendida que reconoce estados ya vistos
+522,no,modelo aprendido sin operación de igualdad entre estados
+524,no,otro tema; no aparece la combinación
+526,no,otro tema; no aparece la combinación
+528,no,otro tema; no aparece la combinación
+530,no,otro tema; no aparece la combinación
+532,no,otro tema; no aparece la combinación
+534,no,otro tema; no aparece la combinación
+536,no,otro tema; no aparece la combinación
+538,no,otro tema; no aparece la combinación
+540,no,otro tema; no aparece la combinación
+542,no,otro tema; no aparece la combinación
+544,si,estados abstractos por agrupamiento y transición neuronal aprendida
+546,no,otro tema; no aparece la combinación
+548,no,otro tema; no aparece la combinación
+550,no,otro tema; no aparece la combinación
+552,no,otro tema; no aparece la combinación
+554,no,otro tema; no aparece la combinación
+556,no,otro tema; no aparece la combinación
+558,no,otro tema; no aparece la combinación
+560,no,otro tema; no aparece la combinación
+562,no,otro tema; no aparece la combinación
+564,no,modelo aprendido sin operación de igualdad entre estados
+566,no,modelo aprendido sin operación de igualdad entre estados
+568,no,igualdad o conteo sin modelo de transición aprendido
+570,no,otro tema; no aparece la combinación
+572,no,modelo aprendido sin operación de igualdad entre estados
+574,no,otro tema; no aparece la combinación
+576,no,otro tema; no aparece la combinación
+578,no,otro tema; no aparece la combinación
+580,no,otro tema; no aparece la combinación
+582,no,modelo aprendido sin operación de igualdad entre estados
+584,no,otro tema; no aparece la combinación
+586,no,modelo aprendido sin operación de igualdad entre estados
+588,no,otro tema; no aparece la combinación
+590,no,modelo aprendido sin operación de igualdad entre estados
+592,no,otro tema; no aparece la combinación
+594,no,modelo aprendido sin operación de igualdad entre estados
+596,no,otro tema; no aparece la combinación
+598,no,otro tema; no aparece la combinación
+600,no,otro tema; no aparece la combinación
+602,no,modelo aprendido sin operación de igualdad entre estados
+604,no,otro tema; no aparece la combinación
+606,no,otro tema; no aparece la combinación
+608,si,función sucesora aprendida y búsqueda en grafo sobre códigos
+610,si,grafo latente aprendido con reidentificación de estados
+612,duda,modelo de mundo aprendido como autómata o programa
+614,no,otro tema; no aparece la combinación
+616,no,igualdad o conteo sin modelo de transición aprendido
+618,duda,solo título; abstracciones aprendidas para planificación binivel
+620,no,otro tema; no aparece la combinación
+622,no,otro tema; no aparece la combinación
+624,no,otro tema; no aparece la combinación
+626,no,otro tema; no aparece la combinación
+628,no,igualdad o conteo sin modelo de transición aprendido
+630,no,otro tema; no aparece la combinación
+632,duda,solo título; aprende modelo desde grafos de estados
+634,no,otro tema; no aparece la combinación
+636,no,otro tema; no aparece la combinación
+638,no,otro tema; no aparece la combinación
+640,no,otro tema; no aparece la combinación
+642,no,otro tema; no aparece la combinación
+644,no,otro tema; no aparece la combinación
+646,no,otro tema; no aparece la combinación
+648,no,otro tema; no aparece la combinación
+650,no,otro tema; no aparece la combinación
+652,no,otro tema; no aparece la combinación
+654,no,otro tema; no aparece la combinación
+656,si,aprende transiciones y decide si el estado es nuevo
+658,no,igualdad o conteo sin modelo de transición aprendido
+660,no,otro tema; no aparece la combinación
+662,no,otro tema; no aparece la combinación
+664,no,otro tema; no aparece la combinación
+666,no,modelo aprendido sin operación de igualdad entre estados
+668,duda,transición latente aprendida con planificador clásico; repetidos no mencionados
+670,no,modelo aprendido sin operación de igualdad entre estados
+672,no,otro tema; no aparece la combinación
+674,no,otro tema; no aparece la combinación
+676,no,otro tema; no aparece la combinación
+678,no,otro tema; no aparece la combinación
+680,no,otro tema; no aparece la combinación
+682,no,otro tema; no aparece la combinación
+684,no,otro tema; no aparece la combinación
+686,no,otro tema; no aparece la combinación
+688,no,otro tema; no aparece la combinación
+690,no,otro tema; no aparece la combinación
+692,duda,revisión; modelos aprendidos con abstracción de estados
+694,no,otro tema; no aparece la combinación
+696,no,otro tema; no aparece la combinación
+698,no,otro tema; no aparece la combinación
+700,no,otro tema; no aparece la combinación

@@ -1,0 +1,42 @@
+s2,clave,titulo,estado,url
+fc0be9f66f79a432c33038fd019d6c2f6e8bd7a9,s2_fc0be9f66f79,Dataset Train Autoencoder Encoder Decoder Actions Encoder ActionLearner,sin_copia_abierta,
+7e61a0b2505d56fe59e69a8dd2ccdf30ffd6ea81,s2_7e61a0b2505d,Learning Discrete World Models for Classical Planning Problems,sin_copia_abierta,
+398310500a2444b6ab69301ce8b444ead39246e8,s2_398310500a24,Act-to-Ground: A Framework for Symbol Grounding in Planning Domains,sin_copia_abierta,
+4b89eb1a8e9bbb58cfaae0de6159fb367a8c5c9f,s2_4b89eb1a8e9b,Learning Environment Simulators from Sparse Signals,sin_copia_abierta,
+74ddb06ed636d28b961f46b0508c7c8553ce7655,s2_74ddb06ed636,LatRec: Recognizing Goals in Latent Space (Student Abstract),bloqueado_o_caido <urlopen error Tunnel connection failed:,https://doi.org/10.1609/aaai.v34i10.7145
+cc0be5668e190d717c7bc05d24fd0c48b1b89755,2602.04557,Textual Planning with Explicit Latent Transitions,ok,
+d5c624082a864675e7927936113eae7c4323af3d,s2_d5c624082a86,"Learning Action Models from Plan Traces with Disordered Actions, Parallel Actions, Noisy States",sin_copia_abierta,
+e782a130a61003e678c75116612b29a5d5e033c2,s2_e782a130a610,Generating symbolic action definitions from pairs of images: Applied to solving towers of Hanoi,sin_copia_abierta,
+48c094d98d8deebe73bb0e0b0910aa98cd35bace,s2_48c094d98d8d,Sample-based tree search with fixed and adaptive state abstractions,sin_copia_abierta,
+f933c01b79f78594ad636f14b2afd68cdaa51ddb,2605.13282,Differentiable Learning of Lifted Action Schemas for Classical Planning,ok,
+330836be2834d7e2fd910e3be8e7e084f4acc5c1,2208.01021,Deep Multi-Object Symbol Learning with Self-Attention Based Predictors,ok,
+23400ea8f828584be1bc38cfa17abe5e198527a7,2502.13006,"Integrating Reinforcement Learning, Action Model Learning, and Numeric Planning for Tackling Complex Tasks",ok,
+21aa677729947a63903bc01b5f196ee69eb60863,s2_21aa67772994,Active Learning of Symbolic Automata for Reactive Programs via Dynamic Symbolic Mapper,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://dl.acm.org/doi/pdf/10.1145/3808154
+1c2798c03a118a0624262581a5638e6c57eaf452,s2_1c2798c03a11,"Trust, but verify: model-based exploration in sparse reward environments",sin_copia_abierta,
+999ee09833a90bacb725fde35160da82b116b431,s2_999ee09833a9,Generation of symbolic models for semi-autonomous systems using extended transition state machines,sin_copia_abierta,
+8b4f468f73afd2c1520670efd52286c77d3c4b89,s2_8b4f468f73af,P-MCGS: Parallel Monte Carlo Acyclic Graph Search,sin_copia_abierta,
+2894584f72e738979977b59ad56c21846aa27e38,s2_2894584f72e7,Action Model Learning from Noisy Traces: a Probabilistic Approach,ok,https://ojs.aaai.org/index.php/ICAPS/article/download/31493/33653
+dc77319c837c17e9f572385f801c1bb0c9ca73f6,s2_dc77319c837c,Fully automatic data collection for neuro-symbolic task planning for mobile robot navigation,sin_copia_abierta,
+a0eb11455d64f77e07fcd6dbd5e39ba21a73cca4,2604.18701,Curiosity-Critic: Cumulative Prediction Error Improvement as a Tractable Intrinsic Reward for World Model Training,ok,
+869cd60e0fe1c0ae5e93854f218bb33eaa45c1d4,2103.00589,Learning Symbolic Operators for Task and Motion Planning,ok,
+05c9d5c180521c59068093018b6876033568901c,s2_05c9d5c18052,Unsupervised learning of object affordances for planning in a mobile manipulation platform,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://hdl.handle.net/11511/55216
+dbb3c8e18fa7a4b2627d4df5b80f50a3b7f6111f,2508.21449,Learning Lifted Action Models From Traces of Incomplete Actions and States,ok,
+540a9c55b19e5a425fc9eaf1c9a297ec6aba85d6,2607.00031,Joint Discovery of Object and Action Symbols through Effect Prediction for Robotic Manipulation Planning,ok,
+40409c873d9259c1b04a22624ed4820305783381,s2_40409c873d92,"Trust, but Verify: Alleviating Pessimistic Errors in Model-Based Exploration",sin_copia_abierta,
+0b8ef454e35c9fb6c3c6050d2d79e295ff2a7ac7,s2_0b8ef454e35c,Count-Based Exploration via Embedded State Space for Deep Reinforcement Learning,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2022/1238571
+3d993282213b7435b6c1781632f19811d0ff86fe,s2_3d993282213b,Sphere-WM: Curved World Models with Riemannian Latent Planning and Zero-Gradient Surgery for Action-JEPAs,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://zenodo.org/records/25533379/files/muskus_2026_sphere_wm.pdf
+9c4ef2af60b1b228dd74cb96e0faf8c33efd98f0,2306.11434,Plausibility-Based Heuristics for Latent Space Classical Planning,ok,
+099a19ded8fa29c0b094587e1690b4750c9300b5,2208.07737,Learning Efficient Abstract Planning Models that Choose What to Predict,ok,
+b3002a8b4a772a31243a9b4b3fb38e7ac7ac3927,s2_b3002a8b4a77,LatRec: Recognizing Goals in Latent Space,sin_copia_abierta,
+4b94970db215012f81df42723a981512e4a560ed,2008.11649,Discrete Word Embedding for Logical Natural Language Understanding,ok,
+cdf50f42fb4cc4fb1afd41813a7192babd005d88,s2_cdf50f42fb4c,Domain Model Acquisition in the Presence of Static Relations in the LOP System,ok,https://ojs.aaai.org/index.php/ICAPS/article/download/13729/13578
+295672ca7e19be9fc06baf3745c4a6a4f15bcf83,2401.01123,Symbolic Manipulation Planning With Discovered Object and Relational Predicates,ok,
+98273abd3ebf45923eeab0bd326c970a6f2b6ffe,s2_98273abd3ebf,Discovering and Achieving Goals with World Models,sin_copia_abierta,
+f2b5b3d24535cca9511f56ce57f7b362d57b9cb1,2602.02283,Choice-Model-Assisted Q-learning for Delayed-Feedback Revenue Management,ok,
+ced1ed8a50cffcf5ed57ce4cf5584c97a8c74d96,1909.13072,Regression Planning Networks,ok,
+8678d49a82020773dfe1e8b5fa789aa927ffcdcb,s2_8678d49a8202,Algorithm-Directed Exploration for Model-Based Reinforcement Learning in Factored MDPs,sin_copia_abierta,
+bb3aa8a27c09c8657088303c5acdf7217c4feec3,2206.03027,Learning Symbolic Operators: A Neurosymbolic Solution for Autonomous Disassembly of Electric Vehicle Battery,ok,
+6f2bcbd064d21777e985315c93cb68493a269242,s2_6f2bcbd064d2,Symbolic Reasoning in Latent Space: Classical Planning as an Example,sin_copia_abierta,
+09dd4dfa8d8e934746f20f887d3e19cb7f8ed0a2,s2_09dd4dfa8d8e,Graphzero Agent: Monte Carlo Graph Search as Reasoning-As-A-Service for General Agentic Systems,bloqueado_o_caido <urlopen error Tunnel connection failed:,https://ijsrem.com/download/graphzero-agent-monte-carlo-graph-search-as-reasoning-as-a-service-for-general-agentic-systems/fulltext.pdf
+c6d0dfe18d7de31d03c2b6cefa419e60f0fe2520,2603.08599,Bilevel Planning With Learned Symbolic Abstractions From Interaction Data,ok,
+5b14f64f2ff185afb771e252049c40f879459720,2502.21186,Scalable Decision-Making in Stochastic Environments through Learned Temporal Abstraction,ok,
