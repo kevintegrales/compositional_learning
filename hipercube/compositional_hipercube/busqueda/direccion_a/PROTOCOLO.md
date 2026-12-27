@@ -33,3 +33,7 @@ mostrar con una cita literal.
 - Cribado: pasaron 190 de 702; los dos lectores coincidieron en el 90 % (kappa 0,73).
 - Textos: 111 de 190. Se buscaron en arXiv, en la copia abierta de Semantic Scholar y en las que indica OpenAlex. OpenReview pide una
   verificación humana para descargar, así que no se intentó más. Los 79 restantes están en `textos.csv`.
+- Lectura: 110 (uno de los 111 era un repetido). Fue dirigida, por secciones y palabras.
+- Segunda revisión: además de `comparado` y `usado`, incluyó los `cercano` con alguna comparación: 71 en total.
+- Se añadió una regla al revisar: usar solo un planificador externo, o solo validar datos, cuenta como `cercano`.
+- Resultado en `RESULTADO.md`.

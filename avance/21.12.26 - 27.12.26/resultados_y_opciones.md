@@ -76,14 +76,18 @@ Solo las 29 comparaciones limpias nuevas. «Gana» se refiere a la métrica de c
 
 **Decisión (27 de diciembre):** opción A. Primero la versión simple, `100010 → 100011`; después la completa, `111110 → 111111`.
 
+**Actualización tras la búsqueda corta sobre A (27 de diciembre):** entre 702 candidatos y 110 textos leídos, 7 papers ya usan identidad
+exacta con estados aprendidos por una red, todos para llegar a una meta. Usarla no sería novedad por sí solo. No encontramos ninguno que
+cambie solo la regla (nada, igual o parecido) en el mismo modelo, ni un caso así en control con recompensa. Faltan 79 textos por leer.
+
 ### A. Identidad exacta en un modelo de mundo (recomendada)
 - **Combinación y contexto:** `111110 → 111111` en control. `100010 → 100011` es la versión más simple, sin muestreo ni entropía cruzada.
 - **Qué se haría:** partir de un modelo de mundo con latente discreto y agregar una operación que use la igualdad, como reutilizar un estado
   ya visitado. Luego, cambiar solo la regla: igual, parecido o nada.
 - **A favor:** hay referencias en el mismo contexto, la comparación directa casi no existe y conecta con la reutilización de programas en
   sueño-vigilia.
-- **Lo más cercano que existe:** STRIPS-WM (2606.06832) y Latplan (1705.00154) planifican sobre estados latentes con igualdad exacta, en
-  puzles y tareas simbólicas. STRIPS-WM incluso compara con similitud, pero cambia también el algoritmo de búsqueda.
+- **Lo más cercano que existe:** DeepCubeAI, STRIPS-WM (2606.06832), VQ-WM (2610.25600) y Latplan (1705.00154) usan igualdad exacta sobre
+  estados aprendidos. STRIPS-WM compara con similitud, pero cambia también el algoritmo de búsqueda. PPGS (2110.06149) usa solo parecido.
 - **Riesgo principal:** si el código completo es grande, dos estados casi nunca serán idénticos y la pieza no hará nada. El tamaño del
   código es la decisión de diseño clave.
 
@@ -101,8 +105,8 @@ Solo las 29 comparaciones limpias nuevas. «Gana» se refiere a la métrica de c
 
 ## Qué no podemos afirmar
 - **Que algo esté vacío.** Solo que no lo encontramos. Quedan 116 papers prioritarios sin texto, 48 que dejamos fuera por recorte y miles
-  que pasaron el cribado sin leerse. Para la opción A revisé además los títulos de los cerca de 62.000 recolectados e hice una consulta en
-  arXiv, sin encontrar un precedente directo; no es una búsqueda a fondo.
+  que pasaron el cribado sin leerse. Para la opción A hicimos además una búsqueda corta, con 79
+  papers que no se pudieron leer.
 - **Que una pieza sea mejor en general.** Las tareas son distintas, y 6 de las 9 aristas nuevas dependen de un solo paper.
 - **Que las lecturas sean definitivas.** Las hicieron modelos de la misma familia. El segundo revisor rechazó más de la mitad de las
   comparaciones que recibió, y no vio las que el primero ya había marcado con varios cambios.
