@@ -1,0 +1,71 @@
+{"clave": "2408.11816", "que_hace": "Modelo discriminativo sobre estados abstractos; MCTS premia según conteo de visitas del estado abstracto predicho y Dijkstra planifica sobre ellos. Compara con exploración aleatoria."}
+{"clave": "2502.13006", "que_hace": "RAMP: aprende modelo numérico (NSAM); busca atajos donde una acción predicha llega exactamente a un estado observado; ablación con y sin modelo."}
+{"clave": "2606.06832", "que_hace": "Compara BFS en códigos FSQ predichos (meta por código exacto) con rollouts que eligen el código más cercano; además BFS sobre operadores aprendidos."}
+{"clave": "2611.22470", "que_hace": "EKR (método principal) es aproximado (kernel); un control añade conteo por SimHash del latente, exacto, frente a base y kernel."}
+{"clave": "s2_0367b1f4541e", "que_hace": "DeepCubeAI: latente binario redondeado, reidentificación exacta en búsqueda Q*; se compara con PPGS (continuo, umbral)."}
+{"clave": "2110.06149", "que_hace": "PPGS: BFS en grafo latente predicho, reidentificando estados por distancia bajo un margen (aproximada); ablación con y sin reidentificación."}
+{"clave": "2203.02583", "que_hace": "Máquina de estados abstracta aprendida al navegar; reconoce estados ya vistos por distancia coseno y fusiona modelos. Ablación de reutilización."}
+{"clave": "2210.01426", "que_hace": "CMCGS agrupa estados continuos similares en nodos de un grafo; con modelo PlaNet en DMC. Compara con árboles MCTS y CEM."}
+{"clave": "2411.14995", "que_hace": "SIFT aprende STRIPS desde trazas; las trazas extendidas revelan qué estados reales son iguales y restringen los átomos aprendidos."}
+{"clave": "2602.04557", "que_hace": "Predice el embedding del estado siguiente y lo sustituye por el estado real más cercano (coseno); compara despliegue con y sin ese ajuste."}
+{"clave": "2612.06076", "que_hace": "Splicing: une trayectorias muestreadas donde poses quedan bajo tolerancia; con modelo de mundo penaliza la distancia entre latentes al cambiar."}
+{"clave": "s2_d9cb686c0c48", "que_hace": "Reconocimiento de planes: red predice el siguiente estado y se elige el alcanzable más cercano por coseno."}
+{"clave": "1607.07489", "que_hace": "Aprende autómatas (statechart) del tráfico industrial y detecta anomalías comparando cada símbolo observado con el del estado siguiente esperado."}
+{"clave": "1705.00154", "que_hace": "LatPlan: autoencoder binario aprendido y modelo de acciones; Fast Downward o A* en latente, podando sucesores que no se reconstruyen idénticos. Sin ablación de igualdad."}
+{"clave": "1810.07096", "que_hace": "Aprende transiciones entre estados abstractos; planifica con A* y al explorar evita estados visitados recientemente."}
+{"clave": "1902.08093", "que_hace": "FOSAE aprende predicados desde imágenes; AMA1 genera PDDL con las transiciones y Fast Downward planifica."}
+{"clave": "1903.01153", "que_hace": "Aprende operadores STRIPS compilando a planificación clásica; valida exigiendo que el estado final producido por los operadores aprendidos cumpla el observado."}
+{"clave": "1903.11277", "que_hace": "Latplan: codificador binario y sucesor neuronal; A* detecta duplicados entre estados predichos. Compara codificadores estables e inestables, no la detección."}
+{"clave": "1907.08352", "que_hace": "GNN aprende transición proposicional; planificador propio con retroceso guarda pares estado predicho-acción visitados."}
+{"clave": "1909.05546", "que_hace": "SAT aprende esquemas STRIPS cuyo grafo de estados es isomorfo al observado, exigiendo que estados distintos difieran en algún átomo."}
+{"clave": "1910.02227", "que_hace": "Sintetiza teoría causal; desenrolla la traza de estados predichos hasta detectar la primera repetición exacta."}
+{"clave": "1912.05492", "que_hace": "Aprende estados binarios con red y reglas con Random Forest, compila a PDDL y planifica con Fast Downward."}
+{"clave": "2001.11457", "que_hace": "Descubre acciones STRIPS compilando a planificación: aplica las acciones editadas hasta cumplir el objetivo de cada traza."}
+{"clave": "2004.12850", "que_hace": "Latplan con prior de cubo aprende PDDL desde imágenes y planifica con Fast Downward."}
+{"clave": "2007.05367", "que_hace": "Induce teorías simbólicas causales cuya traza de estados debe cubrir exactamente (inclusión de átomos) la secuencia sensorial observada."}
+{"clave": "2008.11649", "que_hace": "Aprende palabras como acciones STRIPS y parafrasea planificando con LAMA; las analogías usan vecino más cercano."}
+{"clave": "2012.07464", "que_hace": "OARU aprende biblioteca de acciones STRIPS unificando transiciones; una acción explica la observación si produce exactamente el sucesor."}
+{"clave": "2012.13037", "que_hace": "Planifica en anchura sobre estados de fluentes con operadores, incluidos los aprendidos con RL, y guarda conjuntos de nodos visitados y alcanzables."}
+{"clave": "2103.00589", "que_hace": "Aprende operadores para TAMP; A* sobre estados abstractos y poda refinamientos que no siguen la trayectoria simbólica esperada."}
+{"clave": "2105.14074", "que_hace": "A* sobre estados abstractos de operadores aprendidos; al refinar con el modelo neuronal, rechaza si la abstracción del estado imaginado difiere del esperado."}
+{"clave": "2106.04615", "que_hace": "MCTS con VQ-VAE ramifica sobre códigos discretos del entorno predichos; el árbol no fusiona estados iguales."}
+{"clave": "2107.00110", "que_hace": "Latplan completo: estados binarios y modelo de acciones aprendidos de imágenes; el planificador clásico detecta duplicados sobre esos vectores."}
+{"clave": "2108.09586", "que_hace": "Interroga a un agente para aprender su modelo STRIPS; genera consultas resolviendo problemas de planificación con Fast Downward o FF."}
+{"clave": "2203.09634", "que_hace": "Inventa predicados y operadores; A* sobre estados abstractos predichos y refinamiento que exige que la abstracción simulada coincida con la esperada."}
+{"clave": "2204.08327", "que_hace": "Aprende símbolos y efectos de habilidades; sintetiza estrategia LTL con Slugs sobre estados simbólicos."}
+{"clave": "2204.11902", "que_hace": "Aprende esquemas de acción con ASP exigiendo grafos de estados isomorfos; verifica planes igualando estados predichos con escenas sucesoras."}
+{"clave": "2206.10680", "que_hace": "Operadores aprendidos, A* sobre estados abstractos; la habilidad termina al alcanzar el estado abstracto sucesor predicho."}
+{"clave": "2207.05018", "que_hace": "SEADS: modelo neuronal predice el estado simbólico siguiente (moda) y BFS busca una secuencia que llegue exactamente a la meta."}
+{"clave": "2207.05259", "que_hace": "Aprende la representación STRIPS más compacta cuyo grafo de estados es isomorfo al grafo observado."}
+{"clave": "2208.01021", "que_hace": "Red predice el siguiente estado simbólico binario y con ella se busca en árbol un estado meta."}
+{"clave": "2208.07737", "que_hace": "Aprende operadores que predicen solo cambios necesarios y planifica con A* o Fast Downward."}
+{"clave": "2209.15457", "que_hace": "Aprende distribuciones de demora y demanda en un MDP definido a mano; iteración de valores y MCTS sobre estados discretos."}
+{"clave": "2306.11434", "que_hace": "Latplan: heurísticas de plausibilidad en búsqueda A*/GBFS sobre PDDL latente aprendido."}
+{"clave": "2308.04867", "que_hace": "Generaliza acciones por tipos desde observaciones y planifica con A* y heurística de landmarks sobre PDDL."}
+{"clave": "2401.01123", "que_hace": "Descubre símbolos de objetos y relaciones, convierte reglas a PDDL y planifica con Fast Downward."}
+{"clave": "2402.11871", "que_hace": "LAMP inventa relaciones y acciones abstractas y planifica con un planificador top-k externo más refinamiento de movimiento."}
+{"clave": "2404.09631", "que_hace": "Espacio de versiones para aprender precondiciones y efectos; una hipótesis es consistente solo si el sucesor predicho iguala al observado."}
+{"clave": "2409.11756", "que_hace": "Construye PPDDL desde datos de opciones y planifica con planificador externo para explorar y cumplir metas."}
+{"clave": "2410.23156", "que_hace": "VisualPredicator: predicados neurosimbólicos y operadores aprendidos; planificadores simbólicos A* sobre estados abstractos."}
+{"clave": "2501.00296", "que_hace": "Aprende predicados (evaluados con VLM) y operadores simbólicos; un planificador clásico PDDL busca la meta en el modelo aprendido."}
+{"clave": "2502.08697", "que_hace": "Inventa predicados neuronales y operadores; planificación binivel con planificador simbólico externo."}
+{"clave": "2503.21406", "que_hace": "Aprende predicados y operadores de demostraciones; un planificador top-k genera planes abstractos que habilidades neuronales refinan."}
+{"clave": "2505.08444", "que_hace": "Grafo de transición cuyos nodos son combinaciones de símbolos extraídos; A* sobre el grafo y recuperación de imágenes."}
+{"clave": "2508.21449", "que_hace": "Aprende modelos STRIPS+ desde estados incompletos y los verifica comparando aplicabilidad y efectos con el dominio oculto."}
+{"clave": "2511.18203", "que_hace": "SkillWrapper inventa predicados y operadores para habilidades; un planificador clásico busca sobre estados abstractos predichos."}
+{"clave": "2602.02283", "que_hace": "Q-learning con sucesores imputados por un modelo de elección calibrado; la variante tabular indexa Q por estado. Experimentos usan DQN."}
+{"clave": "2603.08599", "que_hace": "Reglas probabilísticas sobre símbolos redondeados, planificadas con Fast Downward, verificadas con modelo continuo y umbral."}
+{"clave": "2604.08685", "que_hace": "RAMP aprende un modelo de acciones numérico en línea y planifica con Metric-FF, combinado con PPO."}
+{"clave": "2610.25600", "que_hace": "Predictor de códigos latentes VQ; BFS expande estados cuantizados nuevos hasta hallar el código meta y un controlador los sigue."}
+{"clave": "2612.09464", "que_hace": "Aprende códigos FSQ y operadores con CP-SAT, fusiona estados visitados con igual estado simbólico y planifica con BFS."}
+{"clave": "2612.12052", "que_hace": "Planificación con modelo aproximado; IE-Dyna aprende un modelo tabular de interacciones e itera valores por estado."}
+{"clave": "s2_2894584f72e7", "que_hace": "Aprende modelos de acción STRIPS de trazas ruidosas con un modelo probabilístico y los evalúa resolviendo problemas con FastDownward."}
+{"clave": "s2_3772cdcdbacc", "que_hace": "AIA genera consultas con un planificador y descarta modelos cuyo estado final predicho no coincide con el del agente."}
+{"clave": "s2_424cf0cdf801", "que_hace": "Inventa predicados y operadores; A* sobre estados abstractos predichos y refinamiento que exige que la abstracción simulada coincida con la esperada."}
+{"clave": "s2_48e43bb9d484", "que_hace": "SAT aprende modelo de primer orden isomorfo al grafo de estados; exige que estados distintos difieran en algún átomo."}
+{"clave": "s2_53a84773cff7", "que_hace": "Aprende símbolos desde datos de opciones, construye descripciones PDDL y planifica con planificadores externos."}
+{"clave": "s2_74ddb06ed636", "que_hace": "LatRec: autoencoder binario, PDDL inferido de transiciones y reconocedores de objetivos clásicos."}
+{"clave": "s2_9dbfe1598131", "que_hace": "PAL: grafo de transiciones aprendido y Dijkstra sobre sus estados; los estados nuevos se crean por umbral de verosimilitud."}
+{"clave": "s2_cdf50f42fb4c", "que_hace": "LOP: induce dominio con LOCM2 y añade relaciones estáticas comparando longitudes de planes óptimos con un planificador externo."}
+{"clave": "s2_e7fd62576c2a", "que_hace": "Aprende predicados (evaluados con VLM) y operadores simbólicos; un planificador clásico PDDL busca la meta en el modelo aprendido."}
+{"clave": "s2_f1ccfb2b0fe4", "que_hace": "Aprende operadores que predicen solo átomos necesarios; planificación bilevel que comprueba si el estado abstracto alcanzado contiene lo predicho."}

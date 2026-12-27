@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de la búsqueda de papers</title>
+<style>
+:root{--f:#fbfaf7;--c:#fff;--t:#20242a;--s:#5c6570;--l:#d9d8d2;--a:#1f5f8b;--as:#e6eff6;--ok:#2e7350;--oks:#e4f2ea;--av:#9a4a1c;--avs:#fbeadf;--p:#6a5a94;--ps:#eeebf6}
+@media(prefers-color-scheme:dark){:root{--f:#16191d;--c:#1f2429;--t:#e8e8e4;--s:#a3abb4;--l:#363d45;--a:#8cc0e6;--as:#20333f;--ok:#86cfa6;--oks:#1d3529;--av:#efaa7c;--avs:#3d2a1e;--p:#bbaee0;--ps:#2d2840}}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1240px;margin:0 auto;padding:32px 20px 80px}h1{font-size:30px;line-height:1.2;margin:0 0 8px;text-wrap:balance}h2{font-size:22px;margin:56px 0 8px}
+p{max-width:72ch;margin:8px 0}.s{color:var(--s)}code{font:.92em ui-monospace,Menlo,Consolas,monospace;background:var(--as);padding:1px 5px;border-radius:4px;white-space:nowrap}
+a{color:var(--a)}:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.mapa{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start;margin-top:20px}
+.lienzo{position:relative;height:1330px}.lienzo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.lienzo path{fill:none;stroke:var(--s);stroke-width:1.5}.lienzo .pt{fill:var(--s);stroke:none}
+.n{position:absolute;transform:translate(-50%,0);width:30%;min-height:76px;padding:10px 12px;border:1.5px solid var(--l);border-radius:10px;background:var(--c);color:inherit;font:inherit;font-size:14.5px;line-height:1.35;text-align:center;cursor:pointer}
+.n b{display:block;font-size:15.5px}.n:hover{border-color:var(--a)}.n[aria-pressed=true]{border-color:var(--a);box-shadow:0 0 0 2px var(--a)}
+.n.ok{background:var(--oks)}.n.av{background:var(--avs)}.n.p{background:var(--ps)}.n.a{background:var(--as)}
+.f{position:absolute;transform:translate(-50%,-50%);background:var(--f);color:var(--s);font-size:13px;line-height:1.25;padding:1px 6px;text-align:center;max-width:170px}
+.panel{position:sticky;top:16px;background:var(--c);border:1px solid var(--l);border-radius:12px;padding:18px 20px;max-height:calc(100vh - 32px);overflow:auto}
+.panel h3{margin:0 0 6px;font-size:18px;line-height:1.3}.panel ul{padding-left:18px;margin:8px 0}.panel li{margin:5px 0}.nav{display:flex;justify-content:space-between;gap:8px;margin-top:14px}
+button.b{font:inherit;font-size:14px;padding:7px 12px;border:1px solid var(--l);border-radius:8px;background:var(--f);color:inherit;cursor:pointer}button.b:hover{border-color:var(--a)}
+.ley{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--s);margin-top:12px}.ley i{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid var(--l);vertical-align:-2px;margin-right:6px}
+.bits{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:16px 0}.bits button{font:inherit;text-align:left;padding:10px;border:1.5px solid var(--l);border-radius:10px;background:var(--c);color:inherit;cursor:pointer}
+.bits button[aria-pressed=true]{background:var(--as);border-color:var(--a)}.bits b{font-size:22px;font-variant-numeric:tabular-nums}.bits span{display:block;font-weight:600;font-size:14px}.bits small{color:var(--s);font-size:13px;line-height:1.3;display:block}
+.sal{background:var(--c);border:1px solid var(--l);border-radius:10px;padding:14px 16px}
+.tab{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--l);vertical-align:top}th{font-weight:600;color:var(--s)}.num{text-align:right;font-variant-numeric:tabular-nums}
+.fil{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.fil input,.fil select{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--l);border-radius:8px;background:var(--c);color:inherit;min-width:0}.fil input{flex:1 1 240px}
+@media(max-width:860px){.mapa{display:block}.lienzo{height:auto}.lienzo svg{display:none}.n,.f{position:static;transform:none;width:100%;max-width:none;display:block}.f{padding:8px 0;background:none}.f::before{content:"↓ "}.f.lat{display:none}
+.panel{position:static;margin:20px 0;max-height:none}.bits{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:25px}}
+</style></head><body><main>
+<h1>Cómo llegamos hasta aquí y hacia dónde vamos</h1>
+<p>Este mapa sigue cada paper desde que apareció hasta lo que nos hizo decidir. Se lee de arriba hacia abajo. Toca un cuadro para ver qué hicimos en ese paso, por qué y qué salió.</p>
+<div class="ley"><span><i style="background:var(--as)"></i>pregunta o regla</span><span><i style="background:var(--oks)"></i>papers reunidos o leídos</span><span><i style="background:var(--avs)"></i>hallazgo que cambió el rumbo</span><span><i style="background:var(--ps)"></i>lo que viene</span></div>
+<div class="mapa"><div class="lienzo" id="z"></div><aside class="panel" id="d" aria-live="polite"></aside></div>
+
+<h2>Cómo clasificamos un paper</h2>
+<p>Cada experimento se describe con seis preguntas de sí o no. Las respuestas, en orden, forman un código como <code>100011</code>. Prende y apaga piezas para ver qué significa cada combinación y cuánto la encontramos.</p>
+<div class="bits" id="b"></div><div class="sal" id="r" aria-live="polite"></div>
+<p>Después miramos si el paper <b>compara</b> dos códigos. Si entre ambos cambia una sola pieza y nada más, la comparación es <b>limpia</b>: muestra el efecto de esa pieza. Si cambia algo más, es <b>confundida</b>. Si solo usa una combinación, es <b>solo uso</b>.</p>
+
+<h2>Cómo revisamos</h2>
+<p>Casi toda la lectura la hicieron modelos de lenguaje, así que cada etapa tuvo un control distinto.</p>
+<div class="tab"><table><thead><tr><th>Etapa</th><th>Control</th><th>Qué pasó</th></tr></thead><tbody>@CONTROLES@</tbody></table></div>
+
+<h2>Lo más cercano a nuestra idea</h2>
+<p>@INTRO_CERCANOS@</p>
+<div class="tab"><table><thead><tr><th>Trabajo</th><th>Cómo decide si dos estados son el mismo</th><th>Qué deja sin responder</th></tr></thead><tbody>@CERCANOS@</tbody></table></div>
+
+<h2>Todos los papers leídos</h2>
+<p>@INTRO_TABLA@</p>
+<div class="fil"><input id="q" type="search" placeholder="Buscar por título o código" aria-label="Buscar por título o código"><select id="g" aria-label="Etapa"></select><select id="v" aria-label="Resultado"></select></div>
+<p class="s" id="c"></p><div class="tab"><table><thead><tr><th>Título</th><th>Etapa</th><th>Resultado</th><th>Códigos</th></tr></thead><tbody id="t"></tbody></table></div><button class="b" id="m">Mostrar más</button>
+</main><script>
+const N=@NODOS@,E=@ENLACES@,V=@VERTICES@,P=@PAPERS@;
+const $=i=>document.getElementById(i),z=$('z'),ord=N.map(n=>n.id);
+for(const n of N){const e=E.filter(e=>e[1]==n.id);e.forEach((e,i)=>{const f=document.createElement('span');f.className='f'+(i?' lat':'');f.textContent=e[2];f.dataset.e=e[0]+e[1];z.append(f)});
+ const b=document.createElement('button');b.className='n '+n.c;b.id='n_'+n.id;b.style.left=n.x+'%';b.style.top=n.y+'px';b.innerHTML='<b>'+n.t+'</b>'+n.s;b.onclick=()=>ver(n.id,1);z.append(b)}
+const ns='http://www.w3.org/2000/svg',g=document.createElementNS(ns,'svg');z.prepend(g);
+function lin(){g.innerHTML='';if(innerWidth<=860)return;const Z=z.getBoundingClientRect();for(const[a,b,,pos]of E){const A=$('n_'+a).getBoundingClientRect(),B=$('n_'+b).getBoundingClientRect(),x1=A.left+A.width/2-Z.left,y1=A.bottom-Z.top,x2=B.left+B.width/2-Z.left,y2=B.top-Z.top,m=y2-(y2-y1)*.5;
+ const p=document.createElementNS(ns,'path');p.setAttribute('d',`M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2-7}`);g.append(p);const q=document.createElementNS(ns,'path');q.setAttribute('class','pt');q.setAttribute('d',`M${x2-5} ${y2-8}h10l-5 8z`);g.append(q);
+ const f=z.querySelector(`[data-e="${a+b}"]`);f.style.left=(x1+x2)/2+'px';f.style.top=(y1+y2)/2+'px'}}
+function ver(id,mv){const i=ord.indexOf(id),n=N[i];document.querySelectorAll('.n').forEach(b=>b.setAttribute('aria-pressed',b.id=='n_'+id));
+ $('d').innerHTML=`<p class="s" style="margin:0">Paso ${i+1} de ${N.length}</p><h3>${n.t}</h3>${n.d}<div class="nav"><button class="b" id="an" ${i?'':'disabled'}>Anterior</button><button class="b" id="si" ${i<N.length-1?'':'disabled'}>Siguiente</button></div>`;
+ $('an').onclick=()=>ver(ord[i-1]);$('si').onclick=()=>ver(ord[i+1]);if(mv&&innerWidth<=860)$('d').scrollIntoView({block:'start'})}
+ver(ord[0]);lin();addEventListener('resize',lin);document.fonts&&document.fonts.ready.then(lin);
+const Q=[['Capacidad','¿El código es compacto?'],['Geometría','¿Se entrega como índice, y no como vector?'],['Pérdida','¿Se entrena clasificando (entropía cruzada)?'],['Modos','¿Conserva varias alternativas?'],['Redondeo','¿Lo que avanza se ajusta a un código?'],['Identidad','¿El algoritmo comprueba si dos cosas son iguales?']];
+let B=[1,0,0,0,1,1];const NV={firme:'Ya estaba confirmada en el corpus inicial.',firme_revisado:'La agregó la ampliación y pasó una segunda revisión.',provisional:'Provisional: depende de un solo lector o de un criterio dudoso.',sin_firme:'No encontramos a nadie que la use sin dudas.'};
+function bits(){$('b').innerHTML='';Q.forEach((q,i)=>{const b=document.createElement('button');b.setAttribute('aria-pressed',!!B[i]);b.innerHTML=`<b>${B[i]}</b><span>${i+1} ${q[0]}</span><small>${q[1]}</small>`;b.onclick=()=>{B[i]^=1;bits();$('b').children[i].focus()};$('b').append(b)});
+ const k=B.join(''),v=V[k];$('r').innerHTML=`<code>${k}</code> &nbsp;<b>${v[1]} ${v[1]==1?'trabajo':'trabajos'}</b> hasta la búsqueda amplia. ${NV[v[0]]}${v[2]=='sí'?' La rúbrica la marca como combinación de sentido dudoso.':''}${v[3]?' <span class="s">Contextos: '+v[3]+'.</span>':''}`}
+bits();
+const op=(s,a,t)=>s.innerHTML=`<option value="">${t}</option>`+[...new Set(a)].map(x=>`<option>${x}</option>`).join('');op($('g'),P.map(p=>p[1]),'Todas las etapas');op($('v'),P.map(p=>p[2]),'Todos los resultados');
+let mx=25;const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function tabla(){const q=$('q').value.toLowerCase(),R=P.filter(p=>(!q||(p[0]+' '+p[3]).toLowerCase().includes(q))&&(!$('g').value||p[1]==$('g').value)&&(!$('v').value||p[2]==$('v').value));
+ $('c').textContent=R.length+(R.length==1?' lectura':' lecturas');$('t').innerHTML=R.slice(0,mx).map(p=>`<tr><td>${p[4]?`<a href="${p[4]}">${esc(p[0])}</a>`:esc(p[0])}</td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3].split(' ').filter(Boolean).map(b=>`<code>${b}</code>`).join(' ')}</td></tr>`).join('');$('m').hidden=R.length<=mx}
+for(const i of'qgv')$(i).addEventListener('input',()=>{mx=25;tabla()});$('m').onclick=()=>{mx+=50;tabla()};tabla();
+</script></body></html>
