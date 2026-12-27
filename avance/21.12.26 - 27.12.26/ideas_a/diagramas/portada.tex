@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1.0]
+  \foreach \x/\y/\c in {0/0/white,1.6/1.5/white,1.6/-1.5/white,3.4/2.3/white,3.4/0.75/white,3.4/-0.75/white,3.4/-2.3/white}{}
+  \coordinate (r) at (0,0);
+  \foreach \i/\y in {1/1.6,2/0,3/-1.6}{\coordinate (a\i) at (2,\y);\draw[white!60,line width=1.1pt] (r)--(a\i);}
+  \foreach \i/\y in {1/2.4,2/0.8,3/-0.8,4/-2.4}{\coordinate (b\i) at (4.2,\y);}
+  \foreach \i/\j in {1/1,1/2,2/2,2/3,3/3,3/4}{\draw[white!60,line width=1.1pt] (a\i)--(b\j);}
+  \foreach \i/\y in {1/1.6,2/0,3/-1.6}{\coordinate (c\i) at (6.4,\y);}
+  \foreach \i/\j in {1/1,2/1,2/2,3/2,3/3,4/3}{\draw[white!60,line width=1.1pt] (b\i)--(c\j);}
+  \coordinate (m) at (8.6,0);
+  \foreach \i in {1,2,3}{\draw[white!60,line width=1.1pt] (c\i)--(m);}
+  \fill[white] (r) circle (0.2);
+  \foreach \p in {a1,a2,a3,b1,b4,c1,c3}{\fill[white] (\p) circle (0.16);}
+  \foreach \p in {b2,b3,c2}{\draw[cParecido!80!white,line width=1.2pt] (\p) circle (0.36);\fill[cParecido!80!white] (\p) circle (0.19);}
+  \fill[white] (m) circle (0.24);\draw[white,line width=1.2pt] (m) circle (0.38);
+\end{tikzpicture}

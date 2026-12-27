@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+  \foreach \s/\t/\c/\q in {0/{\nmNada}/cNada/qa,5.6/{\nmIgual}/cIgual/qb,11.2/{\nmParecido}/cParecido/qc}{\begin{scope}[shift={(\s,0)}]
+    \node[tit,text=\c!85!black] at (1.7,1.75) {\t};\node[caja,minimum size=13pt,inner sep=2pt] (\q) at (0,0) {\scriptsize $a$};\end{scope}}
+  % nada: cada muestra es un hijo
+  \foreach \i/\y/\l in {1/1.2/A,2/0.6/A,3/0/B,4/-0.6/A,5/-1.2/B'}{\node[nodo,minimum size=13pt,fill=cNada!20] (n\i) at (2.2,\y) {\tiny\sffamily \l};\draw[flecha] (qa)--(n\i);}
+  \node[pie] at (1.6,-1.85) {\tx{d4.nada}};
+  % igual
+  \begin{scope}[shift={(5.6,0)}]
+  \foreach \i/\y/\l/\w in {1/0.95/A/2pt,2/0/B/1pt,3/-0.95/B'/1pt}{\node[nodo,minimum size=13pt,fill=cIgual!20,draw=cIgual] (i\i) at (2.0,\y) {\tiny\sffamily \l};\draw[flecha,draw=cIgual,line width=\w] (qb)--(i\i);}
+  \node[pie,anchor=west] at (2.3,0.95) {$\times 3$};\draw[flecha] (i1)--++(1.1,0.45);\draw[flecha] (i2)--++(1.1,0);
+  \node[pie] at (1.6,-1.85) {\tx{d4.igual}};\end{scope}
+  \begin{scope}[shift={(11.2,0)}]
+  \foreach \i/\y/\l/\w in {1/0.6/A/2pt,2/-0.6/B/1.5pt}{\node[nodo,minimum size=13pt,fill=cParecido!20,draw=cParecido] (p\i) at (2.0,\y) {\tiny\sffamily \l};\draw[flecha,draw=cParecido,line width=\w] (qc)--(p\i);}
+  \node[pie,anchor=west] at (2.3,0.85) {$\times 3$};\node[pie,anchor=west] at (2.3,-0.85) {$\times 2$};
+  \draw[flecha] (p1)--++(1.1,0);\draw[flecha] (p2)--++(1.1,0);
+  \node[pie] at (1.6,-1.85) {\tx{d4.parecido}};\end{scope}
+\end{tikzpicture}

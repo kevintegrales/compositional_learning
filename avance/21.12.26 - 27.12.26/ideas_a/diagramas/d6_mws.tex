@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+  \node[caja,draw=idc,fill=idc!8] (dato) at (0,0) {\tx{d6.dato}};
+  \node[caja] (red) at (3.0,0) {\tx{d6.red}};\draw[flecha] (dato)--(red);
+  \node[tit] at (6.2,1.65) {\tx{d6.cands}};
+  \foreach \y/\t in {0.95/{\tx{d6.pa}},0.3/{\tx{d6.pb}},-0.35/{\tx{d6.pa}}}{\node[caja,inner sep=3pt,font=\ttfamily\scriptsize,minimum width=1.6cm] at (6.2,\y) {\t};}
+  \draw[flecha] (red)--(5.2,0.3);\draw[cMal,line width=1pt] (5.35,-0.35)--(7.05,-0.35);\node[pie,text=cMal] at (6.2,-0.9) {\tx{d6.repe}};
+  \node[tit] at (10.6,1.65) {\tx{d6.cajon}};
+  \draw[idc,fill=idc!5,line width=1pt,rounded corners=3pt] (9.5,-0.75) rectangle (11.7,1.35);
+  \foreach \y/\t in {0.95/{\tx{d6.pb}},0.3/{\tx{d6.pc}},-0.35/{\tx{d6.pa}}}{\node[caja,inner sep=3pt,font=\ttfamily\scriptsize,minimum width=1.6cm,fill=idc!12] at (10.6,\y) {\t};}
+  \draw[flecha] (7.25,0.3)--node[pie,above]{\tx{d6.mejores}}(9.4,0.3);
+  \draw[flecha,rounded corners=6pt] (10.6,-0.85)--(10.6,-1.6)--node[pie,below]{\tx{d6.entrena}}(3.0,-1.6)--(red);
+\end{tikzpicture}

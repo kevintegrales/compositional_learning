@@ -1,0 +1,9 @@
+\begin{tikzpicture}
+  \node[tit,anchor=east,align=right,text=cMal] at (1.6,0.9) {\tx{d1.sin}};
+  \node[tit,anchor=east,align=right,text=cIgual] at (1.6,-0.9) {\tx{d1.con}};
+  \foreach \x/\a/\b/\c/\t in {2/1.0/0.0/1.0/0,5.3/0.9/0.1/0.9/1,8.6/0.7/0.3/0.8/10,11.9/0.5/0.6/0.4/1000}{
+    \foreach \v [count=\k from 0] in {\a,\b,\c}{\node[draw=cMal!60,fill=cMal!6,minimum width=0.72cm,minimum height=0.5cm,inner sep=0pt,font=\ttfamily\scriptsize] at (\x+0.74*\k,0.9) {\v};}
+    \foreach \v [count=\k from 0] in {1,0,1}{\node[draw=cIgual,fill=cIgual!10,minimum width=0.72cm,minimum height=0.5cm,inner sep=0pt,font=\ttfamily\scriptsize] at (\x+0.74*\k,-0.9) {\v};}
+    \node[pie] at (\x+0.74,0) {\tx{d1.paso} \t};}
+  \foreach \x in {4.05,7.35,10.65}{\draw[flecha] (\x,0.9)--++(0.7,0);\draw[flecha] (\x,-0.9)--++(0.7,0);}
+\end{tikzpicture}

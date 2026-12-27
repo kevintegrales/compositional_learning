@@ -1,0 +1,48 @@
+\idea{6}{La libreta del sueño}{Mientras duerme, el agente imagina y anota cuánto vale cada lugar. ¿Con qué clave busca después?}{A complejo}{111110→111111}
+
+\parte{El área y por qué importa: memoria episódica}
+Las personas podemos cambiar de conducta tras \textbf{una sola} experiencia: basta probar un restaurante excelente una vez para volver. Las redes, en cambio, ajustan sus pesos de a poco y necesitan miles de repeticiones. Una teoría influyente propone que el cerebro tiene ambos
+sistemas: uno lento que generaliza y otro rápido, el hipocampo, que guarda episodios.
+
+El área del \emph{control episódico} copia el segundo: una libreta de situaciones y resultados. Y toda libreta necesita una clave de búsqueda.
+
+\begin{paper}{MFEC: la libreta}{Blundell et al., 2016}{https://arxiv.org/abs/1606.04460}{arXiv 1606.04460}
+\textbf{Qué hace.} Por cada situación y acción anota el \textbf{mejor resultado obtenido alguna vez}. Al decidir, si la situación está anotada \emph{exactamente}, usa ese valor; si no, promedia las más parecidas (11 vecinas en Atari). Usa las dos reglas a la vez.
+
+\textbf{Qué logra.} En una tarea 3D alcanza en menos de 3 millones de cuadros lo que a un agente con redes le toma más de 40 millones \donde{§4.2}.
+
+\textbf{Su límite.} Como solo guarda el mejor resultado, en un mundo con azar confunde suerte con habilidad.
+\end{paper}
+
+\diagrama[0.97\linewidth]{d6_libreta}{Una libreta y dos maneras de leerla.}
+
+\begin{paper}{Neural Episodic Control}{Pritzel et al., 2017}{https://arxiv.org/abs/1703.01988}{arXiv 1703.01988}
+\textbf{Qué hace.} Mejora la libreta: una red aprende la clave, y los valores se corrigen de a poco, no solo hacia arriba. \textbf{Escribe con igualdad y lee con parecido}: corrige una fila solo si la clave es idéntica, y al leer promedia 50 vecinas, dando más peso a las cercanas.
+
+\textbf{Qué logra.} Con 10 millones de cuadros en 57 juegos de Atari, una mediana de 54,6\,\% del nivel humano, frente a 45,4\,\% de MFEC \donde{tabla 1}. Con más datos, los agentes de redes lo alcanzan.
+\end{paper}
+
+\begin{paper}{Memoised Wake-Sleep}{Hewitt, Le y Tenenbaum, 2020}{https://arxiv.org/abs/2007.03132}{arXiv 2007.03132}
+\textbf{El vínculo con el sueño.} Aquí el objetivo es explicar cada dato con un pequeño programa. La red propone programas, y cada dato tiene un \textbf{cajón} con los mejores hallados hasta ahora. Los repetidos se eliminan. Al dormir, la red estudia lo que hay en los cajones, en lugar de volver a buscar desde cero.
+
+\textbf{Qué logra.} Con solo dos programas por dato supera a su rival (84,1 frente a 87,1; menos es mejor) \donde{tabla 3}.
+
+\textbf{Lo que nos interesa.} El paper no dice que compruebe si dos programas \emph{significan} lo mismo: es la misma duda que tenemos con los estados.
+\end{paper}
+
+\diagrama[0.9\linewidth]{d6_mws}{Memoised Wake-Sleep: un cajón por dato, sin repetidos idénticos. En el ejemplo, los tres programas escriben «aaa».}
+
+\parte{Qué tomamos y por qué podría dar fruto}
+Los modelos de la familia Dreamer también aprenden soñando, pero guardan lo soñado en los pesos de una red\footnote{Esa red se llama \emph{crítico}: estima cuánta recompensa queda por delante desde un estado.}, que cambia despacio. Con un estado discreto se abre otra opción: \textbf{anotar los valores
+soñados en una libreta}. Si dos sueños llegan al mismo código, el segundo aprovecha lo que anotó el primero, y el valor se propaga hacia atrás en pocas noches.
+
+\diagrama[0.95\linewidth]{d6_sueno}{La libreta durante el sueño. La regla interviene cada vez que se lee.}
+
+\begin{experimento}
+\campo{Qué cambia.}{Cómo se lee el valor del estado soñado: no se lee (\nada), fila idéntica (\igual), o la fila más cercana hasta distancia $r$ (\parecido). Como referencia externa, un crítico neuronal.}
+\campo{Qué medimos.}{Recompensa real según la cantidad de pasos soñados; fracción de lecturas que encuentran una fila.}
+\campo{Qué esperamos.}{Que \igual\ aprenda más rápido si el modelo cae casi siempre en estados conocidos, y que \parecido\ ayude cuando la libreta está casi vacía.}
+\campo{Qué nos haría cambiar de idea.}{Que el crítico neuronal aprenda igual de rápido: la libreta no aportaría nada.}
+\campo{Código.}{\cod{idea6\_libreta.py}}
+\end{experimento}
+\resultado{6}

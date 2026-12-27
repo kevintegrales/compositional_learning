@@ -1,0 +1,51 @@
+\idea{4}{Un árbol que reconoce resultados}{Si sorteo el futuro cinco veces y tres salen iguales, ¿son tres futuros o uno solo?}{A complejo}{111110→111111}
+
+\parte{El área y por qué importa: búsqueda en árbol}
+Los programas que juegan ajedrez y Go a nivel sobrehumano usan una \textbf{búsqueda en árbol Monte Carlo}\footnote{Monte Carlo Tree Search (MCTS): prueba continuaciones muchas veces, anota cómo terminó cada una y dedica más pruebas a las que van mejor.}. Su fuerza está en
+la estadística: una jugada probada cien veces da una opinión más confiable que una probada una vez. Pero para sumar pruebas hay que reconocer que uno volvió \emph{al mismo} punto.
+
+En un mundo con azar esto es crítico. Si el modelo sortea un futuro distinto en cada intento y nunca reconoce una repetición, cada prueba abre una rama nueva: el árbol se ensancha y nunca se vuelve profundo. Por eso esta idea es la que más directamente
+necesita la pieza 6.
+
+\begin{paper}{MCGS: del árbol al grafo}{Czech, Korus y Kersting, 2020}{https://arxiv.org/abs/2012.11045}{arXiv 2012.11045}
+\textbf{Qué hace.} En ajedrez, distintos órdenes de jugadas llevan a la misma posición. El árbol normal la analiza varias veces. Aquí cada posición recibe una clave; si la clave ya existe, \textbf{ambos caminos apuntan al mismo nodo} y comparten lo aprendido. La regla es igualdad
+exacta, y se agrega un contador de pasos a la clave para no crear vueltas infinitas.
+
+\textbf{Qué logra.} Unos 110 puntos Elo\footnote{Elo: escala de fuerza en juegos. Con 110 puntos de ventaja se gana cerca del 65\,\% de los puntos en disputa.} más en \emph{crazyhouse} \donde{§6, figura 6} y entre 30\,\% y 70\,\% menos memoria \donde{§4.2}.
+
+\textbf{Qué deja abierto.} Usa las reglas reales del juego, no un modelo aprendido, y solo une posiciones idénticas.
+\end{paper}
+
+\diagrama[0.86\linewidth]{d4_mcgs}{MCGS: dos órdenes de jugadas, una sola posición.}
+
+\begin{paper}{CMCGS: cuando nada se repite}{Kujanpää et al., 2024}{https://arxiv.org/abs/2210.01426}{arXiv 2210.01426}
+\textbf{El problema.} Un robot se mueve en un espacio continuo: jamás repite un estado con todos sus decimales. Con igualdad exacta, el árbol no sirve.
+
+\textbf{Qué hace.} En cada instante \textbf{agrupa los estados parecidos} en unas pocas burbujas, y cada burbuja aprende qué acciones convienen. Todo estado nuevo entra a la burbuja que mejor lo explica.
+
+\textbf{Qué logra.} Supera a un planificador habitual sin grupos en seis de siete tareas de control desde imágenes, con los mismos pasos \donde{tabla 2}.
+\end{paper}
+
+\diagrama[0.93\linewidth]{d4_cmcgs}{CMCGS: el futuro como una sucesión de burbujas.}
+
+\begin{paper}{PTSA: fundir ramas que valen lo mismo}{Fu et al., 2023}{https://arxiv.org/abs/2310.06513}{arXiv 2310.06513}
+\textbf{Qué hace.} Usa un modelo aprendido, de la familia de MuZero\footnote{MuZero: agente que aprende por sí mismo un modelo del juego y planifica con búsqueda en árbol dentro de él, sin conocer las reglas.}. Dos ramas se funden, con cierta probabilidad, cuando \textbf{valoran las acciones de forma parecida}: no compara cómo se ven los estados, sino qué recomiendan.
+
+\textbf{Qué logra.} Reduce el espacio de búsqueda entre 10\,\% y 45\,\% \donde{resumen y §5.2}.
+\end{paper}
+
+\parte{Qué tomamos y por qué podría dar fruto}
+De MCGS tomamos la clave exacta; de CMCGS, los grupos por parecido. Con un código discreto, ambas reglas son la misma perilla. Además, \textbf{el muestreo exige una respuesta}: para estimar con qué frecuencia ocurre cada resultado hay que decidir cuáles son el mismo.
+También hay una razón de fondo para dudar de la igualdad: si cada casilla se sortea por separado, el modelo puede producir combinaciones que nunca existieron, y \igual\ las trataría como resultados nuevos.
+
+\diagrama{d4_azar}{Cinco sorteos de la misma acción. B' es B con una casilla cambiada. Agrupar permite que el árbol crezca hacia adelante.}
+
+\begin{experimento}
+\campo{Mundo.}{\emph{Resbalón}: una cuadrícula con monedas y trampas donde a veces el agente resbala y termina en otra casilla.}
+\campo{Qué cambia.}{Cómo se agrupan los resultados sorteados dentro del árbol: \nada, \igual\ o \parecido. Las tres versiones usan el mismo tope de ramas nuevas por nodo, para que \nada\ también pueda profundizar.}
+\campo{Qué medimos.}{Recompensa real según el número de simulaciones; profundidad del árbol; error al estimar la frecuencia de cada resultado.}
+\campo{Qué esperamos.}{Que con pocas simulaciones reconocer resultados importe mucho y que, con muchas, la ventaja se reduzca.}
+\campo{Qué nos haría cambiar de idea.}{Que \nada\ iguale a las demás con el mismo presupuesto.}
+\campo{Código.}{\cod{idea4\_arbol.py}}
+\end{experimento}
+\resultado{4}

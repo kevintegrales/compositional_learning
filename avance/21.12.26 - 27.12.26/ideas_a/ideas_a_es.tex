@@ -1,0 +1,132 @@
+% ideas_a_es.tex — compilar con: latexmk -pdf ideas_a_es.tex
+\documentclass[11pt]{article}
+\usepackage[spanish,es-noshorthands,es-tabla,es-nodecimaldot]{babel}
+\usepackage{estilo}
+\input{textos_es}
+\hypersetup{pdftitle={¿Igual o parecido? Ideas para la dirección A}}
+\begin{document}
+
+% ======================= Portada ===========================================
+\begin{titlepage}
+\newgeometry{margin=0cm}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[id1!88!black] (current page.north west) rectangle ([yshift=-15.4cm]current page.north east);
+  \node[anchor=north] at ([yshift=-2.6cm]current page.north) {\input{diagramas/portada}};
+  \node[anchor=north west,text=white,text width=17cm,align=left] at ([xshift=2.35cm,yshift=-9.6cm]current page.north west)
+    {{\sffamily\bfseries\fontsize{38}{44}\selectfont\spaceskip=0.28em ¿Igual o parecido?\par}\vspace{9pt}
+     {\sffamily\Large Siete ideas para que un modelo de mundo reconozca\\ los estados que ya visitó\par}};
+  \node[anchor=north west,text width=15.5cm,align=left] at ([xshift=2.35cm,yshift=-16.8cm]current page.north west)
+    {\normalsize Este documento recorre las áreas y los papers que nos inspiran, explicados para quien nunca los ha leído, y termina con dos experimentos:
+     uno para \textbf{A simple} (\cod{100010 → 100011}) y otro para \textbf{A complejo} (\cod{111110 → 111111}).\par};
+  \begin{scope}[shift={([xshift=2.35cm,yshift=-20.6cm]current page.north west)}]
+    \foreach \i/\t in {1/{Buscar sin repetir},2/{¿Ya llegué?},3/{Coser recuerdos},4/{Árbol con azar},5/{Curiosidad},6/{Libreta del sueño},7/{Igual por partes}}{
+      \fill[id\i] ({0.95+2.38*(\i-1)},0) circle (0.42);\node[text=white,font=\sffamily\bfseries] at ({0.95+2.38*(\i-1)},0) {\i};
+      \node[anchor=base,font=\sffamily\scriptsize,text=suave,text width=2.3cm,align=center] at ({0.95+2.38*(\i-1)},-0.85) {\t};}
+  \end{scope}
+  \node[anchor=south west,font=\sffamily\footnotesize,text=suave,align=left] at ([xshift=2.35cm,yshift=1.7cm]current page.south west) {IPre Sueño-Vigilia y Compositional Learning\quad·\quad 27 de diciembre de 2026};
+\end{tikzpicture}
+\end{titlepage}
+\restoregeometry
+
+% ======================= En breve ==========================================
+\section*{En breve}\addcontentsline{toc}{section}{En breve}
+Un \textbf{modelo de mundo} es una red que aprende a predecir qué pasará si hago tal cosa. Con él, un agente puede imaginar antes de actuar.
+Pero al imaginar pasa muchas veces por los mismos lugares, y casi ninguno de los modelos de mundo que revisamos lo aprovecha. Nuestra pregunta es qué necesita para notarlo:
+
+\begin{resalte}
+\centering\sffamily\large ¿Hace falta que dos estados sean \igual es, o basta con que sean \parecido s?
+\end{resalte}
+
+La respuesta se prueba con \textbf{una sola perilla}. El modelo guarda códigos; cuando llega uno nuevo, la perilla $r$ dice cuánta diferencia se tolera.
+
+\diagramafijo{perilla}{La perilla $r$. El modelo, las tareas y el presupuesto son idénticos; solo cambia cuándo se dice «es el mismo».}
+
+En la búsqueda sobre esta dirección (702 candidatos, 110 textos leídos) encontramos 7 papers que ya usan igualdad exacta sobre estados aprendidos por una red,
+pero ninguno que cambie solo esa regla dentro del mismo modelo. Eso es lo que proponemos medir. Hay siete lugares donde un agente podría usar la
+respuesta, y cada uno es una idea:
+
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}c>{\raggedright\arraybackslash}p{3.7cm}X>{\raggedright\arraybackslash}p{3.6cm}l@{}}
+\toprule
+& \textbf{Idea} & \textbf{Dónde se pregunta «¿es el mismo?»} & \textbf{Área que la inspira} & \textbf{Versión}\\\midrule
+\textcolor{id1}{1} & No volver sobre los pasos & Al llegar a un estado mientras se busca un camino & Búsqueda y planificación & A simple\\
+\textcolor{id2}{2} & ¿Ya llegué? & Al comparar el estado con la meta & Símbolos aprendidos & A simple\\
+\textcolor{id3}{3} & Coser recuerdos en un mapa & Al unir paseos distintos en un solo mapa & Mapas cognitivos & A simple\\
+\textcolor{id4}{4} & Un árbol que reconoce resultados & Al sortear el futuro varias veces & Búsqueda en árbol & A complejo\\
+\textcolor{id5}{5} & Curiosidad que cuenta & Al decidir si un lugar es nuevo & Exploración & A complejo\\
+\textcolor{id6}{6} & La libreta del sueño & Al leer un valor anotado & Memoria episódica & A complejo\\
+\textcolor{id7}{7} & Igual por partes & Al comparar solo un trozo del estado & Composición & Puente\\\bottomrule
+\end{tabularx}}
+
+% ======================= Lo mínimo ==========================================
+\section{Lo mínimo para entender las ideas}
+\subsection*{Cómo imagina un modelo de mundo}
+El modelo tiene dos partes. Un \emph{codificador} convierte lo que se ve en una lista corta de números, el \textbf{código}. Una \emph{dinámica} recibe el
+código y una acción, y predice el código siguiente. Repitiendo la segunda parte se imaginan muchos pasos seguidos. Un ejemplo temprano y muy claro es \emph{World Models} (Ha y Schmidhuber,
+2018): su agente llega a entrenarse «en sueños», dentro del juego que él mismo aprendió a imaginar.
+
+\diagramafijo{modelo}{Un modelo de mundo y el lugar exacto de nuestra pregunta.}
+
+\subsection*{Dos formas de escribir un código}
+Para poder decir «es el mismo código», el código debe ser \textbf{discreto}: tener un número finito de valores posibles. Usaremos dos formas.
+
+\diagramafijo{codigos}{Izquierda: redondeo por niveles (FSQ, Mentzer et al., 2023). Derecha: variables categóricas, como las de DreamerV2 (Hafner et al., 2021), que usa 32 preguntas de 32 opciones.}
+
+La diferencia entre \textbf{A simple} y \textbf{A complejo} está en qué piezas de la discretización están encendidas. La pieza 6 es la única que cambia:
+
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}cl>{\raggedright\arraybackslash}Xcc@{}}
+\toprule
+& \textbf{Pieza} & \textbf{Pregunta} & \textbf{A simple} & \textbf{A complejo}\\\midrule
+1 & Capacidad & ¿El código es compacto? & 1 & 1\\
+2 & Geometría & ¿Se entrega como opción marcada (\emph{one-hot}\footnotemark) y no como número? & 0 & 1\\
+3 & Pérdida & ¿Aprende clasificando (entropía cruzada\footnotemark) y no acercándose a un número? & 0 & 1\\
+4 & Modos & ¿Conserva varios futuros posibles? & 0 & 1\\
+5 & Redondeo & ¿Lo que avanza cae siempre en un código válido? & 1 & 1\\
+\rowcolor{id7!10} 6 & Identidad & ¿El algoritmo comprueba si dos códigos son iguales? & \textbf{0 → 1} & \textbf{0 → 1}\\\bottomrule
+\end{tabularx}}
+\addtocounter{footnote}{-1}\footnotetext{\emph{One-hot}: vector lleno de ceros con un solo uno, en la posición de la opción elegida. Así ninguna opción queda «más cerca» de otra.}
+\stepcounter{footnote}\footnotetext{Entropía cruzada: castigo que crece cuando el modelo le dio poca probabilidad a la opción correcta. Sirve para elegir entre opciones, no para estimar cantidades.}
+
+A simple es determinista: cada acción tiene un solo resultado, y la tarea es llegar a una meta. A complejo admite azar: el modelo sortea entre varios futuros, y la tarea es
+juntar recompensa. En los términos de la pieza 6, \nada\ y \parecido\ valen 0; solo \igual\ vale 1.
+
+\subsection*{Los dos errores que importan}
+Toda regla para reconocer estados puede fallar de dos maneras. Aflojar la perilla reduce un error y aumenta el otro.
+
+\diagramafijo{errores}{Los dos errores. \igual\ no junta códigos distintos, pero depende de que cada estado reciba siempre el mismo código. \parecido\ perdona pequeñas variaciones, pero puede confundir estados.}
+
+De ahí sale nuestra \textbf{hipótesis general}: \igual\ debería convenir cuando los códigos son estables, y \parecido\ cuando el ruido o los errores del modelo los hacen
+variar. No lo damos por cierto: es lo que los experimentos deben confirmar o desmentir.
+
+\subsection*{El tamaño del código manda}
+Si el código tiene muchas casillas, basta que falle una para que dos estados iguales dejen de coincidir. Hay evidencia directa de esto en el área de exploración: en \emph{\#Exploration},
+un agente que cuenta códigos tiende a mejorar al afinar el código hasta 256 bits y se desploma con 512, cuando casi todo le parece nuevo.
+
+\diagramafijo{tamano}{Izquierda: datos de Tang et al. (2017), suplemento, tabla 5 (Frostbite, 50 millones de pasos). Derecha: cálculo nuestro, $p^n$, suponiendo que las casillas fallan de forma independiente.}
+
+Otro dato en la misma línea: un agente que anotaba lo que veía se reencontró con estados exactamente iguales entre un 10\,\% y un 60\,\% de las veces en cinco juegos de Atari, pero menos de
+un 0,1\,\% en un mundo 3D (Blundell et al., 2016, §4.1 y §4.2). Por eso los dos diseños finales varían el tamaño del código, y la idea 7 busca una salida cuando es grande.
+
+\begin{resalte}[id4]
+\textbf{Un aviso para A complejo.} En DreamerV2 el estado no es solo el código discreto $z$: también incluye una memoria continua $h$ con el resumen de lo ocurrido. Dos momentos con el mismo $z$ pueden tener
+distinto $h$, así que compararlos por $z$ sería una fusión falsa encubierta. Para probar la pieza 6 de verdad, \textbf{todo el estado debe ser discreto}. Es una decisión de diseño que tomamos desde el comienzo.
+\end{resalte}
+
+% ======================= Ideas ==============================================
+\section{Siete ideas y de dónde vienen}
+Las tres primeras son para A simple; las tres siguientes, para A complejo; la última une ambas. Cada una sigue el mismo orden: el área y su motivación, los papers contados desde cero, qué tomamos de ellos
+y el experimento.
+
+\input{ideas_es/idea1}
+\input{ideas_es/idea2}
+\input{ideas_es/idea3}
+\input{ideas_es/idea4}
+\input{ideas_es/idea5}
+\input{ideas_es/idea6}
+\input{ideas_es/idea7}
+
+\renewcommand{\marcaIdea}{}\colorlet{idc}{id1}
+\input{disenos_es}
+\input{ideas_es/cierre}
+\end{document}

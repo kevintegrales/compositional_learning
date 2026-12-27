@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+  \begin{scope}
+    \node[tit] at (2.6,2.2) {\tx{d3.p1}};
+    \foreach \n/\x/\y/\c in {a1/0/1.4/id1,a2/1.2/1.0/id1,a3/2.5/0.75/id1,b1/2.7/0.55/id5,b2/3.8/1.1/id5,b3/5.0/1.5/id5,c1/1.35/0.8/id7,c2/1.1/-0.3/id7,c3/2.2/-0.9/id7}{\node[nodo,minimum size=7pt,fill=\c!35,draw=\c] (\n) at (\x,\y) {};}
+    \draw[flecha,draw=id1] (a1)--(a2);\draw[flecha,draw=id1] (a2)--(a3);\draw[flecha,draw=id5] (b1)--(b2);\draw[flecha,draw=id5] (b2)--(b3);\draw[flecha,draw=id7] (c1)--(c2);\draw[flecha,draw=id7] (c2)--(c3);
+    \draw[suave,dashed] (2.6,0.65) circle (0.34);\draw[suave,dashed] (1.28,0.9) circle (0.34);
+  \end{scope}
+  \draw[flecha,line width=1.4pt] (5.75,0.4)--(6.5,0.4);
+  \begin{scope}[shift={(7.1,0)}]
+    \node[tit] at (3.0,2.2) {\tx{d3.p2}};
+    \foreach \n/\x/\y in {a1/0/1.4,m1/1.28/0.9,m2/2.6/0.65,b2/3.8/1.1,b3/5.0/1.5,c2/1.1/-0.3,c3/2.2/-0.9}{\node[nodo,minimum size=8pt,fill=idc!25,draw=idc] (\n) at (\x,\y) {};}
+    \foreach \p/\q in {a1/m1,m1/m2,m2/b2,b2/b3}{\draw[flecha,draw=idc,line width=1.5pt] (\p)--(\q);}
+    \draw[flecha,draw=idc!70] (m1)--(c2);\draw[flecha,draw=idc!70] (c2)--(c3);
+    \draw[flecha,draw=id7,dashed,line width=1.2pt] (c3) to[bend right=25] node[pie,pos=0.45,right=7pt,text=id7,align=left]{\tx{d3.suena}} (b2);
+    \draw[flecha,draw=cMal,dashed] (c3)--(3.9,-1.35);\node[draw=cMal,dashed,circle,minimum size=8pt,inner sep=0pt] at (4.05,-1.38) {};
+    \node[pie,text=cMal,anchor=west,align=left] at (4.3,-1.38) {\tx{d3.rechaza}};
+  \end{scope}
+\end{tikzpicture}

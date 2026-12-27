@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+  \node[caja,draw=id4,fill=id4!8,text width=3.0cm] (dia) at (0,0) {\tx{d6.dia}};
+  \node[caja,draw=id7,fill=id7!8,text width=4.0cm] (noc) at (5.4,0) {\tx{d6.noche}};
+  \node[caja,draw=idc,fill=idc!8,text width=3.9cm] (lib) at (11.6,0) {\tx{d6.anota}};
+  \draw[flecha] (dia)--(noc);\draw[flecha] (noc)--(lib);
+  \draw[flecha,rounded corners=8pt] (lib.south)--++(0,-0.55)-|node[pie,pos=0.25,below]{\tx{d6.lee}}(noc.south);
+\end{tikzpicture}

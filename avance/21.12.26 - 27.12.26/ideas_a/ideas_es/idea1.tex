@@ -1,0 +1,56 @@
+\idea{1}{No volver sobre los pasos}{Cuando el modelo imagina un camino, ¿cómo sabe que ya pasó por ahí?}{A simple}{100010→100011}
+
+\parte{El área y por qué importa: búsqueda y planificación}
+Un GPS no prueba todas las rutas posibles: anota las esquinas que ya revisó y no vuelve a ellas. Esa lista de visitados es una de las ideas más antiguas de la inteligencia artificial.
+Sin ella, el número de caminos se multiplica en cada paso: con 4 acciones, diez pasos son más de un millón de caminos, aunque el mundo tenga cien lugares.
+
+En los problemas clásicos comparar es fácil, porque una persona definió los estados con símbolos. La dificultad aparece cuando el agente solo tiene \textbf{imágenes} y un modelo que él mismo aprendió: dos fotos
+del mismo lugar nunca son idénticas. Una comunidad reciente intenta unir las dos cosas: aprender a ver con redes y planificar con los algoritmos clásicos.
+
+\diagrama{d1_arbol}{Reconocer estados repetidos convierte un árbol que se duplica en un grafo pequeño.}
+
+\begin{paper}{DeepCubeAI}{Agostinelli y Soltani, 2024}{https://rlj.cs.umass.edu/2024/papers/RLJ_RLC_2024_225.pdf}{RLJ 2024}
+\textbf{El problema.} Resolver un cubo de Rubik viendo solo imágenes, sin que nadie explique las reglas.
+
+\textbf{Qué hace.} (1) Un codificador convierte la imagen en una lista de ceros y unos. (2) Un modelo predice cómo cambia esa lista con cada giro, y su respuesta \emph{se redondea} en cada paso, con lo
+que los errores pequeños desaparecen. (3) Una segunda red aprende, solo imaginando, cuánto falta para la meta. (4) Una búsqueda\footnote{Usa Q*, una variante de A*: un algoritmo que explora primero los caminos que parecen más
+prometedores según una estimación de lo que falta, llamada \emph{heurística}.} usa ambas cosas. Dos estados son el mismo si \textbf{todos} sus bits coinciden (§5).
+
+\textbf{Qué logra.} Resuelve el 100\,\% de las pruebas del cubo con su meta habitual, y también de Sokoban, IceSlider y DigitJump \donde{§5.2}. Sin búsqueda, eligiendo siempre lo que parece mejor, resuelve 0\,\% en el cubo y 41,9\,\% en Sokoban.
+
+\textbf{Qué deja abierto.} No prueba el mismo modelo sin reconocer estados, ni reconociéndolos por parecido.
+\end{paper}
+
+\diagrama[0.93\linewidth]{d1_redondeo}{La pieza 5 en DeepCubeAI (números ilustrativos): sin redondear, el error crece paso a paso; redondeando, se borra mientras sea menor que medio nivel. Gracias a eso tiene sentido preguntar por la igualdad.}
+
+\begin{paper}{PPGS}{Bagatella et al., 2021}{https://arxiv.org/abs/2110.06149}{arXiv 2110.06149}
+\textbf{Qué hace.} Es el primo «parecido». Cada imagen se vuelve un punto de 16 números sobre una esfera; el modelo predice el punto siguiente, y un entrenamiento especial separa los estados distintos. Al
+buscar, dos puntos son el mismo estado si su \textbf{distancia es menor que un umbral}. El algoritmo es una búsqueda en anchura\footnote{Búsqueda en anchura: revisa primero todo lo que está a un paso, luego todo lo que está a dos, y así. Encuentra el camino más corto si no se le acaba el presupuesto.}.
+
+\textbf{Qué logra.} Midió qué pasa al apagar el reconocimiento: el éxito baja de 0,43 a 0,27 en un laberinto y de 0,76 a 0,31 en DigitJump \donde{tabla 1, apéndice A}. Es la prueba más clara que encontramos de que reconocer ayuda.
+
+\textbf{Qué deja abierto.} No compara su umbral con la igualdad exacta.
+\end{paper}
+
+\begin{paper}{Latplan y los símbolos inestables}{Asai y Fukunaga, 2017; Asai y Kajino, 2019}{https://arxiv.org/abs/1903.11277}{arXiv 1903.11277}
+\textbf{Qué hace.} Latplan traduce fotos de un rompecabezas a 36 interruptores y se los pasa a un planificador clásico. El segundo paper descubre su punto débil: con un poco de ruido, \textbf{una misma escena
+recibe códigos distintos}. El planificador cree que son lugares diferentes y el mapa se corta.
+
+\textbf{Qué logra.} Cambiando el codificador para que los códigos sean más estables, el puntaje de éxito con ruido pasa de 29 a 81 y de 24 a 62 en sus dos configuraciones \donde{§6.3}. Es decir, la igualdad exacta funciona si los códigos se quedan quietos.
+\end{paper}
+
+\diagrama[0.72\linewidth]{d1_ruido}{Una fusión perdida (ejemplo ilustrativo): un bit que cambia por ruido rompe el camino hacia la meta.}
+
+\parte{Qué tomamos y por qué podría dar fruto}
+Estos tres trabajos miraron el mismo problema desde lados distintos: uno exige igualdad, otro acepta parecido y el tercero arregla el código. Nadie, hasta donde encontramos, puso las tres reglas sobre \textbf{el mismo modelo}.
+Es una comparación barata, porque el modelo se entrena una vez, y su resultado orienta todas las demás ideas.
+
+\begin{experimento}
+\campo{Mundos.}{\emph{Llaves}: cuatro piezas, cuatro palancas y cuatro puertas (640 estados); dos estados que solo difieren en una palanca se ven casi iguales. \emph{Rompecabezas} de ocho fichas (181.440 estados). Ambos se ven como imágenes con ruido.}
+\campo{Qué cambia.}{La lista de visitados usa \nada, \igual\ ($r=0$) o \parecido\ ($r=1,2,4$). Mismo modelo congelado, mismas tareas, mismo número de predicciones permitidas.}
+\campo{Qué medimos.}{Cuántos planes llegan de verdad a la meta al ejecutarlos en el mundo real; cuántas predicciones gastan; cuántas fusiones falsas y perdidas hubo.}
+\campo{Qué esperamos.}{Que \nada\ solo resuelva metas cercanas. Que \igual\ gane con códigos estables y \parecido\ se acerque o la supere al subir el ruido.}
+\campo{Qué nos haría cambiar de idea.}{Que \parecido\ gane también con códigos estables, o que las tres reglas empaten en metas lejanas.}
+\campo{Código.}{\cod{idea1\_busqueda.py}}
+\end{experimento}
+\resultado{1}

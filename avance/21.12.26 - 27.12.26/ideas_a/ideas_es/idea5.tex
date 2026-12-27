@@ -1,0 +1,44 @@
+\idea{5}{Curiosidad que cuenta}{Para saber si un lugar es nuevo hay que decidir si es el mismo que otro.}{A complejo}{111110→111111}
+
+\parte{El área y por qué importa: exploración}
+Imagina un juego donde el primer premio aparece tras cien decisiones correctas. Un agente que solo sigue premios no aprende nada, porque nunca ve uno. Esta área estudia cómo darle \textbf{curiosidad}: un premio interno por ir a lugares poco visitados.
+
+En mundos pequeños basta contar visitas. Con imágenes, el conteo exacto fracasa, porque ninguna imagen se repite. Casi toda la historia del área puede leerse como una búsqueda de la respuesta a nuestra pregunta: ¿qué cuenta como «el mismo lugar»?
+
+\begin{paper}{\#Exploration: contar etiquetas}{Tang et al., 2017}{https://arxiv.org/abs/1611.04717}{arXiv 1611.04717}
+\textbf{Qué hace.} Pasa cada imagen por un etiquetador fijo (SimHash) que entrega un código de bits; imágenes parecidas suelen recibir la misma etiqueta. Cuenta cuántas veces salió cada una y premia con $\beta/\sqrt{n}$: mientras más visitas, menor premio.
+
+\textbf{Lo que nos interesa.} La comparación es \textbf{exacta}, pero el parecido está escondido en el tamaño de la etiqueta. Con pocas casillas, cosas distintas se juntan; con demasiadas, todo es nuevo (es la figura de la sección 1).
+\end{paper}
+
+\diagrama[0.95\linewidth]{d5_hash}{\#Exploration: dos escenas parecidas comparten etiqueta y se reparten el premio.}
+
+\begin{paper}{Never Give Up: contar vecinos}{Badia et al., 2020}{https://arxiv.org/abs/2002.06038}{arXiv 2002.06038}
+\textbf{Qué hace.} En cada partida empieza con una memoria vacía y guarda un resumen de todo lo que ve. Un lugar nuevo se compara con sus \textbf{10 vecinos más cercanos}: si están lejos, premio grande; si están encima, casi nada. El resumen se aprende para ignorar lo que el agente no controla, como los colores que cambian solos.
+
+\textbf{Qué logra.} Unos 8.400 puntos en \emph{Pitfall!}; sus autores lo presentan como el primer método en puntuar allí sin demostraciones humanas \donde{resumen, tabla 1}.
+\end{paper}
+
+\diagrama[0.97\linewidth]{d5_mochila}{Dos maneras de contar. \igual\ solo ve coincidencias perfectas; \parecido\ también nota que el lugar está rodeado de lugares conocidos.}
+
+\begin{paper}{EKR: curiosidad para salir de una trampa}{Zhao et al., 2026}{https://arxiv.org/abs/2611.22470}{arXiv 2611.22470}
+\textbf{Qué hace.} El agente planifica con un modelo de mundo que ya no se modifica. Recuerda dónde estuvo en este episodio y \textbf{encarece los planes cuyo final predicho queda cerca de esos recuerdos}. Es como llenar un hoyo con arena hasta poder salir.
+
+\textbf{Qué logra.} En un mundo de cuatro habitaciones, el éxito sube de 41,3\,\% a 62,7\,\% \donde{tabla 1}. Contar casillas exactas lo deja en 40,7\,\% \donde{tabla 2}. Parece un punto para «parecido», pero también cambia la forma de usar la memoria, y el estado de su modelo es continuo.
+\end{paper}
+
+\diagrama[0.93\linewidth]{d5_trampa}{EKR: la zona visitada se va llenando hasta que la salida queda más baja.}
+
+\parte{Qué tomamos y por qué podría dar fruto}
+Dos papers más completan el cuadro. Los \emph{pseudo-conteos} (Bellemare et al., 2016) deducen las visitas de cuánto se sorprende un modelo, sin decidir nunca quién es el mismo. \emph{Go-Explore} (Ecoffet et al., 2019) va al otro extremo: reduce la pantalla
+a 11×8 cuadritos con pocos tonos y compara de forma exacta, y con eso logró 43.763 puntos de media en \emph{Montezuma's Revenge} \donde{§3.1.1}. Ambos caminos funcionan, pero no encontramos a nadie que los compare sobre los códigos de un modelo de mundo discreto.
+Esta idea lo hace con una ventaja adicional: el agente puede preguntar por la novedad de un lugar \textbf{antes de ir}, porque lo predice.
+
+\begin{experimento}
+\campo{Qué cambia.}{El conteo del estado predicho: ninguno (\nada), visitas al mismo código (\igual) o suma de visitas a códigos a distancia $r$ (\parecido). El premio $\beta/\sqrt{n}$ es el mismo.}
+\campo{Qué medimos.}{Estados reales distintos visitados en un número fijo de pasos, y pasos hasta el primer premio lejano.}
+\campo{Qué esperamos.}{Un punto medio: con códigos pequeños gana \igual; con códigos grandes o ruidosos, donde todo parece nuevo, gana \parecido.}
+\campo{Qué nos haría cambiar de idea.}{Que el resultado no dependa del tamaño del código.}
+\campo{Código.}{\cod{idea5\_curiosidad.py}}
+\end{experimento}
+\resultado{5}

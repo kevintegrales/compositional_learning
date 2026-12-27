@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  % fotos
+  \foreach \y/\s in {1.5/0,0/0.12,-1.5/0}{\draw[suave,fill=white,line width=0.8pt] (0,\y-0.5) rectangle (1.7,\y+0.5);\draw[suave!60] (0.1,\y-0.32)--(1.6,\y-0.32);}
+  \foreach \y/\dx in {1.5/0,0/0.1}{\fill[cIgual] (0.35+\dx,\y-0.32) rectangle ++(0.32,0.32);\fill[cParecido] (0.35+\dx,\y) rectangle ++(0.32,0.32);}
+  \fill[cIgual] (0.35,-1.82) rectangle ++(0.32,0.32);\fill[cParecido] (1.05,-1.82) rectangle ++(0.32,0.32);
+  \node[tit] at (0.85,2.45) {\tx{d2.fotos}};
+  % nodos con codigo
+  \node[tit] at (4.75,2.45) {\tx{d2.nodos}};
+  \tira{4.05}{1.5}{3,1,4,0}{idc}\tira{4.05}{0}{3,1,4,1}{idc}\tira{4.05}{-1.5}{0,2,4,3}{idc}
+  \foreach \y in {1.5,0,-1.5}{\draw[flecha] (1.8,\y)--(3.7,\y);}
+  \node[pie] at (2.75,1.8) {\tx{d2.fsq}};
+  % hechos
+  \node[tit] at (9.7,2.45) {\tx{d2.hechos}};
+  \node[caja,draw=idc,fill=idc!8,align=left] (h1) at (9.7,0.75) {\tx{d2.h1}};
+  \node[caja,draw=idc,fill=idc!8,align=left] (h2) at (9.7,-1.5) {\tx{d2.h2}};
+  \draw[flecha,draw=idc] (5.75,1.5) to[out=0,in=175] (h1.west);\draw[flecha,draw=idc] (5.75,0) to[out=0,in=185] (h1.west);\draw[flecha,draw=idc] (5.75,-1.5)--(h2.west);
+  \node[pie,text=idc] at (6.75,0.75) {\tx{d2.funde}};
+  \draw[flecha] (h1)--node[pie,right,align=left]{\tx{d2.regla}}(h2);
+\end{tikzpicture}

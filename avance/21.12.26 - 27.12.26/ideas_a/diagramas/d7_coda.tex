@@ -1,0 +1,9 @@
+\begin{tikzpicture}
+  \foreach \s in {0,4.2,9.4}{\draw[suave,line width=0.9pt,fill=cBien!5] (\s,0) rectangle ++(3.2,1.9);}
+  \fill[cIgual] (0.7,1.3) circle (0.17);\draw[flecha,draw=cIgual] (0.9,1.35)--++(0.6,0.2);\fill[cMal] (2.4,0.5) circle (0.17);\draw[flecha,draw=cMal] (2.2,0.5)--++(-0.6,0);
+  \fill[cIgual] (4.9,0.5) circle (0.17);\draw[flecha,draw=cIgual] (5.1,0.5)--++(0.6,0.1);\fill[cMal] (6.6,1.4) circle (0.17);\draw[flecha,draw=cMal] (6.6,1.2)--++(0,-0.6);
+  \node[font=\sffamily\bfseries\large,text=suave] at (3.7,0.95) {+};\draw[flecha,line width=1.3pt] (7.75,0.95)--(9.05,0.95);
+  \fill[cIgual] (10.1,1.3) circle (0.17);\draw[flecha,draw=cIgual] (10.3,1.35)--++(0.6,0.2);\fill[cMal] (11.8,1.4) circle (0.17);\draw[flecha,draw=cMal] (11.8,1.2)--++(0,-0.6);
+  \draw[cIgual,dashed] (0.35,0.9) rectangle (1.75,1.75);\draw[cMal,dashed] (6.2,0.3) rectangle (7.0,1.75);
+  \node[pie] at (1.6,-0.35) {\tx{d7.m1}};\node[pie] at (5.8,-0.35) {\tx{d7.m2}};\node[pie,text=cBien] at (11.0,-0.35) {\tx{d7.nuevo}};
+\end{tikzpicture}

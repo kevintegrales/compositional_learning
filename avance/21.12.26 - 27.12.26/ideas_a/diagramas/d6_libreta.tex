@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+  \node[tit] at (2.45,2.3) {\tx{d6.libreta}};
+  \draw[suave,fill=white,line width=0.9pt,rounded corners=3pt] (0,-1.25) rectangle (4.9,1.95);
+  \foreach \y in {1.35,0.75,0.15,-0.45}{\draw[linea] (0,\y)--(4.9,\y);}
+  \node[pie] at (1,1.65) {\tx{d6.sit}};\node[pie] at (2.75,1.65) {\tx{d6.acc}};\node[pie] at (4.15,1.65) {\tx{d6.val}};
+  \foreach \y/\cc/\a/\v in {1.05/{2,0,3}/$\rightarrow$/7,0.45/{2,1,3}/$\uparrow$/4,-0.15/{4,1,0}/$\rightarrow$/1,-0.85/{0,3,2}/$\downarrow$/9}{\tira{0.55}{\y}{\cc}{suave}\node at (2.75,\y) {\a};\node[num] at (4.15,\y) {\v};}
+  \node[tit,anchor=west] at (6.6,2.3) {\tx{d6.llega}};
+  \tira{6.85}{1.55}{2,0,3}{cIgual}\node[anchor=west,align=left,text width=6.6cm] at (8.5,1.55) {\tx{d6.exacta}};
+  \draw[flecha,draw=cIgual,line width=1.1pt] (6.5,1.55) to[out=180,in=0] (4.98,1.05);
+  \tira{6.85}{-0.35}{2,0,4}{cParecido}\node[anchor=west,align=left,text width=6.6cm] at (8.5,-0.35) {\tx{d6.vecinos}};
+  \draw[flecha,draw=cParecido,line width=1.3pt] (6.5,-0.35) to[out=180,in=0] (4.98,0.98);\draw[flecha,draw=cParecido,line width=0.7pt] (6.5,-0.35) to[out=180,in=0] (4.98,0.45);
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+  \foreach \s/\ti/\ca/\cb in {0/{\tx{d2.euc}}/cMal/cMal,8.2/{\tx{d2.pasos}}/cIgual/cBien}{
+  \begin{scope}[shift={(\s,0)}]
+    \draw[suave,line width=0.9pt] (0,0) rectangle (5.6,2.5);
+    \fill[suave!70] (2.7,0.65) rectangle (2.9,2.5);
+    \fill[\ca] (2.25,1.75) circle (0.13);\fill[\cb] (3.35,1.75) circle (0.13);
+    \draw[suave,dashed,->] (2.25,1.55) .. controls (2.2,0.1) and (3.4,0.1) .. (3.35,1.55);
+    \node[tit] at (2.8,2.85) {\ti};
+  \end{scope}}
+  \draw[cMal,line width=1.1pt,dashed] (2.8,1.75) ellipse (1.0 and 0.42);
+  \node[pie,text=cMal] at (4.6,1.2) {\tx{d2.mismo}};
+  \draw[cIgual,line width=1.1pt] (10.45,1.75) circle (0.35);\draw[cBien,line width=1.1pt] (11.55,1.75) circle (0.35);
+  \node[pie,text=cIgual] at (9.2,1.2) {\tx{d2.codA}};\node[pie,text=cBien] at (12.9,1.2) {\tx{d2.codB}};
+\end{tikzpicture}

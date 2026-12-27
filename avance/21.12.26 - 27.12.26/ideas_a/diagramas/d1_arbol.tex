@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  \begin{scope}
+    \node[tit,text=cNada!80!black] at (3.4,2.6) {\tx{d1.arbol}};
+    \node[nodo,fill=idc!20] (r) at (0,0) {};
+    \foreach \i/\y in {1/1.4,2/-1.4}{\node[nodo] (a\i) at (1.7,\y) {};\draw[flecha] (r)--(a\i);}
+    \foreach \i/\y/\p/\c in {1/2.0/1/white,2/0.75/1/cMal!55,3/-0.75/2/cMal!55,4/-2.0/2/white}{\node[nodo,fill=\c] (b\i) at (3.5,\y) {};\draw[flecha] (a\p)--(b\i);}
+    \foreach \i/\y/\p in {1/2.2/1,2/1.75/1,3/1.0/2,4/0.45/2,5/-0.45/3,6/-1.0/3,7/-1.75/4,8/-2.2/4}{\node[nodo,minimum size=6pt] (c\i) at (5.3,\y) {};\draw[flecha] (b\p)--(c\i);}
+    \node[pie,anchor=west,align=left] at (5.55,0) {\tx{d1.repite}};
+  \end{scope}
+  \begin{scope}[shift={(9.4,0)}]
+    \node[tit,text=cIgual] at (2.7,2.6) {\tx{d1.grafo}};
+    \node[nodo,fill=idc!20] (r) at (0,0) {};
+    \foreach \i/\y in {1/1.4,2/-1.4}{\node[nodo] (a\i) at (1.7,\y) {};\draw[flecha] (r)--(a\i);}
+    \node[nodo] (b1) at (3.5,1.9) {};\node[nodo,fill=cIgual!35,draw=cIgual,line width=1.2pt,minimum size=15pt] (b2) at (3.5,0) {};\node[nodo] (b3) at (3.5,-1.9) {};
+    \draw[flecha] (a1)--(b1);\draw[flecha] (a2)--(b3);\draw[flecha,draw=cIgual,line width=1.2pt] (a1)--(b2);\draw[flecha,draw=cIgual,line width=1.2pt] (a2)--(b2);
+    \foreach \i/\y in {1/1.4,2/0.45,3/-0.45,4/-1.4}{\node[nodo,minimum size=6pt] (c\i) at (5.2,\y) {};}
+    \draw[flecha] (b1)--(c1);\draw[flecha] (b2)--(c2);\draw[flecha] (b2)--(c3);\draw[flecha] (b3)--(c4);
+  \end{scope}
+\end{tikzpicture}

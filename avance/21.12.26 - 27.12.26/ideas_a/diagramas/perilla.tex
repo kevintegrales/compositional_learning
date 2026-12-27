@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+  % perilla
+  \draw[linea,line width=5pt] (6.2,2.35)--(14.6,2.35);
+  \foreach \x/\c/\t/\r in {6.6/cNada/\nmNada/{\tx{r.nada}},10.0/cIgual/\nmIgual/{$r=0$},13.9/cParecido/\nmParecido/{$r=1,2,4$}}{
+    \fill[\c] (\x,2.35) circle (0.2);\node[tit,text=\c!90!black] at (\x,2.95) {\t};\node[pie] at (\x,1.88) {\r};}
+  \node[tit,anchor=west,align=left] at (0,2.35) {\tx{r.guardado}};
+  \tira{3.55}{2.35}{2,0,3,1}{suave}
+  \draw[linea] (0,1.5)--(15.6,1.5);
+  \foreach \y/\l/\cod in {0.95/{\tx{r.f1}}/{2,0,3,1},0.1/{\tx{r.f2}}/{2,0,3,2},-0.75/{\tx{r.f3}}/{4,1,0,1}}{
+    \node[anchor=west,align=left] at (0,\y) {\l};\tira{3.55}{\y}{\cod}{suave}}
+  \foreach \x/\y in {6.6/0.95,6.6/0.1,6.6/-0.75,10/0.1,10/-0.75,13.9/-0.75}{\node[text=suave] at (\x,\y) {\tx{r.nuevo}};}
+  \foreach \x/\y/\c in {10/0.95/cIgual,13.9/0.95/cParecido,13.9/0.1/cParecido}{\node[fill=\c!14,rounded corners=3pt,font=\sffamily\bfseries\footnotesize,text=\c!80!black,inner sep=4pt] at (\x,\y) {\tx{r.mismo}};}
+\end{tikzpicture}

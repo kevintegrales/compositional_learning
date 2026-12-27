@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+  \node[caja,font=\ttfamily\scriptsize,align=left] (p1) at (0,0.75) {[1,2,3] $\rightarrow$ [2,4,6]\\\tx{d7.p1}};
+  \node[caja,font=\ttfamily\scriptsize,align=left] (p2) at (0,-0.75) {[1,2,3] $\rightarrow$ [0,1,2]\\\tx{d7.p2}};
+  \node[tit] at (0,1.75) {\tx{d7.sol}};
+  \node[caja,draw=idc,fill=idc!12,line width=1.2pt,align=center] (m) at (5.4,0) {\tx{d7.trozo}\\[1pt]{\ttfamily\small map(f, x)}};
+  \draw[flecha,draw=idc] (p1.east) to[out=0,in=170] (m.west);\draw[flecha,draw=idc] (p2.east) to[out=0,in=190] (m.west);
+  \node[tit] at (10.7,1.75) {\tx{d7.bib}};
+  \foreach \y/\w/\t in {-1.0/3.4/{+\ \ -\ \ cons},-0.4/2.8/{map},0.2/2.2/{\tx{d7.dob}},0.8/1.6/{...}}{\node[draw=idc,fill=idc!8,minimum width=\w cm,minimum height=0.52cm,font=\ttfamily\scriptsize] at (10.7,\y) {\t};}
+  \draw[flecha,draw=idc] (m)--(8.9,-0.2);
+  \node[pie,anchor=west,align=left] at (12.6,-0.1) {\tx{d7.torre}};
+\end{tikzpicture}

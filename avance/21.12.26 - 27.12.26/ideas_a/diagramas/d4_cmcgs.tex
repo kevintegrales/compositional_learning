@@ -1,0 +1,9 @@
+\begin{tikzpicture}
+  \foreach \x/\t in {0/0,3.3/1,6.6/2,9.9/3}{\node[pie] at (\x,-1.75) {\tx{d4.inst} \t};}
+  \fill[suave] (0,0) circle (0.12);
+  \foreach \n/\x/\y/\rx/\ry in {a/3.3/0.05/0.5/0.75,b/6.6/0.9/0.5/0.5,c/6.6/-0.8/0.5/0.5,d/9.9/1.05/0.5/0.42,e/9.9/0.0/0.5/0.4,f/9.9/-1.0/0.5/0.42}{\draw[idc,fill=idc!12,line width=0.9pt] (\x,\y) ellipse (\rx cm and \ry cm);\coordinate (\n) at (\x,\y);}
+  \foreach \x/\y in {3.15/0.4,3.4/0.15,3.2/-0.2,3.45/-0.4,6.5/1.1,6.7/0.75,6.45/0.7,6.5/-0.6,6.75/-0.9,6.5/-1.05,9.8/1.2,10.05/0.95,9.8/0.1,10.05/-0.1,9.75/-0.9,10.0/-1.15}{\fill[idc!80!black] (\x,\y) circle (0.055);}
+  \draw[flecha] (0.2,0)--(2.72,0.05);\draw[flecha] (3.85,0.2)--(6.05,0.85);\draw[flecha] (3.85,-0.1)--(6.05,-0.75);
+  \draw[flecha] (7.15,0.95)--(9.35,1.05);\draw[flecha] (7.15,0.75)--(9.35,0.1);\draw[flecha] (7.15,-0.7)--(9.35,-0.1);\draw[flecha] (7.15,-0.9)--(9.35,-1.0);
+  \node[pie,anchor=west,align=left] at (10.8,0) {\tx{d4.burbuja}};
+\end{tikzpicture}

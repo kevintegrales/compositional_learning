@@ -1,0 +1,58 @@
+% textos_es.tex — nombres y textos de los diagramas en español. La versión inglesa define lo mismo en textos_en.tex.
+\newcommand{\idioma}{es}
+\newcommand{\nmNada}{nada}\newcommand{\nmIgual}{igual}\newcommand{\nmParecido}{parecido}
+\newcommand{\nmIdea}{Idea}\newcommand{\nmExperimento}{El experimento}\newcommand{\nmResultado}{Lo que salió en el piloto}
+\newcommand{\tituloCorto}{¿Igual o parecido? Ideas para la dirección A}
+% perilla
+\deftx{r.nada}{nunca reconoce}\deftx{r.guardado}{Código guardado}\deftx{r.f1}{Llega uno idéntico}\deftx{r.f2}{Llega uno a un paso}\deftx{r.f3}{Llega uno lejano}
+\deftx{r.nuevo}{nuevo}\deftx{r.mismo}{el mismo}
+% modelo
+\deftx{m.imagen}{lo que se ve}\deftx{m.cod}{codificador\\(aprende a ver)}\deftx{m.codigo}{código}\deftx{m.din}{dinámica\\(aprende a predecir)}\deftx{m.acc}{acción}
+\deftx{m.sig}{código predicho}\deftx{m.bucle}{y otra vez: imaginar muchos pasos sin tocar el mundo real}\deftx{m.comp}{¿Ya vi\\este código?}\deftx{m.aqui}{lo único que cambiamos}
+% codigos
+\deftx{c.fsq}{A simple: cada número se redondea}\deftx{c.crudo}{2,4 cae en 2}\deftx{c.fsqpie}{Los niveles tienen orden: 2 está más cerca de 3 que de 0. La distancia entre dos códigos suma cuántos niveles se separan.}
+\deftx{c.cat}{A complejo: preguntas de opción múltiple}\deftx{c.preg}{pregunta}\deftx{c.catpie}{Las opciones no tienen orden. La distancia cuenta en cuántas preguntas se marcó una casilla distinta.}
+% errores
+\deftx{e.falsa}{Fusión falsa}\deftx{e.a}{estado A}\deftx{e.b}{estado B}\deftx{e.junta}{un solo\\nodo}\deftx{e.falsapie}{Son distintos y la regla los junta: aparecen caminos imposibles.}
+\deftx{e.perdida}{Fusión perdida}\deftx{e.aruido}{estado A, con ruido}\deftx{e.dos}{dos nodos}\deftx{e.perdidapie}{Es el mismo y la regla no lo nota: se repite trabajo.}
+% tamaño
+\deftx{t.x}{bits del código (escala no lineal)}\deftx{t.tit}{Puntaje en Frostbite según el tamaño}\deftx{t.x2}{casillas del código}\deftx{t.tit2}{Probabilidad de que coincida entero}
+\deftx{t.p99}{99\,\% por casilla}\deftx{t.p95}{95\,\% por casilla}
+% idea 1
+\deftx{d1.arbol}{Sin reconocer: un árbol}\deftx{d1.repite}{los nodos rojos\\son el mismo estado,\\explorado dos veces}\deftx{d1.grafo}{Reconociendo: un grafo}
+\deftx{d1.sin}{sin redondear}\deftx{d1.con}{redondeando}\deftx{d1.paso}{paso}
+\deftx{d1.mismafoto}{la misma escena, dos fotos}\deftx{d1.unbit}{cambia un bit}\deftx{d1.meta}{meta}\deftx{d1.cortado}{el camino queda cortado}
+% idea 2
+\deftx{d2.fotos}{Fotos}\deftx{d2.nodos}{Códigos (nodos)}\deftx{d2.fsq}{redondeo}\deftx{d2.hechos}{Hechos de sí o no}\deftx{d2.h1}{naranja sobre azul: sí\\mesa libre a la derecha: sí}\deftx{d2.h2}{naranja sobre azul: no\\mesa libre a la derecha: no}
+\deftx{d2.funde}{se funden}\deftx{d2.regla}{ mover naranja a la mesa:\\ requiere que nada esté encima}
+\deftx{d2.euc}{Cercanía en línea recta}\deftx{d2.pasos}{Cercanía en pasos}\deftx{d2.mismo}{mismo código}\deftx{d2.codA}{código A}\deftx{d2.codB}{código B}
+\deftx{d2.pasalargo}{pasa al lado de la meta y sigue de largo}\deftx{d2.bien}{ahorra pasos}\deftx{d2.mal}{«llegó», pero no}
+% idea 3
+\deftx{d3.inicio}{inicio}\deftx{d3.meta}{meta}\deftx{d3.recta}{La política sola intenta ir directo\\y choca con la pared.}\deftx{d3.saltos}{Con el mapa de recuerdos va de\\punto en punto, siempre cerca.}
+\deftx{d3.p1}{De día: tres paseos cortos}\deftx{d3.p2}{Al coserlos aparece un camino nuevo}\deftx{d3.suena}{flecha soñada que cae\\en un estado conocido}\deftx{d3.rechaza}{flecha soñada que no cae\\en ninguno: se descarta}
+\deftx{d3.cuarto}{dos casillas rojas idénticas}\deftx{d3.clonpie}{Se ven iguales, pero vienen de lugares distintos y llevan\\a lugares distintos. El modelo les da dos copias («clones»)\\y aprende por el contexto cuál está activa.}
+% idea 4
+\deftx{d4.dosveces}{se evalúa\\dos veces}\deftx{d4.unavez}{A y luego B, o B y luego A:\\una sola posición}
+\deftx{d4.inst}{instante}\deftx{d4.burbuja}{cada burbuja junta estados\\parecidos y comparte lo aprendido}
+\deftx{d4.nada}{cinco ramas que no se repiten}\deftx{d4.igual}{B y B' siguen separados}\deftx{d4.parecido}{B y B' se juntan}
+% idea 5
+\deftx{d5.hash}{etiquetador\\(SimHash)}\deftx{d5.vis}{visitas}\deftx{d5.bono}{premio:}
+\deftx{d5.t1}{1. se atasca}\deftx{d5.t2}{2. la zona visitada se encarece}\deftx{d5.t3}{3. sale hacia la meta}
+\deftx{d5.ig1}{0 visitas:\\premio completo}\deftx{d5.pa1}{5 vecinos cerca:\\premio pequeño}\deftx{d5.pa2}{ningún vecino:\\premio completo}
+% idea 6
+\deftx{d6.libreta}{La libreta}\deftx{d6.sit}{situación}\deftx{d6.acc}{acción}\deftx{d6.val}{resultado}\deftx{d6.llega}{Llega una situación}
+\deftx{d6.exacta}{Está anotada: se usa su valor, 7.}\deftx{d6.vecinos}{No está. Con \igual\ no hay nada que leer; con \parecido\ se mira la fila más cercana (o un promedio de varias).}
+\deftx{d6.dato}{un dato}\deftx{d6.red}{la red propone\\programas}\deftx{d6.cands}{propuestas}\deftx{d6.pa}{repite(a,3)}\deftx{d6.pb}{a+a+a}\deftx{d6.pc}{une(a,aa)}\deftx{d6.repe}{idéntico: se descarta}
+\deftx{d6.cajon}{el cajón de ese dato}\deftx{d6.mejores}{solo los mejores}\deftx{d6.entrena}{al dormir, la red estudia lo que hay en el cajón}
+\deftx{d6.dia}{\textbf{De día}\\visita estados reales y guarda sus códigos}\deftx{d6.noche}{\textbf{De noche}\\el modelo imagina: «si hago $a$ en $z$, llego a $z'$ y gano $r$»}\deftx{d6.anota}{\textbf{Libreta}\\anota: valor de $z$ = lo ganado más el valor de $z'$}
+\deftx{d6.lee}{para saber cuánto vale $z'$, busca una fila igual o parecida}
+% idea 7
+\deftx{d7.sol}{Soluciones encontradas}\deftx{d7.p1}{duplicar cada uno}\deftx{d7.p2}{restar 1 a cada uno}\deftx{d7.trozo}{trozo que se repite}\deftx{d7.bib}{Biblioteca}\deftx{d7.dob}{duplicar todo}\deftx{d7.torre}{lo nuevo se\\apoya en lo viejo}
+\deftx{d7.m1}{momento 1}\deftx{d7.m2}{momento 2}\deftx{d7.nuevo}{experiencia nueva y válida}
+\deftx{d7.visto}{En la memoria}\deftx{d7.ahora}{Ahora}
+\deftx{d7.todo}{¿Es el mismo estado completo? No.}\deftx{d7.todopie}{Casi todo cambió de lugar. Comparar el cuadro entero nunca acierta.}
+\deftx{d7.parte}{¿Es la misma vecindad? Sí.}\deftx{d7.partepie}{El agente (azul) tiene la misma caja (naranja) a su derecha: empujar hará lo mismo que la vez anterior.}
+% diseños
+\deftx{d8.modelo}{\textbf{Un solo modelo}\\entrenado una vez y congelado}\deftx{d8.tareas}{\textbf{Las mismas tareas}\\y el mismo presupuesto}\deftx{d8.cambia}{Lo único que cambia}
+\deftx{d8.ejecuta}{El plan se ejecuta en el \textbf{mundo real}: ¿llegó?}\deftx{d8.decide}{Diferencia por tarea y por semilla}
+\endinput

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[declare function={f(\x)=1.5+0.55*cos(deg(\x*1.35))-0.18*\x;}]
+  \foreach \s/\n in {0/1,5.5/2,11/3}{\begin{scope}[shift={(\s,0)}]
+    \draw[suave,line width=1.2pt,domain=0:4.6,samples=60,smooth] plot (\x,{1.75+0.6*cos(deg(\x*1.6+0.2))-0.13*\x});
+    \node[star,star points=5,star point ratio=2.2,fill=cBien,inner sep=2pt] at (4.55,1.75) {};\end{scope}}
+  \fill[cIgual] (1.85,1.04) circle (0.13);\node[pie] at (2.2,0.1) {\tx{d5.t1}};
+  \begin{scope}[shift={(5.5,0)}]
+    \fill[idc!35] plot[domain=1.15:2.6,samples=30] (\x,{1.75+0.6*cos(deg(\x*1.6+0.2))-0.13*\x}) -- cycle;
+    \fill[cIgual] (1.85,1.42) circle (0.13);\node[pie] at (2.2,0.1) {\tx{d5.t2}};\end{scope}
+  \begin{scope}[shift={(11,0)}]
+    \fill[idc!35] plot[domain=0.62:3.25,samples=40] (\x,{1.75+0.6*cos(deg(\x*1.6+0.2))-0.13*\x}) -- cycle;
+    \fill[cIgual] (3.15,1.98) circle (0.13);\draw[flecha,draw=cBien,line width=1.1pt] (3.35,2.02) to[bend left=20] (4.35,1.95);\node[pie] at (2.2,0.1) {\tx{d5.t3}};\end{scope}
+\end{tikzpicture}

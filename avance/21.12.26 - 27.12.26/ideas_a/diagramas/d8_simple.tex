@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+  \node[caja,draw=id1,fill=id1!8,text width=3.4cm] (m) at (0,0) {\tx{d8.modelo}};
+  \node[caja,text width=3.0cm] (t) at (0,-1.9) {\tx{d8.tareas}};
+  \foreach \i/\y/\c/\t in {1/1.1/cNada/\nmNada,2/0/cIgual/\nmIgual,3/-1.1/cParecido/{\nmParecido\ ($r=1,2,4$)}}{\node[caja,draw=\c,fill=\c!10,minimum width=3.4cm] (r\i) at (5.4,\y) {\t};\draw[flecha] (m.east) to[out=0,in=180] (r\i.west);\draw[flecha,linea!60!suave] (t.east) to[out=0,in=180] (r\i.west);}
+  \node[tit] at (5.4,1.85) {\tx{d8.cambia}};
+  \node[caja,text width=3.3cm] (e) at (10.3,0) {\tx{d8.ejecuta}};\foreach \i in {1,2,3}{\draw[flecha] (r\i.east) to[out=0,in=180] (e.west);}
+  \node[caja,draw=cBien,fill=cBien!8,text width=2.8cm] (d) at (14.3,0) {\tx{d8.decide}};\draw[flecha] (e)--(d);
+\end{tikzpicture}

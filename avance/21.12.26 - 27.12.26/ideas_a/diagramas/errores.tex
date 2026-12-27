@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+  \begin{scope}
+    \node[tit,text=cMal] at (3.3,2.55) {\tx{e.falsa}};
+    \minimundo{0}{0.6}{0}{0}{cIgual}\minimundo{0}{-1.0}{2}{2}{cMal}
+    \node[pie] at (0.6,0.42) {\tx{e.a}};\node[pie] at (0.6,-1.2) {\tx{e.b}};
+    \tira{2.05}{1.2}{2,0,3,1}{cIgual}\tira{2.05}{-0.4}{2,0,3,2}{cMal}
+    \draw[flecha] (1.3,1.2)--(1.75,1.2);\draw[flecha] (1.3,-0.4)--(1.75,-0.4);
+    \draw[cParecido,line width=1.1pt,dashed] (5.3,0.4) ellipse (0.62 and 1.0);
+    \draw[flecha] (3.75,1.2)--(4.95,0.85);\draw[flecha] (3.75,-0.4)--(4.95,-0.05);
+    \fill[cIgual] (5.15,0.75) circle (0.11);\fill[cMal] (5.15,0.05) circle (0.11);
+    \node[pie,text=cParecido!85!black,anchor=west] at (6.0,0.4) {\tx{e.junta}};
+    \node[pie] at (3.3,-1.75) {\tx{e.falsapie}};
+  \end{scope}
+  \draw[linea] (7.75,-1.9)--(7.75,2.7);
+  \begin{scope}[shift={(8.7,0)}]
+    \node[tit,text=cMal] at (3.3,2.55) {\tx{e.perdida}};
+    \minimundo{0}{0.6}{0}{0}{cIgual}\minimundo{0}{-1.0}{0}{0}{cIgual}
+    \foreach \p in {(0.25,-0.75),(0.95,-0.2),(0.62,0.05),(1.05,-0.85)}{\fill[suave!70] \p circle (0.035);}
+    \node[pie] at (0.6,0.42) {\tx{e.a}};\node[pie] at (0.6,-1.2) {\tx{e.aruido}};
+    \tira{2.05}{1.2}{2,0,3,1}{cIgual}\tira{2.05}{-0.4}{2,0,4,1}{cIgual}
+    \draw[flecha] (1.3,1.2)--(1.75,1.2);\draw[flecha] (1.3,-0.4)--(1.75,-0.4);
+    \draw[flecha] (3.75,1.2)--(4.85,1.2);\draw[flecha] (3.75,-0.4)--(4.85,-0.4);
+    \fill[cIgual] (5.1,1.2) circle (0.11);\fill[cIgual] (5.1,-0.4) circle (0.11);
+    \draw[cIgual,line width=1pt] (5.1,1.2) circle (0.26);\draw[cIgual,line width=1pt] (5.1,-0.4) circle (0.26);
+    \node[pie,anchor=west] at (5.5,0.4) {\tx{e.dos}};
+    \node[pie] at (3.3,-1.75) {\tx{e.perdidapie}};
+  \end{scope}
+\end{tikzpicture}

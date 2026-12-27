@@ -1,0 +1,44 @@
+\idea{2}{¿Ya llegué?}{Un plan puede pasar al lado de la meta y seguir de largo.}{A simple}{100010→100011}
+
+\parte{El área y por qué importa: símbolos aprendidos para planificar}
+Para que un robot ponga la mesa conviene hablar de hechos: «el plato está en su sitio», «la mano está libre». Con hechos así, planificar es casi un juego de lógica, y el plan se puede leer y
+revisar. El problema es que alguien tiene que escribirlos a mano para cada tarea.
+
+Esta comunidad busca que los hechos \textbf{se aprendan desde las imágenes}. La motivación es fuerte: si funciona, se junta la flexibilidad de las redes con la precisión de la lógica. Y la lógica exige saber
+cuándo dos situaciones son la misma, empezando por la más importante: la meta.
+
+\begin{paper}{STRIPS-WM}{Ajith y Chamzas, 2026}{https://arxiv.org/abs/2606.06832}{arXiv 2606.06832}
+\textbf{Qué hace.} (1) Convierte cada foto en un código redondeado; cada código distinto es un nodo de un mapa. (2) Un programa que resuelve acertijos lógicos busca hechos de sí o no que expliquen
+el mapa: qué necesita cada acción y qué cambia. (3) Una red aprende a ver esos hechos en la foto. (4) Para planificar, busca en anchura hasta que los hechos coincidan con los de la meta.
+
+\textbf{Lo que nos interesa.} Para compararse, sus autores usan un mismo modelo de dos maneras: una versión busca el \textbf{código exacto} de la meta y otra se queda con el predicho \textbf{más cercano}. Es casi nuestro experimento, pero
+también cambia la forma de buscar, así que no se sabe a qué atribuir la diferencia.
+
+\textbf{Qué logra.} En una mesa real, 111 nodos corresponden a solo 71 situaciones distintas, y el método los funde correctamente. Así llega al 100\,\% de éxito, frente al 93,5\,\% de buscar sobre el mapa sin fundir \donde{figura 4}.
+\end{paper}
+
+\diagrama[0.95\linewidth]{d2_strips}{La idea de STRIPS-WM: dos fotos casi iguales tienen códigos distintos, pero cumplen los mismos hechos y se funden.}
+
+\begin{paper}{VQ-WM}{Xu et al., 2026}{https://arxiv.org/abs/2610.25600}{arXiv 2610.25600}
+\textbf{Qué hace.} Reduce el mundo de un brazo robótico a un catálogo de «paradas» y busca el camino más corto entre ellas. Su aporte está en \textbf{qué significa cerca}: no usa la distancia en línea recta entre códigos, sino cuántas
+llamadas al controlador hacen falta para ir de un estado a otro.
+
+\textbf{Qué logra.} En la Torre de Hanói simulada, agrupar por pasos alcanza cerca del 90\,\% de éxito; agrupar por línea recta, el 40\,\% \donde{figura 5}.
+\end{paper}
+
+\diagrama[0.86\linewidth]{d2_muro}{Por qué «parecido» puede engañar: a los lados de un muro, dos lugares son vecinos en línea recta y lejanos en pasos.}
+
+\parte{Qué tomamos y por qué podría dar fruto}
+La regla no tiene por qué ser la misma en todas partes. Equivocarse al descartar un estado visitado hace perder un camino; equivocarse en la meta hace que el plan entero termine en el lugar errado. Son riesgos distintos, y quizá convenga ser flexible en
+un sitio y estricto en el otro. No encontramos a nadie que cruce las dos decisiones.
+
+\diagrama[0.9\linewidth]{d2_meta}{Con \igual, el plan puede rozar la meta sin notarlo. Con \parecido\ se detiene antes, a veces bien y a veces mal.}
+
+\begin{experimento}
+\campo{Qué cambia.}{La misma búsqueda de la idea 1, con dos perillas independientes: $r$ para «ya pasé por aquí» y $r$ para «ya llegué». Se prueban todas las combinaciones sobre los mismos modelos y tareas.}
+\campo{Qué medimos.}{Una tabla de éxito con una perilla en cada eje, y las llegadas falsas: planes que el modelo creía terminados y no llegaron.}
+\campo{Qué esperamos.}{Que lo mejor sea mixto: estricto al visitar y un poco flexible al llegar.}
+\campo{Qué nos haría cambiar de idea.}{Que la mejor combinación use la misma regla en ambos lugares, o que la regla de la meta no influya.}
+\campo{Código.}{\cod{idea1\_busqueda.py}, que cubre las ideas 1 y 2.}
+\end{experimento}
+\resultado{2}

@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+  \draw[suave,line width=0.9pt] (0,0) rectangle (7.4,3.2);
+  \fill[suave!70] (3.5,1.1) rectangle (3.7,3.2);
+  \foreach \n/\x/\y in {a/1.0/2.4,b/1.7/1.6,c/2.6/0.95,d/3.6/0.55,e/4.6/0.9,f/5.4/1.6,g/6.3/2.4,h/0.8/1.2,i/2.0/2.7,j/5.9/0.6,k/4.6/2.4}{\node[nodo,minimum size=7pt,fill=idc!20,draw=idc] (\n) at (\x,\y) {};}
+  \foreach \p/\q in {a/b,b/c,c/d,d/e,e/f,f/g,h/b,a/i,e/j,f/k,h/a,j/f,b/i}{\draw[idc!50,line width=0.6pt] (\p)--(\q);}
+  \foreach \p/\q in {a/b,b/c,c/d,d/e,e/f,f/g}{\draw[idc,line width=1.8pt] (\p)--(\q);}
+  \draw[cMal,->,dashed,line width=1.1pt] (a) to[bend left=8] (3.45,2.52);\cruz{3.35,2.85}
+  \node[tit,anchor=south] at (a.north) {\tx{d3.inicio}};\node[tit,anchor=south] at (g.north) {\tx{d3.meta}};
+  \node[pie,anchor=west,align=left,text=cMal] at (7.8,2.55) {\tx{d3.recta}};
+  \node[pie,anchor=west,align=left,text=idc] at (7.8,1.0) {\tx{d3.saltos}};
+\end{tikzpicture}

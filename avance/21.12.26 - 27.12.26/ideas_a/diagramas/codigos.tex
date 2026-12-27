@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+  \node[tit,anchor=west,text=id1] at (0,2.5) {\tx{c.fsq}};
+  \draw[suave,line width=0.8pt] (0.2,1.35)--(6.2,1.35);
+  \foreach \x/\v in {0.2/0,1.7/1,3.2/2,4.7/3,6.2/4}{\draw[suave,line width=0.8pt] (\x,1.22)--(\x,1.48);\node[num] at (\x,0.95) {\v};}
+  \fill[cParecido] (3.72,1.35) circle (0.1);\node[pie,text=cParecido!85!black] at (4.35,1.95) {\tx{c.crudo}};
+  \draw[->,cParecido,line width=1pt] (3.68,1.5) to[bend right=35] (3.26,1.52);\fill[cIgual] (3.2,1.35) circle (0.1);
+  \node[pie,anchor=west,align=left,text width=6.6cm] at (0,0.15) {\tx{c.fsqpie}};
+  \begin{scope}[shift={(8.6,0)}]
+  \node[tit,anchor=west,text=id4] at (0,2.5) {\tx{c.cat}};
+  \foreach \r/\on in {0/2,1/0,2/4}{
+    \node[pie,anchor=east] at (1.35,{1.95-0.5*\r}) {\tx{c.preg}\ \number\numexpr\r+1\relax};
+    \foreach \k in {0,...,5}{\ifnum\k=\on \fill[id4] (1.5+0.5*\k,{1.77-0.5*\r}) rectangle ++(0.42,0.36);\else\draw[suave!60] (1.5+0.5*\k,{1.77-0.5*\r}) rectangle ++(0.42,0.36);\fi}}
+  \node[num,anchor=west] at (5.0,1.45) {(2, 0, 4)};
+  \node[pie,anchor=west,align=left,text width=6.6cm] at (0,0.15) {\tx{c.catpie}};
+  \end{scope}
+\end{tikzpicture}

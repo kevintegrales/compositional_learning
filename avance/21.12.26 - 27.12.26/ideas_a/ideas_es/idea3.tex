@@ -1,0 +1,50 @@
+\idea{3}{Coser recuerdos en un mapa}{Tres paseos cortos que comparten una esquina ya contienen un camino que nadie recorrió.}{A simple}{100010→100011}
+
+\parte{El área y por qué importa: mapas cognitivos}
+En los años cuarenta, Edward Tolman propuso que las ratas no memorizan giros, sino que arman un \textbf{mapa mental} del laberinto, y por eso encuentran atajos. Hoy se cree que el hipocampo\footnote{Hipocampo: región
+del cerebro ligada a la memoria de episodios y a la orientación en el espacio.} participa en ese mapa, y que parte del trabajo ocurre al dormir, cuando se reactivan recorridos del día.
+
+En inteligencia artificial la motivación es parecida. Un agente que aprende solo por premios\footnote{Aprendizaje por refuerzo: aprender qué hacer probando y recibiendo recompensas, sin que nadie muestre la respuesta correcta.} es bueno en
+distancias cortas y malo en largas. Un mapa hecho de recuerdos le permite llegar lejos juntando tramos cortos que ya domina.
+
+\begin{paper}{SoRB: buscar en los recuerdos}{Eysenbach, Salakhutdinov y Levine, 2019}{https://arxiv.org/abs/1906.05253}{arXiv 1906.05253}
+\textbf{Qué hace.} (1) Entrena un agente para ir de un punto a otro cercano y, de paso, aprende a estimar cuántos pasos separan dos imágenes. (2) Toma las imágenes que recuerda como puntos de un mapa y une las que están cerca. (3) Para una meta lejana, busca
+la ruta más corta y va de punto en punto.
+
+\textbf{Qué logra.} En casas que nunca había visto alcanza casi el 80\,\% de las metas a 10 pasos; el agente sin mapa, menos del 20\,\% \donde{§5.5, figura 9}.
+
+\textbf{Qué deja abierto.} \emph{No funde nada}: cada recuerdo es un punto aparte, aunque sea el mismo lugar. Y es muy sensible al umbral que define «cerca» (apéndice C).
+\end{paper}
+
+\diagrama[0.8\linewidth]{d3_sorb}{SoRB: la ruta larga se arma con saltos cortos entre recuerdos.}
+
+\begin{paper}{Value Memory Graph}{Zhu, Li y Elhoseiny, 2023}{https://arxiv.org/abs/2206.04384}{arXiv 2206.04384}
+\textbf{Qué hace.} Parte de grabaciones ya hechas. Coloca cada estado como un punto, \textbf{funde los que están a menos de cierta distancia} y dibuja flechas donde hubo un paso real. Sobre ese mapa pequeño calcula, en menos de un segundo,
+qué lugares valen la pena.
+
+\textbf{Qué nos enseña.} Cómo se funde importa mucho: con el mismo método, su regla obtiene 68,8 puntos en una tarea de cocina y un agrupamiento estándar, 18,3 \donde{tabla 6}.
+\end{paper}
+
+\begin{paper}{Grafos de clones (CSCG)}{George et al., 2021}{https://doi.org/10.1038/s41467-021-22559-5}{Nature Communications}
+\textbf{El problema contrario.} A veces dos lugares \emph{se ven} iguales y no lo son: dos pasillos idénticos. El modelo reserva varias copias («clones») para cada cosa que se ve y aprende, por lo que pasó antes y después, cuál está activa.
+
+\textbf{Qué logra.} En una habitación de 6×8 casillas con solo cuatro colores, usa exactamente 48 estados: uno por casilla \donde{Métodos}.
+\end{paper}
+
+\diagrama[0.86\linewidth]{d3_clones}{Verse igual no basta para ser el mismo lugar. El contexto separa lo que la vista confunde.}
+
+\parte{Qué tomamos y por qué podría dar fruto}
+Juntamos las dos etapas de nuestro tema, \textbf{vigilia y sueño}. De día el agente guarda paseos cortos y los cose donde comparten un estado. De noche el modelo «sueña» flechas que nunca recorrió; una flecha soñada se acepta solo si cae en un estado conocido. Aquí la
+identidad cumple un segundo papel: \textbf{filtra las alucinaciones del modelo}. Un error suele caer en un código que nadie ha visto, y la regla lo descarta.
+
+\diagrama{d3_coser}{De día se cose; de noche se sueña y se filtra.}
+
+\begin{experimento}
+\campo{Datos.}{Paseos cortos al azar. Ningún paseo contiene por sí solo el camino completo de las tareas.}
+\campo{Qué cambia.}{La regla para coser y para aceptar flechas soñadas: \nada, \igual\ o \parecido. Se prueba solo de día, y de día más noche.}
+\campo{Qué medimos.}{Metas alcanzadas al ejecutar el camino del mapa; tamaño del mapa frente al número real de estados; flechas falsas aceptadas.}
+\campo{Qué esperamos.}{Que con pocos datos \parecido\ conecte más, pero cree atajos imposibles, y que \igual\ sea el mejor filtro de los sueños.}
+\campo{Qué nos haría cambiar de idea.}{Que soñar no agregue metas alcanzadas, o que los atajos falsos no perjudiquen.}
+\campo{Código.}{\cod{idea3\_mapa.py}}
+\end{experimento}
+\resultado{3}

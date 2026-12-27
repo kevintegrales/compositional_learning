@@ -1,0 +1,74 @@
+% disenos_es.tex — comparación de ideas y diseños propuestos. Ajustar cuando estén los resultados del piloto.
+\section{Cómo se comparan las ideas}
+Esta tabla es un juicio nuestro, hecho antes de tener resultados definitivos. No es una medición.
+
+{\small\sffamily
+\newcommand{\pt}[2]{\textcolor{#2}{\foreach \k in {1,...,3}{\ifnum\k>#1 $\circ$\else$\bullet$\fi}}}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}cl>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+& \textbf{Idea} & \textbf{Novedad} & \textbf{Costo} & \textbf{Riesgo} & \textbf{Por qué}\\\midrule
+\textcolor{id1}{1} & No volver sobre los pasos & \pt{2}{id1} & \pt{1}{id1} & \pt{1}{id1} & Hay dos referencias directas. Falta la comparación dentro de un mismo modelo.\\
+\textcolor{id2}{2} & ¿Ya llegué? & \pt{2}{id2} & \pt{1}{id2} & \pt{1}{id2} & Sale gratis con la idea 1. STRIPS-WM casi lo hizo.\\
+\textcolor{id3}{3} & Coser recuerdos & \pt{2}{id3} & \pt{2}{id3} & \pt{2}{id3} & Filtrar sueños por identidad es lo menos visto. Depende de cuánto alucine el modelo.\\
+\textcolor{id4}{4} & Árbol con azar & \pt{3}{id4} & \pt{2}{id4} & \pt{2}{id4} & Es donde la pieza 6 hace más falta y no hallamos la comparación en control.\\
+\textcolor{id5}{5} & Curiosidad & \pt{2}{id5} & \pt{2}{id5} & \pt{2}{id5} & Área muy estudiada. Lo nuevo es contar sobre estados predichos.\\
+\textcolor{id6}{6} & Libreta del sueño & \pt{3}{id6} & \pt{2}{id6} & \pt{2}{id6} & Une control y sueño-vigilia. Debe ganarle a un crítico neuronal.\\
+\textcolor{id7}{7} & Igual por partes & \pt{3}{id7} & \pt{3}{id7} & \pt{3}{id7} & Es la más ambiciosa y la que ataca el problema de los códigos grandes.\\
+\bottomrule
+\end{tabularx}}
+
+\Needspace{7cm}
+\section{Los dos experimentos que proponemos}
+\subsection*{A simple: ideas 1 y 2 juntas}
+\textbf{Pregunta.} En un modelo de mundo discreto y determinista, ¿reconocer estados por igualdad exacta resuelve más metas que reconocerlos por parecido, con el mismo presupuesto?
+
+\diagrama[0.97\linewidth]{d8_simple}{El diseño de A simple. Todo lo que entra es común a las tres versiones.}
+
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.3cm}X@{}}
+\toprule
+Modelo & Codificador con redondeo por niveles (FSQ) y dinámica por regresión. Se entrena una vez por semilla\footnotemark\ y se congela.\\
+Mundos & \emph{Llaves} (640 estados) y \emph{Rompecabezas} (181.440 estados), con imágenes ruidosas.\\
+Lo que comparamos & Regla al visitar × regla al llegar: \nada\ (solo al visitar), $r=0$, 1, 2 y 4.\\
+Lo que variamos aparte & Tamaño del código, ruido de la imagen y cantidad de datos, uno por vez. Con eso se dibuja \emph{dónde} gana cada regla.\\
+Controles & Mismo modelo, mismas tareas, mismo tope de predicciones. El $r$ de \parecido\ se elige en tareas de ajuste, distintas de las de prueba.\\
+Medida principal & Fracción de tareas cuyo plan llega a la meta en el mundo real.\\
+Medidas de apoyo & Predicciones usadas, fusiones falsas, fusiones perdidas, estabilidad del código.\\
+Repeticiones & 10 semillas y 100 tareas por semilla, repartidas entre metas cercanas y lejanas.\\\bottomrule
+\end{tabularx}}
+\footnotetext{Semilla: número que fija todo el azar de una corrida. Repetir con varias semillas muestra si el resultado depende de la suerte.}
+
+\begin{resalte}[cBien]
+\textbf{Criterio fijado antes de mirar.} Comparamos \igual\ con el mejor \parecido\ (elegido en las tareas de ajuste), restando éxitos en las mismas tareas y semillas, con un intervalo\footnotemark\ del 95\,\%.
+\begin{itemize}
+\item \textbf{Hace falta que sean iguales} si el intervalo queda completo por encima de $+5$ puntos.
+\item \textbf{El parecido es mejor} si queda completo por debajo de $-5$ puntos.
+\item \textbf{Da lo mismo} si queda completo entre $-5$ y $+5$ puntos.
+\item \textbf{No alcanza para concluir} en cualquier otro caso, y así se informa.
+\end{itemize}
+\end{resalte}
+\footnotetext{Intervalo de confianza: rango de valores compatibles con los datos. Lo calculamos remuestreando semillas y tareas muchas veces.}
+
+\subsection*{A complejo: idea 4, con la idea 6 como segunda prueba}
+\textbf{Pregunta.} Cuando el futuro tiene azar y hay recompensa, ¿agrupar los resultados sorteados por igualdad exacta permite decidir mejor que agruparlos por parecido?
+
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.3cm}X@{}}
+\toprule
+Modelo & Código de varias preguntas de opción múltiple, entregado como opción marcada, entrenado con entropía cruzada y sorteado al imaginar. \textbf{Todo el estado es discreto}: sin memoria continua.\\
+Mundo & \emph{Resbalón}: cuadrícula con resbalones, monedas y trampas. El azar se puede subir o bajar.\\
+Lo que comparamos & \nada, \igual\ y \parecido\ al agrupar resultados en el árbol, todas con el mismo tope de ramas nuevas.\\
+Lo que variamos aparte & Número de simulaciones por decisión, nivel de azar y tamaño del código.\\
+Medida principal & Recompensa real promedio por episodio, resumida sobre todos los presupuestos de simulación.\\
+Medidas de apoyo & Profundidad del árbol, error en la frecuencia de cada resultado, fracción de códigos que no corresponden a ningún estado real.\\
+Segunda prueba & El mismo modelo congelado con la libreta del sueño (idea 6). Si ambas pruebas coinciden, la conclusión no depende de un solo algoritmo.\\
+Repeticiones y criterio & 10 semillas. El mismo criterio de A simple, con un margen del 5\,\% de la distancia entre el agente al azar y el mejor posible.\\\bottomrule
+\end{tabularx}}
+
+\subsection*{En qué orden}
+\begin{enumerate}
+\item \textbf{A simple en \emph{Llaves}.} Allí se conocen todos los estados y cada error se puede contar.
+\item \textbf{El mapa de condiciones}: tamaño, ruido y datos. Es el resultado más útil, porque dice cuándo conviene cada regla y no solo cuál ganó.
+\item \textbf{A complejo con código pequeño.} Si \igual\ no ayuda ni ahí, no tiene sentido agrandarlo.
+\item \textbf{A complejo con código grande e \emph{igual por partes}} (idea 7), si \igual\ funciona en pequeño y se apaga al crecer.
+\end{enumerate}

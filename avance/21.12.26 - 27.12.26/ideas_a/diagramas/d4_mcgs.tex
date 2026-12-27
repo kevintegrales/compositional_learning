@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+  \begin{scope}
+    \node[nodo] (r) at (0,0) {};\node[nodo] (a) at (1.7,0.9) {};\node[nodo] (b) at (1.7,-0.9) {};
+    \node[nodo,fill=cMal!45] (x) at (3.6,0.9) {};\node[nodo,fill=cMal!45] (y) at (3.6,-0.9) {};
+    \draw[flecha] (r)--node[pie,above left=-3pt]{A}(a);\draw[flecha] (r)--node[pie,below left=-3pt]{B}(b);\draw[flecha] (a)--node[pie,above]{B}(x);\draw[flecha] (b)--node[pie,below]{A}(y);
+    \node[pie,align=left,anchor=west] at (3.95,0) {\tx{d4.dosveces}};
+  \end{scope}
+  \begin{scope}[shift={(8.6,0)}]
+    \node[nodo] (r) at (0,0) {};\node[nodo] (a) at (1.7,0.9) {};\node[nodo] (b) at (1.7,-0.9) {};
+    \node[nodo,fill=cIgual!35,draw=cIgual,line width=1.2pt,minimum size=15pt] (x) at (3.6,0) {};
+    \draw[flecha] (r)--node[pie,above left=-3pt]{A}(a);\draw[flecha] (r)--node[pie,below left=-3pt]{B}(b);\draw[flecha,draw=cIgual] (a)--node[pie,above]{B}(x);\draw[flecha,draw=cIgual] (b)--node[pie,below]{A}(x);
+    \node[pie,align=left,anchor=west] at (4.05,0) {\tx{d4.unavez}};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,41 @@
+\idea{7}{Igual por partes}{El estado completo casi nunca se repite. Sus pedazos, todo el tiempo.}{Puente}{hacia A complejo}
+
+\parte{El área y por qué importa: composición}
+Nunca habías leído esta frase, y aun así la entiendes, porque conoces sus palabras. Esa capacidad de armar lo nuevo con piezas conocidas se llama \textbf{composicionalidad}, y a las redes les cuesta: suelen fallar ante combinaciones que no vieron juntas.
+
+La motivación práctica es de tamaño. Una mesa con 10 objetos en 10 posiciones posibles tiene hasta $10^{10}$ configuraciones: ningún agente las verá todas. Pero hay muy pocas maneras en que \emph{un} objeto choca con \emph{otro}.
+
+\begin{paper}{DreamCoder: una biblioteca que crece}{Ellis et al., 2020}{https://arxiv.org/abs/2006.08381}{arXiv 2006.08381}
+\textbf{Qué hace.} Resuelve problemas escribiendo programas, en un ciclo de vigilia y sueño. \emph{Despierto}, busca programas que resuelvan las tareas. \emph{Dormido}, hace dos cosas: compara las soluciones y convierte \textbf{los trozos que se repiten} en funciones nuevas de una biblioteca;
+y se inventa tareas para practicar. Para hallar trozos repetidos reescribe cada programa de muchas maneras equivalentes: dos programas pueden compartir un trozo que a simple vista no se notaba.
+
+\textbf{Qué logra.} En edición de texto pasa de resolver 3,7\,\% de los problemas a 79,6\,\% \donde{Results}.
+\end{paper}
+
+\diagrama[0.97\linewidth]{d7_biblioteca}{DreamCoder: reconocer un trozo repetido lo convierte en una herramienta reutilizable.}
+
+\begin{paper}{CoDA: recortar y pegar experiencia}{Pitis, Creager y Garg, 2020}{https://arxiv.org/abs/2007.02863}{arXiv 2007.02863}
+\textbf{Qué hace.} En una mesa de billar, dos bolas lejanas no se afectan. Entonces se puede tomar el movimiento de una bola en un momento y el de otra bola en otro, y \textbf{pegarlos}: el resultado es una experiencia que nunca ocurrió y es válida. Una máscara decide qué partes no se influyen, y se descartan los casos en que sí se tocan.
+
+\textbf{Qué logra.} En un juego de Pong con 25 mil datos, el éxito sube de 13,2\,\% a 43,8\,\% \donde{tabla 1}.
+
+\textbf{Qué deja abierto.} Necesita que las partes vengan ya separadas; no parte de imágenes.
+\end{paper}
+
+\diagrama[0.85\linewidth]{d7_coda}{CoDA: una bola de cada momento forma una experiencia nueva.}
+
+\parte{Qué tomamos y por qué podría dar fruto}
+Es nuestra respuesta al problema del tamaño. Con códigos grandes, \igual\ se apaga porque exige que coincida todo. Pero podemos preguntar por \textbf{la vecindad de lo que cambia}: si el agente y lo que lo rodea son iguales a algo ya visto, el efecto de la acción debería ser el mismo,
+aunque el resto del cuadro sea nuevo. Cada par «vecindad → efecto» es una regla pequeña y reutilizable, como una función en la biblioteca de DreamCoder. Por eso esta idea une la dirección A con aprendizaje composicional y sueño-vigilia.
+
+\diagrama[0.95\linewidth]{d7_partes}{El cuadro entero es nuevo; la vecindad del agente no.}
+
+\begin{experimento}
+\campo{Datos.}{El modelo ve pocas transiciones, en escenas con pocos objetos. Se prueba en escenas con \emph{más} objetos, combinaciones que nunca vio.}
+\campo{Qué cambia.}{Qué se compara (el cuadro entero o la vecindad) y con qué regla (\igual\ o \parecido). Como referencia, una red que predice sin memoria (\nada).}
+\campo{Qué medimos.}{Aciertos al predecir el siguiente cuadro completo, según la cantidad de datos y de objetos.}
+\campo{Qué esperamos.}{Que comparar el cuadro entero acierte casi nunca en escenas nuevas y que la igualdad por partes generalice con pocos datos.}
+\campo{Qué nos haría cambiar de idea.}{Que la red sola generalice igual, o que las vecindades exactas se repitan demasiado poco.}
+\campo{Código.}{\cod{idea7\_partes.py}}
+\end{experimento}
+\resultado{7}
