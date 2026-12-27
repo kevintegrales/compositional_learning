@@ -2,6 +2,7 @@
 
 Misma búsqueda, mismas tareas y mismo tope de predicciones que la idea 1. Solo cambia cómo se decide «es el mismo»:
     igual, parecido 1, parecido 2    las reglas de siempre
+    ..., meta 1    controles: además tolera 1 al comparar con la meta, porque el imán también corrige la meta
     automatica     elige sola la tolerancia, midiendo temblor y separación en la experiencia de entrenamiento
     casillas       aprende cuánto pesa cada casilla del código: las que tiemblan pesan menos
     iman 1, 2      lleva cada código imaginado al recuerdo más frecuente que tenga cerca; después exige igualdad
@@ -25,7 +26,7 @@ from reglas import _clave
 # ---------- La búsqueda ----------
 
 @nb.njit(cache=True)
-def _capa(Z, SZ, zg, padres, nA, M, SM, idx, w, tau, cons, sig, real, padre, acc, vistos, n, cupo, extra):
+def _capa(Z, SZ, zg, padres, nA, M, SM, idx, w, tau, cons, sig, real, padre, acc, vistos, n, cupo, extra, rg):
     """Procesa los hijos en orden. cons > 0: acepta un parecido solo si al menos `cons` futuros coinciden."""
     usadas = falsas = perdidas = 0
     for i in range(len(Z)):
@@ -34,12 +35,12 @@ def _capa(Z, SZ, zg, padres, nA, M, SM, idx, w, tau, cons, sig, real, padre, acc
         usadas += 1
         p, a = padres[i // nA], i % nA
         s = sig[real[p], a]
-        ok = True
+        x = 0
         for j in range(Z.shape[1]):
-            if Z[i, j] != zg[j]:
-                ok = False
+            x += abs(np.int64(Z[i, j]) - np.int64(zg[j]))
+            if x > rg:
                 break
-        if ok:
+        if x <= rg:
             return i, usadas, n, falsas, perdidas
         k = _clave(Z[i])
         visto = k in idx
@@ -74,7 +75,7 @@ def _capa(Z, SZ, zg, padres, nA, M, SM, idx, w, tau, cons, sig, real, padre, acc
     return -1, usadas, n, falsas, perdidas
 
 
-def buscar(sigue, nA, sig, s0, z0, zg, w, tau, cons, cupo):
+def buscar(sigue, nA, sig, s0, z0, zg, w, tau, cons, cupo, rg=0):
     d = len(z0)
     M, real, padre, acc = np.zeros((cupo + 1, d), np.uint8), np.zeros(cupo + 1, np.int64), np.full(cupo + 1, -1), np.full(cupo + 1, -1)
     SM = np.zeros((cupo + 1 if cons else 1, nA, d), np.uint8)
@@ -89,7 +90,7 @@ def buscar(sigue, nA, sig, s0, z0, zg, w, tau, cons, cupo):
         Z = (SM[capa] if cons else futuros(M[capa])).reshape(-1, d)
         SZ = futuros(Z) if cons else np.zeros((1, nA, d), np.uint8)
         ini = n
-        i, u, n, f, q = _capa(Z, SZ, zg, capa, nA, M, SM, idx, w, tau, cons, sig, real, padre, acc, vistos, n, cupo - usadas, nA)
+        i, u, n, f, q = _capa(Z, SZ, zg, capa, nA, M, SM, idx, w, tau, cons, sig, real, padre, acc, vistos, n, cupo - usadas, nA, rg)
         usadas, falsas, perdidas = usadas + u, falsas + f, perdidas + q
         if i >= 0:
             p, plan = capa[i // nA], [i % nA]
@@ -275,6 +276,7 @@ def correr(t):
     si, es = otra("siesta"), otra("estudio")
     # regla: (cómo se predice, cómo se corrige lo visto, pesos, umbral, futuros que deben coincidir, costo por predicción)
     R = {"igual": (c.siguiente, idem, uno, 0, 0, 1), "parecido 1": (c.siguiente, idem, uno, 1, 0, 1), "parecido 2": (c.siguiente, idem, uno, 2, 0, 1),
+         "igual, meta 1": (c.siguiente, idem, uno, 0, 0, 1), "parecido 1, meta 1": (c.siguiente, idem, uno, 1, 0, 1),
          "automatica": (c.siguiente, idem, uno, r, 0, 1), "casillas": (c.siguiente, idem, w, 1, 0, 1),
          "iman 1": (lambda z, a: im[1](c.siguiente(z, a)), im[1], uno, 0, 0, 1), "iman 2": (lambda z, a: im[2](c.siguiente(z, a)), im[2], uno, 0, 0, 1),
          "iman auto": (lambda z, a: im[r](c.siguiente(z, a)), im[r], uno, 0, 0, 1),
@@ -293,7 +295,7 @@ def correr(t):
         z0, zg = (codigos(c, m, np.array([x]), t["ruido"], rng) for x in (s0, sg))
         for q, (sigue, ver, w_, tau, cons, costo) in R.items():
             t1 = time.time()
-            plan, usadas, n, falsas, perdidas = buscar(sigue, nA, m.sig, s0, ver(z0)[0], ver(zg)[0], w_, tau, cons, t["cupo"] // costo)
+            plan, usadas, n, falsas, perdidas = buscar(sigue, nA, m.sig, s0, ver(z0)[0], ver(zg)[0], w_, tau, cons, t["cupo"] // costo, int(q.endswith("meta 1")))
             tiempo[q] += time.time() - t1
             f = s0
             for x in plan or []:
@@ -306,16 +308,18 @@ def correr(t):
 
 
 # (mundo, transiciones, ruido): donde la igualdad falla, y una situación fácil para ver si algo estropea lo que ya andaba
-CASOS = [("llaves", 3000, .1), ("llaves", 6000, .1), ("llaves", 200_000, .1), ("llaves", 200_000, .15),
-         ("rompecabezas", 10_000, .1), ("rompecabezas", 30_000, .1), ("rompecabezas", 200_000, .1)]
+CASOS = [("llaves", 1500, .1), ("llaves", 3000, .1), ("llaves", 6000, .1), ("llaves", 200_000, .1), ("llaves", 200_000, .2),
+         ("rompecabezas", 5000, .1), ("rompecabezas", 10_000, .1), ("rompecabezas", 200_000, .1)]
 
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "final"
     # ajuste: semillas ya usadas, solo para depurar; final: semillas que nunca se habían mirado
-    sem, casos, nt = (range(10, 16), CASOS, 60) if modo == "final" else ((0,), CASOS[int(sys.argv[2]):][:int(sys.argv[3])], 24)
+    sem, casos, nt = (range(10, 15), CASOS, 60) if modo == "final" else ((0,), CASOS[int(sys.argv[2]):][:int(sys.argv[3])], 24)
     T = [{**BASE[w], "n_trans": n, "ruido": u, "semilla": s, "n_tareas": nt} for s in sem for w, n, u in casos]
-    F = [f for r in paralelo(correr, T) for f in r]
-    guardar(f"idea8_{modo}.csv", F)
+    F = []
+    for r in paralelo(correr, T):
+        F += r
+        guardar(f"idea8_{modo}.csv", F)
     import pandas as pd
     d = pd.DataFrame(F)
     print(d.pivot_table(index="regla", columns=["mundo", "n_trans", "ruido"], values="exito", sort=False).mul(100).round(0).to_string())

@@ -1,6 +1,6 @@
 // Bitácora del modelo. Para actualizar la página basta cambiar este archivo.
 const DATOS = {
-  actualizado: "2026-12-27T16:35:00Z",
+  actualizado: "2026-12-27T17:00:00Z",
   ahora: "Probamos ocho maneras nuevas de reconocer un estado repetido, antes de fijar el experimento definitivo.",
   pasos: [
     ["Pregunta", "listo", "Revisamos papers hasta encontrar qué falta por medir."],
@@ -13,8 +13,8 @@ const DATOS = {
   ],
   // [nombre, estado, detalle]
   corridas: [
-    ["Idea 8 · seis formas nuevas de reconocer (A simple)", "corriendo", "Primero un ajuste con semillas ya usadas; después, la prueba con semillas nuevas."],
-    ["Idea 9 · cuatro formas nuevas con azar (A complejo)", "en espera", "El código está escrito; falta probarlo."]
+    ["Idea 8 · seis formas nuevas de reconocer (A simple)", "corriendo", "Ajuste terminado. Corre la comparación final: 5 semillas nuevas en 8 situaciones."],
+    ["Idea 9 · cuatro formas nuevas con azar (A complejo)", "corriendo", "Ajuste terminado. Corre la comparación final: 8 semillas nuevas en 4 niveles de ruido."]
   ],
   nuevas: [
     ["Tolerancia automática", "Mide cuánto tiembla el código y elige sola cuánta diferencia aceptar.", "en prueba"],
@@ -28,6 +28,8 @@ const DATOS = {
   ],
   // [fecha, decisión, por qué, "vigente" | "cambiada" | "abierta"]
   decisiones: [
+    ["2026-12-27", "Dejar por escrito cómo elegiremos la mejor idea, antes de correr", "Las reglas quedaron fijas tras el ajuste. Cada una se compara con «igual» y con la mejor tolerancia fija, que es la rival más dura.", "vigente"],
+    ["2026-12-27", "Agregar controles para la siesta y el imán", "Así sabemos si ayuda soñar o solo entrenar más, y si el imán ayuda por reconocer estados o solo por corregir la meta.", "vigente"],
     ["2026-12-27", "Probar más formas de reconocer antes de fijar el plan", "Los pilotos mostraron que ni «igual» ni «parecido» gana siempre. Quizá una regla más lista gane en los dos casos.", "vigente"],
     ["2026-12-27", "Guardar semillas nuevas para comparar", "Las semillas viejas sirven solo para corregir errores. Así no elegimos una idea por suerte.", "vigente"],
     ["2026-12-27", "En A simple, variar la cantidad de datos", "Con mucho ruido en la imagen fallaron todas las reglas, y así no se puede comparar. Con pocos datos sí aparecen diferencias.", "vigente"],
