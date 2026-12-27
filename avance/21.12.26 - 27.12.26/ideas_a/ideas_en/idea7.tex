@@ -1,0 +1,41 @@
+\idea{7}{Equal by parts}{The full state almost never repeats. Its pieces do, all the time.}{Bridge}{toward Complex A}
+
+\parte{The area and why it matters: composition}
+You had never read this sentence, and yet you understand it, because you know its words. That ability to build the new out of known pieces is called \textbf{compositionality}, and networks struggle with it: they often fail on combinations they have not seen together.
+
+The practical motivation is one of size. A table with 10 objects in 10 possible positions has up to $10^{10}$ configurations: no agent will see them all. But there are very few ways in which \emph{one} object bumps into \emph{another}.
+
+\begin{paper}{DreamCoder: a library that grows}{Ellis et al., 2020}{https://arxiv.org/abs/2006.08381}{arXiv 2006.08381}
+\textbf{What it does.} It solves problems by writing programs, in a wake-and-sleep cycle. \emph{Awake}, it looks for programs that solve the tasks. \emph{Asleep}, it does two things: it compares the solutions and turns \textbf{the pieces that repeat} into new functions of a library;
+and it makes up tasks to practice on. To find repeated pieces it rewrites each program in many equivalent ways: two programs may share a piece that was not visible at first glance.
+
+\textbf{What it achieves.} In text editing it goes from solving 3.7\% of problems to 79.6\% \donde{Results}.
+\end{paper}
+
+\diagrama[0.97\linewidth]{d7_biblioteca}{DreamCoder: recognizing a repeated piece turns it into a reusable tool.}
+
+\begin{paper}{CoDA: cutting and pasting experience}{Pitis, Creager and Garg, 2020}{https://arxiv.org/abs/2007.02863}{arXiv 2007.02863}
+\textbf{What it does.} On a billiard table, two distant balls do not affect each other. So one can take the motion of one ball at one moment and that of another ball at another, and \textbf{paste them together}: the result is an experience that never happened and is valid. A mask decides which parts do not influence one another, and cases where they do touch are discarded.
+
+\textbf{What it achieves.} In a Pong game with 25 thousand data points, success rises from 13.2\% to 43.8\% \donde{Table 1}.
+
+\textbf{What it leaves open.} It needs the parts to come already separated; it does not start from images.
+\end{paper}
+
+\diagrama[0.85\linewidth]{d7_coda}{CoDA: one ball from each moment makes a new experience.}
+
+\parte{What we take and why it could bear fruit}
+This is our answer to the size problem. With large codes, \igual\ switches off because it demands that everything match. But we can ask about \textbf{the neighborhood of what changes}: if the agent and its surroundings are equal to something already seen, the effect of the action should be the same,
+even if the rest of the frame is new. Each “neighborhood → effect” pair is a small, reusable rule, like a function in DreamCoder's library. That is why this idea links direction A with compositional learning and wake-sleep.
+
+\diagrama[0.95\linewidth]{d7_partes}{The whole frame is new; the agent's neighborhood is not.}
+
+\begin{experimento}
+\campo{Data.}{The model sees few transitions, in scenes with few objects. It is tested on scenes with \emph{more} objects, combinations it never saw.}
+\campo{What changes.}{What is compared (the whole frame or the neighborhood) and with which rule (\igual\ or \parecido). As a reference, a network that predicts without memory (\nada).}
+\campo{What we measure.}{Correct predictions of the complete next frame, by amount of data and number of objects.}
+\campo{What we expect.}{That comparing the whole frame almost never succeeds on new scenes and that equality by parts generalizes with little data.}
+\campo{What would change our mind.}{That the network alone generalizes just as well, or that exact neighborhoods repeat too rarely.}
+\campo{Code.}{\cod{idea7\_partes.py}}
+\end{experimento}
+\resultado{7}

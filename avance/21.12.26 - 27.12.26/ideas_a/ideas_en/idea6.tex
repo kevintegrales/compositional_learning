@@ -1,0 +1,48 @@
+\idea{6}{The dream notebook}{While asleep, the agent imagines and writes down how much each place is worth. With what key does it look it up later?}{Complex A}{111110→111111}
+
+\parte{The area and why it matters: episodic memory}
+People can change their behavior after \textbf{a single} experience: trying an excellent restaurant once is enough to go back. Networks, in contrast, adjust their weights little by little and need thousands of repetitions. An influential theory proposes that the brain has both
+systems: a slow one that generalizes and a fast one, the hippocampus, that stores episodes.
+
+The area of \emph{episodic control} copies the second: a notebook of situations and results. And every notebook needs a lookup key.
+
+\begin{paper}{MFEC: the notebook}{Blundell et al., 2016}{https://arxiv.org/abs/1606.04460}{arXiv 1606.04460}
+\textbf{What it does.} For each situation and action it writes down the \textbf{best result ever obtained}. When deciding, if the situation is written down \emph{exactly}, it uses that value; if not, it averages the most similar ones (11 neighbors in Atari). It uses both rules at once.
+
+\textbf{What it achieves.} On a 3D task it reaches in under 3 million frames what takes a network-based agent more than 40 million \donde{§4.2}.
+
+\textbf{Its limit.} Since it only keeps the best result, in a world with chance it confuses luck with skill.
+\end{paper}
+
+\diagrama[0.97\linewidth]{d6_libreta}{One notebook and two ways of reading it.}
+
+\begin{paper}{Neural Episodic Control}{Pritzel et al., 2017}{https://arxiv.org/abs/1703.01988}{arXiv 1703.01988}
+\textbf{What it does.} It improves the notebook: a network learns the key, and values are corrected little by little, not only upward. \textbf{It writes with equality and reads with similarity}: it corrects a row only if the key is identical, and when reading it averages 50 neighbors, giving more weight to the closer ones.
+
+\textbf{What it achieves.} With 10 million frames on 57 Atari games, a median of 54.6\% of human level, compared with 45.4\% for MFEC \donde{Table 1}. With more data, network agents catch up with it.
+\end{paper}
+
+\begin{paper}{Memoised Wake-Sleep}{Hewitt, Le and Tenenbaum, 2020}{https://arxiv.org/abs/2007.03132}{arXiv 2007.03132}
+\textbf{The link with sleep.} Here the goal is to explain each data point with a small program. The network proposes programs, and each data point has a \textbf{drawer} with the best ones found so far. Duplicates are removed. While asleep, the network studies what is in the drawers, instead of searching from scratch again.
+
+\textbf{What it achieves.} With only two programs per data point it beats its rival (84.1 versus 87.1; lower is better) \donde{Table 3}.
+
+\textbf{What interests us.} The paper does not say that it checks whether two programs \emph{mean} the same: it is the same doubt we have with states.
+\end{paper}
+
+\diagrama[0.9\linewidth]{d6_mws}{Memoised Wake-Sleep: one drawer per data point, with no identical duplicates. In the example, all three programs write “aaa”.}
+
+\parte{What we take and why it could bear fruit}
+Models of the Dreamer family also learn by dreaming, but they store what they dreamed in the weights of a network\footnote{That network is called the \emph{critic}: it estimates how much reward lies ahead from a state.}, which changes slowly. With a discrete state another option opens up: \textbf{writing the dreamed
+values down in a notebook}. If two dreams reach the same code, the second one makes use of what the first wrote down, and value propagates backward in a few nights.
+
+\diagrama[0.95\linewidth]{d6_sueno}{The notebook during sleep. The rule comes into play every time it is read.}
+
+\begin{experimento}
+\campo{What changes.}{How the value of the dreamed state is read: it is not read (\nada), an identical row (\igual), or the closest row up to distance $r$ (\parecido). As an external reference, a neural critic.}
+\campo{What we measure.}{Real reward by number of dreamed steps; fraction of reads that find a row.}
+\campo{What we expect.}{That \igual\ learns faster if the model almost always lands on known states, and that \parecido\ helps when the notebook is nearly empty.}
+\campo{What would change our mind.}{That the neural critic learns just as fast: the notebook would add nothing.}
+\campo{Code.}{\cod{idea6\_libreta.py}}
+\end{experimento}
+\resultado{6}

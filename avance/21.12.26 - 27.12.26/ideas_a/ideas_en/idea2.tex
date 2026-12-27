@@ -1,0 +1,44 @@
+\idea{2}{Am I there yet?}{A plan can pass right next to the goal and keep going.}{Simple A}{100010→100011}
+
+\parte{The area and why it matters: learned symbols for planning}
+For a robot to set the table it helps to speak in facts: “the plate is in its place”, “the hand is free”. With facts like these, planning is almost a logic game, and the plan can be read and
+checked. The problem is that someone has to write them by hand for each task.
+
+This community wants the facts to be \textbf{learned from images}. The motivation is strong: if it works, the flexibility of networks is joined with the precision of logic. And logic requires knowing
+when two situations are the same, starting with the most important one: the goal.
+
+\begin{paper}{STRIPS-WM}{Ajith and Chamzas, 2026}{https://arxiv.org/abs/2606.06832}{arXiv 2606.06832}
+\textbf{What it does.} (1) It turns each photo into a rounded code; each distinct code is a node of a map. (2) A program that solves logic puzzles looks for yes-or-no facts that explain
+the map: what each action needs and what it changes. (3) A network learns to see those facts in the photo. (4) To plan, it searches breadth-first until the facts match those of the goal.
+
+\textbf{What interests us.} To compare themselves, its authors use the same model in two ways: one version looks for the \textbf{exact code} of the goal and the other settles for the \textbf{closest} predicted one. It is almost our experiment, but
+it also changes the way of searching, so one cannot tell what causes the difference.
+
+\textbf{What it achieves.} On a real table, 111 nodes correspond to only 71 distinct situations, and the method merges them correctly. It thus reaches 100\% success, compared with 93.5\% for searching on the unmerged map \donde{Figure 4}.
+\end{paper}
+
+\diagrama[0.95\linewidth]{d2_strips}{The idea of STRIPS-WM: two almost identical photos have different codes, but satisfy the same facts and are merged.}
+
+\begin{paper}{VQ-WM}{Xu et al., 2026}{https://arxiv.org/abs/2610.25600}{arXiv 2610.25600}
+\textbf{What it does.} It reduces the world of a robot arm to a catalog of “stops” and looks for the shortest path between them. Its contribution is in \textbf{what close means}: it does not use the straight-line distance between codes, but how many
+calls to the controller are needed to go from one state to another.
+
+\textbf{What it achieves.} In the simulated Tower of Hanoi, grouping by steps reaches close to 90\% success; grouping by straight line, 40\% \donde{Figure 5}.
+\end{paper}
+
+\diagrama[0.86\linewidth]{d2_muro}{Why “similar” can mislead: on either side of a wall, two places are neighbors in a straight line and far apart in steps.}
+
+\parte{What we take and why it could bear fruit}
+The rule does not have to be the same everywhere. Wrongly discarding a state as visited loses one path; being wrong about the goal makes the whole plan end up in the wrong place. These are different risks, and perhaps it pays to be flexible in
+one spot and strict in the other. We found nobody who crosses the two decisions.
+
+\diagrama[0.9\linewidth]{d2_meta}{With \igual, the plan may brush past the goal without noticing. With \parecido\ it stops earlier, sometimes rightly and sometimes wrongly.}
+
+\begin{experimento}
+\campo{What changes.}{The same search as in idea 1, with two independent knobs: $r$ for “I have been here” and $r$ for “I have arrived”. All combinations are tried on the same models and tasks.}
+\campo{What we measure.}{A success table with one knob on each axis, and the false arrivals: plans the model believed complete that did not arrive.}
+\campo{What we expect.}{That the best option is mixed: strict when visiting and a little flexible when arriving.}
+\campo{What would change our mind.}{That the best combination uses the same rule in both places, or that the goal rule has no influence.}
+\campo{Code.}{\cod{idea1\_busqueda.py}, which covers ideas 1 and 2.}
+\end{experimento}
+\resultado{2}

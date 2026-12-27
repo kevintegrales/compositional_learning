@@ -1,0 +1,50 @@
+\idea{3}{Stitching memories into a map}{Three short walks that share a corner already contain a path that nobody walked.}{Simple A}{100010→100011}
+
+\parte{The area and why it matters: cognitive maps}
+In the 1940s, Edward Tolman proposed that rats do not memorize turns, but build a \textbf{mental map} of the maze, which is why they find shortcuts. Today it is believed that the hippocampus\footnote{Hippocampus: a region
+of the brain linked to memory of episodes and to finding one's way in space.} takes part in that map, and that part of the work happens during sleep, when the day's routes are replayed.
+
+In artificial intelligence the motivation is similar. An agent that learns only from rewards\footnote{Reinforcement learning: learning what to do by trying and receiving rewards, with nobody showing the correct answer.} is good at
+short distances and bad at long ones. A map made of memories lets it travel far by joining short stretches it already masters.
+
+\begin{paper}{SoRB: searching through memories}{Eysenbach, Salakhutdinov and Levine, 2019}{https://arxiv.org/abs/1906.05253}{arXiv 1906.05253}
+\textbf{What it does.} (1) It trains an agent to go from one point to a nearby one and, along the way, learns to estimate how many steps separate two images. (2) It takes the images it remembers as points on a map and connects those that are close. (3) For a distant goal, it finds
+the shortest route and goes from point to point.
+
+\textbf{What it achieves.} In houses it had never seen, it reaches almost 80\% of goals 10 steps away; the agent without a map, less than 20\% \donde{§5.5, Figure 9}.
+
+\textbf{What it leaves open.} \emph{It merges nothing}: each memory is a separate point, even if it is the same place. And it is very sensitive to the threshold that defines “close” (Appendix C).
+\end{paper}
+
+\diagrama[0.8\linewidth]{d3_sorb}{SoRB: the long route is built from short hops between memories.}
+
+\begin{paper}{Value Memory Graph}{Zhu, Li and Elhoseiny, 2023}{https://arxiv.org/abs/2206.04384}{arXiv 2206.04384}
+\textbf{What it does.} It starts from recordings already made. It places each state as a point, \textbf{merges those that are closer than a certain distance} and draws arrows where there was a real step. On that small map it computes, in under a second,
+which places are worthwhile.
+
+\textbf{What it teaches us.} How one merges matters a lot: with the same method, its rule scores 68.8 points on a kitchen task and a standard clustering, 18.3 \donde{Table 6}.
+\end{paper}
+
+\begin{paper}{Clone-structured graphs (CSCG)}{George et al., 2021}{https://doi.org/10.1038/s41467-021-22559-5}{Nature Communications}
+\textbf{The opposite problem.} Sometimes two places \emph{look} the same and are not: two identical hallways. The model reserves several copies (“clones”) for each thing it sees and learns, from what happened before and after, which one is active.
+
+\textbf{What it achieves.} In a room of 6×8 cells with only four colors, it uses exactly 48 states: one per cell \donde{Methods}.
+\end{paper}
+
+\diagrama[0.86\linewidth]{d3_clones}{Looking the same is not enough to be the same place. Context separates what sight confuses.}
+
+\parte{What we take and why it could bear fruit}
+We bring together the two stages of our topic, \textbf{wake and sleep}. By day the agent stores short walks and stitches them where they share a state. By night the model “dreams” arrows it never walked; a dreamed arrow is accepted only if it lands on a known state. Here
+identity plays a second role: \textbf{it filters out the model's hallucinations}. An error usually lands on a code nobody has seen, and the rule discards it.
+
+\diagrama{d3_coser}{By day one stitches; by night one dreams and filters.}
+
+\begin{experimento}
+\campo{Data.}{Short random walks. No single walk contains the complete path for the tasks.}
+\campo{What changes.}{The rule for stitching and for accepting dreamed arrows: \nada, \igual\ or \parecido. It is tested with day only, and with day plus night.}
+\campo{What we measure.}{Goals reached when running the path from the map; size of the map compared with the real number of states; false arrows accepted.}
+\campo{What we expect.}{That with little data \parecido\ connects more, but creates impossible shortcuts, and that \igual\ is the best filter for dreams.}
+\campo{What would change our mind.}{That dreaming adds no reached goals, or that false shortcuts do no harm.}
+\campo{Code.}{\cod{idea3\_mapa.py}}
+\end{experimento}
+\resultado{3}

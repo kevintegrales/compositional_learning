@@ -1,0 +1,56 @@
+\idea{1}{Not retracing one's steps}{When the model imagines a path, how does it know it has already been there?}{Simple A}{100010→100011}
+
+\parte{The area and why it matters: search and planning}
+A GPS does not try every possible route: it notes down the corners it has already checked and does not go back to them. That list of visited places is one of the oldest ideas in artificial intelligence.
+Without it, the number of paths multiplies at every step: with 4 actions, ten steps give more than a million paths, even if the world has only a hundred places.
+
+In classic problems comparing is easy, because a person defined the states with symbols. The difficulty appears when the agent only has \textbf{images} and a model that it learned by itself: two photos
+of the same place are never identical. A recent community tries to bring the two together: learning to see with networks and planning with the classic algorithms.
+
+\diagrama{d1_arbol}{Recognizing repeated states turns a tree that keeps doubling into a small graph.}
+
+\begin{paper}{DeepCubeAI}{Agostinelli and Soltani, 2024}{https://rlj.cs.umass.edu/2024/papers/RLJ_RLC_2024_225.pdf}{RLJ 2024}
+\textbf{The problem.} Solving a Rubik's cube by seeing only images, with nobody explaining the rules.
+
+\textbf{What it does.} (1) An encoder turns the image into a list of zeros and ones. (2) A model predicts how that list changes with each turn, and its answer \emph{is rounded} at every step, so
+small errors vanish. (3) A second network learns, purely by imagining, how far away the goal is. (4) A search\footnote{It uses Q*, a variant of A*: an algorithm that first explores the paths that seem most
+promising according to an estimate of what remains, called a \emph{heuristic}.} uses both. Two states are the same if \textbf{all} their bits match (§5).
+
+\textbf{What it achieves.} It solves 100\% of the cube tests with its usual goal, and also those of Sokoban, IceSlider and DigitJump \donde{§5.2}. Without search, always choosing what looks best, it solves 0\% on the cube and 41.9\% on Sokoban.
+
+\textbf{What it leaves open.} It does not test the same model without recognizing states, or recognizing them by similarity.
+\end{paper}
+
+\diagrama[0.93\linewidth]{d1_redondeo}{Piece 5 in DeepCubeAI (illustrative numbers): without rounding, the error grows step by step; with rounding, it is erased as long as it is smaller than half a level. Thanks to this, asking about equality makes sense.}
+
+\begin{paper}{PPGS}{Bagatella et al., 2021}{https://arxiv.org/abs/2110.06149}{arXiv 2110.06149}
+\textbf{What it does.} It is the “similar” cousin. Each image becomes a point made of 16 numbers on a sphere; the model predicts the next point, and a special training keeps different states apart. When
+searching, two points are the same state if their \textbf{distance is below a threshold}. The algorithm is a breadth-first search\footnote{Breadth-first search: it first checks everything that is one step away, then everything two steps away, and so on. It finds the shortest path if it does not run out of budget.}.
+
+\textbf{What it achieves.} It measured what happens when recognition is switched off: success drops from 0.43 to 0.27 in a maze and from 0.76 to 0.31 in DigitJump \donde{Table 1, Appendix A}. It is the clearest evidence we found that recognizing helps.
+
+\textbf{What it leaves open.} It does not compare its threshold with exact equality.
+\end{paper}
+
+\begin{paper}{Latplan and unstable symbols}{Asai and Fukunaga, 2017; Asai and Kajino, 2019}{https://arxiv.org/abs/1903.11277}{arXiv 1903.11277}
+\textbf{What it does.} Latplan translates photos of a puzzle into 36 on/off switches and hands them to a classic planner. The second paper discovers its weak spot: with a little noise, \textbf{the same scene
+receives different codes}. The planner believes they are different places and the map is cut apart.
+
+\textbf{What it achieves.} By changing the encoder so that codes are more stable, the success score under noise goes from 29 to 81 and from 24 to 62 in its two configurations \donde{§6.3}. In other words, exact equality works if the codes stay put.
+\end{paper}
+
+\diagrama[0.72\linewidth]{d1_ruido}{A missed merge (illustrative example): one bit flipped by noise breaks the path to the goal.}
+
+\parte{What we take and why it could bear fruit}
+These three works looked at the same problem from different sides: one demands equality, another accepts similarity and the third fixes the code. Nobody, as far as we found, put the three rules on \textbf{the same model}.
+It is a cheap comparison, because the model is trained once, and its result guides all the other ideas.
+
+\begin{experimento}
+\campo{Worlds.}{\emph{Keys}: four pieces, four levers and four doors (640 states); two states that differ only in one lever look almost the same. Eight-tile \emph{Puzzle} (181,440 states). Both are seen as noisy images.}
+\campo{What changes.}{The list of visited states uses \nada, \igual\ ($r=0$) or \parecido\ ($r=1,2,4$). Same frozen model, same tasks, same number of predictions allowed.}
+\campo{What we measure.}{How many plans really reach the goal when run in the real world; how many predictions they spend; how many false merges and missed merges there were.}
+\campo{What we expect.}{That \nada\ solves only nearby goals. That \igual\ wins with stable codes and \parecido\ catches up or overtakes it as noise rises.}
+\campo{What would change our mind.}{That \parecido\ also wins with stable codes, or that the three rules tie on distant goals.}
+\campo{Code.}{\cod{idea1\_busqueda.py}}
+\end{experimento}
+\resultado{1}

@@ -1,0 +1,74 @@
+% disenos_en.tex — comparison of ideas and proposed designs. Adjust when the pilot results are in.
+\section{How the ideas compare}
+This table is our own judgment, made before having final results. It is not a measurement.
+
+{\small\sffamily
+\newcommand{\pt}[2]{\textcolor{#2}{\foreach \k in {1,...,3}{\ifnum\k>#1 $\circ$\else$\bullet$\fi}}}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}cl>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+& \textbf{Idea} & \textbf{Novelty} & \textbf{Cost} & \textbf{Risk} & \textbf{Why}\\\midrule
+\textcolor{id1}{1} & Not retracing one's steps & \pt{2}{id1} & \pt{1}{id1} & \pt{1}{id1} & There are two direct references. The comparison within one model is missing.\\
+\textcolor{id2}{2} & Am I there yet? & \pt{2}{id2} & \pt{1}{id2} & \pt{1}{id2} & Comes free with idea 1. STRIPS-WM almost did it.\\
+\textcolor{id3}{3} & Stitching memories & \pt{2}{id3} & \pt{2}{id3} & \pt{2}{id3} & Filtering dreams by identity is the least seen. Depends on how much the model hallucinates.\\
+\textcolor{id4}{4} & Tree with chance & \pt{3}{id4} & \pt{2}{id4} & \pt{2}{id4} & It is where piece 6 is most needed, and we did not find the comparison in control.\\
+\textcolor{id5}{5} & Curiosity & \pt{2}{id5} & \pt{2}{id5} & \pt{2}{id5} & A much-studied area. What is new is counting over predicted states.\\
+\textcolor{id6}{6} & Dream notebook & \pt{3}{id6} & \pt{2}{id6} & \pt{2}{id6} & Links control and wake-sleep. It must beat a neural critic.\\
+\textcolor{id7}{7} & Equal by parts & \pt{3}{id7} & \pt{3}{id7} & \pt{3}{id7} & The most ambitious, and the one that tackles the problem of large codes.\\
+\bottomrule
+\end{tabularx}}
+
+\Needspace{7cm}
+\section{The two experiments we propose}
+\subsection*{Simple A: ideas 1 and 2 together}
+\textbf{Question.} In a discrete, deterministic world model, does recognizing states by exact equality solve more goals than recognizing them by similarity, with the same budget?
+
+\diagrama[0.97\linewidth]{d8_simple}{The design of Simple A. Everything that goes in is common to the three versions.}
+
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.3cm}X@{}}
+\toprule
+Model & Encoder with rounding by levels (FSQ) and dynamics by regression. It is trained once per seed\footnotemark\ and frozen.\\
+Worlds & \emph{Keys} (640 states) and \emph{Puzzle} (181,440 states), with noisy images.\\
+What we compare & Rule when visiting × rule when arriving: \nada\ (only when visiting), $r=0$, 1, 2 and 4.\\
+What we vary separately & Code size, image noise and amount of data, one at a time. This maps out \emph{where} each rule wins.\\
+Controls & Same model, same tasks, same cap on predictions. The $r$ of \parecido\ is chosen on tuning tasks, different from the test ones.\\
+Main measure & Fraction of tasks whose plan reaches the goal in the real world.\\
+Supporting measures & Predictions used, false merges, missed merges, stability of the code.\\
+Repetitions & 10 seeds and 100 tasks per seed, split between near and distant goals.\\\bottomrule
+\end{tabularx}}
+\footnotetext{Seed: a number that fixes all the randomness of a run. Repeating with several seeds shows whether the result depends on luck.}
+
+\begin{resalte}[cBien]
+\textbf{Criterion set before looking.} We compare \igual\ with the best \parecido\ (chosen on the tuning tasks), subtracting successes on the same tasks and seeds, with a 95\% interval\footnotemark.
+\begin{itemize}
+\item \textbf{They need to be equal} if the interval lies entirely above $+5$ points.
+\item \textbf{Similarity is better} if it lies entirely below $-5$ points.
+\item \textbf{It makes no difference} if it lies entirely between $-5$ and $+5$ points.
+\item \textbf{Not enough to conclude} in any other case, and it is reported as such.
+\end{itemize}
+\end{resalte}
+\footnotetext{Confidence interval: a range of values compatible with the data. We compute it by resampling seeds and tasks many times.}
+
+\subsection*{Complex A: idea 4, with idea 6 as a second test}
+\textbf{Question.} When the future involves chance and there is reward, does grouping the sampled outcomes by exact equality lead to better decisions than grouping them by similarity?
+
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.3cm}X@{}}
+\toprule
+Model & Code made of several multiple-choice questions, delivered as ticked options, trained with cross-entropy and sampled when imagining. \textbf{The whole state is discrete}: no continuous memory.\\
+World & \emph{Slippery}: a grid with slips, coins and traps. The amount of chance can be turned up or down.\\
+What we compare & \nada, \igual\ and \parecido\ when grouping outcomes in the tree, all with the same cap on new branches.\\
+What we vary separately & Number of simulations per decision, level of chance and code size.\\
+Main measure & Average real reward per episode, summarized over all simulation budgets.\\
+Supporting measures & Depth of the tree, error in the frequency of each outcome, fraction of codes that correspond to no real state.\\
+Second test & The same frozen model with the dream notebook (idea 6). If both tests agree, the conclusion does not depend on a single algorithm.\\
+Repetitions and criterion & 10 seeds. The same criterion as in Simple A, with a margin of 5\% of the distance between the random agent and the best possible one.\\\bottomrule
+\end{tabularx}}
+
+\subsection*{In what order}
+\begin{enumerate}
+\item \textbf{Simple A in \emph{Keys}.} There all the states are known and every error can be counted.
+\item \textbf{The map of conditions}: size, noise and data. It is the most useful result, because it says when each rule is better and not just which one won.
+\item \textbf{Complex A with a small code.} If \igual\ does not help even there, there is no point in enlarging it.
+\item \textbf{Complex A with a large code and \emph{equal by parts}} (idea 7), if \igual\ works at small size and switches off as it grows.
+\end{enumerate}

@@ -1,0 +1,44 @@
+\idea{5}{Curiosity that counts}{To know whether a place is new, one has to decide whether it is the same as another.}{Complex A}{111110→111111}
+
+\parte{The area and why it matters: exploration}
+Imagine a game where the first prize appears after a hundred correct decisions. An agent that only follows prizes learns nothing, because it never sees one. This area studies how to give it \textbf{curiosity}: an internal reward for going to rarely visited places.
+
+In small worlds it is enough to count visits. With images, exact counting fails, because no image ever repeats. Almost the whole history of the area can be read as a search for the answer to our question: what counts as “the same place”?
+
+\begin{paper}{\#Exploration: counting tags}{Tang et al., 2017}{https://arxiv.org/abs/1611.04717}{arXiv 1611.04717}
+\textbf{What it does.} It passes each image through a fixed tagger (SimHash) that returns a code of bits; similar images usually get the same tag. It counts how many times each one came up and rewards with $\beta/\sqrt{n}$: the more visits, the smaller the bonus.
+
+\textbf{What interests us.} The comparison is \textbf{exact}, but similarity is hidden in the size of the tag. With few slots, different things are lumped together; with too many, everything is new (this is the figure in Section 1).
+\end{paper}
+
+\diagrama[0.95\linewidth]{d5_hash}{\#Exploration: two similar scenes share a tag and split the bonus.}
+
+\begin{paper}{Never Give Up: counting neighbors}{Badia et al., 2020}{https://arxiv.org/abs/2002.06038}{arXiv 2002.06038}
+\textbf{What it does.} In each game it starts with an empty memory and stores a summary of everything it sees. A new place is compared with its \textbf{10 nearest neighbors}: if they are far, a big bonus; if they are on top of it, almost nothing. The summary is learned so as to ignore what the agent does not control, such as colors that change on their own.
+
+\textbf{What it achieves.} About 8,400 points in \emph{Pitfall!}; its authors present it as the first method to score there without human demonstrations \donde{abstract, Table 1}.
+\end{paper}
+
+\diagrama[0.97\linewidth]{d5_mochila}{Two ways of counting. \igual\ only sees perfect matches; \parecido\ also notices that the place is surrounded by known places.}
+
+\begin{paper}{EKR: curiosity to get out of a trap}{Zhao et al., 2026}{https://arxiv.org/abs/2611.22470}{arXiv 2611.22470}
+\textbf{What it does.} The agent plans with a world model that is no longer modified. It remembers where it has been in this episode and \textbf{makes more costly the plans whose predicted end falls near those memories}. It is like filling a hole with sand until one can climb out.
+
+\textbf{What it achieves.} In a world of four rooms, success rises from 41.3\% to 62.7\% \donde{Table 1}. Counting exact cells leaves it at 40.7\% \donde{Table 2}. It looks like a point for “similar”, but it also changes the way memory is used, and the state of its model is continuous.
+\end{paper}
+
+\diagrama[0.93\linewidth]{d5_trampa}{EKR: the visited area gradually fills up until the exit is the lower point.}
+
+\parte{What we take and why it could bear fruit}
+Two more papers complete the picture. \emph{Pseudo-counts} (Bellemare et al., 2016) deduce visits from how surprised a model is, without ever deciding who is the same. \emph{Go-Explore} (Ecoffet et al., 2019) goes to the other extreme: it shrinks the screen
+to 11×8 little squares with few shades and compares exactly, and with that it scored 43,763 points on average in \emph{Montezuma's Revenge} \donde{§3.1.1}. Both routes work, but we found nobody who compares them on the codes of a discrete world model.
+This idea does so with one extra advantage: the agent can ask about the novelty of a place \textbf{before going there}, because it predicts it.
+
+\begin{experimento}
+\campo{What changes.}{The count for the predicted state: none at all (\nada), visits to the same code (\igual) or the sum of visits to codes within distance $r$ (\parecido). The bonus $\beta/\sqrt{n}$ is the same.}
+\campo{What we measure.}{Distinct real states visited in a fixed number of steps, and steps until the first distant prize.}
+\campo{What we expect.}{A middle ground: with small codes \igual\ wins; with large or noisy codes, where everything looks new, \parecido\ wins.}
+\campo{What would change our mind.}{That the result does not depend on the size of the code.}
+\campo{Code.}{\cod{idea5\_curiosidad.py}}
+\end{experimento}
+\resultado{5}

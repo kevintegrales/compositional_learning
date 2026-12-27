@@ -1,0 +1,51 @@
+\idea{4}{A tree that recognizes outcomes}{If I sample the future five times and three come out the same, are those three futures or just one?}{Complex A}{111110→111111}
+
+\parte{The area and why it matters: tree search}
+Programs that play chess and Go at superhuman level use \textbf{Monte Carlo tree search}\footnote{Monte Carlo Tree Search (MCTS): it tries continuations many times, records how each one ended and spends more trials on those doing better.}. Its strength lies in
+statistics: a move tried a hundred times gives a more reliable opinion than one tried once. But to add up trials one has to recognize having come back \emph{to the same} point.
+
+In a world with chance this is critical. If the model samples a different future on each attempt and never recognizes a repetition, each trial opens a new branch: the tree gets wider and never gets deep. That is why this is the idea that most directly
+needs piece 6.
+
+\begin{paper}{MCGS: from tree to graph}{Czech, Korus and Kersting, 2020}{https://arxiv.org/abs/2012.11045}{arXiv 2012.11045}
+\textbf{What it does.} In chess, different move orders lead to the same position. The ordinary tree analyzes it several times. Here each position receives a key; if the key already exists, \textbf{both paths point to the same node} and share what was learned. The rule is exact
+equality, and a step counter is added to the key so as not to create endless loops.
+
+\textbf{What it achieves.} About 110 more Elo points\footnote{Elo: a scale of playing strength in games. With a 110-point advantage one wins close to 65\% of the points at stake.} in \emph{crazyhouse} \donde{§6, Figure 6} and between 30\% and 70\% less memory \donde{§4.2}.
+
+\textbf{What it leaves open.} It uses the real rules of the game, not a learned model, and only joins identical positions.
+\end{paper}
+
+\diagrama[0.86\linewidth]{d4_mcgs}{MCGS: two move orders, a single position.}
+
+\begin{paper}{CMCGS: when nothing repeats}{Kujanpää et al., 2024}{https://arxiv.org/abs/2210.01426}{arXiv 2210.01426}
+\textbf{The problem.} A robot moves in a continuous space: it never repeats a state with all its decimals. With exact equality, the tree is useless.
+
+\textbf{What it does.} At each time step it \textbf{groups similar states} into a few bubbles, and each bubble learns which actions are good. Every new state goes into the bubble that explains it best.
+
+\textbf{What it achieves.} It beats a common planner without groups on six of seven control tasks from images, with the same number of steps \donde{Table 2}.
+\end{paper}
+
+\diagrama[0.93\linewidth]{d4_cmcgs}{CMCGS: the future as a succession of bubbles.}
+
+\begin{paper}{PTSA: merging branches that are worth the same}{Fu et al., 2023}{https://arxiv.org/abs/2310.06513}{arXiv 2310.06513}
+\textbf{What it does.} It uses a learned model, of the MuZero family\footnote{MuZero: an agent that learns a model of the game by itself and plans with tree search inside it, without knowing the rules.}. Two branches are merged, with a certain probability, when they \textbf{rate the actions similarly}: it does not compare how the states look, but what they recommend.
+
+\textbf{What it achieves.} It shrinks the search space by between 10\% and 45\% \donde{abstract and §5.2}.
+\end{paper}
+
+\parte{What we take and why it could bear fruit}
+From MCGS we take the exact key; from CMCGS, grouping by similarity. With a discrete code, both rules are the same knob. Moreover, \textbf{sampling demands an answer}: to estimate how often each outcome happens, one has to decide which ones are the same.
+There is also a deeper reason to doubt equality: if each slot is sampled separately, the model may produce combinations that never existed, and \igual\ would treat them as new outcomes.
+
+\diagrama{d4_azar}{Five samples of the same action. B' is B with one slot changed. Grouping lets the tree grow forward.}
+
+\begin{experimento}
+\campo{World.}{\emph{Slippery}: a grid with coins and traps where the agent sometimes slips and ends up in another cell.}
+\campo{What changes.}{How the sampled outcomes are grouped inside the tree: \nada, \igual\ or \parecido. The three versions use the same cap on new branches per node, so that \nada\ can also go deeper.}
+\campo{What we measure.}{Real reward by number of simulations; depth of the tree; error in estimating the frequency of each outcome.}
+\campo{What we expect.}{That with few simulations recognizing outcomes matters a lot and that, with many, the advantage shrinks.}
+\campo{What would change our mind.}{That \nada\ matches the others with the same budget.}
+\campo{Code.}{\cod{idea4\_arbol.py}}
+\end{experimento}
+\resultado{4}

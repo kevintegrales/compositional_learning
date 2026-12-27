@@ -1,0 +1,59 @@
+% textos_en.tex — names and diagram texts in English. The Spanish version defines the same in textos_es.tex.
+\newcommand{\idioma}{en}
+\newcommand{\nmNada}{none}\newcommand{\nmIgual}{equal}\newcommand{\nmParecido}{similar}
+\newcommand{\nmIdea}{Idea}\newcommand{\nmExperimento}{The experiment}\newcommand{\nmResultado}{What came out of the pilot}
+\newcommand{\nmPct}{\%}
+\newcommand{\tituloCorto}{Equal or similar? Ideas for direction A}
+% knob
+\deftx{r.nada}{never recognizes}\deftx{r.guardado}{Stored code}\deftx{r.f1}{An identical one arrives}\deftx{r.f2}{One a step away arrives}\deftx{r.f3}{A distant one arrives}
+\deftx{r.nuevo}{new}\deftx{r.mismo}{the same}
+% model
+\deftx{m.imagen}{what is seen}\deftx{m.cod}{encoder\\(learns to see)}\deftx{m.codigo}{code}\deftx{m.din}{dynamics\\(learns to predict)}\deftx{m.acc}{action}
+\deftx{m.sig}{predicted code}\deftx{m.bucle}{and again: imagine many steps without touching the real world}\deftx{m.comp}{Have I seen\\this code?}\deftx{m.aqui}{the only thing we change}
+% codes
+\deftx{c.fsq}{Simple A: each number is rounded}\deftx{c.crudo}{2.4 lands on 2}\deftx{c.fsqpie}{The levels have an order: 2 is closer to 3 than to 0. The distance between two codes adds up how many levels apart they are.}
+\deftx{c.cat}{Complex A: multiple-choice questions}\deftx{c.preg}{question}\deftx{c.catpie}{The options have no order. The distance counts in how many questions a different box was ticked.}
+% errors
+\deftx{e.falsa}{False merge}\deftx{e.a}{state A}\deftx{e.b}{state B}\deftx{e.junta}{a single\\node}\deftx{e.falsapie}{They differ and the rule joins them: impossible paths appear.}
+\deftx{e.perdida}{Missed merge}\deftx{e.aruido}{state A, with noise}\deftx{e.dos}{two nodes}\deftx{e.perdidapie}{It is the same one and the rule misses it: work is repeated.}
+% size
+\deftx{t.x}{bits in the code (non-linear scale)}\deftx{t.tit}{Frostbite score by code size}\deftx{t.x2}{slots in the code}\deftx{t.tit2}{Probability that the whole code matches}
+\deftx{t.p99}{99\% per slot}\deftx{t.p95}{95\% per slot}
+% idea 1
+\deftx{d1.arbol}{No recognition: a tree}\deftx{d1.repite}{the red nodes\\are the same state,\\explored twice}\deftx{d1.grafo}{With recognition: a graph}
+\deftx{d1.sin}{no rounding}\deftx{d1.con}{with rounding}\deftx{d1.paso}{step}
+\deftx{d1.mismafoto}{same scene, two photos}\deftx{d1.unbit}{one bit flips}\deftx{d1.meta}{goal}\deftx{d1.cortado}{the path is cut off}
+% idea 2
+\deftx{d2.fotos}{Photos}\deftx{d2.nodos}{Codes (nodes)}\deftx{d2.fsq}{rounding}\deftx{d2.hechos}{Yes-or-no facts}\deftx{d2.h1}{orange on blue: yes\\free table on the right: yes}\deftx{d2.h2}{orange on blue: no\\free table on the right: no}
+\deftx{d2.funde}{merged}\deftx{d2.regla}{ move orange to the table:\\ requires nothing on top of it}
+\deftx{d2.euc}{Closeness in a straight line}\deftx{d2.pasos}{Closeness in steps}\deftx{d2.mismo}{same code}\deftx{d2.codA}{code A}\deftx{d2.codB}{code B}
+\deftx{d2.pasalargo}{it passes next to the goal and keeps going}\deftx{d2.bien}{saves steps}\deftx{d2.mal}{“arrived”, but no}
+% idea 3
+\deftx{d3.inicio}{start}\deftx{d3.meta}{goal}\deftx{d3.recta}{The policy alone tries to go\\straight and hits the wall.}\deftx{d3.saltos}{With the map of memories it goes\\point to point, always nearby.}
+\deftx{d3.p1}{By day: three short walks}\deftx{d3.p2}{Stitching them reveals a new path}\deftx{d3.suena}{dreamed arrow that\\lands on a known state}\deftx{d3.rechaza}{dreamed arrow that lands\\on none: discarded}
+\deftx{d3.cuarto}{two identical red cells}\deftx{d3.clonpie}{They look the same, but they come from different places and\\lead to different places. The model gives them two copies\\(“clones”) and learns from context which one is active.}
+% idea 4
+\deftx{d4.dosveces}{it is\\evaluated twice}\deftx{d4.unavez}{A then B, or B then A:\\a single position}
+\deftx{d4.inst}{time}\deftx{d4.burbuja}{each bubble gathers similar\\states and shares what it learns}
+\deftx{d4.nada}{five branches, none repeated}\deftx{d4.igual}{B and B' stay apart}\deftx{d4.parecido}{B and B' are joined}
+% idea 5
+\deftx{d5.hash}{tagger\\(SimHash)}\deftx{d5.vis}{visits}\deftx{d5.bono}{bonus:}
+\deftx{d5.t1}{1. gets stuck}\deftx{d5.t2}{2. the visited area gets costlier}\deftx{d5.t3}{3. heads out to the goal}
+\deftx{d5.ig1}{0 visits:\\full bonus}\deftx{d5.pa1}{5 close neighbors:\\small bonus}\deftx{d5.pa2}{no neighbors:\\full bonus}
+% idea 6
+\deftx{d6.libreta}{The notebook}\deftx{d6.sit}{situation}\deftx{d6.acc}{action}\deftx{d6.val}{result}\deftx{d6.llega}{A situation arrives}
+\deftx{d6.exacta}{It is written down: use its value, 7.}\deftx{d6.vecinos}{It is not there. With \igual\ there is nothing to read; with \parecido\ one looks at the closest row (or an average of several).}
+\deftx{d6.dato}{one data point}\deftx{d6.red}{the network\\proposes programs}\deftx{d6.cands}{proposals}\deftx{d6.pa}{repeat(a,3)}\deftx{d6.pb}{a+a+a}\deftx{d6.pc}{join(a,aa)}\deftx{d6.repe}{identical: discarded}
+\deftx{d6.cajon}{that data point's drawer}\deftx{d6.mejores}{only the best}\deftx{d6.entrena}{while asleep, the network studies what is in the drawer}
+\deftx{d6.dia}{\textbf{By day}\\it visits real states and stores their codes}\deftx{d6.noche}{\textbf{By night}\\the model imagines: “if I do $a$ in $z$, I reach $z'$ and earn $r$”}\deftx{d6.anota}{\textbf{Notebook}\\it writes: value of $z$ = what was earned plus the value of $z'$}
+\deftx{d6.lee}{to know how much $z'$ is worth, look for an equal or similar row}
+% idea 7
+\deftx{d7.sol}{Solutions found}\deftx{d7.p1}{double each one}\deftx{d7.p2}{subtract 1 from each}\deftx{d7.trozo}{repeated piece}\deftx{d7.bib}{Library}\deftx{d7.dob}{double all}\deftx{d7.torre}{the new builds\\on the old}
+\deftx{d7.m1}{moment 1}\deftx{d7.m2}{moment 2}\deftx{d7.nuevo}{new, valid experience}
+\deftx{d7.visto}{In memory}\deftx{d7.ahora}{Now}
+\deftx{d7.todo}{Is the whole state the same? No.}\deftx{d7.todopie}{Almost everything moved. Comparing the whole frame never finds a match.}
+\deftx{d7.parte}{Is the neighborhood the same? Yes.}\deftx{d7.partepie}{The agent (blue) has the same box (orange) to its right: pushing will do the same as last time.}
+% designs
+\deftx{d8.modelo}{\textbf{A single model}\\trained once and frozen}\deftx{d8.tareas}{\textbf{The same tasks}\\and the same budget}\deftx{d8.cambia}{The only thing that changes}
+\deftx{d8.ejecuta}{The plan is run in the \textbf{real world}: did it arrive?}\deftx{d8.decide}{Difference per task and per seed}
+\endinput
