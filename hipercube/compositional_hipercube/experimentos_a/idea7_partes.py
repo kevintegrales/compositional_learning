@@ -144,8 +144,8 @@ def red_neuronal(Z, A, Zs, Q, B, local, semilla):
         y, sal = niv[Zs[:, 2:-2, 2:-2]].reshape(len(Z), -1), 192
     x = ent(Z, A)
     p = capas(jax.random.PRNGKey(semilla), [x.shape[1], 256, 256, sal])
-    p, _ = _ajustar(lambda p, x, y: _err(jnp.tanh(red(p, x)), y), p, 3000, 1e-3, 512 if local else 128, (x, y), np.random.default_rng(semilla))
-    f, q = jax.jit(lambda x: jnp.round((jnp.tanh(red(p, x)) + 1) * 2)), ent(Q, B)
+    p, _ = _ajustar(lambda p, x, y: _err(red(p, x), y), p, 3000, 1e-3, 512 if local else 128, (x, y), np.random.default_rng(semilla))
+    f, q = jax.jit(lambda x: jnp.round((jnp.clip(red(p, x), -1, 1) + 1) * 2)), ent(Q, B)
     z = np.concatenate([np.asarray(f(q[i:i + 50_000])) for i in range(0, len(q), 50_000)])
     return (z.reshape(-1, 3).astype(int) @ [25, 5, 1]).reshape(-1, N, N)
 
@@ -168,6 +168,8 @@ def correr(t):
                ("partes", "parecido 2"): lambda: por_partes(Z, A, Zs, zq, B, 2), ("partes", "parecido 4"): lambda: por_partes(Z, A, Zs, zq, B, 4),
                ("partes", "red"): lambda: red_neuronal(Z, A, Zs, zq, B, True, t["semilla"]), ("completo", "red"): lambda: red_neuronal(Z, A, Zs, zq, B, False, t["semilla"])}
         for (que, regla), f in met.items():
+            if regla not in t.get("solo", regla):
+                continue
             ok = ojo.tipo[f()] == U[:, 1:-1, 1:-1]
             filas.append({"n": t["n"], "ruido": t["ruido"], "semilla": t["semilla"], "cajas": cajas, "clave": que, "regla": regla,
                           "tablero_ok": round(float(ok.all((1, 2)).mean()), 4), "casilla_ok": round(float(ok.mean()), 5), "simbolos": len(np.unique(Z)), "tipos": ojo.distintos})
