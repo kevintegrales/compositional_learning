@@ -1,11 +1,11 @@
 // Bitácora del modelo. Para actualizar la página basta cambiar este archivo.
 const DATOS = {
-  actualizado: "2026-12-27T17:19:00Z",
-  ahora: "Probamos ocho maneras nuevas de reconocer un estado repetido, antes de fijar el experimento definitivo.",
+  actualizado: "2026-12-27T20:20:00Z",
+  ahora: "Terminaron las pruebas de reglas nuevas. Toca elegir cuáles pasan al experimento definitivo.",
   pasos: [
     ["Pregunta", "listo", "Revisamos papers hasta encontrar qué falta por medir."],
     ["Diseño", "listo", "Una perilla decide cuándo dos estados son «el mismo»."],
-    ["Pilotos", "ahora", "Siete ideas corridas; ahora probamos otras."],
+    ["Pilotos", "ahora", "Nueve ideas corridas; falta elegir las finalistas."],
     ["Fijar el plan", "falta", "Dejar por escrito método, medidas y criterio."],
     ["Experimento", "falta", "Correr con semillas nuevas, sin cambiar nada."],
     ["Análisis", "falta", "Ver qué se sostiene y por qué."],
@@ -13,21 +13,23 @@ const DATOS = {
   ],
   // [nombre, estado, detalle]
   corridas: [
-    ["Idea 8 · seis formas nuevas de reconocer (A simple)", "corriendo", "Ajuste terminado. Corre la comparación final: 5 semillas nuevas en 8 situaciones."],
+    ["Idea 8 · seis formas nuevas de reconocer (A simple)", "terminada", "Primero quedó la siesta con el imán: 62 % de metas contra 52 % de «igual». La ventaja cambia mucho entre semillas y no alcanza para declararla ganadora."],
     ["Idea 9 · cuatro formas nuevas con azar (A complejo)", "terminada", "Las tres reglas que se ajustan solas superaron a «igual» y a la mejor tolerancia fija, en promedio. El imán falló."]
   ],
   nuevas: [
-    ["Tolerancia automática", "Mide cuánto tiembla el código y elige sola cuánta diferencia aceptar.", "en prueba"],
-    ["Casillas confiables", "Aprende qué casillas del código tiemblan y les da menos peso.", "en prueba"],
-    ["Imán", "Lleva cada código imaginado al recuerdo frecuente más cercano y después exige igualdad.", "en prueba"],
-    ["Mirar las consecuencias", "Dos códigos cercanos son el mismo si sus futuros coinciden.", "en prueba"],
-    ["Voto de tres", "Tres modelos predicen y decide el valor del medio.", "en prueba"],
-    ["Siesta", "Antes de planificar, el modelo practica con sus propias predicciones torcidas.", "en prueba"],
-    ["Siesta e imán juntos", "Combina las dos anteriores.", "en prueba"],
+    ["Tolerancia automática", "Mide cuánto tiembla el código y elige sola cuánta diferencia aceptar.", "sirve"],
+    ["Casillas confiables", "Aprende qué casillas del código tiemblan y les da menos peso.", "solo con azar"],
+    ["Imán", "Lleva cada código imaginado al recuerdo frecuente más cercano y después exige igualdad.", "solo sin azar"],
+    ["Mirar las consecuencias", "Dos códigos cercanos son el mismo si sus futuros coinciden.", "no ayudó"],
+    ["Voto de tres", "Tres modelos predicen y decide el valor del medio.", "no ayudó"],
+    ["Siesta", "Antes de planificar, el modelo practica con sus propias predicciones torcidas.", "igual que entrenar más"],
+    ["Siesta e imán juntos", "Practica con sus predicciones y luego lleva cada código al recuerdo cercano.", "solo sin azar"],
     ["Familias", "De noche agrupa los recuerdos que llevan a futuros parecidos. Solo para A complejo.", "sirve"]
   ],
   // [fecha, decisión, por qué, "vigente" | "cambiada" | "abierta"]
   decisiones: [
+    ["2026-12-27", "¿Qué reglas pasan al experimento definitivo?", "Ninguna gana con azar y sin azar. Proponemos igual, tolerar 1 corrigiendo la meta, la tolerancia automática y, solo sin azar, la siesta con el imán.", "abierta"],
+    ["2026-12-27", "¿Dejamos fuera el voto de tres y mirar las consecuencias?", "Lo proponemos: el voto no compensa correr tres modelos, y mirar las consecuencias quedó un poco por debajo de «igual».", "abierta"],
     ["2026-12-27", "Dejar por escrito cómo elegiremos la mejor idea, antes de correr", "Las reglas quedaron fijas tras el ajuste. Cada una se compara con «igual» y con la mejor tolerancia fija, que es la rival más dura.", "vigente"],
     ["2026-12-27", "Agregar controles para la siesta y el imán", "Así sabemos si ayuda soñar o solo entrenar más, y si el imán ayuda por reconocer estados o solo por corregir la meta.", "vigente"],
     ["2026-12-27", "Probar más formas de reconocer antes de fijar el plan", "Los pilotos mostraron que ni «igual» ni «parecido» gana siempre. Quizá una regla más lista gane en los dos casos.", "vigente"],
@@ -43,6 +45,7 @@ const DATOS = {
     ["2026-12-27", "¿Es nueva la idea del árbol con azar?", "Falta leer Stochastic MuZero, que es cercano.", "abierta"]
   ],
   resultados: [
+    { t: "Sin azar, el imán y la siesta van adelante, pero sin ventaja segura", n: "Metas alcanzadas, promedio de 8 situaciones, 5 semillas nuevas", b: [["igual", 52, "a"], ["parecido 1", 54, "n"], ["automática", 55, "g"], ["tolera 1 y meta", 57, "n"], ["imán", 60, "g"], ["siesta e imán", 62, "g"]] },
     { t: "Con azar, ajustar la regla supera a elegirla a mano", n: "Recompensa que se recupera frente a no reconocer nada, promedio de 4 niveles de ruido, 8 semillas nuevas", b: [["igual", 48, "a"], ["parecido 2", 59, "n"], ["automática", 63, "g"], ["casillas", 64, "g"], ["familias", 63, "g"]] },
     { t: "Reconocer es indispensable", n: "Metas alcanzadas en Llaves, modelo bien entrenado, 5 semillas", b: [["nada", 14, "g"], ["igual", 96, "a"], ["parecido 1", 96, "n"], ["parecido 4", 11, "n"]] },
     { t: "Con pocos datos conviene tolerar un poco", n: "Metas alcanzadas en Llaves, 6.000 transiciones, 3 semillas", b: [["igual", 67, "a"], ["parecido 1", 81, "n"], ["parecido 2", 79, "n"]] },

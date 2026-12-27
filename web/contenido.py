@@ -33,7 +33,7 @@ IDEAS = [
     {"n": 8, "t": "Mejores formas de reconocer", "v": "A simple", "e": "Comparación final", "j": None,
      "q": "¿Hay una regla más lista que «igual» y que cualquier tolerancia fija?",
      "h": "Imán, casillas confiables, siesta, voto y otras reglas compiten en ocho situaciones: pocos o muchos datos, dos mundos y más ruido.",
-     "x": "", "c": ""},
+     "x": "Primero quedó la siesta con el imán: 62 % de metas contra 52 % de «igual». No es una victoria clara, porque la diferencia cambia mucho entre semillas (10 ± 10 puntos). Los controles explican buena parte: tolerar una diferencia y corregir también la meta ya da 57 %, y entrenar más sin soñar rinde lo mismo que la siesta. El voto de tres no compensa su costo. Las casillas, primeras con azar, aquí quedaron últimas.", "c": ""},
     {"n": 9, "t": "Mejores formas de reconocer, con azar", "v": "A complejo", "e": "Comparación final", "j": None,
      "q": "Cuando hay azar y recompensa, ¿sirve que la regla se ajuste sola?",
      "h": "Las reglas nuevas compiten con cuatro niveles de temblor. La medida es la recompensa que se pierde frente a la mejor decisión posible.",
@@ -76,7 +76,7 @@ PASOS = {
     ],
     "pasos": [
         {"id": "idea8", "t": "Terminar la comparación de A simple", "d": "Faltan las últimas corridas de la idea 8. Con ella tendremos el orden final de las reglas nuevas.", "g": 1, "q": "Solo cómputo"},
-        {"id": "regla", "t": "Elegir las reglas finalistas", "d": "Quedarse con pocas: igual, la mejor tolerancia fija y una o dos reglas nuevas. Menos comparaciones hacen más confiable el resultado.", "g": 1, "q": "Una decisión nuestra"},
+        {"id": "regla", "t": "Elegir las reglas finalistas", "d": "Quedarse con pocas. Las candidatas son igual, tolerar 1 corrigiendo también la meta, la tolerancia automática y, solo sin azar, la siesta con el imán. Menos comparaciones hacen más confiable el resultado.", "g": 1, "q": "Una decisión nuestra"},
         {"id": "leer", "t": "Cerrar las lecturas pendientes", "d": "Leer Stochastic MuZero, que es cercano a la versión con azar, y completar la revisión humana de diez papers.", "g": 2, "q": "Lectura humana"},
         {"id": "plan", "t": "Fijar el plan definitivo", "d": "Dejar por escrito el método, la medida principal y el criterio para decidir, antes de ver un resultado nuevo.", "g": 1, "q": "Depende de las finalistas"},
         {"id": "simple", "t": "Correr A simple", "d": "10 semillas nuevas y 100 tareas por semilla. Primero en Llaves, donde cada error se puede contar, y después en Rompecabezas.", "g": 2, "q": "Horas de cómputo"},

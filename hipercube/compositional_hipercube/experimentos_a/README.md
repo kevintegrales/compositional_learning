@@ -22,6 +22,9 @@ El modelo se entrena una vez por semilla y se congela. Todas las reglas usan ese
 | `idea5_curiosidad.py` | Curiosidad que cuenta visitas | A complejo |
 | `idea6_libreta.py` | Valores soñados anotados en una libreta | A complejo |
 | `idea7_partes.py` | Igualdad por partes, con código ya dado | puente |
+| `idea8_reconocer.py` | Reglas nuevas para reconocer, sin azar | A simple |
+| `idea9_reconocer_azar.py` | Reglas nuevas para reconocer, con azar | A complejo |
+| `comparar.py` | Orden de las ideas 8 y 9 con intervalos; el criterio está en `PLAN_8_9.md` | – |
 | `resumen.py` | Junta las ideas 4, 5 y 6: cuánto gana «igual» según la estabilidad del código | – |
 | `figuras.py` | Dibuja los resultados para el documento, en español e inglés | – |
 

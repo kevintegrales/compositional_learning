@@ -22,3 +22,12 @@ A complejo, `111110 → 111111`: G variables categóricas con K clases, one-hot,
 7. **Igual por partes.** Con códigos grandes nunca coincide el estado completo, pero sí sus partes: comparar solo la vecindad de lo que cambia y reutilizar su efecto. Rama: composición, bibliotecas de programas, dinámicas locales. DreamCoder, CoDA. Puente entre A simple, A complejo y sueño-vigilia. `idea7_partes.py`
 
 Figuras de resultados: `figuras.py` crea `avance/21.12.26 - 27.12.26/ideas_a/figuras/res_ideaN_{es,en}.pdf` (12 cm x 5 cm) desde `resultados/ideaN*.csv`.
+
+## Ideas 8 y 9: reglas nuevas
+Reglas y criterio fijados antes de correr en `PLAN_8_9.md`; el orden sale de `python comparar.py`. Diferencias dentro de la misma semilla, intervalo t del 95 %.
+
+8. **Mejores formas de reconocer** (A simple, 5 semillas, 8 casos, % de metas). `siesta + iman 1` 62,0; `iman 1` 59,9; `parecido 1, meta 1` 57,4; `estudio` 56,9; `siesta` 56,8;
+   `automatica` 54,8; `parecido 1` 54,0; `igual` 51,7; `casillas` 48,3. La primera supera a `igual` por 10,4 ± 10,3: apenas excluye el cero, así que no se declara ganadora.
+   Frente a su control (`parecido 1, meta 1`) el imán gana 2,5 ± 6,6, y la siesta no se distingue de `estudio` (−0,1 ± 1,2). `idea8_reconocer.py`
+9. **Mejores formas de reconocer, con azar** (A complejo, 8 semillas, 4 niveles, recompensa perdida). `casillas` 0,518; `automatica` 0,530; `familias` 0,531; `parecido 2` 0,577; `igual` 0,739.
+   Las tres primeras superan a `igual` (por ejemplo, −0,210 ± 0,036 `automatica`) y poco a `parecido 2`. `idea9_reconocer_azar.py`
