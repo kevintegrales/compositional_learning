@@ -1,0 +1,6 @@
+{
+  // Publica solo la carpeta sitio/. Uso: npx wrangler deploy, desde web/
+  "name": "seis-piezas",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./sitio", "not_found_handling": "404-page" }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seis piezas</title><meta name="description" content="Bitácora de una investigación sobre qué cambia cuando un modelo discretiza lo que ve y cuándo dos estados son el mismo.">
+<link rel="icon" href="icono.svg" type="image/svg+xml"><link rel="stylesheet" href="css/web.css">
+<style>
+.port{position:relative;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,7fr);align-items:center;gap:24px;min-height:min(640px,calc(100vh - 64px));padding-block:32px;overflow:hidden}
+#cubo{width:100%;height:clamp(320px,56vw,660px);overflow:visible;display:block}#cubo line{stroke:var(--ink);stroke-width:1.1;opacity:.24}#cubo line.l{stroke:var(--ac);stroke-width:3.4;opacity:1;stroke-linecap:round}
+#cubo circle{fill:var(--campo);stroke:var(--ink);stroke-width:1.6}#cubo circle.u{fill:var(--ink)}
+.cap{margin-top:26px;position:relative}.cap a{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1.2fr);gap:4px 20px;align-items:baseline;padding:16px 0;text-decoration:none;position:relative}
+.cap a::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--ink);align-self:center;z-index:1}.cap a::after{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--ink)}
+.cap a:first-child::after{top:50%}.cap a:last-child::after{bottom:50%}.cap a:hover::before{background:var(--ac)}.cap b{font:700 clamp(22px,2.8vw,32px)/1.1 var(--t)}.cap a:hover b{text-decoration:underline}
+.tiempo{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px 24px}.tiempo li{border-top:6px solid var(--c);padding-top:12px}.tiempo b{display:block;font:700 19px/1.2 var(--t);margin:2px 0 6px}.tiempo span{font-size:15.5px;line-height:1.45;display:block}
+@media(max-width:900px){.port{grid-template-columns:minmax(0,1fr);padding-bottom:0}#cubo{height:min(92vw,460px)}}@media(max-width:600px){.cap a{grid-template-columns:22px minmax(0,1fr)}.cap a span{grid-column:2}}
+</style></head>
+<body data-p="index"><header class="barra"></header>
+<main>
+<section class="band campo port"><div><h1>¿Cuándo dos estados son el mismo?</h1>
+<p>Muchos modelos que imaginan el futuro convierten lo que ven en códigos. Esta investigación separa esa decisión en seis piezas, busca qué se ha probado con cada combinación y prueba una que casi nadie ha medido.</p>
+<p style="margin-top:22px"><a class="b lleno" href="pregunta.html">Empezar por la pregunta</a> <a class="b" href="proximos.html">Ver en qué vamos</a></p></div>
+<svg id="cubo" role="img" aria-label="El hipercubo: 64 combinaciones de seis piezas, unidas cuando cambia una sola"></svg></section>
+<section class="band"><h2>Lo que sabemos hasta ahora</h2><div class="cifras" id="cif"></div>
+<p>La identidad exacta, comprobar si dos cosas son iguales, es habitual en programas y en búsqueda. En modelos de mundo casi no se usa: 4 de 96 trabajos. Ahí está nuestra apuesta.</p></section>
+<section class="band claro"><h2>El hilo de la investigación</h2><div class="cap" id="cap"></div></section>
+<section class="band"><h2>Cómo hemos llegado hasta aquí</h2><p class="s">El color marca la etapa. Las fechas vienen del historial y los documentos del proyecto.</p><ol class="tiempo" id="t"></ol></section>
+</main><section id="sigue"></section><footer></footer>
+<script src="datos/resumen.js"></script><script src="datos/bitacora.js"></script><script src="js/comun.js"></script>
+<script>{
+$("#cif").innerHTML = [[num(RESUMEN.papers), "papers leídos en cinco etapas"], [RESUMEN.usadas + "<small>de 64</small>", "combinaciones usadas por alguien, con evidencia firme"], [RESUMEN.aristas + "<small>de 192</small>", "cambios de una sola pieza que alguien comparó bien"], ["9", "ideas probadas en mundos pequeños"]].map(c => `<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
+$("#cap").innerHTML = CAP.slice(1).map(c => `<a href="${c[0]}.html"><b>${c[1]}</b><span>${c[2]}</span></a>`).join("");
+$("#t").innerHTML = [["Agosto y septiembre", "Lecturas", "DreamCoder, espacios de programas, autoencoders variacionales y aprendizaje de conceptos.", 1], ["Octubre", "El capítulo", "Al escribir sobre discretizar aparece la idea de separar la decisión en seis piezas.", 1], ["Noviembre", "El primer mapa", "79 papers codificados por piezas, y 93 más de sueño-vigilia.", 3], ["9 de diciembre", "El informe", "«¿Ayuda realmente discretizar?». La respuesta: depende de la pieza, y casi nadie las separa.", 3],
+  ["26 de diciembre", "Ampliar la búsqueda", "Una búsqueda que se puede repetir: 291 lecturas nuevas y una segunda revisión.", 2], ["27 de diciembre", "La apuesta", "Búsqueda corta sobre la dirección A y siete ideas probadas en pequeño.", 4], ["Ahora", "Elegir la regla", DATOS.ahora, 5]].map(x => `<li style="--c:var(--p${x[3]})"><span class="s">${x[0]}</span><b>${x[1]}</b><span>${esc(x[2])}</span></li>`).join("");
+const L = new Set("000000-000001 000000-000100 000000-001000 000000-010000 000000-100000 000010-000011 000010-010010 001000-101000 100000-100010 100000-101000 100010-100011 100010-110010 101010-101110 101110-111110".split(" "));
+const U = new Set([...L].flatMap(x => x.split("-")).concat("001111 011100 011110 100001 100100 100111 101010 110011 110100 110110 111010 111011 111111 101110".split(" ")));
+const s = $("#cubo"), NS = "http://www.w3.org/2000/svg", V = [...Array(64).keys()].map(i => i.toString(2).padStart(6, "0")), el = t => s.appendChild(document.createElementNS(NS, t));
+const A = V.flatMap(u => [0, 1, 2, 3, 4, 5].filter(i => u[i] == "0").map(i => [u, u.slice(0, i) + "1" + u.slice(i + 1)])).sort((a, b) => L.has(a.join("-")) - L.has(b.join("-"))).map(([a, b]) => { const e = el("line"); if (L.has(a + "-" + b)) e.setAttribute("class", "l"); return [e, a, b] });
+const N = V.map(v => { const e = el("circle"); if (U.has(v)) e.setAttribute("class", "u"); return e });
+const dib = t => { const w = s.clientWidth, h = s.clientHeight, r = Math.min(w, h) * .27, P = {};
+  V.forEach((v, n) => { const q = [...v].map(c => +c * 2 - 1), z = [0, 0]; let f = 0;
+    for (let i = 0; i < 3; i++) { const a = .35 * i + t * (.1 + .045 * i), c = Math.cos(a), k = Math.sin(a), x = q[i] * c - q[i + 3] * k, y = q[i] * k + q[i + 3] * c, o = i * 1.047 + .3; z[0] += x * Math.cos(o) + y * .36 * Math.sin(o); z[1] += x * Math.sin(o) - y * .42 * Math.cos(o); f += y }
+    P[v] = [w / 2 + z[0] * r * .62, h / 2 + z[1] * r * .62]; N[n].setAttribute("cx", P[v][0]); N[n].setAttribute("cy", P[v][1]); N[n].setAttribute("r", (U.has(v) ? 7 : 5) + f * .8) });
+  for (const [e, a, b] of A) { e.setAttribute("x1", P[a][0]); e.setAttribute("y1", P[a][1]); e.setAttribute("x2", P[b][0]); e.setAttribute("y2", P[b][1]) } };
+dib(2); new ResizeObserver(() => dib(2)).observe(s);
+if (!quieto) { const g = m => { if (scrollY < innerHeight) dib(2 + m / 2600); requestAnimationFrame(g) }; requestAnimationFrame(g) }
+}</script></body></html>

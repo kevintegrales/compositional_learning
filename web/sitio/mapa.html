@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El mapa</title><meta name="description" content="Grafo interactivo de las 64 combinaciones, con una animación de cómo creció a medida que se sumaron papers.">
+<link rel="icon" href="icono.svg" type="image/svg+xml"><link rel="stylesheet" href="css/web.css">
+<style>
+.cab{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-block:clamp(26px,3vw,44px)}.cab .cifras{margin:0;gap:16px 34px}.cab .cifras b{font-size:clamp(34px,4vw,50px)}.cab .cifras span{font-size:14.5px;max-width:120px}
+.taller{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,370px);gap:32px;padding-top:22px;padding-left:max(16px,calc((100vw - 1420px)/2));padding-right:max(16px,calc((100vw - 1420px)/2));align-items:start}
+.ctrl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px}.ctrl .chips{margin:4px 0}.marco svg{display:block;width:100%;height:clamp(400px,calc(100vh - 350px),700px);touch-action:manipulation}
+.e{stroke:var(--line);stroke-width:1;fill:none}.e.d{stroke:var(--gris);stroke-width:1.6;stroke-dasharray:5 5}.e.l{stroke:var(--ac);stroke-linecap:round}.h{stroke:transparent;stroke-width:14;fill:none;cursor:pointer}
+.sel-e{stroke:var(--ink)!important;stroke-dasharray:none!important}.v{cursor:pointer}.v circle.k{fill:var(--bg);stroke:var(--gris);stroke-width:1.5}.v.u circle.k{fill:var(--ink);stroke:var(--ink)}.v.p circle.k{fill:var(--campo);stroke:var(--ink);stroke-dasharray:3 2.5}
+.v circle.a{fill:none;stroke:var(--c1);stroke-width:2.5}.v circle.x{fill:none;stroke:none}.v.s circle.x{stroke:var(--ac);stroke-width:4}.v.b circle.x{stroke:var(--c3);stroke-width:4}.v.du circle.k{fill:var(--bg);stroke:var(--gris);stroke-dasharray:1 3;stroke-width:2.4}.v.du.u circle.k{fill:var(--gris);stroke:var(--gris);stroke-dasharray:none}
+.v text{font:600 11px ui-monospace,Menlo,Consolas,monospace;fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}.v:not(.u):not(.p) text{fill:var(--soft)}.v text.n{font:700 13px Figtree,sans-serif;fill:var(--bg);stroke:none}
+.sinl .v:not(.s) text.t{display:none}.foco .v:not(.hl),.foco .e:not(.hl){opacity:.16}.pt{fill:var(--ac)}.fila{fill:var(--soft);font:500 13px Figtree,sans-serif}
+.crece{background:var(--claro);border-radius:22px;padding:18px 20px 14px;margin-top:10px}.cr{display:flex;gap:18px;align-items:center;min-height:62px}.cr p{margin:0;font-size:15.5px;line-height:1.4}.cr .b{flex:none}
+.curva{position:relative;margin-top:8px}.curva svg{width:100%;height:74px;display:block;overflow:visible}.curva input{display:block;margin-top:-6px}
+.hitos{display:flex;margin-top:4px}.hitos button{border:0;background:none;padding:6px 4px 6px 0;font-size:13.5px;line-height:1.2;text-align:left;cursor:pointer;min-height:44px;color:var(--soft)}.hitos button[aria-pressed=true]{color:var(--ink);font-weight:700}.hitos button:hover{text-decoration:underline}
+.fi{margin-top:16px}.fi summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}.fi summary::before{content:"+";font:700 22px var(--t);margin-right:10px}.fi[open] summary::before{content:"–"}.fil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.fil>*>*{width:100%}
+aside{position:sticky;top:80px;max-height:calc(100vh - 96px);overflow:auto;padding:4px 6px 10px 2px}aside h2{font-size:25px}aside h3{margin:22px 0 8px;font-size:18px}aside ul{list-style:none;padding:0;margin:0}aside li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.35}
+.sw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:10px 0}.sw button{aspect-ratio:1;border:2.5px solid var(--c);background:var(--bg);border-radius:12px;cursor:pointer;font:700 17px var(--t);min-height:44px}.sw button.on{background:var(--c);color:#1d0c24}
+.vec button{width:100%;display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:center;border:0;background:none;text-align:left;padding:4px 0;cursor:pointer;min-height:38px;font-size:15px}.vec button:hover{text-decoration:underline}.vec button>i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.do{display:grid;grid-template-columns:140px minmax(0,1fr) 28px;gap:4px 10px;font-size:14.5px;align-items:center}.do i{height:12px;border-radius:0 4px 4px 0;background:var(--c1);display:block}
+.co{border-top:1px solid var(--line);padding:14px 0}.co h4{line-height:1.25}.co dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;margin:10px 0;font-size:14.5px}.co dt{align-self:center}.co dd{margin:0;overflow-wrap:anywhere}.co dd b{font-size:15.5px}.co p{font-size:14.5px;margin:6px 0}
+@media(max-width:1080px){.taller{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}.fil{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.cab{grid-template-columns:minmax(0,1fr)}.marco svg{height:104vw}.cr{flex-direction:column;align-items:flex-start}.hitos button{font-size:0;padding:0}.hitos button::before{content:attr(data-n);font-size:14px}}
+</style></head>
+<body data-p="mapa"><header class="barra"></header>
+<main>
+<section class="band campo cab"><div><h1>El mapa de lo que se ha probado</h1><p>Cada punto es una combinación de las seis piezas. Cada línea cambia una sola. Toca un punto o una línea para ver los papers que hay detrás.</p></div>
+<div class="cifras" id="cif" aria-live="off"></div></section>
+<section class="band taller"><div class="zona">
+<div class="ctrl"><div class="chips" id="fo" role="group" aria-label="Forma del mapa"></div><div class="chips" id="co" role="group" aria-label="Color de las líneas"></div></div>
+<div class="marco"><svg id="g" role="group" aria-label="Mapa de combinaciones"></svg></div>
+<div class="ley" id="ley"></div>
+<div class="crece"><div class="cr"><button class="b lleno" id="ju">Ver cómo creció</button><p id="cap" aria-live="polite"></p></div>
+<div class="curva"><svg id="cv" aria-hidden="true"></svg><input type="range" id="ti" min="0" step="1" aria-label="Momento de la búsqueda"></div><div class="hitos" id="hi"></div></div>
+<details class="fi"><summary>Filtrar y buscar</summary><div class="fil"><label class="c">Papers<select id="fc"></select></label><label class="c">Dominio<select id="fd"></select></label><label class="c">Qué se discretiza<select id="fl"></select></label><label class="c">Buscar un paper<input id="fp" type="search" list="lp" placeholder="Título"><datalist id="lp"></datalist></label></div>
+<label class="v"><input type="checkbox" id="vd" checked>Mostrar comparaciones con dudas</label> <label class="v"><input type="checkbox" id="vn" checked>Mostrar líneas sin comparar</label> <label class="v"><input type="checkbox" id="vr">Marcar combinaciones de sentido dudoso</label> <button class="b" id="li">Quitar filtros</button></details></div>
+<aside id="pn" aria-live="polite"></aside></section>
+<section class="band claro"><h2>Qué se ve en el mapa</h2><div class="tres" style="margin-top:20px"><div><h3>Casi todo lo que tiene sentido ya se usó</h3><p>28 combinaciones tienen evidencia firme y otras 7 son provisionales. De las 29 restantes, 26 tienen un sentido dudoso.</p></div><div><h3>Lo que falta son comparaciones</h3><p>Solo 14 de 192 líneas tienen una comparación limpia, y nueve de ellas aparecieron con la ampliación.</p></div><div><h3>La búsqueda sobre A no agregó combinaciones</h3><p>Sus papers caen en puntos que ya conocíamos. Se marcan con un anillo aparte, porque se leyeron con otra pregunta.</p></div></div></section>
+</main><section id="sigue"></section><footer></footer>
+<script src="datos/resumen.js"></script><script src="datos/mapa.js"></script><script src="js/comun.js"></script>
+<script src="js/mapa.js"></script></body></html>

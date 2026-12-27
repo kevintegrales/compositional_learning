@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La pregunta</title><meta name="description" content="Las seis piezas que cambian cuando un modelo discretiza, y por qué hay que separarlas.">
+<link rel="icon" href="icono.svg" type="image/svg+xml"><link rel="stylesheet" href="css/web.css">
+<style>
+.pq{background:var(--sup);border-radius:28px;padding:clamp(22px,3vw,40px)}.cod-g .cod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cod-g .cod i{width:100%;height:auto;aspect-ratio:1;border-width:3px}.cod-g .cod i.on{animation:pop .3s}
+@keyframes pop{50%{transform:scale(1.07)}}#fr{font:600 20px/1.3 var(--t);margin:20px 0 0;min-height:2.6em}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.cmp>div{background:var(--sup);border-radius:22px;padding:20px}.cmp p{line-height:3.1}.cmp .cod{--l:clamp(16px,2.3vw,28px)!important}
+</style></head>
+<body data-p="pregunta"><header class="barra"></header>
+<main>
+<section class="band campo"><div class="dos"><div><h1>Discretizar son seis decisiones, no una</h1>
+<p>Un modelo de mundo resume lo que ve en un estado. Al «discretizarlo» lo reemplaza por un código, y suele decirse que eso ayuda. Pero con ese cambio se mueven seis cosas a la vez.</p><p>Si el resultado mejora, ¿cuál de las seis fue?</p></div>
+<div class="pq"><div class="cod-g" id="g"></div><p id="fr" aria-live="polite"></p></div></div></section>
+<section class="band"><h2>Prende y apaga las piezas</h2><p>Cada pieza es una pregunta de sí o no. Las seis respuestas, en orden, forman el código de un experimento. Hay 64 combinaciones posibles.</p>
+<div class="chips" id="ej"></div><div class="piezas" id="p"></div><div id="r" aria-live="polite" style="margin-top:22px"></div></section>
+<section class="band claro"><div class="dos"><div><h2>Una comparación limpia cambia una sola pieza</h2><p>Si dos versiones difieren solo en una pieza, la diferencia de resultado viene de ella. En el mapa, esas dos versiones son vecinas y las une una línea: hay 192 líneas posibles.</p><p>Si además cambia el tamaño, los datos o el algoritmo, ya no se sabe a qué atribuir la mejora.</p></div>
+<div class="cmp"><div><span class="eti f">Limpia</span><p>@@100010|38|5@@ <br>@@100011|38|5@@</p><small>Solo cambia la identidad.</small></div><div><span class="eti">No limpia</span><p>@@000000|38|-1@@<br>@@111110|38|-1@@</p><small>Cambian cinco piezas juntas.</small></div></div></div></section>
+<section class="band"><h2>Lo que respondió el informe de diciembre</h2><div class="tres" style="margin-top:22px"><div><h3>Casi nunca se separan</h3><p>De 192 cambios de una pieza, solo 5 tenían una comparación limpia en los primeros papers.</p></div><div><h3>Ayudan piezas que no obligan a discretizar</h3><p>La evidencia limpia favorece clasificar en vez de promediar, y conservar varios futuros posibles.</p></div><div><h3>Nadie había aislado la igualdad</h3><p>La sexta pieza, comprobar si dos estados son el mismo, no tenía ninguna comparación limpia. De ahí sale el resto del hilo.</p></div></div></section>
+</main><section id="sigue"></section><footer></footer>
+<script src="datos/resumen.js"></script><script src="datos/mapa.js"></script><script src="js/comun.js"></script>
+<script>{
+document.querySelectorAll("main p").forEach(e => { if (e.innerHTML.includes("@@")) e.innerHTML = e.innerHTML.replace(/@@(\d{6})\|(\d+)\|(-?\d)@@/g, (_, b, l, c) => cod(b, l, +c)) });
+let b = "111110"; const NV = { firme: ["Usada, con evidencia firme", "f"], firme_revisado: ["Usada, confirmada por un segundo revisor", "f"], provisional: ["Provisional", ""], sin_firme: ["No la encontramos sin dudas", ""] };
+$("#ej").innerHTML = [["000000", "Estado continuo"], ["100010", "A simple, sin reconocer"], ["100011", "A simple"], ["111110", "Modelo de mundo tipo Dreamer"], ["111111", "A complejo"]].map(e => `<button data-b="${e[0]}">${e[1]}</button>`).join("");
+$("#p").innerHTML = PZ.map((p, i) => `<button class="pza" style="--c:var(--p${i + 1})" data-i="${i}"><b>${i + 1}. ${p[0]}</b><span>${p[1]}</span><em></em></button>`).join("");
+const ver = () => { $("#g").innerHTML = cod(b); $("#fr").textContent = frase(b); $$(".pza").forEach((e, i) => { e.setAttribute("aria-pressed", b[i] == "1"); $("em", e).textContent = b[i] == "1" ? "Sí" : "No" }); $$("#ej button").forEach(e => e.setAttribute("aria-pressed", e.dataset.b == b));
+  const n = new Set(MAPA.X.filter(x => x[1] == b && x[3] == null && x[5] != "m" && x[5] != "a").map(x => MAPA.P[x[0]].m ?? x[0])).size, v = MAPA.V[b];
+  $("#r").innerHTML = `<h3><code>${b}</code></h3><p>${n ? `La vimos en ${num(n)} ${n == 1 ? "trabajo" : "trabajos"}.` : "No la vimos en ningún trabajo."} <span class="eti ${NV[v.n][1]}">${NV[v.n][0]}</span>${v.d ? ' <span class="eti">Sentido dudoso según la rúbrica</span>' : ""}</p><p><a href="mapa.html#${b}">Buscarla en el mapa</a></p>` };
+$("#p").onclick = e => { const k = e.target.closest(".pza"); if (k) { const i = +k.dataset.i; b = b.slice(0, i) + (1 - b[i]) + b.slice(i + 1); ver() } }; $("#ej").onclick = e => { if (e.target.dataset.b) { b = e.target.dataset.b; ver() } }; ver();
+}</script></body></html>

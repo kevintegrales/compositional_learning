@@ -19,6 +19,7 @@ entrena con datos generados internamente. El semestre avanzó en tres etapas:
 | El entregable final | [`semestre_2026_2/informe/`](semestre_2026_2/informe/): `informe.pdf` y las fuentes LaTeX. Las dos versiones entregadas están en [`semestre_2026_2/informe/Entrega/`](semestre_2026_2/informe/Entrega/). |
 | Los datos y el código que respaldan cada cifra del informe | La carpeta [`hipercube/compositional_hipercube/`](hipercube/compositional_hipercube/). Su [README](hipercube/compositional_hipercube/README.md) tiene una tabla que liga cada cifra del informe con el archivo y el script que la producen. |
 | El marco conceptual detrás del informe | El apunte [`semestre_2026_2/notas/main.pdf`](semestre_2026_2/notas/main.pdf), en especial el capítulo de discretización (`chapters/ch_discretizacion.typ`) y el de sueño-vigilia (`ch_sueno_vigilia.typ`). |
+| Una vista general de toda la investigación, por capítulos | La web en [`web/`](web/README.md). Se abre con `web/sitio/index.html`. |
 | El avance semana a semana | Los reportes semanales en `semestre_2026_2/Week N/Report/` (PDF compilado y fuente Typst). |
 | Los encargos de investigación de noviembre | En `semestre_2026_2/Week 12/`: `tarea1_hipercubo.pdf` (origen del hipercubo) y `tarea2_arbol.pdf`. |
 
@@ -68,6 +69,7 @@ Las figuras se regeneran desde `semestre_2026_2/informe/` con
 | Carpeta | Contenido |
 |---|---|
 | `semestre_2026_2/` | Todo el trabajo del semestre: semanas, apunte, presentación e informe final. |
+| `web/` | La web estática con el recorrido de la investigación, el mapa interactivo y los resultados de las ideas. |
 | `hipercube/` | El hipercubo del paquete: datos, código, grafos y documentos derivados. |
 | `Additional/`, `Books/` | Material de apoyo: apuntes, planes y libros de referencia. |
 
