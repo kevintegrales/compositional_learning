@@ -109,7 +109,7 @@
   \IfFileExists{resultados/idea#1_\idioma.tex}{%
     \begin{cajaresultado}
       {\sffamily\bfseries\color{idc}\nmResultado}\par
-      \IfFileExists{figuras/res_idea#1_\idioma.pdf}{\begin{center}\includegraphics[width=\linewidth]{figuras/res_idea#1_\idioma.pdf}\end{center}}{}
+      \IfFileExists{figuras/res_idea#1_\idioma.pdf}{{\centering\includegraphics[width=\linewidth]{figuras/res_idea#1_\idioma.pdf}\par}}{}
       \input{resultados/idea#1_\idioma.tex}
     \end{cajaresultado}}{}}
 

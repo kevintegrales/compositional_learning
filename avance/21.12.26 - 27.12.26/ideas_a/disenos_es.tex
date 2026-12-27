@@ -1,19 +1,19 @@
 % disenos_es.tex — comparación de ideas y diseños propuestos. Ajustar cuando estén los resultados del piloto.
 \section{Cómo se comparan las ideas}
-Esta tabla es un juicio nuestro, hecho antes de tener resultados definitivos. No es una medición.
+Novedad, costo y riesgo son un juicio nuestro, hecho antes de los pilotos; no son una medición. La última columna resume lo que salió en pequeño.
 
 {\small\sffamily
 \newcommand{\pt}[2]{\textcolor{#2}{\foreach \k in {1,...,3}{\ifnum\k>#1 $\circ$\else$\bullet$\fi}}}
 \begin{tabularx}{\linewidth}{@{}>{\bfseries}cl>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}X@{}}
 \toprule
-& \textbf{Idea} & \textbf{Novedad} & \textbf{Costo} & \textbf{Riesgo} & \textbf{Por qué}\\\midrule
-\textcolor{id1}{1} & No volver sobre los pasos & \pt{2}{id1} & \pt{1}{id1} & \pt{1}{id1} & Hay dos referencias directas. Falta la comparación dentro de un mismo modelo.\\
-\textcolor{id2}{2} & ¿Ya llegué? & \pt{2}{id2} & \pt{1}{id2} & \pt{1}{id2} & Sale gratis con la idea 1. STRIPS-WM casi lo hizo.\\
-\textcolor{id3}{3} & Coser recuerdos & \pt{2}{id3} & \pt{2}{id3} & \pt{2}{id3} & Filtrar sueños por identidad es lo menos visto. Depende de cuánto alucine el modelo.\\
-\textcolor{id4}{4} & Árbol con azar & \pt{3}{id4} & \pt{2}{id4} & \pt{2}{id4} & Es donde la pieza 6 hace más falta y no hallamos la comparación en control.\\
-\textcolor{id5}{5} & Curiosidad & \pt{2}{id5} & \pt{2}{id5} & \pt{2}{id5} & Área muy estudiada. Lo nuevo es contar sobre estados predichos.\\
-\textcolor{id6}{6} & Libreta del sueño & \pt{3}{id6} & \pt{2}{id6} & \pt{2}{id6} & Une control y sueño-vigilia. Debe ganarle a un crítico neuronal.\\
-\textcolor{id7}{7} & Igual por partes & \pt{3}{id7} & \pt{3}{id7} & \pt{3}{id7} & Es la más ambiciosa y la que ataca el problema de los códigos grandes.\\
+& \textbf{Idea} & \textbf{Novedad} & \textbf{Costo} & \textbf{Riesgo} & \textbf{Qué mostró el piloto}\\\midrule
+\textcolor{id1}{1} & No volver sobre los pasos & \pt{2}{id1} & \pt{1}{id1} & \pt{1}{id1} & Reconocer multiplicó el éxito. \igual\ y una tolerancia pequeña empataron.\\
+\textcolor{id2}{2} & ¿Ya llegué? & \pt{2}{id2} & \pt{1}{id2} & \pt{1}{id2} & Tolerar 1 en la meta ayudó apenas; tolerar 4 la arruinó.\\
+\textcolor{id3}{3} & Coser recuerdos & \pt{2}{id3} & \pt{2}{id3} & \pt{2}{id3} & Dormir casi duplicó las metas alcanzadas con 800 paseos.\\
+\textcolor{id4}{4} & Árbol con azar & \pt{3}{id4} & \pt{2}{id4} & \pt{2}{id4} & La mejor regla cambió con el temblor. El árbol clásico no la distinguió.\\
+\textcolor{id5}{5} & Curiosidad & \pt{2}{id5} & \pt{2}{id5} & \pt{2}{id5} & El mismo patrón que la idea 4, con los intervalos más nítidos.\\
+\textcolor{id6}{6} & Libreta del sueño & \pt{3}{id6} & \pt{2}{id6} & \pt{2}{id6} & Con código estable aprendió antes que una red; después la red la alcanzó.\\
+\textcolor{id7}{7} & Igual por partes & \pt{3}{id7} & \pt{3}{id7} & \pt{3}{id7} & Mirar por partes ayudó, pero una red que hace lo mismo generalizó mejor.\\
 \bottomrule
 \end{tabularx}}
 
