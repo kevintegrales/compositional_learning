@@ -127,8 +127,8 @@ La vía de citas ampliaba sobre todo lo que ya conocíamos, así que agregamos 1
 
 ## Qué falta
 1. **Tu revisión de 10 papers** en `revision_10_papers.md`: 7 son casos en que Sonnet y Opus no coincidieron.
-2. **Elegir una dirección** entre las opciones de `resultados_y_opciones.md`. Solo para esa arista se buscaría a fondo, incluidos los
-   guardados y los que no tienen texto.
+2. **Una última búsqueda, solo sobre la dirección elegida** (opción A de `resultados_y_opciones.md`: primero `100010 → 100011`, después
+   `111110 → 111111`), incluidos los guardados y los que no tienen texto. La búsqueda amplia está cerrada.
 3. **Fijar los criterios dudosos** de la rúbrica, que son parte de la tarea 2.
 
 ## Dónde está todo

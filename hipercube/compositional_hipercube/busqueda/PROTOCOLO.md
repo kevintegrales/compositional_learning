@@ -171,3 +171,6 @@ Claude, así que pueden compartir errores.
   (`contextos/instrucciones.md`); coincidieron en el 95 % (kappa 0,94). Los desacuerdos cuentan en ambos contextos.
 - No se calculó la información nueva por nivel (sección 5): la búsqueda se detuvo por decisión práctica, no por saturación.
 - Reproducir: `evaluar_lectura.py`, `mapa_ampliado.py`, `cruce_contextos.py`, `a_pdf.py`.
+
+**Dirección elegida por el usuario (27-12-2026).** Identidad exacta en modelos de mundo y control: primero `100010 → 100011`, después
+`111110 → 111111`. La búsqueda amplia queda cerrada; falta el paso 8, solo para esas dos aristas.

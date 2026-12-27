@@ -74,6 +74,8 @@ Solo las 29 comparaciones limpias nuevas. «Gana» se refiere a la métrica de c
 
 ## Opciones para avanzar
 
+**Decisión (27 de diciembre):** opción A. Primero la versión simple, `100010 → 100011`; después la completa, `111110 → 111111`.
+
 ### A. Identidad exacta en un modelo de mundo (recomendada)
 - **Combinación y contexto:** `111110 → 111111` en control. `100010 → 100011` es la versión más simple, sin muestreo ni entropía cruzada.
 - **Qué se haría:** partir de un modelo de mundo con latente discreto y agregar una operación que use la igualdad, como reutilizar un estado
@@ -91,8 +93,9 @@ Solo las 29 comparaciones limpias nuevas. «Gana» se refiere a la métrica de c
 - **Riesgo:** aporta más una explicación que un modelo nuevo, y es la opción con más trabajo previo.
 
 ### C. Construir una combinación que no encontramos
-- **`101100`** (compacto, entropía cruzada, varias alternativas, **sin redondear**): la mejor de las tres. Dos papers quedan a un bit dudoso
-  (2010.08713 y 2211.15089).
+- **`101100`** (compacto, entropía cruzada, varias alternativas, **sin redondear**): es más difícil de lo que parece. Pasar el promedio de los
+  códigos lleva a `101000`, que ya se usa; pasar todas las probabilidades lleva a `111100`, que es dudosa. Habría que sortear un valor
+  continuo. Dos papers quedan a un bit dudoso (2010.08713 y 2211.15089).
 - **`101111`:** Memoised Wake-Sleep probablemente ya la usa. **`110111`:** WorldCoder probablemente ya la usa.
 - **Riesgo:** que nadie la use no significa que sirva. Sin una razón previa para que funcione, es una apuesta.
 
