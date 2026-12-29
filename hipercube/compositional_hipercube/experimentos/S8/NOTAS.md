@@ -2,7 +2,7 @@
 
 ## Resultado
 El hueco no era como lo contamos. Al dormir: `100010` 1 trabajo firme (SIESTA), `100011` 0, con 9 dudosos (entre ellos DeepCubeAI), `111111` 0, con 5 dudosos. De 6 a 9
-combinaciones claras. Si K = 2 cuenta como capacidad limitada: `100010` 15, `100011` 1 (DeepCubeAI) y 10 combinaciones. La duda está en `consulta:` del apunte. No se encontró una comparación igual/parecido durante el sueño que cambie solo esa regla.
+combinaciones claras. Si K = 2 cuenta como capacidad limitada: `100010` 15, `100011` 1 (DeepCubeAI) y 10 combinaciones. Decidido: no cuenta (ver abajo). No se encontró una comparación igual/parecido durante el sueño que cambie solo esa regla.
 
 ## Cómo repetirlo
 `1_textos.py` → `1b_deepcubeai.sh` → `2_filtro.py` → `2b_filtro_ampliado.py` → `4_titulos.py` → `5_clasificar.py` → `6_segundo_lector.py` → (lectura) → `7_tabla.py` → `8_figura.py`.
@@ -16,7 +16,8 @@ Los textos no se suben. Las respuestas a mano están en `5_clasificar.py` (prime
 
 ## Decisiones y su motivo
 - Repaso exacto de una tabla hecha con pasos reales = `frontera`. Está en el plan; si se contara como sueño, VaST sería el caso más fuerte de igualdad sobre estados aprendidos.
-- K = 2 queda dudoso, como dice la rúbrica de sueño. Se informan las dos lecturas porque la rúbrica general admite la otra.
+- **Decisión del autor, 29-12-2026: K = 2 no cuenta como «capacidad limitada»**, salvo que el paper use el número de unidades para limitar información. Sigue la regla de latentes
+  Bernoulli de `rubrica_sv.md`. Quedan 9 combinaciones, `100010` con 1 trabajo y `100011` con 0. La otra lectura (15, 1 y 10) se muestra solo como aclaración. Vale para otras ideas.
 - Cuatro dudosos de los 101 se sacaron de las cuentas de dudosos: la acción de hafner2020dreamerv1 y sekar2020plan2explore, y el estado de meo2025gitstorm y
   nijjer2026dreamrehearsal. Son variantes de Dreamer o acciones, con muestreo y sin igualdad. Lo decidió un solo lector; no toca los conteos firmes.
 
