@@ -11,12 +11,12 @@
 <text x="555" y="104" text-anchor="middle" fill="#444">17</text>
 <text x="16" y="148" font-family="monospace" fill="#111">100011</text><text x="84" y="148" fill="#444">A simple + igualdad</text>
 <rect x="296" y="127" width="68" height="31" rx="6" fill="#fff" stroke="#999" stroke-dasharray="4 3"/><text x="330" y="148" text-anchor="middle" fill="#444">0</text>
-<rect x="396" y="127" width="68" height="31" rx="6" fill="#2a78d6" stroke="#2a78d6"/><text x="430" y="148" text-anchor="middle" fill="#fff">1*</text>
-<text x="555" y="148" text-anchor="middle" fill="#444">6</text>
+<rect x="396" y="127" width="68" height="31" rx="6" fill="#fff" stroke="#999" stroke-dasharray="4 3"/><text x="430" y="148" text-anchor="middle" fill="#444">0</text>
+<text x="555" y="148" text-anchor="middle" fill="#444">9</text>
 <text x="16" y="192" font-family="monospace" fill="#111">111111</text><text x="84" y="192" fill="#444">A complejo + igualdad</text>
 <rect x="296" y="171" width="68" height="31" rx="6" fill="#fff" stroke="#999" stroke-dasharray="4 3"/><text x="330" y="192" text-anchor="middle" fill="#444">0</text>
 <rect x="396" y="171" width="68" height="31" rx="6" fill="#fff" stroke="#999" stroke-dasharray="4 3"/><text x="430" y="192" text-anchor="middle" fill="#444">0</text>
-<text x="555" y="192" text-anchor="middle" fill="#444">4</text>
+<text x="555" y="192" text-anchor="middle" fill="#444">5</text>
 <text x="16" y="236" font-family="monospace" fill="#111">101110</text><text x="84" y="236" fill="#444">códigos vecinos y al azar</text>
 <rect x="296" y="215" width="68" height="31" rx="6" fill="#fff" stroke="#999" stroke-dasharray="4 3"/><text x="330" y="236" text-anchor="middle" fill="#444">0</text>
 <rect x="396" y="215" width="68" height="31" rx="6" fill="#2a78d6" stroke="#2a78d6"/><text x="430" y="236" text-anchor="middle" fill="#fff">1</text>
@@ -25,4 +25,4 @@
 <rect x="296" y="259" width="68" height="31" rx="6" fill="#fff" stroke="#999" stroke-dasharray="4 3"/><text x="330" y="280" text-anchor="middle" fill="#444">0</text>
 <rect x="396" y="259" width="68" height="31" rx="6" fill="#2a78d6" stroke="#2a78d6"/><text x="430" y="280" text-anchor="middle" fill="#fff">1</text>
 <text x="555" y="280" text-anchor="middle" fill="#444">4</text>
-<text x="16" y="318" font-size="12" fill="#555">Trabajos que usan cada combinación mientras duermen. * Sin segunda lectura: DeepCubeAI.</text></svg>
+<text x="16" y="318" font-size="12" fill="#555">Trabajos que usan cada combinación mientras duermen.</text></svg>

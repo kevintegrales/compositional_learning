@@ -33,8 +33,9 @@ base = {r["bits"]: r for r in leer(H / "sueno_vigilia/cruce/sueno_por_combinacio
 comp = lambda b, v: all(x in ("?", y) for x, y in zip(b, v))
 # Dudosos de los 101 que se resuelven leyendo su propia ficha: no pueden ser esa combinación.
 FUERA = {("hafner2020dreamerv1", "accion"), ("sekar2020plan2explore", "accion"), ("meo2025gitstorm", "estado"), ("nijjer2026dreamrehearsal", "estado")}
-K2 = "agliari2019dreamrig agliari2023unlearn bazhenov2026src benedetti2022unlearn golden2022sleep gonzalez2020sleep krishnan2019sleep krishnan2024unsup kubo2025eqprop marinari2026dreaming singh2022cls sleephomeo2026 tadros2022src 2011.14960 2601.17523 2003.11859".split()
+K2 = "agliari2019dreamrig agliari2023unlearn bazhenov2026src benedetti2022unlearn golden2022sleep gonzalez2020sleep krishnan2019sleep krishnan2024unsup kubo2025eqprop sleephomeo2026 tadros2022src 2011.14960 2601.17523 2003.11859".split()
 viejos = defaultdict(set)
+firme_estricto = defaultdict(set)  # los 101 sin los de nivel «frontera», para medirlos como a los nuevos
 vig = defaultdict(set)
 for p in sorted((H / "sueno_vigilia/extraccion").glob("*.json")):
     j = json.loads(p.read_text(encoding="utf-8"))
@@ -43,6 +44,8 @@ for p in sorted((H / "sueno_vigilia/extraccion").glob("*.json")):
             if comp(c["bits"], v):
                 if c.get("fase") in ("sueño", "ambas") and "?" in c["bits"] and (j["paper_id"], c["locus"]) not in FUERA:
                     viejos[v].add(j["paper_id"])
+                if c.get("fase") in ("sueño", "ambas") and "?" not in c["bits"] and j["nivel"] != "frontera":
+                    firme_estricto[v].add(j["paper_id"])
                 if c.get("fase") == "vigilia" and "?" not in c["bits"]:
                     vig[v].add(j["paper_id"])
 T = []
@@ -63,9 +66,9 @@ for v, b in base.items():
         elif e in ("frontera", "duda"):
             n["quiza"].add(c["clave"])
     q = (viejos[v] - fi) | (n["quiza"] - n["nuevo"] - n["sin2"])
-    T.append({"bits": v, "en_todo_el_mapa": b["trabajos_en_todo_el_mapa"], "durmiendo_101": len(fi), "durmiendo_nuevos": len(n["nuevo"]), "nuevo_sin_segunda_lectura": len(n["sin2"]),
+    T.append({"bits": v, "en_todo_el_mapa": b["trabajos_en_todo_el_mapa"], "durmiendo_101": len(fi), "durmiendo_101_sin_frontera": len(firme_estricto[v]), "durmiendo_nuevos": len(n["nuevo"]), "nuevo_sin_segunda_lectura": len(n["sin2"]),
               "dudosos_o_frontera": len(q), "de_ellos_solo_por_K2": len(q & set(K2)) if comp("?00010", v) else 0, "solo_despiertos": len(vig[v] | n["vigilia"]),
-              "nuevos": ";".join(sorted(n["nuevo"] | n["sin2"])), "dudosos": ";".join(sorted(q))})
+              "nuevos": ";".join(sorted(n["nuevo"] | n["sin2"])), "que_representa": ";".join(sorted({c["locus"] for c in C if c["bits"] == v and c["fase"] != "vigilia" and c["clave"] in n["nuevo"] | n["sin2"]})), "dudosos": ";".join(sorted(q))})
 escribir(D / "resultados/tabla_fase.csv", T)
 ig = [{"clave": k, "sueno": final.get(k, "sí (101)"), "estados": r["estados"], "igualdad": r["igualdad"], "cita": r["cita_igualdad"]} for k, r in L2.items() if r["igualdad"] in ("exacta", "aproximada")]
 ig += [{"clave": "s2_0367b1f4541e", "sueno": "sí", "estados": "aprendidos", "igualdad": "exacta", "cita": "During training and search, two latent states are considered equal if 100% of the bits in the latent state are equal (ficha previa, sección 5; no reabierto)"}]
@@ -79,6 +82,11 @@ o.append(f"Acuerdo entre lectores: {len(comunes) - len(des)} de {len(comunes)}; 
 o.append(f"Combinaciones usadas durmiendo: antes {sum(t['durmiendo_101'] > 0 for t in T)} de 24; ahora {sum(t['durmiendo_101'] + t['durmiendo_nuevos'] > 0 for t in T)}, y {sum(t['durmiendo_101'] + t['durmiendo_nuevos'] + t['nuevo_sin_segunda_lectura'] > 0 for t in T)} contando lo que no tuvo segunda lectura")
 for t in T:
     o.append("  " + " | ".join(str(t[c]) for c in ("bits", "en_todo_el_mapa", "durmiendo_101", "durmiendo_nuevos", "nuevo_sin_segunda_lectura", "dudosos_o_frontera", "de_ellos_solo_por_K2", "nuevos")))
+o.append(f"Con el criterio de los nuevos en los 101 (sin frontera): {sum(t['durmiendo_101_sin_frontera'] > 0 for t in T)} de 24 antes; {sum(t['durmiendo_101_sin_frontera'] + t['durmiendo_nuevos'] > 0 for t in T)} ahora. Cambian: " + ", ".join(f"{t['bits']} {t['durmiendo_101']}→{t['durmiendo_101_sin_frontera']}" for t in T if t["durmiendo_101"] != t["durmiendo_101_sin_frontera"]))
+fr = {c["bits"] for c in C if final[c["clave"]] == "frontera" and c["fase"] != "vigilia" and c["bits"] and "?" not in c["bits"]} & set(base)
+o.append(f"Con el criterio de los 101 en los nuevos (frontera cuenta), estas claras sumarían: {sorted(fr)}")
+sb = sorted({c["clave"] for c in C if not c["bits"] and final[c["clave"]] in ("sí", "frontera", "duda")})
+o.append("Sueñan o están en la frontera, pero sin piezas asignadas, así que NO entran en la tabla: " + ", ".join(f"{k} ({final[k]})" for k in sb))
 for v in ("100010", "100011", "111111"):
     o.append(f"{v} dudosos: " + next(t["dudosos"] for t in T if t["bits"] == v))
 (D / "resultados/resumen.txt").write_text("\n".join(o) + "\n", encoding="utf-8")

@@ -13,5 +13,5 @@ for i, (b, n) in enumerate(F):
     for x, v, m in ((330, a, ""), (430, h + s, "*" if s else "")):
         o.append(f'<rect x="{x-34}" y="{y-21}" width="68" height="31" rx="6" fill="{"#2a78d6" if v else "#fff"}" stroke="{"#2a78d6" if v else "#999"}"{"" if v else " stroke-dasharray=\"4 3\""}/><text x="{x}" y="{y}" text-anchor="middle" fill="{"#fff" if v else "#444"}">{v}{m}</text>')
     o.append(f'<text x="555" y="{y}" text-anchor="middle" fill="#444">{t["dudosos_o_frontera"]}</text>')
-o.append('<text x="16" y="318" font-size="12" fill="#555">Trabajos que usan cada combinación mientras duermen. * Sin segunda lectura: DeepCubeAI.</text></svg>')
+o.append('<text x="16" y="318" font-size="12" fill="#555">Trabajos que usan cada combinación mientras duermen.</text></svg>')
 (D.parents[3] / "web/sitio/figuras/S8_antes_ahora.svg").write_text("\n".join(o), encoding="utf-8")

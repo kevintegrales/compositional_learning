@@ -1,8 +1,8 @@
 # S8 · Notas
 
 ## Resultado
-El hueco no era como lo contamos. Al dormir: `100010` 1 trabajo firme (SIESTA), `100011` 1 sin segunda lectura (DeepCubeAI), `111111` 0. Con la lectura amplia de K = 2,
-`100010` sube a 17. No se encontró una comparación igual/parecido durante el sueño que cambie solo esa regla.
+El hueco no era como lo contamos. Al dormir: `100010` 1 trabajo firme (SIESTA), `100011` 0, con 9 dudosos (entre ellos DeepCubeAI), `111111` 0, con 5 dudosos. De 6 a 9
+combinaciones claras. Con la lectura amplia de K = 2, `100010` sube a 15. No se encontró una comparación igual/parecido durante el sueño que cambie solo esa regla.
 
 ## Cómo repetirlo
 `1_textos.py` → `2_filtro.py` → `2b_filtro_ampliado.py` → `4_titulos.py` → `5_clasificar.py` → `6_segundo_lector.py` → (lectura) → `7_tabla.py` → `8_figura.py`.
@@ -20,13 +20,25 @@ Los textos no se suben. Las respuestas a mano están en `5_clasificar.py` (prime
 - Cuatro dudosos de los 101 se sacaron de las cuentas de dudosos: la acción de hafner2020dreamerv1 y sekar2020plan2explore, y el estado de meo2025gitstorm y
   nijjer2026dreamrehearsal. Son variantes de Dreamer o acciones, con muestreo y sin igualdad. Lo decidió un solo lector; no toca los conteos firmes.
 
+- **Bits de dirección A.** Hay dos lecturas previas, `fichas_*.jsonl` y `revision.jsonl`, que a veces no coinciden. La primera versión usó la segunda sin decirlo. Ahora, donde
+  no coinciden se pone `?`. Afecta a DeepCubeAI, RAMP, IE-Dyna, 1705.00154 y 1903.11277; en 2610.25600 no cambia nada (ya tenía `?`). Ninguna casilla firme cambia, salvo `100011`.
+
+## Correcciones tras la revisión escéptica
+- `100011`: de 1 a 0 firmes; total de 10 a 9. Dudosos: `100011` de 6 a 9, `111111` de 4 a 5.
+- La revisión contó 7 dudosos en `100011` porque usó solo `fichas_*.jsonl`; al unir ambas lecturas entran también los dos de Latplan.
+- Los dudosos por K = 2 son 14, no 16: `singh2022cls` y `marinari2026dreaming` tienen además otra pieza dudosa.
+- Se declaran 8 trabajos sin piezas (5 sueñan, 3 frontera) y la diferencia de criterio entre los 101 y los nuevos.
+- IRIS (2407.19532) sigue en duda y los tres de Dreamer en `sí` porque en IRIS los lectores no coincidieron y en los otros sí. Quitar los tres deja las mismas 9 combinaciones.
+- Se guardó el encargo del segundo lector en `datos/lector2_encargo.md`.
+
 ## Para otras ideas
+- **PTSA (2310.06513) es el antecedente más cercano a «igual contra parecido»** (tabla 2). Compara valores dentro de una búsqueda, no códigos dormido. Deben citarlo 91, S9, A19 y A20.
 - **`02_sueno_vigilia.md` (línea 41) necesita corrección.** Dice que ninguno iguala, dormido, estados aprendidos. DeepCubeAI lo hace según nuestra propia ficha
-  (`experimentos_a/fichas_papers/s2_0367b1f4541e.md`). También cambian sus conteos: de 6 a 9 combinaciones (10 con DeepCubeAI). No lo edité.
+  (`experimentos_a/fichas_papers/s2_0367b1f4541e.md`). También cambian sus conteos: de 6 a 9 combinaciones. Falta reabrir el paper. No lo edité.
 - **91 y S9:** la novedad es la comparación, no el uso de la igualdad al dormir.
 - **A20 y A6:** VaST (1802.04325) es casi la libreta: códigos binarios aprendidos y valores en tabla. Usa el promedio de vecinos solo en pares no vistos. DAC-MDP (2010.08891)
   hace lo contrario: une por vecinos cercanos. Entre los dos está nuestra comparación, sin que nadie la haga dentro de un mismo sistema.
 - **A19:** RAMP (2502.13006) acorta caminos con el modelo aprendido y se los enseña al agente. GoBI (2308.13661) guarda huellas exactas de estados predichos. Latplan
   descarta de lo inventado lo ya conocido por igualdad exacta. MIRAGE, por su resumen, une zonas separadas del grafo con caminos imaginados: hay que abrirlo.
 - **A3, A8:** 2502.01591 crea un código nuevo solo si el vecino más cercano está demasiado lejos: tolerancia fija, por parche de imagen, en un agente que sueña.
-- **2306.17204, 2206.04384 y 2310.06513** unen estados por parecido sin sueño claro; sirven de antecedentes de la tolerancia.
+- **2306.17204 y 2206.04384** unen estados por parecido sin sueño claro; sirven de antecedentes de la tolerancia.

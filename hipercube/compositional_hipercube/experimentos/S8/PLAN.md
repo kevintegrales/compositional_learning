@@ -75,4 +75,6 @@ Ninguno se hizo para obtener un resultado; el criterio de la tabla no cambió de
 5. **Segundo lector:** se agregaron 5 dudosos de los 101 y se le preguntó también si, dormido, el sistema iguala estados.
 6. **Bits de los papers nuevos.** Los puso un solo lector. El segundo confirmó el sueño, no los bits.
 7. **DeepCubeAI** no tiene texto en la copia de arXiv y su sitio está bloqueado. Se usa la cita de nuestra ficha y se cuenta aparte.
-8. **Conteo de búsqueda.** De los resultados y títulos se bajaron 33 papers. Quedaron fuera por no poder abrirlos MIRAGE y Steckelmacher y Nowé (2024).
+8. **Bits de dirección A.** El plan decía no volver a decidirlos, pero hay dos lecturas previas que a veces difieren. La primera versión usó una sin avisar; tras la
+   revisión escéptica, donde difieren queda `?`.
+9. **Conteo de búsqueda.** De los resultados y títulos se bajaron 33 papers. Quedaron fuera por no poder abrirlos MIRAGE y Steckelmacher y Nowé (2024).
