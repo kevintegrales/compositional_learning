@@ -1,4 +1,4 @@
-"""S9, mitad 1: tres perillas en el mapa (día, noche, decidir).   python tres_mapa.py piloto | control
+"""S9, mitad 1: tres perillas en el mapa (día, noche, decidir).   python tres_mapa.py piloto | control | ancho
 
 r = -1 nada, 0 igual, 1 y 2 tolerar, 99 (solo al decidir) el lugar más parecido sin límite, como en A3 y S1.
 La regla automática no se corre aparte: siempre es 0, 1 o 2, así que se lee con la columna `r_auto`.
@@ -60,6 +60,9 @@ def correr(t):
     bien = np.stack([(c.siguiente(L, np.full(len(todos), a)) == L[m.sig[:, a]]).all(1) for a in range(nA)], 1)
     fijo = {"paseos": t["paseos"], "semilla": t["semilla"], "r_auto": r_auto, "r_libre": r_libre, "exactas": round(bien.mean(), 4), "peor_accion": round(bien.mean(0).min(), 4),
             "codigos_distintos": round(len(np.unique(L, axis=0)) / len(L), 4), "contradicciones": round(contradicciones(m, S, A, Z), 4), "seg_modelo": round(seg_modelo, 1)}
+    if "noches" in t:        # «ancho»: cuán separados están los códigos limpios de lugares distintos (mide el mundo; el agente no lo ve)
+        sep = np.array([np.sort(np.abs(L.astype(np.int16) - z).sum(1))[1] for z in L])
+        fijo |= {"vecino_min": int(sep.min()), **{f"vecino_{k}": round(float((sep <= k).mean()), 4) for k in (2, 4, 6, 8)}, "vecino_mediana": float(np.median(sep))}
     filas = []
 
     def exito(i, plan):
@@ -68,7 +71,7 @@ def correr(t):
             f = int(m.sig[f, a])
         return int(plan is not None and f == T[i][1])
 
-    for dia in (-1, 0, 1, 2):
+    for dia in t.get("dias", (-1, 0, 1, 2)):
         mem, vivido, real, _ = construir(c, m, S, A, Z, None if dia < 0 else dia, 0)
         tip = [max(x, key=x.get) for x in real]
         faltan = [(u, a) for u in range(mem.n) for a in range(nA) if (u, a) not in vivido]
@@ -80,7 +83,7 @@ def correr(t):
             q = con_regla(mem, dec)
             donde = (lambda z: cercano(mem, z)) if dec == 99 else q.buscar
             lugar[dec] = [(donde(a), donde(b)) for a, b in zip(Z0, Zg)]
-        for noche in (-1, 0, 1, 2):
+        for noche in t.get("noches", (-1, 0, 1, 2)):
             q = con_regla(mem, noche)
             D = {k: (v if v != k[0] else -1) for k, v in zip(faltan, (q.buscar(z) for z in X))}
             mapa = e.sonar_mapa(vivido, D)
@@ -115,6 +118,8 @@ if __name__ == "__main__":
     from tres_mapa import correr
     if sys.argv[1] == "control":      # las mismas 100 metas del piloto de S1
         T = [dict(paseos=n, semilla=s, n_tareas=100, despierto=True) for s in (0, 1) for n in (400, 800, 1600)]
+    elif sys.argv[1] == "ancho":      # después del piloto: tolerar 2 era el borde de la grilla y ganaba; ¿dónde se rompe?
+        T = [dict(paseos=n, semilla=s, n_tareas=300, despierto=False, dias=(0,), noches=(0, 1, 2, 3, 4, 6, 8, 12)) for s in range(5) for n in (800, 400, 1600)]
     else:
         T = [dict(paseos=n, semilla=s, n_tareas=300, despierto=True) for s in range(5) for n in (800, 400, 1600)]
     tanda(correr, T, f"mapa_{sys.argv[1]}")

@@ -71,3 +71,6 @@ Al comprobar el programa (semillas 0 y 1; una situación más con ruido 0,4):
 - **La suerte al soñar pesa mucho:** con el mismo modelo y los mismos datos, tres noches dieron 1,3, 1,8 y 2,0, y otra de S1, 2,7. Se pasa de 3 repeticiones de 2.000 episodios a **5 de 1.000**.
 - **Con ruido 0,4 y «igual» al decidir, más de la mitad de las veces el agente no encuentra ninguna fila.** Eso puede tapar lo que haga la noche. Se agrega la perilla de la noche con otras dos formas de decidir: tolerar 2 y tolerar 4.
 - **El que piensa gasta números enteros** de predicciones. Se informan dos versiones, una que gasta algo menos que el sueño y otra algo más.
+
+## Cambio después del piloto del mapa (exploración)
+De noche, tolerar 2 fue lo mejor en 400 y 800 paseos, y era el borde de lo probado. Para no elegir una tolerancia por falta de alternativas se agrega `tres_mapa.py ancho`: de noche, tolerar 0 a 12, con las mismas semillas 0–4 y las mismas metas. También se mide cuán separados están los códigos de lugares distintos. La regla para elegir la tolerancia fija no cambia.
