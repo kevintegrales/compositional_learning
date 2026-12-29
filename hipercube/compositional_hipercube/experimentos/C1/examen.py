@@ -72,7 +72,7 @@ def rendir(semilla):
         def perdida(v):      # la pérdida con que se entrenó: el valor deseado de una casilla se mueve y el resto queda fijo
             y = x0.copy()
             y[0, 0] = v
-            return c.perdida(x0, np.zeros(1, int), y, np.zeros((1, len(M["valores"])), np.float32))
+            return c.perdida(x0, np.zeros(1, int), x0, np.zeros((1, len(M["valores"])), np.float32), y)
         plan = lambda: decidir(Juguete(), np.zeros((1, 4), np.float32), 100, 3, rng, c.identidad)[1][2]
         dice, extra = adivinar(c, m, perdida, c.entra, plan, rng)
         H[bits] = {**M["huellas"], "parametros": M["parametros"]}

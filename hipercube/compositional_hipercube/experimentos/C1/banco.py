@@ -28,7 +28,7 @@ from modelo_simple import _ajustar, capas, red
 from mundos import MUNDOS, Resbalon
 
 PIEZAS = ("capacidad", "geometria", "perdida", "modos", "redondeo", "identidad")
-CODIGO = hashlib.md5(Path(__file__).read_bytes()).hexdigest()      # si este archivo cambia, se entrena de nuevo
+CODIGO = "84879797be1b166a227cdae8c449a2f6"      # versión de los modelos guardados; cambiarla (por cualquier texto) si se toca el entrenamiento
 MOD = Path(os.environ.get("MODELOS_C1", AQUI / "modelos"))      # no se versiona
 
 
@@ -92,7 +92,7 @@ def entrada(z, b2, L):
 
 
 def casilleros(y, L):
-    """Reparte cada número entre sus dos niveles vecinos (si es justo un nivel, queda todo en él)."""
+    """Un número como probabilidades sobre los L niveles. Si es justo un nivel, queda todo en él; si no, se reparte entre sus dos vecinos."""
     u = (jnp.clip(y, -1, 1) + 1) * (L - 1) / 2
     return jnp.maximum(0, 1 - jnp.abs(u[..., None] - jnp.arange(L)))
 
@@ -129,13 +129,22 @@ def perdida_estado(p, x, y, b3, M, d, L):
     return -t * jax.nn.logsumexp(pi - e / t, -1).mean()
 
 
+def objetivo(y, b3, b5, L, semilla):
+    """Lo que la dinámica debe acertar. Si se clasifica sin redondear, el número cae entre dos casilleros y se sortea uno: en promedio es el
+    mismo número. Repartirlo entre los dos (lo habitual) anulaba la pieza 4: la mezcla siempre terminaba usando una sola alternativa."""
+    if b5 or not b3:
+        return y
+    u = (np.clip(y, -1, 1) + 1) * (L - 1) / 2
+    return np.float32(np.floor(u + np.random.default_rng(6000 + semilla).random(u.shape)) * 2 / (L - 1) - 1)
+
+
 def perdida_total(bits, M, d, L, nA):
     """Lo que se minimiza al entrenar la dinámica: estado siguiente más premio."""
     _, b2, b3, b4, _, _ = revisar(bits)
 
-    def f(p, z, a, y, r):
+    def f(p, z, a, y, r, obj):
         x = entrada(z, b2, L)
-        est = perdida_estado(p, jnp.concatenate([x, jax.nn.one_hot(a, nA)], -1), y, b3, M if b4 else 1, d, L)
+        est = perdida_estado(p, jnp.concatenate([x, jax.nn.one_hot(a, nA)], -1), obj, b3, M if b4 else 1, d, L)
         return est - jnp.mean(jnp.sum(r * jax.nn.log_softmax(_premio(p, x, entrada(y, b2, L))), -1))
     return f
 
@@ -218,12 +227,12 @@ def entrenar(bits, mundo, d=32, L=8, M=8, ruido=0.2, n_trans=200_000, semilla=0,
 
         lotes = np.random.default_rng(3000 + semilla)
         t0 = time.process_time()
-        p, l = _ajustar(perdida_total(bits, M, d, L, nA), p, pasos_din, tasa, 256, (z, a, z2, rk), lotes)
+        p, l = _ajustar(perdida_total(bits, M, d, L, nA), p, pasos_din, tasa, 256, (z, a, z2, rk, objetivo(z2, b3, b5, L, semilla)), lotes)
         usados = sum(np.size(x) for x in jax.tree.leaves(p)) - (0 if b4 else (M - 1) * H + H * M)
         return {"din": jax.device_get(p), "valores": valores.astype(np.float32), "perdida_din": l, "seg_din": time.process_time() - t0,
                 "huellas": {"mundo": huella((s, a, t, r)), "codigos": huella((z, z2)), "inicio": ini, "lotes": huella(lotes.integers(0, 2 ** 31, 4))},
                 "parametros": usados}
-    din = _guardado(["din", b1, b2, b3, b4, b5, mundo.nombre, kw, kv, dict(M=M, H=ancho_din, pasos=pasos_din)], hacer)
+    din = _guardado(["din", b1, b2, b3, b4, b5, mundo.nombre, kw, kv, dict(M=M, H=ancho_din, pasos=pasos_din), *(["sorteo"] if b3 and not b5 else [])], hacer)
     return {**din, "enc": ver["p"]["enc"], "perdida_ver": ver["perdida"], "bits": bits, "d": d, "L": L, "M": M, "n_acc": mundo.n_acc, "ruido": ruido,
             "mundo": mundo.nombre, "semilla": semilla, "huellas": {**din["huellas"], "codificador": huella(ver["p"]), "datos_ver": ver["datos"]}}
 

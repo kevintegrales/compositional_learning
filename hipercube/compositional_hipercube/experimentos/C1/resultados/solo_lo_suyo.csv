@@ -1,0 +1,49 @@
+semilla,de,a,pieza,distinto,parametros_de_mas
+0,000000,000100,modos,nada,3840
+0,000000,001000,perdida,nada,0
+0,000000,100000,capacidad,codificador codigos,0
+0,000100,001100,perdida,nada,0
+0,000100,100100,capacidad,codificador codigos,0
+0,001000,001100,modos,nada,3840
+0,001000,101000,capacidad,codificador codigos,0
+0,001100,101100,capacidad,codificador codigos,0
+0,100000,100010,redondeo,codificador codigos,0
+0,100000,100100,modos,nada,3840
+0,100000,101000,perdida,nada,0
+0,100010,100011,identidad,nada,0
+0,100010,100110,modos,nada,3840
+0,100010,101010,perdida,nada,0
+0,100010,110010,geometria,nada,0
+0,100011,100111,modos,nada,3840
+0,100011,101011,perdida,nada,0
+0,100011,110011,geometria,nada,0
+0,100100,100110,redondeo,codificador codigos,0
+0,100100,101100,perdida,nada,0
+0,100110,100111,identidad,nada,0
+0,100110,101110,perdida,nada,0
+0,100110,110110,geometria,nada,0
+0,100111,101111,perdida,nada,0
+0,100111,110111,geometria,nada,0
+0,101000,101010,redondeo,codificador codigos,0
+0,101000,101100,modos,nada,3840
+0,101010,101011,identidad,nada,0
+0,101010,101110,modos,nada,3840
+0,101010,111010,geometria,nada,0
+0,101011,101111,modos,nada,3840
+0,101011,111011,geometria,nada,0
+0,101100,101110,redondeo,codificador codigos,0
+0,101110,101111,identidad,nada,0
+0,101110,111110,geometria,nada,0
+0,101111,111111,geometria,nada,0
+0,110010,110011,identidad,nada,0
+0,110010,110110,modos,nada,3840
+0,110010,111010,perdida,nada,0
+0,110011,110111,modos,nada,3840
+0,110011,111011,perdida,nada,0
+0,110110,110111,identidad,nada,0
+0,110110,111110,perdida,nada,0
+0,110111,111111,perdida,nada,0
+0,111010,111011,identidad,nada,0
+0,111010,111110,modos,nada,3840
+0,111011,111111,modos,nada,3840
+0,111110,111111,identidad,nada,0

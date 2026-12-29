@@ -45,5 +45,12 @@ Con lo anterior A simple se repite, pero A complejo quedaba 0,15 peor en costo c
 
 Con tres semillas esas diferencias pueden ser suerte. Me quedé con los dos primeros cambios juntos: uno baja el costo y el otro vuelve estable el código. **No se ajusta nada más.**
 
+### El examen encontró una perilla que no hacía nada
+La primera vez salieron 22 de 24. En `001100` y `101100` (clasificar sin redondear, con varias alternativas) la pieza 4 estaba prendida pero la mezcla ponía todo el peso en una alternativa: era el mismo modelo que sin la pieza.
+- **Causa.** Repartía cada número entre sus dos casilleros vecinos, que es lo habitual. Con la mezcla, eso la llevaba a quedarse con una sola alternativa.
+- **Arreglo.** Sortear uno de los dos casilleros; en promedio es el mismo número. La distancia a un paso bajó de 0,187 a 0,082 en `101100` (piloto corto, semilla 0). Suavizar la mezcla (dos valores) no sirvió. Tomar el casillero más cercano también funcionaba (0,072), pero cambia el número en promedio.
+- **Alcance.** Solo cambian las cuatro combinaciones con clasificación y sin redondeo. En `111110`, `100010` y `000100` volví a entrenar y salieron idénticos bit a bit, así que la comparación con los originales, hecha antes, sigue valiendo.
+
 ## Para otras ideas
 - **A10, A11, S1, S5 y S9: el acierto a un paso no predice si «igual» funciona.** Con 99,4 % de pasos exactos, la búsqueda bajó al 40 %. Importa si algún error es *sistemático*, porque desde ahí nacen copias del mapa. Conviene medir, desde el código limpio de cada estado y con cada acción, si la predicción es exacta.
+- **B, C y H: una pieza prendida puede no hacer nada, y la pérdida no avisa.** Antes de comparar conviene correr `examen.py`, que mira el comportamiento y no la etiqueta.
