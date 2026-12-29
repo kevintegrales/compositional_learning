@@ -2,17 +2,17 @@
 
 ## Resultado
 El hueco no era como lo contamos. Al dormir: `100010` 1 trabajo firme (SIESTA), `100011` 0, con 9 dudosos (entre ellos DeepCubeAI), `111111` 0, con 5 dudosos. De 6 a 9
-combinaciones claras. Con la lectura amplia de K = 2, `100010` sube a 15. No se encontró una comparación igual/parecido durante el sueño que cambie solo esa regla.
+combinaciones claras. Si K = 2 cuenta como capacidad limitada: `100010` 15, `100011` 1 (DeepCubeAI) y 10 combinaciones. La duda está en `consulta:` del apunte. No se encontró una comparación igual/parecido durante el sueño que cambie solo esa regla.
 
 ## Cómo repetirlo
-`1_textos.py` → `2_filtro.py` → `2b_filtro_ampliado.py` → `4_titulos.py` → `5_clasificar.py` → `6_segundo_lector.py` → (lectura) → `7_tabla.py` → `8_figura.py`.
+`1_textos.py` → `1b_deepcubeai.sh` → `2_filtro.py` → `2b_filtro_ampliado.py` → `4_titulos.py` → `5_clasificar.py` → `6_segundo_lector.py` → (lectura) → `7_tabla.py` → `8_figura.py`.
 Los textos no se suben. Las respuestas a mano están en `5_clasificar.py` (primer lector) y `datos/lector2.csv` (segundo).
 
 ## Cuántas cosas se probaron
 - 499 trabajos; 10 consultas; 195 títulos revisados; 33 candidatos nuevos bajados (1 no estaba).
 - 2 redes de palabras: la primera falló con dos papers de Latplan.
 - 8 desacuerdos de 57, con su motivo en `datos/desacuerdos.csv`.
-- No se logró: abrir DeepCubeAI y MIRAGE (sitios bloqueados) y Steckelmacher y Nowé (2024). Bajar el programa de DeepCubeAI desde PyPI fue rechazado por el control de permisos; no se insistió.
+- No se logró: abrir MIRAGE (sitio bloqueado) y Steckelmacher y Nowé (2024). DeepCubeAI estuvo bloqueado al principio y se leyó después, desde la revista. Antes se intentó bajar su programa desde PyPI; el control de permisos lo rechazó y no se insistió.
 
 ## Decisiones y su motivo
 - Repaso exacto de una tabla hecha con pasos reales = `frontera`. Está en el plan; si se contara como sueño, VaST sería el caso más fuerte de igualdad sobre estados aprendidos.
@@ -29,12 +29,13 @@ Los textos no se suben. Las respuestas a mano están en `5_clasificar.py` (prime
 - Los dudosos por K = 2 son 14, no 16: `singh2022cls` y `marinari2026dreaming` tienen además otra pieza dudosa.
 - Se declaran 8 trabajos sin piezas (5 sueñan, 3 frontera) y la diferencia de criterio entre los 101 y los nuevos.
 - IRIS (2407.19532) sigue en duda y los tres de Dreamer en `sí` porque en IRIS los lectores no coincidieron y en los otros sí. Quitar los tres deja las mismas 9 combinaciones.
+- **DeepCubeAI, leído después.** El código se entrega como vector de ceros y unos (geometría 0) y se predice con error cuadrático (pérdida 0). Solo queda en duda la capacidad: `?00011`.
 - Se guardó el encargo del segundo lector en `datos/lector2_encargo.md`.
 
 ## Para otras ideas
 - **PTSA (2310.06513) es el antecedente más cercano a «igual contra parecido»** (tabla 2). Compara valores dentro de una búsqueda, no códigos dormido. Deben citarlo 91, S9, A19 y A20.
-- **`02_sueno_vigilia.md` (línea 41) necesita corrección.** Dice que ninguno iguala, dormido, estados aprendidos. DeepCubeAI lo hace según nuestra propia ficha
-  (`experimentos_a/fichas_papers/s2_0367b1f4541e.md`). También cambian sus conteos: de 6 a 9 combinaciones. Falta reabrir el paper. No lo edité.
+- **`02_sueno_vigilia.md` (línea 41) necesita corrección.** Dice que ninguno iguala, dormido, estados aprendidos. DeepCubeAI lo hace: aprende con pasos de su modelo
+  (sección 4.2) e iguala bit a bit «during training and search» (sección 5). También cambian sus conteos: de 6 a 9 combinaciones. No lo edité.
 - **91 y S9:** la novedad es la comparación, no el uso de la igualdad al dormir.
 - **A20 y A6:** VaST (1802.04325) es casi la libreta: códigos binarios aprendidos y valores en tabla. Usa el promedio de vecinos solo en pares no vistos. DAC-MDP (2010.08891)
   hace lo contrario: une por vecinos cercanos. Entre los dos está nuestra comparación, sin que nadie la haga dentro de un mismo sistema.

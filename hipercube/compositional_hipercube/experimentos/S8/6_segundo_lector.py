@@ -6,7 +6,7 @@ from pathlib import Path
 D = Path(__file__).resolve().parent
 S = list(csv.DictReader(open(D / "datos/clasificacion.csv", encoding="utf-8")))
 hay = lambda k: (D / "textos" / f"{k}.txt").exists()
-a = [s["clave"] for s in S if s["sueno"] in ("sí", "frontera", "duda") and hay(s["clave"]) and s["clave"] != "2502.11537"]
+a = [s["clave"] for s in S if s["sueno"] in ("sí", "frontera", "duda") and hay(s["clave"]) and s["clave"] not in ("2502.11537", "s2_0367b1f4541e")]  # la segunda se leyó después, por separado
 random.seed(0)
 b = random.sample(sorted(s["clave"] for s in S if s["sueno"] == "no" and hay(s["clave"])), 15)
 c = [k for k in ("hasselt2019parametric", "shinde2026scm", "marinari2026dreaming", "behrouz2026llmsleep", "llmdream2026") if hay(k)]

@@ -60,18 +60,18 @@ for v, b in base.items():
         if not dorm:
             claro and n["vigilia"].add(c["clave"])
         elif e == "sí" and claro:
-            n["sin2" if c["clave"] not in L2 else "nuevo"].add(c["clave"])
+            n["sin2" if c["clave"] not in L2 else "nuevo"].add(c["clave"])  # sin2: vacía desde que DeepCubeAI quedó dudoso
         elif e == "sí" or (e in ("frontera", "duda") and claro):
             n["quiza"].add(c["clave"])
         elif e in ("frontera", "duda"):
             n["quiza"].add(c["clave"])
     q = (viejos[v] - fi) | (n["quiza"] - n["nuevo"] - n["sin2"])
     T.append({"bits": v, "en_todo_el_mapa": b["trabajos_en_todo_el_mapa"], "durmiendo_101": len(fi), "durmiendo_101_sin_frontera": len(firme_estricto[v]), "durmiendo_nuevos": len(n["nuevo"]), "nuevo_sin_segunda_lectura": len(n["sin2"]),
-              "dudosos_o_frontera": len(q), "de_ellos_solo_por_K2": len(q & set(K2)) if comp("?00010", v) else 0, "solo_despiertos": len(vig[v] | n["vigilia"]),
+              "dudosos_o_frontera": len(q), "seguros_si_K2_cuenta": len(fi) + len(n["nuevo"]) + len(q & (set(K2) if v == "100010" else {"s2_0367b1f4541e"} if v == "100011" else set())), "de_ellos_solo_por_K2": len(q & set(K2)) if comp("?00010", v) else 0, "solo_despiertos": len(vig[v] | n["vigilia"]),
               "nuevos": ";".join(sorted(n["nuevo"] | n["sin2"])), "que_representa": ";".join(sorted({c["locus"] for c in C if c["bits"] == v and c["fase"] != "vigilia" and c["clave"] in n["nuevo"] | n["sin2"]})), "dudosos": ";".join(sorted(q))})
 escribir(D / "resultados/tabla_fase.csv", T)
 ig = [{"clave": k, "sueno": final.get(k, "sí (101)"), "estados": r["estados"], "igualdad": r["igualdad"], "cita": r["cita_igualdad"]} for k, r in L2.items() if r["igualdad"] in ("exacta", "aproximada")]
-ig += [{"clave": "s2_0367b1f4541e", "sueno": "sí", "estados": "aprendidos", "igualdad": "exacta", "cita": "During training and search, two latent states are considered equal if 100% of the bits in the latent state are equal (ficha previa, sección 5; no reabierto)"}]
+ig += [{"clave": "s2_0367b1f4541e", "sueno": "sí", "estados": "aprendidos", "igualdad": "exacta", "cita": "During training and search, two latent states are considered equal if 100% of the bits in the latent state are equal (sección 5)"}]
 escribir(D / "resultados/igualdad_dormida.csv", sorted(ig, key=lambda r: (r["igualdad"], r["estados"], r["sueno"])))
 o = []
 o.append(f"Trabajos revisados: {len(S)}. Final: {dict(Counter(final.values()))}")
@@ -83,6 +83,7 @@ o.append(f"Combinaciones usadas durmiendo: antes {sum(t['durmiendo_101'] > 0 for
 for t in T:
     o.append("  " + " | ".join(str(t[c]) for c in ("bits", "en_todo_el_mapa", "durmiendo_101", "durmiendo_nuevos", "nuevo_sin_segunda_lectura", "dudosos_o_frontera", "de_ellos_solo_por_K2", "nuevos")))
 o.append(f"Con el criterio de los nuevos en los 101 (sin frontera): {sum(t['durmiendo_101_sin_frontera'] > 0 for t in T)} de 24 antes; {sum(t['durmiendo_101_sin_frontera'] + t['durmiendo_nuevos'] > 0 for t in T)} ahora. Cambian: " + ", ".join(f"{t['bits']} {t['durmiendo_101']}→{t['durmiendo_101_sin_frontera']}" for t in T if t["durmiendo_101"] != t["durmiendo_101_sin_frontera"]))
+o.append(f"Si dos valores (K = 2) cuentan como capacidad limitada: {sum(t['seguros_si_K2_cuenta'] > 0 for t in T)} de 24; " + ", ".join(f"{t['bits']} {t['durmiendo_101'] + t['durmiendo_nuevos']}→{t['seguros_si_K2_cuenta']}" for t in T if t["seguros_si_K2_cuenta"] != t["durmiendo_101"] + t["durmiendo_nuevos"]))
 fr = {c["bits"] for c in C if final[c["clave"]] == "frontera" and c["fase"] != "vigilia" and c["bits"] and "?" not in c["bits"]} & set(base)
 o.append(f"Con el criterio de los 101 en los nuevos (frontera cuenta), estas claras sumarían: {sorted(fr)}")
 sb = sorted({c["clave"] for c in C if not c["bits"] and final[c["clave"]] in ("sí", "frontera", "duda")})

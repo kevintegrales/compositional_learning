@@ -21,7 +21,7 @@ Combinaciones usadas durmiendo: antes 6 de 24; ahora 9, y 9 contando lo que no t
   101110 | 12 | 0 | 1 | 0 | 7 | 0 | 2010.05767
   101111 | 0 | 0 | 0 | 0 | 4 | 0 | 
   110010 | 19 | 1 | 0 | 0 | 2 | 0 | 
-  110011 | 5 | 0 | 0 | 0 | 7 | 0 | 
+  110011 | 5 | 0 | 0 | 0 | 6 | 0 | 
   110110 | 3 | 0 | 1 | 0 | 4 | 0 | 2508.13922
   110111 | 0 | 0 | 0 | 0 | 2 | 0 | 
   111010 | 6 | 1 | 0 | 0 | 2 | 0 | 
@@ -29,6 +29,7 @@ Combinaciones usadas durmiendo: antes 6 de 24; ahora 9, y 9 contando lo que no t
   111110 | 49 | 8 | 5 | 0 | 11 | 0 | 2203.11024;2411.10175;2503.08872;2503.21047;2609.40003
   111111 | 7 | 0 | 0 | 0 | 5 | 0 | 
 Con el criterio de los nuevos en los 101 (sin frontera): 6 de 24 antes; 9 ahora. Cambian: 000000 47→38, 000100 11→10, 001000 3→2, 111110 8→7
+Si dos valores (K = 2) cuentan como capacidad limitada: 10 de 24; 100010 1→15, 100011 0→1
 Con el criterio de los 101 en los nuevos (frontera cuenta), estas claras sumarían: ['000000', '001000']
 Sueñan o están en la frontera, pero sin piezas asignadas, así que NO entran en la tabla: 2010.08891 (frontera), 2209.06356 (frontera), 2301.06294 (sí), 2406.15850 (sí), 2407.13518 (sí), 2503.00713 (sí), 2509.11233 (frontera), 2602.02799 (sí)
 100010 dudosos: 2003.11859;2011.14960;2601.17523;agliari2019dreamrig;agliari2023unlearn;bazhenov2026src;benedetti2022unlearn;golden2022sleep;gonzalez2020sleep;krishnan2019sleep;krishnan2024unsup;kubo2025eqprop;llmdream2026;marinari2026dreaming;singh2022cls;sleephomeo2026;tadros2022src

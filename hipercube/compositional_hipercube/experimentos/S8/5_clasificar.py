@@ -24,7 +24,7 @@ L = {
  "2310.06513": ("frontera", "Familia MuZero: el resultado de la búsqueda entrena la red", "Monte Carlo Tree Search (MCTS) in hidden state s", [("estado", "000001", "ambas", A), ("estado", "000000", "ambas", A)]),
  "2106.04615": ("frontera", "Familia MuZero sin conexión", "Our approach significantly outperforms an offline version of MuZero", [("estado", "1?1111", "ambas", A)]),
  # --- dirección A
- "s2_0367b1f4541e": ("sí", "DeepCubeAI: la red que estima cuánto falta aprende con pasos del modelo aprendido (ficha previa); el texto no se pudo reabrir", "", [("estado", "1?0011", "ambas", A)]),
+ "s2_0367b1f4541e": ("sí", "DeepCubeAI: una red aprende cuánto falta con pasos dados dentro del modelo aprendido (sección 4.2)", "A start state is then obtained by starting from the sampled latent state and using the model to randomly take ts steps in the latent space", [("estado", "?00011", "ambas", A)]),  # K = 2: capacidad en duda, como en los demás; geometría 0 por la forma de entrega
  "2502.13006": ("sí", "Un camino acortado con el modelo aprendido se da como ejemplo al aprendiz", "The plan or the resulting shortened trajectory is then passed to the RL algorithm as an additional training example", [("estado", "??0011", "ambas", G)]),
  "2602.02283": ("sí", "La tabla de valores aprende con transiciones muestreadas del modelo", "The Q-update uses synthetic samples", [("estado", "0?0111", "ambas", G)]),
  "2612.12052": ("sí", "Tabla de valores calculada con un modelo aprendido (Dyna)", "IE-Dyna, a model-based RL variant for tabular RL", [("estado", "1???11", "ambas", G)]),

@@ -8,7 +8,7 @@ clave,sueno,estados,igualdad,cita
 2007.00717,frontera,dados,aproximada,the splitting threshold is defined to be: split a ball once we have that
 1802.04325,frontera,aprendidos,exacta,creating a tabular representation with a dense transition graph (i.e. where the same state is revisited multiple times)
 1705.00154,frontera,aprendidos,exacta,removing the known positive examples from the generated pairs
-s2_0367b1f4541e,sí,aprendidos,exacta,"During training and search, two latent states are considered equal if 100% of the bits in the latent state are equal (ficha previa, sección 5; no reabierto)"
+s2_0367b1f4541e,sí,aprendidos,exacta,"During training and search, two latent states are considered equal if 100% of the bits in the latent state are equal (sección 5)"
 2308.13661,frontera,dados,exacta,We directly apply the default Python hashing function to hash the observations and predicted future observations
 2612.12052,frontera,dados,exacta,"indexed by the visit count nt , leaving unvisited coordinates unchanged"
 2602.02799,sí,dados,exacta,a lookup table with the keys being the abstract states and the values being the corresponding low-level states

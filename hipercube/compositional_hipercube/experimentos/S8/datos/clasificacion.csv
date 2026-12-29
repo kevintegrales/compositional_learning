@@ -408,7 +408,7 @@ s2_e85576244eb0,direccion_a,Neuro-Symbolic Learning of Lifted Action Models from
 2605.13282,direccion_a,Differentiable Learning of Lifted Action Schemas for Classical Planning,no_filtro,Sin palabras de sueño o imaginación,,
 2607.00031,direccion_a,Joint Discovery of Object and Action Symbols through Effect Prediction for Robotic Manipulation Planning,no_filtro,Sin palabras de sueño o imaginación,,
 2612.06076,direccion_a,Exploration through Splicing,no,Pasajes leídos,,
-s2_0367b1f4541e,direccion_a,Learning Discrete World Models for Heuristic Search,sí,DeepCubeAI: la red que estima cuánto falta aprende con pasos del modelo aprendido (ficha previa); el texto no se pudo reabrir,,
+s2_0367b1f4541e,direccion_a,Learning Discrete World Models for Heuristic Search,sí,DeepCubeAI: una red aprende cuánto falta con pasos dados dentro del modelo aprendido (sección 4.2),A start state is then obtained by starting from the sampled latent state and using the model to randomly take ts steps in the latent space,sí
 s2_323a88d4def2,direccion_a,Width-Based Planning and Active Learning for Atari,sin_texto,,,
 s2_53a84773cff7,direccion_a,Constructing Symbolic Representations for High-Level Planning,sin_texto,,,
 s2_cdf50f42fb4c,direccion_a,Domain Model Acquisition in the Presence of Static Relations in the LOP System,sin_texto,,,
