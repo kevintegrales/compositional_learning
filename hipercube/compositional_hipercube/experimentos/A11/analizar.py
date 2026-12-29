@@ -30,11 +30,14 @@ if __name__ == "__main__":
     s = d.groupby(["regla", "semilla", *CASO]).exito.mean().unstack(CASO)
     g = s.mean(axis=1).unstack("semilla")
     print("\nDIFERENCIAS DENTRO DE LA SEMILLA, promedio de las ocho situaciones, puntos")
-    P = [("aplazar 2", r) for r in g.index if r != "aplazar 2"] + [("aplazar 1", "tolerar 1"), ("aplazar 4", "tolerar 4"), ("aplazar 4", "igual"), ("aplazar 4", "aplazar 2")]
+    otras = [r for r in g.index if r not in ("aplazar 2", "espera 2 2")]
+    P = [("espera 2 2", r) for r in otras if sys.argv[1] == "final"] + [("espera 2 2", "aplazar 2")] + [("aplazar 2", r) for r in otras]
+    P += [("aplazar 1", "tolerar 1"), ("aplazar 4", "tolerar 4"), ("aplazar 4", "igual"), ("tolerar 1", "igual"), ("iman 1", "tolerar 1")] + ([("espera 4 2", "tolerar 4"), ("espera 4 2", "igual")] if sys.argv[1] == "final" else [])
     for x, y in P:
-        print(f"  {x} - {y:14s} {'%+.1f ± %.1f' % ic(g.loc[x] - g.loc[y])}")
-    print("\nPOR SITUACIÓN: aplazar 2 contra igual, tolerar 1 y tolerar 2; aplazar 4 contra igual")
-    for c in s.columns:
-        q = s[c].unstack("semilla")
-        print(" ", c, *("%s %+.1f ± %.1f |" % (y, *ic(q.loc[x] - q.loc[y])) for x, y in [("aplazar 2", "igual"), ("aplazar 2", "tolerar 1"), ("aplazar 2", "tolerar 2"), ("aplazar 4", "igual")]),
-              "bajo la mejor fija: %.1f" % (100 * (q.loc[["igual", "tolerar 1", "tolerar 2"]].mean(axis=1).max() - q.loc["aplazar 2"].mean())))
+        print(f"  {x:10s} - {y:15s} {'%+.1f ± %.1f' % ic(g.loc[x] - g.loc[y])}")
+    for x in ("espera 2 2", "aplazar 2"):
+        print(f"\nPOR SITUACIÓN: {x} contra las reglas fijas; al final, cuánto queda bajo la mejor de las tres")
+        for c in s.columns:
+            q = s[c].unstack("semilla")
+            f = q.loc[["igual", "tolerar 1", "tolerar 2"]]
+            print(" ", c, *("%s %+.1f ± %.1f |" % (y, *ic(q.loc[x] - q.loc[y])) for y in f.index), "bajo la mejor (%s): %.1f" % (f.mean(axis=1).idxmax(), 100 * (f.mean(axis=1).max() - q.loc[x].mean())))
