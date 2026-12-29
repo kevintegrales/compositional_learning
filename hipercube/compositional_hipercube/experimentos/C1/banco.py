@@ -192,7 +192,7 @@ def _codificador(b1, b5, mundo, d, L, ruido, n_trans, semilla, ancho, pasos, tas
     return {"p": jax.device_get(p), "perdida": l, "datos": huella((X, X2))}
 
 
-def entrenar(bits, mundo, d=32, L=8, M=4, ruido=0.2, n_trans=200_000, semilla=0, ancho=256, ancho_din=256, pasos_ver=6000, pasos_din=12_000,
+def entrenar(bits, mundo, d=32, L=8, M=8, ruido=0.2, n_trans=200_000, semilla=0, ancho=256, ancho_din=256, pasos_ver=16_000, pasos_din=12_000,
              tasa=1e-3, borde=(0.0, 10.0)):
     """El último interruptor no se usa al entrenar: '101110' y '101111' devuelven el mismo modelo."""
     b1, b2, b3, b4, b5, _ = revisar(bits)

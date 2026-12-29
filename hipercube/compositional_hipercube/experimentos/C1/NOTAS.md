@@ -20,16 +20,30 @@
 | Tamaño del código | 16 casillas | 32 | con 16 y redondeo, mirar dos veces el mismo estado daba el mismo código en 0,20–0,30 de los casos |
 | Castigo por quedar cerca del borde entre niveles | 1 desde el inicio | 0 en la primera mitad y 10 en la segunda | subió esa cifra a 0,97 (semilla 0) |
 | Ancho de la dinámica | 512 | 256 | más rápida, y la distancia a lo real a un paso bajó de 0,188 a 0,071 (`111111`, semilla 0) |
-| Alternativas | 4 | 4 | con 8 no mejoró (0,091) |
+| Alternativas | 4 | 8 | segunda ronda, abajo |
+| Pasos del codificador | 6.000 | 16.000 | segunda ronda, abajo |
 | Pasos de la dinámica | 6.000 | 12.000 | ver abajo |
 
-Se probaron 14 configuraciones del codificador y 4 de la dinámica, todas con semillas 0 y 1. Los ajustes se eligieron mirando `111111`, así que pueden favorecerla. Hay que tenerlo presente en C2.
+Se probaron 14 configuraciones del codificador y la dinámica por separado, más las rondas de abajo, siempre con semillas 0–4. Los ajustes se eligieron mirando `111111`, así que pueden favorecerla. Hay que tenerlo presente en C2.
 
 ### El primer piloto falló, y enseña algo
 Con 6.000 pasos, A simple alcanzaba 40 % y 48 % de las metas en dos de cinco semillas (el original, 98 % y 100 %), aunque el modelo acertaba más del 99 % de los pasos (`resultados/repetir_piloto_v1.csv`).
 - **Causa.** En la semilla 1, la acción «usar palanca» se equivocaba en **un nivel de una casilla** en 20 estados. Desde ese código la búsqueda armaba una copia entera del mapa: casi todos los nodos eran repetidos y se acababa el presupuesto.
 - **Sospechas que descarté:** que la tolerancia al comparar con la meta confundiera estados (ninguno tiene un vecino a 2 niveles o menos), que el castigo de borde fuera la causa (con otros dos valores siguió fallando la semilla 1) y que el original corrigiera mejor los códigos movidos (corrige lo mismo, cerca de 0,4).
 - **Arreglo.** 12.000 pasos, como A complejo: el error desaparece en las dos semillas probadas y vuelven al 100 %. También funcionó duplicar el ancho, pero en *Resbalón* eso empeoraba.
+
+### Segunda ronda
+Con lo anterior A simple se repite, pero A complejo quedaba 0,15 peor en costo con identidad (`resultados/repetir_piloto_v2.csv`). Probé cuatro cambios con las semillas 1, 2 y 4; costo medio con identidad:
+
+| Cambio | Costo | Código estable |
+|---|---|---|
+| ninguno | 0,63 | 0,85 |
+| 8 alternativas | 0,50 | 0,85 |
+| 16.000 pasos del codificador | 0,53 | 0,97 |
+| 400.000 transiciones | 0,55 | 0,85 |
+| castigo de borde 30 y 16.000 pasos | 0,55 | 0,97 |
+
+Con tres semillas esas diferencias pueden ser suerte. Me quedé con los dos primeros cambios juntos: uno baja el costo y el otro vuelve estable el código. **No se ajusta nada más.**
 
 ## Para otras ideas
 - **A10, A11, S1, S5 y S9: el acierto a un paso no predice si «igual» funciona.** Con 99,4 % de pasos exactos, la búsqueda bajó al 40 %. Importa si algún error es *sistemático*, porque desde ahí nacen copias del mapa. Conviene medir, desde el código limpio de cada estado y con cada acción, si la predicción es exacta.

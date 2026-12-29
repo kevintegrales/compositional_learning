@@ -36,6 +36,12 @@ Las piezas 1 y 5 tocan el codificador; 2, 3 y 4, solo la dinámica; 6, solo el p
    - **Repite** = el intervalo cabe entero dentro del margen. Sin azar, ±5 puntos (el margen del experimento central). Con azar, el margen se fija tras el piloto y antes de la comparación.
    - Si el intervalo no cabe ni excluye el cero: «no alcanza para concluir». Si excluye el margen: no repite.
 
+### Fijado tras el piloto y antes de la comparación
+- **Margen con azar: ±0,25 de costo.** Es cerca de un cuarto de lo que ayuda la identidad en el original (0,91 en el piloto): una diferencia menor no cambiaría una conclusión sobre piezas de ese tamaño. Es una elección práctica.
+- Ajustes finales: 32 casillas, 8 alternativas, 16.000 pasos del codificador, 12.000 de la dinámica. Los motivos están en `NOTAS.md`.
+- Medida que decide: los cuatro casos (dos modelos, con y sin identidad). También se informa si se repite cuánto ayuda la identidad.
+- Prueba 3: cada combinación juega 60 episodios por semilla.
+
 ## Predicción
 La prueba 1 y la 2 pasan. A simple se repite. A complejo es lo menos seguro: el banco usa otro codificador (niveles) y otra forma de sortear (mezcla).
 
