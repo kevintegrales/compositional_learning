@@ -62,3 +62,12 @@ La de A8 y A9, calculada **solo con la experiencia de ese agente**: las mismas t
 
 ## Cuándo se abandona
 No se abandona. Si algo contradice el diseño del experimento central, se le plantea al autor con opciones.
+
+---
+## Cambios antes de correr el piloto de la libreta (29 de diciembre)
+Al comprobar el programa (semillas 0 y 1; una situación más con ruido 0,4):
+
+- **Las cifras de S1 se repiten.** El mapa, exactas. En la libreta, corriendo el programa de S1 con el mismo sorteo sale el mismo número (1,316).
+- **La suerte al soñar pesa mucho:** con el mismo modelo y los mismos datos, tres noches dieron 1,3, 1,8 y 2,0, y otra de S1, 2,7. Se pasa de 3 repeticiones de 2.000 episodios a **5 de 1.000**.
+- **Con ruido 0,4 y «igual» al decidir, más de la mitad de las veces el agente no encuentra ninguna fila.** Eso puede tapar lo que haga la noche. Se agrega la perilla de la noche con otras dos formas de decidir: tolerar 2 y tolerar 4.
+- **El que piensa gasta números enteros** de predicciones. Se informan dos versiones, una que gasta algo menos que el sueño y otra algo más.
