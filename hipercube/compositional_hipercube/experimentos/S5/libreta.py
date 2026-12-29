@@ -4,12 +4,13 @@ Como la idea 6: de día, unos pocos episodios dejan una lista de códigos; de no
 corrige cuánto vale esa acción. La libreta se lee y se escribe siempre con «igual». Solo cambia qué sueños se usan:
     ninguno     todos; si caen en un código nuevo, se abre una fila (y desde ahí también se sueña)
     igual       solo los que caen en una fila que ya existe
-    auto        los que caen a r casillas o menos de una fila; se lee el valor de la más cercana
+    cerca       los que caen a r casillas o menos de una fila (r automática)
     voto        los que las otras dos dinámicas también creen posibles (el umbral deja pasar el 95 % de los pasos reales vividos)
+    confianza   como el voto, pero con la opinión del mismo modelo que sueña: no gasta ni entrena nada extra
     azar:<f>    control: la misma fracción que <f>, al azar
     oraculo     techo: solo los resultados que el mundo permite
     recuerdos   despierto: el mismo número de correcciones, repitiendo pasos reales del día
-Un sueño botado gasta su predicción igual. `voto pagado` gasta tres por sueño.
+Con «pegar», si hay una fila a r casillas o menos se lee esa en vez de abrir otra. Un sueño botado gasta su predicción igual. `voto pagado` gasta tres por sueño.
 """
 import os
 import sys
@@ -24,7 +25,7 @@ from idea8_reconocer import pares, tolerancia
 from modelo_complejo import Congelado, entrenar, muestrear, real_de, sembrar
 from reglas import _cerca_dif, _clave
 
-MODO = {"ninguno": 0, "igual": 1, "auto": 2, "voto": 3, "voto pagado": 3, "oraculo": 4, "azar": 5}
+MODO = {"ninguno": 0, "igual": 1, "cerca": 2, "voto": 3, "voto pagado": 3, "oraculo": 4, "azar": 5, "confianza": 6}
 
 
 def dinamicas(mundo, G=16, K=8, ruido=0.3, n_trans=200_000, semilla=0, cuantas=2):
@@ -86,25 +87,44 @@ def logp(P, z, a, y):
 
 
 @nb.njit(cache=True)
-def sonar(P, P1, P2, canon, tri, idx, M, Q, N, real, n, nd, modo, r, umbral, p, cuantos, cuenta):
+def valor(Q, N, k):
+    """El mejor valor entre las acciones ya corregidas (0 si no hay). Una acción nunca probada no vale 0: no se sabe cuánto vale."""
+    m, hay = -1e18, False
+    for a in range(Q.shape[1]):
+        if N[k, a] > 0:
+            m, hay = max(m, Q[k, a]), True
+    return m if hay else 0.0
+
+
+@nb.njit(cache=True)
+def fila(idx, z):
+    k = _clave(z)
+    return idx[k] if k in idx else -1
+
+
+@nb.njit(cache=True)
+def sonar(P, P1, P2, canon, tri, idx, M, Q, N, real, n, modo, pegar, r, umbral, propio, p, cuantos, cuenta):
     """cuenta = [sueños, aceptados, falsos, falsos aceptados, buenos botados, caen en código sin fila]."""
     nA, y = Q.shape[1], np.empty(M.shape[1], np.uint8)
     for _ in range(cuantos):
         i, a = np.random.randint(n), np.random.randint(nA)
         prem = muestrear(P, M[i], a, y)
         rl, kl = real_de(canon, y), _clave(y)
-        k = idx.get(kl, -1)
+        k = fila(idx, y)
         bueno = False
         for q in range(3):
             bueno |= tri[real[i], a, q] == rl
         cuenta[5] += k < 0
-        if modo == 2 and k < 0 and r > 0:
-            k = _cerca_dif(M, n, y, r)
+        w = _cerca_dif(M, n, y, r) if k < 0 and r > 0 and (pegar or modo == 2) else k
         ok = True
-        if modo == 1 or modo == 2:
+        if modo == 1:
             ok = k >= 0
+        elif modo == 2:
+            ok = w >= 0
         elif modo == 3:
             ok = min(logp(P1, M[i], a, y), logp(P2, M[i], a, y)) >= umbral
+        elif modo == 6:
+            ok = logp(P, M[i], a, y) >= propio
         elif modo == 4:
             ok = bueno
         elif modo == 5:
@@ -116,7 +136,9 @@ def sonar(P, P1, P2, canon, tri, idx, M, Q, N, real, n, nd, modo, r, umbral, p, 
         cuenta[4] += bueno and not ok
         if not ok:
             continue
-        v = Q[k].max() if k >= 0 else 0.0
+        if pegar:
+            k = w
+        v = valor(Q, N, k) if k >= 0 else 0.0
         if k < 0 and n < len(M):
             M[n], real[n], idx[kl], n = y, rl, n, n + 1
         N[i, a] += 1
@@ -130,20 +152,21 @@ def repasar(I, A, R, J, Q, N, cuantos):
         t = np.random.randint(len(I))
         i, a = I[t], A[t]
         N[i, a] += 1
-        Q[i, a] += max(1.0 / N[i, a], 0.05) * (R[t] + GAMMA * Q[J[t]].max() - Q[i, a])
+        Q[i, a] += max(1.0 / N[i, a], 0.05) * (R[t] + GAMMA * valor(Q, N, J[t]) - Q[i, a])
 
 
 @nb.njit(cache=True)
 def filas_de(idx, Z):
-    return np.array([idx.get(_clave(z), -1) for z in Z])
+    return np.array([fila(idx, z) for z in Z])
 
 
-def jugar(m, c, idx, Q, episodios, rng):
+def jugar(m, c, idx, Q, N, episodios, rng):
     s = np.resize(m.partidas, episodios)
     R, ciegos = np.zeros(episodios), 0
     for _ in range(m.T):
         k = filas_de(idx, c.mirar(s, rng))
-        a = np.where(k >= 0, (Q[k] + 1e-9 * rng.random((episodios, m.n_acc))).argmax(1), rng.integers(0, m.n_acc, episodios))
+        k = np.where((k >= 0) & (N[k].sum(1) > 0), k, -1)          # solo filas con algo corregido, y solo acciones ya corregidas
+        a = np.where(k >= 0, (np.where(N[k] > 0, Q[k], -1e9) + 1e-9 * rng.random((episodios, m.n_acc))).argmax(1), rng.integers(0, m.n_acc, episodios))
         s, r = m.paso_r(s, a, rng)
         R, ciegos = R + r, ciegos + (k < 0).mean()
     return R.mean(), ciegos / m.T
@@ -165,6 +188,7 @@ def correr(t):
     zs, zu, zu2 = c.mirar(s, rng), c.mirar(u, rng), c.mirar(u, rng)
     r_auto = tolerancia(*pares(zu != zu2, zu != zu2, zs != zu, zu != zu[rng.permutation(len(zu))]))
     umbral = np.quantile([min(logp(P1, zs[i], a[i], zu[i]), logp(P2, zs[i], a[i], zu[i])) for i in range(min(2000, len(zs)))], 0.05)
+    propio = np.quantile([logp(c.P, zs[i], a[i], zu[i]) for i in range(min(2000, len(zs)))], 0.05)
     # de día: los mismos episodios reales para todos
     rng = np.random.default_rng(300 + s0)
     s, D, AA, RR = rng.choice(m.partidas, t["dias"]), [], [], []
@@ -185,35 +209,40 @@ def correr(t):
                 M[n], real[n], idx[_clave(z)], n = z, real_de(c.canon, z), n, n + 1
         return M, Q, N, real, idx, n
 
-    def medir(nombre, B, idx, Q, n, nd, cuenta):
-        rec, sin = jugar(m, c, idx, Q, 1000, np.random.default_rng(900))
+    def medir(nombre, B, idx, Q, N, n, nd, cuenta):
+        rec, sin = jugar(m, c, idx, Q, N, 1000, np.random.default_rng(900))
         filas.append({"ruido": t["ruido"], "n_trans": t["n_trans"], "semilla": s0, "B": B, "filtro": nombre, "recompensa": round(rec, 4), "optimo": round(optimo, 4),
                       "sin_fila": round(sin, 4), "filas_dia": nd, "filas": n, "r_auto": r_auto, "umbral": round(float(umbral), 3),
                       **dict(zip(("suenos", "aceptados", "falsos", "falsos_acep", "buenos_botados", "nuevos_vistos"), cuenta.tolist()))})
 
     fraccion = {}
-    lista = [(f, 0) for f in MODO if f != "azar"] + [(f"azar:{f}", j) for f in ("igual", "auto", "voto") for j in range(t["sorteos"])]
-    for k, (f, j) in enumerate(lista):
+    base = [(f, 0) for f in MODO if f != "azar"] + [(f, 1) for f in ("ninguno", "cerca", "voto", "oraculo")]
+    base += [(f"azar:{f}", g) for f, g in (("igual", 0), ("cerca", 0), ("voto", 0), ("confianza", 0), ("cerca", 1), ("voto", 1))]
+    brazos = [(f, g, j) for f, g in base for j in range(t["sorteos"])]
+    for f, g, j in brazos:
         M, Q, N, real, idx, nd = nueva()
         n, hechos, cuenta, antes = nd, 0, np.zeros(6, np.int64), np.zeros(6, np.int64)
         sembrar(1000 * s0 + j)
         for B in t["B"]:
             # el control copia la fracción que su filtro aceptó en este mismo tramo
-            p = fraccion.get((f[5:], B), 1.0)
-            n = sonar(c.P, P1, P2, c.canon, tri, idx, M, Q, N, real, n, nd, 5 if f.startswith("azar") else MODO[f], r_auto, umbral, p,
+            p = fraccion.get((f[5:], g, j, B), 1.0)
+            n = sonar(c.P, P1, P2, c.canon, tri, idx, M, Q, N, real, n, 5 if f.startswith("azar") else MODO[f], g, r_auto, umbral, propio, p,
                       (B - hechos) // (3 if f == "voto pagado" else 1), cuenta)
             x = cuenta - antes
-            fraccion[f, B] = x[1] / max(x[0], 1)
+            fraccion[f, g, j, B] = x[1] / max(x[0], 1)
             antes, hechos = cuenta.copy(), B
-            medir(f, B, idx, Q, n, nd, cuenta)
-    M, Q, N, real, idx, nd = nueva()
-    k = np.stack([filas_de(idx, z) for z in D])
-    I, J, hechos = k[:-1].ravel(), k[1:].ravel(), 0
-    medir("sin noche", 0, idx, Q, nd, nd, np.zeros(6, np.int64))
-    for B in t["B"]:
-        repasar(I, np.concatenate(AA), np.concatenate(RR).astype(np.float64), J, Q, N, B - hechos)
-        hechos = B
-        medir("recuerdos", B, idx, Q, nd, nd, np.zeros(6, np.int64))
+            medir(f + " + pegar" * g, B, idx, Q, N, n, nd, cuenta)
+    for j in range(t["sorteos"]):
+        M, Q, N, real, idx, nd = nueva()
+        k = np.stack([filas_de(idx, z) for z in D])
+        I, J, hechos = k[:-1].ravel(), k[1:].ravel(), 0
+        if j == 0:
+            medir("sin noche", 0, idx, Q, N, nd, nd, np.zeros(6, np.int64))
+        sembrar(1000 * s0 + j)
+        for B in t["B"]:
+            repasar(I, np.concatenate(AA), np.concatenate(RR).astype(np.float64), J, Q, N, B - hechos)
+            hechos = B
+            medir("recuerdos", B, idx, Q, N, nd, nd, np.zeros(6, np.int64))
     return filas
 
 
@@ -222,8 +251,14 @@ if __name__ == "__main__":
     from libreta import correr
     modo = sys.argv[1]
     if modo == "piloto":
-        T = [dict(ruido=0.3, n_trans=n, semilla=s, dias=5, sorteos=2, B=[1000, 3000, 10_000, 30_000]) for s in range(int(sys.argv[2])) for n in (1500, 5000, 200_000)]
-    F = []
+        T = [dict(ruido=0.3, n_trans=n, semilla=s, dias=5, sorteos=3, B=[1000, 3000, 10_000, 30_000]) for s in range(int(sys.argv[2])) for n in (1500, 5000, 200_000)]
+    else:
+        T = [dict(ruido=0.3, n_trans=n, semilla=s, dias=5, sorteos=3, B=[1000, 3000, 10_000, 30_000]) for s in range(int(sys.argv[2]), int(sys.argv[3])) for n in (1500, 5000, 200_000)]
+    F, f = [], RES / f"libreta_{modo}.csv"
+    if modo == "final" and f.exists():
+        F = pd.read_csv(f).to_dict("records")
+        ya = {(x["n_trans"], x["semilla"]) for x in F}
+        T = [t for t in T if (t["n_trans"], t["semilla"]) not in ya]
     for r in paralelo(correr, T):
         F += r
         pd.DataFrame(F).sort_values(["ruido", "n_trans", "semilla"], kind="stable").to_csv(RES / f"libreta_{modo}.csv", index=False)

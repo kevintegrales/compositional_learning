@@ -11,7 +11,7 @@ desde ahí se puede seguir soñando. Todas las noches gastan como máximo B pred
     oraculo     techo: conoce el mundo y acepta solo los sueños verdaderos
 Aparte del filtro está el «pegado»: si hay un lugar conocido a r o menos, la flecha va a ese lugar en vez de abrir uno nuevo. La tolerancia
 automática del experimento central es `cerca + pegar`: filtra y pega a la vez. Por eso cada filtro se corre también con el pegado fijo.
-    despierto   sin noche: predice las flechas que faltan al buscar cada camino (`reparte`: B entre todas las tareas; `regala`: B en cada una)
+    despierto   sin noche: predice las flechas que faltan al buscar cada camino (`reparte`: B gastadas de verdad entre todas las tareas; `regala`: B en cada una)
 """
 import os
 import sys
@@ -134,8 +134,8 @@ def noche(filtro, pegar, dia, cs, m, verdad, B, r, rng, p=None):
     return mem, fl, q
 
 
-def despierto(dia, c, nA, u, v, B, abierto):
-    """Busca de u a v en el mapa de día y predice las flechas que faltan. `abierto`: acepta también lugares nuevos."""
+def despierto(dia, c, nA, u, v, B, abierto, r=0):
+    """Busca de u a v en el mapa de día y predice las flechas que faltan. `abierto`: acepta también lugares nuevos. r > 0: además pega."""
     mem, fl = copia(dia[0]) if abierto else dia[0], dia[1]
     padre, capa, usadas = {u: None}, [u], 0
     while capa and v not in padre:
@@ -148,6 +148,8 @@ def despierto(dia, c, nA, u, v, B, abierto):
                 y = fl.get((x, a))
                 if y is None and (x, a) in pred:
                     y = mem.buscar(pred[x, a])
+                    if y < 0 and r:
+                        y = int(_cerca(mem.M, mem.n, pred[x, a], r))
                     if y < 0:
                         y = mem.agregar(pred[x, a]) if abierto else None
                 if y is not None and y not in padre:
@@ -218,11 +220,21 @@ def correr(t):
             if f in ("igual", "cerca", "voto"):
                 for j in range(t["sorteos"]):
                     medir(f"azar:{nom}", B, *noche("ninguno", g, dia, cs, m, verdad, B, r, np.random.default_rng([s, k, j]), p=q["aceptados"] / max(q["suenos"], 1)))
-        if t["despierto"]:
-            for nom, b in (("reparte", B // len(T)), ("regala", B)):
-                for ab in (False, True):
-                    R = [despierto(dia, c, m.n_acc, cercano(dia[0], Z0[i]), cercano(dia[0], Zg[i]), b, ab) for i in range(len(T))]
-                    medir(f"despierto {nom}{', abierto' if ab else ''}", B, dia[0], dia[1], {**cero, "usadas": sum(x[1] for x in R)}, [x[0] for x in R])
+        if t["despierto"] and B == t["B"][0]:
+            for nom in ("reparte", "regala"):
+                for ab, g in ((False, 0), (True, 0), (True, 1)):
+                    pensar = lambda b: [despierto(dia, c, m.n_acc, cercano(dia[0], Z0[i]), cercano(dia[0], Zg[i]), b, ab, g * r) for i in range(len(T))]
+                    b = B
+                    if nom == "reparte":          # el tope por meta con que todas juntas gastan de verdad B (idea de S1)
+                        lo, b = B // len(T), 2 * B // len(T)
+                        while b < B and sum(x[1] for x in pensar(b)) < B:
+                            lo, b = b, 2 * b
+                        for _ in range(4):
+                            q = (lo + b) // 2
+                            lo, b = (q, b) if sum(x[1] for x in pensar(q)) < B else (lo, q)
+                        b = min(b, B)
+                    R = pensar(b)
+                    medir(f"despierto {nom}: {'ninguno' if ab else 'igual'}{' + pegar' if g else ''}", B, dia[0], dia[1], {**cero, "usadas": sum(x[1] for x in R)}, [x[0] for x in R])
     return filas
 
 
@@ -240,7 +252,14 @@ if __name__ == "__main__":
     modo = sys.argv[1]
     if modo == "piloto":
         T = [dict(paseos=n, modelo=k, semilla=s, tareas=100, sorteos=2, B=[3000, 9000], despierto=n == k) for s in range(int(sys.argv[2])) for n, k in CASOS]
-    F = []
+    else:                                   # final A B: semillas de A a B-1; retoma lo que falte
+        T = [dict(paseos=n, modelo=k, semilla=s, tareas=100, sorteos=3, B=[3000, 9000], despierto=n == k) for s in range(int(sys.argv[2]), int(sys.argv[3])) for n, k in CASOS]
+    F, f = [], RES / f"mapa_{modo}.csv"
+    if modo == "final" and f.exists():
+        import pandas as pd
+        F = pd.read_csv(f).to_dict("records")
+        ya = {(x["paseos"], x["modelo"], x["semilla"]) for x in F}
+        T = [t for t in T if (t["paseos"], t["modelo"], t["semilla"]) not in ya]
     for r in paralelo(correr, T):
         F += r
         guardar(f"mapa_{modo}.csv", F)
