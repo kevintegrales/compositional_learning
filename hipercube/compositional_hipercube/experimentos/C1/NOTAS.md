@@ -1,0 +1,35 @@
+# Notas de C1
+
+## Lo que ya conocíamos
+- `modelo_simple.py` y `modelo_complejo.py` difieren en mucho más que las piezas: codificador, tamaño del código, red, pasos y forma de sortear. No sirven para comparar una pieza.
+- **DCWM** (2503.00653, `extraccion/scannell2025dcwm.json`) es lo más parecido a un banco entre las fichas que miré: cambia pérdida, sorteo y forma del código en un mismo método (figuras 3, 4 y 9). Su ficha avisa que la versión con opciones marcadas (figura 4) solo cambia lo que reciben la recompensa y la política, porque al dárselas a la dinámica «el entrenamiento no aprendía» (§5.2). En nuestro banco la dinámica también las recibe.
+- No busqué papers nuevos: C1 es una herramienta.
+
+## Decisiones, con su motivo
+- **Capacidad sin redondeo = ruido uniforme** de ancho igual a la separación entre L niveles. El valor cabe en un rango de 2 y el ruido mide 2/(L−1): el canal deja pasar a lo sumo log2(L) bits, lo mismo que L niveles. El ruido también está al imaginar; si no, el límite sería solo de entrenamiento.
+- **Opción marcada y número con el mismo tamaño.** El número se repite L veces y se divide por √L. No agrega información y las dos redes tienen los mismos parámetros. Es la salida al problema que anuncia B1.
+- **Las dos pérdidas usan la misma salida** de d×L números: la regresión los suma, la clasificación los toma como probabilidades.
+- **Modos = mezcla de M = 4 alternativas** sobre el código completo. Con una sola, la fórmula se vuelve exactamente el error cuadrático o la entropía cruzada. Dentro de la alternativa sorteada se toma el nivel más probable de cada casilla.
+- **Sin modos se pide una predicción por acción** y no tres: serían tres copias. Con el mismo presupuesto, esos modelos buscan más hondo.
+- **La pieza 6 se apaga con «nada»** por defecto; `tolerancia=` da «parecido».
+- **La recompensa** se aprende igual en las 24 (clasificando entre sus valores): no es parte de ninguna pieza.
+
+## Cambios durante el piloto (semillas 0 y 1)
+| Qué | Antes | Después | Por qué |
+|---|---|---|---|
+| Tamaño del código | 16 casillas | 32 | con 16 y redondeo, mirar dos veces el mismo estado daba el mismo código en 0,20–0,30 de los casos |
+| Castigo por quedar cerca del borde entre niveles | 1 desde el inicio | 0 en la primera mitad y 10 en la segunda | subió esa cifra a 0,97 (semilla 0) |
+| Ancho de la dinámica | 512 | 256 | más rápida, y la distancia a lo real a un paso bajó de 0,188 a 0,071 (`111111`, semilla 0) |
+| Alternativas | 4 | 4 | con 8 no mejoró (0,091) |
+| Pasos de la dinámica | 6.000 | 12.000 | ver abajo |
+
+Se probaron 14 configuraciones del codificador y 4 de la dinámica, todas con semillas 0 y 1. Los ajustes se eligieron mirando `111111`, así que pueden favorecerla. Hay que tenerlo presente en C2.
+
+### El primer piloto falló, y enseña algo
+Con 6.000 pasos, A simple alcanzaba 40 % y 48 % de las metas en dos de cinco semillas (el original, 98 % y 100 %), aunque el modelo acertaba más del 99 % de los pasos (`resultados/repetir_piloto_v1.csv`).
+- **Causa.** En la semilla 1, la acción «usar palanca» se equivocaba en **un nivel de una casilla** en 20 estados. Desde ese código la búsqueda armaba una copia entera del mapa: casi todos los nodos eran repetidos y se acababa el presupuesto.
+- **Sospechas que descarté:** que la tolerancia al comparar con la meta confundiera estados (ninguno tiene un vecino a 2 niveles o menos), que el castigo de borde fuera la causa (con otros dos valores siguió fallando la semilla 1) y que el original corrigiera mejor los códigos movidos (corrige lo mismo, cerca de 0,4).
+- **Arreglo.** 12.000 pasos, como A complejo: el error desaparece en las dos semillas probadas y vuelven al 100 %. También funcionó duplicar el ancho, pero en *Resbalón* eso empeoraba.
+
+## Para otras ideas
+- **A10, A11, S1, S5 y S9: el acierto a un paso no predice si «igual» funciona.** Con 99,4 % de pasos exactos, la búsqueda bajó al 40 %. Importa si algún error es *sistemático*, porque desde ahí nacen copias del mapa. Conviene medir, desde el código limpio de cada estado y con cada acción, si la predicción es exacta.
