@@ -86,3 +86,16 @@ D1: gana el sueño por poco, 3 a 8 puntos, y nada con 1.600 paseos. D2: a favor 
 
 ## Corrida
 Semillas 20–29. Mapa: 300 metas por semilla; el tope se calcula para M = 100. Libreta: 2.000 episodios de prueba. Nada más se cambia.
+
+---
+
+# Versión 3: un error en la libreta (29 de diciembre)
+
+**Al mirar la primera corrida con semillas 20–29 encontramos un error nuestro.** La versión «repaso, solo lo probado», que era el rival de D2 y D3, además de repasar **soñaba** otras N veces, por una condición mal escrita en `libreta.py`. Hacía el doble de esfuerzo y no era un agente despierto. Lo delató la columna de segundos: 0,26 frente a 0,0005 del repaso simple.
+
+- El error también estaba en el piloto, así que el punto 4 de la versión 2 (de −0,60 a 0,66) **no vale**.
+- El mapa (D1) usa otro programa y no cambia.
+- Se corrige la condición y se agrega una comprobación: el programa se detiene si una versión no hizo exactamente N correcciones.
+- Se repite el piloto con 0–4. **El rival se elige con la misma idea, el mejor despierto del piloto con 500 y 2.000 datos**, y se escribe abajo antes de repetir 20–29.
+- Las semillas 20–29 de la libreta quedan vistas a medias: las filas de «sueño» no cambian, solo las del rival. No se ajusta nada con ellas. Quien revise debe saberlo.
+- Las medidas, el margen y N siguen iguales.

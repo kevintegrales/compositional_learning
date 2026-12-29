@@ -65,9 +65,10 @@ def correr(t):
                     e.repasar(I, A, R, J, g.integers(0, n, b), Q, N, "solo" in version)
                 if "anclado" in version:
                     e.sonar_anclado(c.P, M, Q, N, n0, 0, b)
-                elif version != "repaso":
+                elif "repaso" not in version:
                     filas_ = sonar(c.P, c.canon, M, Q, N, real, visto, filas_, 0, b, cuenta)
                 hechos += 500
+            assert N.sum() == n + total, "esta versión no hizo las correcciones que dice"
             seg += time.perf_counter() - r0
             medir(version, total, 0, int("solo" in version))
             k = total // (DECISIONES * nA)
