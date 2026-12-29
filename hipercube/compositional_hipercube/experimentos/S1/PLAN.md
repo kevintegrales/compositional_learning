@@ -99,3 +99,10 @@ Semillas 20–29. Mapa: 300 metas por semilla; el tope se calcula para M = 100. 
 - Se repite el piloto con 0–4. **El rival se elige con la misma idea, el mejor despierto del piloto con 500 y 2.000 datos**, y se escribe abajo antes de repetir 20–29.
 - Las semillas 20–29 de la libreta quedan vistas a medias: las filas de «sueño» no cambian, solo las del rival. No se ajusta nada con ellas. Quien revise debe saberlo.
 - Las medidas, el margen y N siguen iguales.
+
+## Piloto repetido y elección del rival (antes de repetir 20–29)
+Con el error corregido, elegir solo entre lo probado **no cambia nada** (con 500 y 2.000 datos y N = 10.000: 0,51 frente a 0,52 del repaso simple). La explicación aburrida que creíamos haber encontrado no existe.
+
+- **Rival de D2: `repaso`** (0,52, el mejor de los dos por una diferencia mínima; el otro se informa también).
+- **Rival de D3: `repaso, solo lo probado + mirar huecos`** (1,30, el mejor de los cuatro que piensan): lee la libreta y usa el modelo solo para las acciones que nunca probó. Su tope son 8.000 predicciones en 2.000 decisiones, y el sueño usa 10.000: con números enteros no se puede acercar más.
+- **Aviso:** en la primera corrida ya vimos que el sueño supera a `repaso` en 20–29. D2 no es, entonces, una predicción a ciegas: la regla para elegir el rival es mecánica, pero el resultado se conocía. El rival exacto de D3 no se había visto sin error, aunque sí uno casi igual.

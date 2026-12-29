@@ -12,7 +12,7 @@ cual = sys.argv[1] if len(sys.argv) > 1 else "final"
 def linea(nombre, x, margen):
     m, w = e.intervalo(x)
     dice = "gana el sueño" if m - w > margen else "gana el despierto" if m + w < -margen else "empate" if abs(m) + w < margen else "no alcanza"
-    return f"{nombre:<58} {m:+.3f} ± {w:.3f}   a favor en {int((np.asarray(x) > 0).sum())}/{len(x)}   {dice}"
+    return f"{nombre:<72} {m:+.3f} ± {w:.3f}   a favor en {int((np.asarray(x) > 0).sum())}/{len(x)}   {dice}"
 
 
 # mapa
@@ -49,15 +49,15 @@ d = pd.read_csv(f"resultados/libreta_{cual}.csv")
 print("\nLIBRETA\n", d.pivot_table(index=["version", "extra"], columns="datos", values="recompensa").round(2).to_string())
 print(d[d.extra == 10_000].pivot_table(index="version", columns="datos", values=["predicciones", "segundos"]).round(4).to_string())
 p = d.groupby(["version", "extra", "datos", "semilla"]).recompensa.mean()
-S, B = "sueño anclado", "repaso, solo lo probado"
+S, R, V = "sueño anclado", "repaso", "repaso, solo lo probado"
 for N in (10_000, 1000, 3000, 30_000):
     q = p.xs(N, level="extra")
-    for a, b, que in ((S, B, "D2"), (S, B + " + mirar", "D3"), (S, B + " + mirar huecos", ""), (S, "repaso", "rival débil"), ("sueño", B, "sueño de A6"),
-                      ("mitad y mitad, anclado", B, "mitad")):
+    for a, b, que in ((S, R, "D2"), (S, V + " + mirar huecos", "D3"), (S, V, ""), (S, R + " + mirar", ""), (S, R + " + mirar huecos", ""), (S, V + " + mirar", ""),
+                      ("sueño", R, "sueño de A6"), ("mitad y mitad, anclado", R, "mitad"), (S, "mitad y mitad, anclado", "sueño contra mitad")):
         if a not in q.index or b not in q.index:
             continue
         x = (q[a] - q[b]).unstack("datos")
-        print(linea(f"N={N} {que} [500, 2000] {b[23:] if que != 'rival débil' else ''}", x[[500, 2000]].mean(axis=1), .2))
+        print(linea(f"N={N} {que} [500, 2000] - {b}", x[[500, 2000]].mean(axis=1), .2))
         if N == 10_000:
             for n in x:
                 print(linea(f"      {n} datos", x[n], .2))
