@@ -54,4 +54,14 @@ Si no supera al rival 2 en ninguna de las dos familias, la idea se cierra como `
 0–4 para el piloto, 20–29 para la comparación. 100–149 no se tocan.
 
 ## Cambios
-(ninguno todavía)
+**Versión 2, 29 de diciembre, con el piloto terminado (semillas 0–4, 21 situaciones, 105 modelos) y antes de entrenar ningún modelo de las semillas 20–29.** Todo lo de arriba sigue en pie; esto lo completa.
+
+- **Apuesta elegida, sin azar:** temblor de muchos pasos y λ = 30. **Con azar:** temblor de un paso y λ = 10, que es la fórmula que ya existía. Se probaron 12 combinaciones por familia (2 temblores × 6 λ); la tabla está en `resultados/piloto_ajuste.txt`.
+- **Rival principal** (la mejor fija del piloto): tolerar 1 sin azar, «igual» con azar.
+- **Situaciones finales:** 34, en `situaciones.py` (`FINAL`): 14 sin azar y 20 con azar; 19 no estuvieron en el piloto. Se informan juntas (medida principal) y separadas en vistas y nuevas (exploración). La mezcla la elegimos nosotros: con otra, la mejor fija podría ser otra. Por eso se informa también la mejor fija mirando los resultados.
+- **Mapas nuevos:** `llaves2` y `resbalon2`, con las mismas piezas y otra distribución.
+- **Predicción más precisa.** Con azar, la apuesta gana: en el piloto perdió 0,81 contra 0,94 de «igual», y sigue ganando al dejar fuera una situación (+0,18). Sin azar, empate: ganó por 0,5 puntos con la fórmula ajustada ahí mismo, y perdió por 0,7 al dejar fuera una situación.
+- **Lo que mide de más.** Sin azar, el temblor de muchos pasos usa 500 paseos reales de 10 pasos que el modelo no vio al entrenar. La apuesta es un pronóstico y no compite por datos, pero es un costo.
+- **Diagnóstico aparte** (`falla_siempre`), por un hallazgo del piloto de C1: qué parte de los pares código-acción vistos 3 veces o más falla siempre. No entra en la apuesta. Es exploración.
+- **Tiempo:** unas 4 horas para la comparación.
+- **Arreglo técnico:** un núcleo por proceso, porque JAX abría cuatro hilos en cada uno y se estorbaban.
