@@ -54,3 +54,35 @@ Piloto 0–4. Comparación 20–29. Diferencia dentro de la semilla e intervalo 
 
 ## Cuándo se abandona
 No se abandona: si no hay diferencia con ninguna cantidad de datos, ese es el resultado.
+
+---
+
+# Versión 2, tras el piloto y **antes de la comparación**
+
+## Qué se aprendió y qué cambia
+Se probaron 6 versiones en el mapa y 12 en la libreta, con semillas 0–4 (`resultados/*_piloto.csv`).
+
+1. **El mapa repite a A3**: con 800 paseos, 39 % sin noche y 72 % con noche.
+2. **Repartir P/100 por meta no iguala el esfuerzo.** Las metas fáciles no gastan su parte: el despierto usaba menos de la mitad que el sueño. Ahora el tope por meta se ajusta para que 100 metas gasten **de verdad** P (`esfuerzo.cupo_igualado`). La ventaja del sueño con 800 paseos baja de 17 a 8 puntos.
+3. **Orden al pensar**: primero las acciones de los lugares más parecidos a los que ya llegan a la meta. Fue mejor que partir por lo cercano. Buscar solo con el modelo, sin mapa, fue peor.
+4. **El que repasa jugaba con desventaja.** Una acción que nunca probó valía 0 en su libreta, y con pocos datos eso la hacía parecer mejor que las conocidas. Si elige solo entre lo ya probado, sube de −0,60 a 0,66 con 500 datos. Este es ahora el rival.
+5. **Al sueño también se le da su mejor versión**: partir siempre de un código vivido («anclado») rindió más que partir también de lo soñado, como hacía A6. Se informa también la de A6.
+6. Cada libreta se repite 3 veces por semilla con otra suerte, y se promedia, porque varía mucho.
+
+## Las tres comparaciones que deciden
+| | Sueño | Despierto | Dónde | Margen |
+|---|---|---|---|---|
+| D1 | mapa soñado | piensa en cada meta, 100 metas gastan P | promedio de 400, 800 y 1.600 paseos | 5 puntos |
+| D2 | libreta, sueño anclado, N = 10.000 | repaso, solo lo probado, N = 10.000 | promedio de 500 y 2.000 datos | 0,2 |
+| D3 | igual que D2 | además mira un paso adelante, N predicciones en 2.000 decisiones | igual que D2 | 0,2 |
+
+- **Gana** quien tenga el intervalo del 95 % completo más allá del margen. **Empate** si el intervalo queda completo dentro del margen. Si no, «no alcanza para concluir».
+- 0,2 es cerca del 5 % de lo mejor posible (4,16): una elección práctica, paralela a los 5 puntos del mapa.
+- Con 10 semillas el margen de error esperado en la libreta es ±0,3: solo se vería una ventaja de 0,5 o más.
+- Todo lo demás (cada cantidad de datos, 8.000 y 32.000, otros N, mitad y mitad, M de equilibrio = P / gasto medio sin tope) es exploración.
+
+## Predicción
+D1: gana el sueño por poco, 3 a 8 puntos, y nada con 1.600 paseos. D2: a favor del sueño, 0,2 a 0,5, quizá sin alcanzar. D3: empate o sin alcanzar.
+
+## Corrida
+Semillas 20–29. Mapa: 300 metas por semilla; el tope se calcula para M = 100. Libreta: 2.000 episodios de prueba. Nada más se cambia.
