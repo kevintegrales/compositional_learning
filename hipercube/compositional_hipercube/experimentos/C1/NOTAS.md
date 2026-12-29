@@ -24,7 +24,7 @@
 | Pasos del codificador | 6.000 | 16.000 | segunda ronda, abajo |
 | Pasos de la dinámica | 6.000 | 12.000 | ver abajo |
 
-Se probaron 14 configuraciones del codificador y la dinámica por separado, más las rondas de abajo, siempre con semillas 0–4. Los ajustes se eligieron mirando `111111`, así que pueden favorecerla. Hay que tenerlo presente en C2.
+Se probaron 14 configuraciones del codificador y 4 de la dinámica con las semillas 0 y 1, más las rondas de abajo, siempre con semillas 0–4. Los ajustes se eligieron mirando `111111`, así que pueden favorecerla. Hay que tenerlo presente en C2.
 
 ### El primer piloto falló, y enseña algo
 Con 6.000 pasos, A simple alcanzaba 40 % y 48 % de las metas en dos de cinco semillas (el original, 98 % y 100 %), aunque el modelo acertaba más del 99 % de los pasos (`resultados/repetir_piloto_v1.csv`).
