@@ -21,3 +21,8 @@
    los descubrimientos.
 3. Filtrar sueños para entrenar la dinámica (como la siesta de A8). Descartada: A8 ya mostró que la siesta empata con estudiar.
 
+## Bitácora
+- 19:58 UTC: plan subido (commit 90f9bf3) y comparación lanzada.
+- 20:23 UTC: la máquina se había apagado a los pocos minutos y la corrida no dejó ningún resultado. Se relanzó igual. Desde ahí se guarda tras cada trabajo.
+- Aviso de S1 con la corrida ya en marcha: soñar solo desde lo vivido rindió más que soñar también desde lo soñado. Aquí «igual» parte solo de lo vivido (no agrega
+  filas) y los demás también parten de lo soñado. No se cambia el plan. Se revisará aparte, como exploración, con todos los filtros partiendo de lo vivido.
