@@ -1,0 +1,11 @@
+id,que_busca,consulta
+Q1,Dyna o valores tabulares sobre códigos aprendidos,Dyna tabular value iteration learned discrete latent codes VQ-VAE world model reinforcement learning
+Q2,Mapa o grafo que crece con pasos imaginados,imagined transitions add edges graph learned discrete latent states world model offline
+Q3,Política entrenada en imaginación con códigos FSQ o VQ,policy trained in imagination world model finite scalar quantization codes latent vector
+Q4,Contar visitas dentro de la imaginación,count-based exploration in imagination discrete latent world model visitation counts imagined rollouts
+Q5,Fusionar estados iguales al imaginar,merge identical latent states imagined rollouts world model training policy transposition
+Q6,Sueño y consolidación con códigos discretos,sleep consolidation generative replay discrete codes vector quantized memory offline
+Q7,Memoria episódica llenada con experiencia imaginada,episodic control table discrete latent state imagined experience world model offline update
+Q8,Prioritized sweeping con modelo aprendido y estados abstractos,prioritized sweeping learned abstract discrete states neural network model-based planning
+Q9,Igualdad exacta en rollouts imaginados,exact state matching discrete world model dreaming hash table value learning
+Q10,Automata o MDP finito extraído de una red y resuelto sin conexión,extract finite MDP from learned discrete representation solve offline value iteration policy deep reinforcement learning

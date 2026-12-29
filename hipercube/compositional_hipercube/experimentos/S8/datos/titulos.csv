@@ -1,0 +1,196 @@
+arxiv,titulo,origen
+,Planning in 16 Tokens: A Compact Discrete Tokenizer for Latent World Model,candidatos_nivel1
+,Learning Hierarchical World Models with Adaptive Temporal Abstractions from Discrete Latent Dynamics,candidatos_nivel1
+,Learning Discrete World Models for Heuristic Search,direccion_a
+,Learning Discrete World Models for Classical Planning Problems,direccion_a
+,Hebbian consolidation during sleep drives the semantization of episodic sequences: a neurocomputational model,candidatos_nivel1
+,World Model Control by Trajectory Reachability Metrics,candidatos_nivel1
+,Towards biologically plausible model-based reinforcement learning in recurrent spiking networks by dreaming new experiences,candidatos_nivel1
+,World models for long-horizon planning : discrete subgoal generation for maze navigation,candidatos_nivel1
+,Adaptive and transparent decision-making in autonomous robots through graph-structured world models,candidatos_nivel1
+,Planning in the imagination: High-level planning on learned abstract search spaces,candidatos_nivel1
+,Generative World Models for Financial Risk Propagation and Counterfactual Fraud Analysis in Enterprise Networks,candidatos_nivel1
+,Algorithm-Hardware Co-Design for Efficient Vector Symbolic Autonomous World Modeling,candidatos_nivel1
+,Dreaming and Episodic Memory: A Functional Dissociation?,candidatos_nivel1
+,Stimulation Augments Spike Sequence Replay and Memory Consolidation during Slow-Wave Sleep,candidatos_nivel1
+,A neural network account of memory replay and knowledge consolidation,candidatos_nivel1
+,RADM: A risk-adaptive discrete world model for intelligent long-horizon robotic decision-making,candidatos_nivel1
+,Learning Temporally AbstractWorld Models without Online Experimentation,candidatos_nivel1
+,4D-VQ-GAN: a world model for synthesizing medical scans at any time point for personalized disease progression modeling of idiopathic pulmonary fibrosis,candidatos_nivel1
+,Leveraging Episodic Memory to Improve World Models for Reinforcement Learning,direccion_a
+,CauCity-WM: an intervention-consistent generative world model for counterfactual urban dynamics and risk-aware decision making,candidatos_nivel1
+,Counterfactual World Modeling for Physical Dynamics Understanding,candidatos_nivel1
+,Imagine That! Abstract-to-Intricate Text-to-Image Synthesis with Scene Graph Hallucination Diffusion,candidatos_nivel1
+,Observable quotient world models for knowledge-state abstraction under partial observability,candidatos_nivel1
+,Edit-Distance Links: A Hypertextual Reading of Conditional-Tokenization World Models,candidatos_nivel1
+,One Size Does Not Fit All: Revisiting World Models and Neurosymbolic AI,candidatos_nivel1
+,Finite-Time Bounds for Fitted Value Iteration,candidatos_nivel1
+,MIRAGE: Model Imagined Reachability for Augmented Graph Expansion,candidatos_nivel1
+,Bidirectional Interaction of Hippocampal Ripples and Cortical Slow Waves Leads to Coordinated Spiking Activity During NREM Sleep.,candidatos_nivel1
+,Deep Bisimulation Dreaming: Combating Distractions with State Abstractions,candidatos_nivel1
+,Worldlight: mastering regional traffic signal control with discrete world models,direccion_a
+,Model-Based Reinforcement Learning with State Abstraction: A Survey,direccion_a
+,Continual Relation Learning via Episodic Memory Activation and Reconsolidation,candidatos_nivel1
+,Learning Neuro-Symbolic World Models with Conversational Proprioception,candidatos_nivel1
+,STG-DGR: Fraud Detection on Streaming Transaction Graphs with Diffusion-based Generative Replay,candidatos_nivel1
+,Wake-Sleep Learning in R-STDP-Based Spiking Neural Networks to Avoid Catastrophic Forgetting,candidatos_nivel1
+,"JEPA University: Horizontal Multi-Course World Modeling, Knowledge-Graph-to-Architecture Fit, and Uncertainty-Aware Physarum Composition on a Single GPU",candidatos_nivel1
+,Active Dreaming Memory: Biologically-Inspired Episodic Consolidation for Lifelong Learning in Autonomous Agents,candidatos_nivel1
+,A lightweight graph-temporal world model for power-configuration evaluation in network digital twin,candidatos_nivel1
+,Streaming Graph Neural Networks with Generative Replay,candidatos_nivel1
+,WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents,candidatos_nivel1
+,A Graph World Model for Action-Conditioned and Multi-Step Edge Orchestration,candidatos_nivel1
+,Zero-Token Metabolic Context and Disk-Grounded Sleep Consolidation for Long-Horizon Coding Agents,candidatos_nivel1
+,GT-Muzero: SQL Query Plan Optimization via Graph Transformers and Model-Based Reinforcement Learning,candidatos_nivel1
+,Student Abstract: Sleep-Like Replay Reduces Loss-Landscape Sharpness to Improve Generalization,candidatos_nivel1
+,SSF-SET: A Discrete EEG Token-Based Framework for Sleep Stage Forecasting,candidatos_nivel1
+,Evidence-Gated Plasticity and Context-Dependent Consolidation for Multi-Goal Learning in Spiking Neural Networks,candidatos_nivel1
+,A contextual binding theory of episodic memory: Systems consolidation reconsidered,candidatos_nivel1
+,Retrieval and sleep both counteract the forgetting of spatial information,candidatos_nivel1
+,SpikeWorld: Fast-State Adaptation for Frozen Spiking World Models,candidatos_nivel1
+,Cognitively-inspired episodic imagination for self-driving vehicles,candidatos_nivel1
+,DC-I2-World: Dynamic-Conditioned Intra–Inter Scene Tokenization for 4D World Modeling,candidatos_nivel1
+,"The label is discrete, the error is not: geometry and spectrum of misclassification in sleep staging",candidatos_nivel1
+,State-dependent spike timing relationships between hippocampal and prefrontal circuits during sleep,candidatos_nivel1
+,Consolidation of Episodic Memories During Sleep,candidatos_nivel1
+,Using imagination to understand the neural basis of episodic memory,candidatos_nivel1
+,No evidence for a preferential role of sleep in episodic memory abstraction,candidatos_nivel1
+,Neuro -symbolic continual learning with replay and elastic weight consolidation: A case study in mental health risk assessment,candidatos_nivel1
+,Sleep-Mediated Replay Prevents Catastrophic Forgetting in Spiking Neural Networks Trained on Sequential Tasks,candidatos_nivel1
+,Value iteration under the constraint of vector quantization for improving compressed state-action maps,direccion_a
+,Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video,direccion_a
+,From Pixels to Predicates: Learning Symbolic World Models via Pretrained VLMs,direccion_a
+1802.04325,Efficient Model-Based Deep Reinforcement Learning with Variational State Tabulation,candidatos_nivel1
+1910.12827,Entity Abstraction in Visual Model-Based Reinforcement Learning,candidatos_nivel1
+2003.11859,"Thalamo-cortical spiking model of incremental learning combining perception, context and NREM-sleep",candidatos_nivel1
+2009.12604,Graph neural induction of value iteration,candidatos_nivel1
+2010.08891,DeepAveragers: Offline Reinforcement Learning by Solving Derived Non-Parametric MDPs,candidatos_nivel1
+2011.14960,BinPlay: A Binary Latent Autoencoder for Generative Replay Continual Learning,candidatos_nivel1
+2102.09850,Model-Invariant State Abstractions for Model-Based Reinforcement Learning,candidatos_nivel1
+2106.09608,Learning Knowledge Graph-based World Models of Textual Environments,candidatos_nivel1
+2210.07553,Safe Model-Based Reinforcement Learning With an Uncertainty-Aware Reachability Certificate,candidatos_nivel1
+2301.06294,Neuro-Symbolic World Models for Adapting to Open World Novelty,candidatos_nivel1
+2302.03921,Predictable MDP Abstraction for Unsupervised Model-Based RL,candidatos_nivel1
+2308.08693,AI planning in the imagination: High-level planning on learned abstract search spaces,candidatos_nivel1
+2308.13661,Go Beyond Imagination: Maximizing Episodic Reachability with World Models,candidatos_nivel1
+2310.12690,Neurosymbolic Grounding for Compositional World Models,candidatos_nivel1
+2310.17330,CQM: Curriculum Reinforcement Learning with a Quantized World Model,candidatos_nivel1
+2311.01017,Copilot4D: Learning Unsupervised World Models for Autonomous Driving via Discrete Diffusion,candidatos_nivel1
+2312.06721,Understanding Physical Dynamics with Counterfactual World Modeling,candidatos_nivel1
+2401.09985,WorldDreamer: Towards General World Models for Video Generation via Predicting Masked Tokens,candidatos_nivel1
+2402.05643,Improving Token-Based World Models with Parallel Observation Prediction,candidatos_nivel1
+2404.18464,MRIC: Model-Based Reinforcement-Imitation Learning With Mixture-of-Codebooks for Autonomous Driving Simulation,candidatos_nivel1
+2406.11911,A Notion of Complexity for Theory of Mind via Discrete World Models,candidatos_nivel1
+2406.15850,Learning Abstract World Model for Value-preserving Planning with Options,direccion_a
+2407.13518,Model-based Policy Optimization using Symbolic World Model,candidatos_nivel1
+2407.19532,The Interpretability of Codebooks in Model-Based Reinforcement Learning is Limited,candidatos_nivel1
+2408.14855,Enhancing Analogical Reasoning in the Abstraction and Reasoning Corpus via Model-Based RL,candidatos_nivel1
+2411.12671,Neurosymbolic Graph Enrichment for Grounded World Models,candidatos_nivel1
+2502.13092,Text2World: Benchmarking Large Language Models for Symbolic World Model Generation,candidatos_nivel1
+2503.00713,Spiking world model with multicompartment neurons for model-based reinforcement learning,candidatos_nivel1
+2503.08872,Meta-Reinforcement Learning with Discrete World Models for Adaptive Load Balancing,candidatos_nivel1
+2503.20425,Perspective-Shifted Neuro-Symbolic World Models: A Framework for Socially-Aware Robot Navigation,candidatos_nivel1
+2504.15785,WALL-E 2.0: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents,candidatos_nivel1
+2505.13696,Building spatial world models from sparse transitional episodic memories,candidatos_nivel1
+2506.01529,Learning Abstract World Models with a Group-Structured Latent Space,candidatos_nivel1
+2506.23074,Learning Counterfactually Decoupled Attention for Open-World Model Attribution,candidatos_nivel1
+2507.10539,Graph World Model,candidatos_nivel1
+2509.03636,CausalARC: Abstract Reasoning with Causal World Models,candidatos_nivel1
+2510.12088,One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration,candidatos_nivel1
+2510.16039,Vector Quantization in the Brain: Grid-like Codes in World Models,candidatos_nivel1
+2511.09219,Planning in Branch-and-Bound: Model-Based Reinforcement Learning for Exact Combinatorial Optimization,candidatos_nivel1
+2511.10383,Infinitesimal Operator World Models: Finite-Sample Guarantees for Offline Reinforcement Learning,candidatos_nivel1
+2511.16333,"Beyond Generative AI: World Models for Clinical Prediction, Counterfactuals, and Planning",candidatos_nivel1
+2511.17481,Counterfactual World Models via Digital Twin-conditioned Video Diffusion,candidatos_nivel1
+2512.22336,Agent2World: Learning to Generate Symbolic World Models via Adaptive Multi-Agent Feedback,candidatos_nivel1
+2601.17523,Unsupervised sleep-like intra- and inter-layer plasticity categorizes and improves energy efficiency in a multilayer spiking network,candidatos_nivel1
+2602.02393,Infinite-World: Scaling Interactive World Models to 1000-Frame Horizons via Pose-Free Hierarchical Memory,candidatos_nivel1
+2602.02799,Joint Learning of Hierarchical Neural Options and Abstract World Model,candidatos_nivel1
+2602.21467,Geometric Priors for Generalizable World Models via Vector Symbolic Architecture,candidatos_nivel1
+2603.05438,Planning in 8 Tokens: A Compact Discrete Tokenizer for Latent World Model,candidatos_nivel1
+2603.06331,WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching,candidatos_nivel1
+2603.17652,VectorWorld: Efficient Streaming World Model via Diffusion Flow on Vector Graphs,candidatos_nivel1
+2604.06155,Toward Consistent World Models with Multi-Token Prediction and Latent Semantic Enhancement,candidatos_nivel1
+2604.07712,CausalVAE as a Plug-in for World Models: Towards Reliable Counterfactual Dynamics,candidatos_nivel1
+2604.14811,Learning Ad Hoc Network Dynamics via Graph-Structured World Models,candidatos_nivel1
+2604.16585,The Global Neural World Model: Spatially Grounded Discrete Topologies for Action-Conditioned Planning,candidatos_nivel1
+2604.22152,dWorldEval: Scalable Robotic Policy Evaluation via Discrete Diffusion World Model,candidatos_nivel1
+2604.27895,"Graph World Models: Concepts, Taxonomy, and Future Directions",candidatos_nivel1
+2605.04555,Counter-Dyna: Data-Efficient RL-Based HVAC Control using Counterfactual Building Models,candidatos_nivel1
+2605.07199,"Three-in-One World Model: Energy-Based Consistency, Prediction, and Counterfactual Inference for Marketing Intervention",candidatos_nivel1
+2605.07931,One Token Per Frame: Reconsidering Visual Bandwidth in World Models for VLA Policy,candidatos_nivel1
+2605.09886,Network-Efficient World Model Token Streaming,dirigidas_resultados
+2605.15733,Structure Abstraction and Generalization in a Hippocampal-Entorhinal Inspired World Model,candidatos_nivel1
+2605.15967,Deterministic Event-Graph Substrates as World Models for Counterfactual Reasoning,candidatos_nivel1
+2605.16457,Identifiable Token Correspondence for World Models,candidatos_nivel1
+2605.16530,SWoMo: Neuro-Symbolic World Model for Cataract Surgery Simulation,candidatos_nivel1
+2605.22164,World Model Control by Trajectory Reachability Models: From Latent Distance to Task Progress,candidatos_nivel1
+2606.01935,Unified Driving Tokens: Representation- and Geometry-Guided Discrete Tokenizer for Driving World Models and Planning,candidatos_nivel1
+2606.03603,World Models Meet Language Models: On the Complementarity of Concrete and Abstract Reasoning,candidatos_nivel1
+2606.07967,DisCo: World Models with Discrete Camera Motion Control,candidatos_nivel1
+2606.12471,Identifiability Without Gaussianity: Symbolic World Models and Near-Infinite Temporal Consistency,candidatos_nivel1
+2606.27644,CascadeOcc: Rethinking 3D Occupancy World Models With Cascaded VQ Representations,candidatos_nivel1
+2606.27780,Understanding Rollout Error in Graph World Models,candidatos_nivel1
+2606.28127,From Tokens to States: LLMs as a Special Case of World Models and the Continuous Path Beyond,candidatos_nivel1
+2607.03144,DSGE as a Structured World Model:Benchmarking Counterfactual Generalization in Economic Worlds,candidatos_nivel1
+2607.08312,Write-Protected Discrete Bottlenecks for Language-Grounded World Models: A Structural Limitation and Sufficient Fix,candidatos_nivel1
+2607.08894,GATS: Graph-Augmented Tree Search with Layered World Models for Efficient Agent Planning,candidatos_nivel1
+2607.13612,The SIGReg Objective as Variational Free Energy: A Theoretical Active-Inference Account of JEPA World Models,candidatos_nivel1
+2607.17269,An Explicit World Model Based on Data-First Ontology: DaoQL Multimodal Storage Validation and Counterfactual Reasoning Evaluation,candidatos_nivel1
+2608.07712,SpikeWorld: Adapting Frozen World Models with Compact State,candidatos_nivel1
+2608.08689,"A Structural Dynamics Graph World Model: Unified Modeling, Constrained Rollout, and Interpretable Calibration",candidatos_nivel1
+2608.15156,Low-Rank Dynamics-Effective Latent Carriers for Counterfactual Rollout in Learned World Models,candidatos_nivel1
+2608.17959,Towards Zero-Shot Task Transfer with Neurosymbolic World Models,candidatos_nivel1
+2608.20936,Graph-Operator World Models for Morphology-Parameter Generalization in Continuous Control,candidatos_nivel1
+2608.30067,How do World Models and Policies Compose in LLM Agents? A Joint Spectral and Behavioral Account,candidatos_nivel1
+2609.01067,World Model-Guided Reinforcement Learning via Counterfactual User Engagement Simulation,candidatos_nivel1
+2609.05834,Learning Counterfactual World Models for Embodied Reasoning under Partial Observability,candidatos_nivel1
+2609.26425,QuantWM: Temporally Consistent 2-Bit KV Cache Quantization for Video World Models,direccion_a
+2609.28670,Beyond Static Graph World Models: Learning Stochastic Latent Dynamics over Evolving Topologies,candidatos_nivel1
+2609.30264,AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control,candidatos_nivel1
+2609.32837,Scanning While Imagining: A Scene-Graph World Model for Robotic Ultrasound Navigation,candidatos_nivel1
+2609.34677,Learning What to Recall: Adaptive Multi-Cue Episodic Memory for World Models,candidatos_nivel1
+2609.35545,Graph World Models for Constrained Epidemic Policy Planning,candidatos_nivel1
+2609.38927,World-as-Graph: Relational World Modeling Through Latent Space Graphs,candidatos_nivel1
+2609.40003,DashVMC: Real-Time Discrete World Model Control in Geometry Dash,candidatos_nivel1
+2610.00575,Token-World: World Modeling in Vision-Language Model Token Space for Robot Manipulation,candidatos_nivel1
+2610.07704,Independent Multi-Agent Reinforcement Learning with Counterfactual Semantic-Social World Models,candidatos_nivel1
+2610.09194,"Patient, Place, Prior (P3): What Counts as Personalization in Medical World Models?",candidatos_nivel1
+2610.13172,RoleWorld: Knowledge Transfer in World Modeling with Functional Role Abstractions,candidatos_nivel1
+2610.19364,Dynamic Graph World Modelling: Learning Future Dynamics from Temporal Context,candidatos_nivel1
+2610.19955,Neurosymbolic Learning of Interpretable World Models,candidatos_nivel1
+2610.32554,HGWM: Hierarchical Graph-Guided World Model for Zero-Shot Object Navigation via Graph Matching,candidatos_nivel1
+2610.36793,Visual Autoregressive Generation with Next Token Imagination,candidatos_nivel1
+2611.00023,FORCE: Factorized Object Relations for Counterfactual Editing in Video World Models,candidatos_nivel1
+2611.04028,Compression Forcing: Hierarchical History Tokenization Enables Flexible World Models,candidatos_nivel1
+2611.11887,How Many Candidates Does a One-Step World Model Need? A Random-Codebook Account of Nearest-of-m Training on Frozen DINO Tokens,candidatos_nivel1
+2611.11921,An Evaluation of Tabular Foundation Models as Training-Free World Models,candidatos_nivel1
+2611.18740,TyphoonWorld: A Residual Token World Model for Probabilistic Forecasting of Typhoon Imagery,direccion_a
+2611.21882,WM-Quant: Rollout-Aware Post-Training Quantization for JEPA-Style World Models,candidatos_nivel1
+2611.22981,SpikWM: Efficient End-to-End Spiking World Modeling for Visual Planning,candidatos_nivel1
+2611.24115,Embodied Graph: A Relational World Model for Long-Horizon Tasks,candidatos_nivel1
+2611.26419,FEA solver integration of a composite World Model with a Spiking Neural Network memory Block for computationally efficient modelling of defects and variabilities,candidatos_nivel1
+2611.28666,RecallWorld: Episodic Memory for Persistent Embodied Video World Models,candidatos_nivel1
+2611.29259,Look Back: Reinforcement Learning with Counterfactual World Models,candidatos_nivel1
+2611.29749,CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments,candidatos_nivel1
+2611.33745,WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation,candidatos_nivel1
+2611.33764,Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning,candidatos_nivel1
+2611.34509,Long-Horizon Planning with Latent World Models via Graph Anchors,candidatos_nivel1
+2611.35226,Counterfactual Debugging the World Model Transfer Gap,candidatos_nivel1
+2611.38427,Temporally Abstract Bisimulation in Learned World Models,candidatos_nivel1
+2611.40265,Rethinking Planning Recovery in Quantized Latent World Models,candidatos_nivel1
+2611.40523,SCAPE: Condition-Checked Story Graphs for Interactive Video World Models,candidatos_nivel1
+2612.00182,PumpKin: Shared-Dynamics Imagination Approach to Long-tailed Video Scene Graph Generation,candidatos_nivel1
+2612.01376,"CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning&Shared World Modeling",candidatos_nivel1
+2612.03543,Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision,candidatos_nivel1
+2612.07358,ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models,candidatos_nivel1
+2612.08109,Spiking World Models with Persistent Dendritic Neurons,candidatos_nivel1
+2612.08146,OccCopy: History-Anchored Token Copying for Occupancy World Models,candidatos_nivel1
+2612.09871,Adaptive Residual Transport for Counterfactual World Models,candidatos_nivel1
+2612.13437,AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents,candidatos_nivel1
+2612.25474,Improving Counterfactual Action Faithfulness for Surgical World Models,candidatos_nivel1
+2612.27239,Offline Abstract World Model for Autonomous Racing from LiDAR,candidatos_nivel1
+2612.28335,Control-Aware Tokenization for Video World Models of Physical Interaction,candidatos_nivel1
+2612.33929,Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement,candidatos_nivel1
+2612.35525,TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models,direccion_a
+2612.40198,Everett: Exact and Efficient State Restoration for Autoregressive World Models,candidatos_nivel1

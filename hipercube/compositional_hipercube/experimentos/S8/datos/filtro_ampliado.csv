@@ -1,0 +1,234 @@
+clave,titulo,n,pasaje
+alemi2017vib,Deep Variational Information Bottleneck,0,
+assran2023ijepa,Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture,0,
+baevski2019effectiveness,Effectiveness of Self-Supervised Pre-Training for Speech Recognition,1,"uence-to-sequence speech recognition,” in Interspeech 2019, 2019. [37] Jacob Kahn, Ann Lee, and Awni Hannun, “Self-training for end-to-end speech recognition,” arXiv, vol. abs/1909.09116, 2019. [38] Kazuya Kawakami, Luyu Wang, Chris Dyer, Phil Blunsom, "
+baevski2020wav2vec2,wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations,8," when we lower the amount of labeled data to just one hour, we still outperform the previous state of the art self-training method of [42] while using 100 times less labeled data and the same amount of unlabeled data. When we use all 960 hours of labele || . Transf. 2.7 2.2 2.1 1.9 7.9 6.3 4.8 4.0 3.4 2.6 2.3 2.0 8.0 6.3 5.0 4.0 10h labeled Discrete BERT [4] Iter. pseudo-labeling [58] 100h labeled Hybrid DNN/HMM [34] TTS data augm. [30] Discrete BERT [4] Iter. pseudo-labeling [58] Our approach of jointly"
+caron2020swav,Unsupervised Learning of Visual Features by Contrasting Cluster Assignments (SwAV),10,"d methods [2, 4, 7, 8, 19, 30, 59, 62, 63, 68]. Caron et al. [7] show that k-means assignments can be used as pseudo-labels to learn visual representations. This method scales to large uncurated dataset and can be used for pre-training of supervised ne || etworks [8]. However, their formulation is not principled and recently, Asano et al. [2] show how to cast the pseudo-label assignment problem as an instance of the optimal transport problem. We consider a similar formulation to map representations to p"
+chen2025softvq,SoftVQ-VAE: Efficient 1-Dimensional Continuous Tokenizer,0,
+czech2021mcgs,Monte-Carlo Graph Search for AlphaZero,2,"n games of the lichess.org database and subsequently improved by 436±30 Elo over the course of ≈ 2.37 million self-play games (Czech, 2019). (13) and if Q∆ (s0 , aα , aβ ) was found to be >0̇, then we boost π(aβ , |s0 ) by πcorr (s0 , aα , aβ ) π(aβ || . Furthermore, one should move beyond the planning setting and explore, how MCGS effects the learning through self-play in an RL setting and how it will impact the performance in chess and other environments. and not the search algorithm itself. For"
+dhariwal2020jukebox,Jukebox: A Generative Model for Music,0,
+farebrother2024,Stop Regressing: Training Value Functions via Classification for Scalable Deep RL,0,
+fifty2025rotation,Restructuring Vector Quantization with the Rotation Trick,0,
+gilles2021home,HOME: Heatmap Output for future Motion Estimation,2,"history, map and interactions. Another family of methods use a pool of anchor trajectories, predefined [4] or model-based [23, 28], and rank them with a learned model. This allows to avoid any mode collapse and assert realistic trajectories, but remov ||  semantic representations”. In: ECCV. 2020. Haoran Song et al. “Learning to Predict Vehicle Trajectories with Model-based Planning”. In: arXiv:2103.04027 (2021). Yichuan Charlie Tang and Ruslan Salakhutdinov. “Multiple Futures Prediction”. In: NeurIPS"
+guo2021softthenhard,Soft then Hard: Rethinking the Quantization in Neural Image Compression,0,
+hauri2021,Multi-Modal Trajectory Prediction of NBA Players,1,"1, . . . , H} as NBA player trajectory predictions are also studied by [31] and [32], where a deep generative model based on VAE and LSTM and trained with weak supervision was proposed to predict trajectories for an entire team. Macro-intents for each"
+imani2018,Improving Regression Performance with Distributional Losses,0,
+imani2024histloss,Investigating the Histogram Loss in Regression,0,
+li2024mar,Autoregressive Image Generation without Vector Quantization,0,
+lin2026ifsq,iFSQ: Improving FSQ for Image Generation with 1 Line of Code,0,
+lin2026latentactionsupervision,From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models,0,
+makhzani2013ksparse,k-Sparse Autoencoders,0,
+mao2022,Discrete Representations Strengthen Vision Transformer Robustness,0,
+mentzer2024fsq,Finite Scalar Quantization: VQ-VAE Made Simple,0,
+oord2017vqvae,Neural Discrete Representation Learning,0,
+smap2026,Semantic-Aware Prefix Learning for Token-Efficient Image Generation,0,
+song2025decodingreg,Decoding-based Regression,0,
+startclassifying2026,Start Classifying: Categorical Critics for LLM Reinforcement Learning,0,
+supports2026,Learning the Supports for Categorical Critic in Reinforcement Learning,0,
+wang2024comparativestudyspeech,A Comparative Study of Discrete Speech Tokens for Semantic-Related Tasks with Large Language Models,0,
+wang2025speechdisc,Speech Discrete Tokens or Continuous Features? A Comparative Analysis for Spoken Language Understanding in SpeechLLMs,0,
+wang2026highfreqlatent,Learning High-Frequency Continuous Action Chunks in Latent Space,0,
+xu2025gaussianq,Training-Free Vector Quantization via Gaussian VAEs,0,
+yu2022vitvqgan,Vector-quantized Image Modeling with Improved VQGAN,0,
+zeng2021lanercnn,LaneRCNN: Distributed Representations for Graph-Centric Motion Forecasting,0,
+zhang2024vfclass,Is Value Functions Estimation with Classification Plug-and-play for Offline Reinforcement Learning?,0,
+2301.08562,Latent Autoregressive Source Separation,0,
+2410.12490,Stabilize the Latent Space for Image Autoregressive Modeling: A Unified Perspective,0,
+2503.02379,Teaching Metric Distance to Discrete Autoregressive Language Models,1,"andom center cropping. During evaluation, images are generated at 384 × 384 and then resized to 256 × 256 for model-based metric computations. Classifier-free guidance with a scale of 2.0 is applied during inference. Experimental protocols strictly ad"
+2605.28360,Prompt Codebooks: Discrete Compositional Optimization for Language Model Instruction Refinement,0,
+2509.22161,Pushing Toward the Simplex Vertices: A Simple Remedy for Code Collapse in Smoothed Vector Quantization,0,
+2509.22220,StableToken: A Noise-Robust Semantic Speech Tokenizer for Resilient SpeechLLMs,2,"-perturbed view of the input and an auxiliary loss that predicts ""acoustic pieces,"" which are phoneme-aligned pseudo-labels, to prevent model collapse and ensure the resulting discrete units represent pure linguistic content . In contrast, NAST (Messic || , 2021), a self-supervised speech representation model that leverages iterative offline clustering to produce pseudo-labels and employs a masked prediction loss; we use the official checkpoint with 500 clusters2 ; (2) NAST (Messica & Adi, 2024), a nois"
+2510.04220,MASC: Boosting Autoregressive Image Generation with a Manifold-Aligned Semantic Clustering,0,
+2203.13055,Bailando: 3D Dance Generation by Actor-Critic GPT with Choreographic Memory,0,
+2307.14988,Incrementally-Computable Neural Networks: Efficient Inference for Dynamic Inputs,0,
+2610.08085,DirectSpeech2LLM: A Simple End-to-End Framework to Mitigate Prompt Overfitting in Speech-LLMs,2,"setup, though we use only the student part in this work, in future we will extend the method to use teacher’s pseudo labels to scale the training data in cases where we do not have the target for computing CTC loss, a semi-supervised setup. This includ ||  established. However, existing methods primarily treat the codebook as an auxiliary component for generating pseudo-labels, or learn it jointly during training [44]. Unlike standard VQ, which learns a dynamic codebook, we instead fix the codebook to b"
+1611.00712,The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables,0,
+2310.05718,EdVAE: Mitigating Codebook Collapse with Evidential Discrete Variational Autoencoders,0,
+2409.16211,MaskBit: Embedding-free Image Generation via Bit Tokens,0,
+2603.13389,Logit-Conditioned Diffusion Decoding for Frozen Discrete-Token VLMs,1,"e make objects more reliably recognized by detection-based evaluators and rated as more visually plausible by model-based evaluators, even when the semantics are unchanged. Qualitative samples are provided in Appendix Figure 10. 5.4 Logit-Level Condit"
+2606.32039,GEAR: Guided End-to-End AutoRegression for Image Synthesis,0,
+2411.06070,GFT: Graph Foundation Model with Transferable Tree Vocabulary,1,"graphs. Differently, we rethink computation trees as transferable patterns and propose a new graph foundation model based on that. LLM-based Graph Foundation Models. LLMs present a promising avenue for the development of graph foundation models due to"
+2503.04900,Extracting Symbolic Sequences from Visual Representations via Self-Supervised Learning,0,
+2110.14363,VQ-GNN: A Universal Framework to Scale up Graph Neural Networks using Vector Quantization,0,
+2506.23347,CycleVAR: Repurposing Autoregressive Model for Unsupervised One-Step Image Translation,1,"leVAR-generated images emulating Shinkai’s signature style. imefy, a semi-supervised technique that generates pseudo labels using StyleGAN [12, 13], providing compelling evidence of our effectiveness. 4.2.2. Qualitative Results Figure 3 shows the quali"
+2309.15800,"Exploring Speech Recognition, Translation, and Understanding with Discrete Speech Units: A Comparative Study",0,
+2604.23522,Beyond Static Collision Handling: Adaptive Semantic ID Learning for Multimodal Recommendation at Industrial Scale,0,
+2603.00632,Stop Treating Collisions Equally: Qualification-Aware Semantic ID Learning for Recommendation at Industrial Scale,0,
+2212.11296,Towards Neural Variational Monte Carlo That Scales Linearly with System Size,0,
+2506.13355,Dirichlet-Constrained Variational Codebook Learning for Temporally Coherent Video Face Restoration,0,
+2503.07493,V2Flow: Unifying Visual Tokenization and Large Language Model Vocabularies for Autoregressive Image Generation,0,
+2204.00616,Simplicial Embeddings in Self-Supervised Learning and Downstream Classification,0,
+2501.03469,Information-Maximized Soft Variable Discretization for Self-Supervised Image Representation Learning,0,
+2211.15089,Continuous diffusion for categorical data,1,"onvex in 𝑝, and it is unclear to what extent 6.5. Prompt completion and infilling We compare a 1.3B parameter model based on the CDCD framework with a pre-trained autoregressive 13 These numbers are not directly comparable to those reported in Tables "
+2312.02116,GIVT: Generative Infinite-Vocabulary Transformers,0,
+2609.30647,Conditional Predictive Sufficient Statistics for Visual Representation Learning,0,
+2608.13183,A Controlled Study of Self-Supervised Image and Video Pretraining under Limited Resources,0,
+2603.13227,Representation Learning for Spatiotemporal Physical Systems,1,"TION L EARNING F RAMEWORKS Joint Embedding Predictive Architectures. We introduce a latent feature prediction model based on joint embedding predictive architectures (JEPA) optimized for dynamics. JEPAs minimize error in the space of representations, "
+2502.02996,"Building Bridges between Regression, Clustering, and Classification",0,
+1606.04934,Improved Variational Inference with Inverse Autoregressive Flow,0,
+2106.13871,Transflower,2,"ncoder as a latent vector h on which we condition the normalizing flow output head. We use a normalizing flow model based on 1x1 invertible convolutions and affine coupling layers [Henter et al. 2020; Kingma and Dhariwal 2018]. Like Ho et al. [2019],  || ows and an LSTM context encoder [Henter et al. 2020], and AI Choregographer, a deterministic dance generation model based on a cross-modal attention encoder [Li et al. 2021a]. In section 5, we found that Transflower matches the ground truth distributi"
+1603.08155,Perceptual Losses for Real-Time Style Transfer and Super-Resolution,0,
+2503.17155,D2C: Unlocking the Potential of Continuous Autoregressive Image Generation with Discrete Tokens,0,
+2606.25610,The Galaxy's Guide to the Tokenizer: A Benchmark for Scientific Foundation Models,1,"ixel g, r, z–band postage stamps at a resolution of 0.262 arcsec pixel−1 . The DR8 photometry is derived from model-based source fitting with the Tractor pipeline, which provides the magnitudes and colours we use as probe targets (Dey et al., 2019). T"
+2510.24717,Uniform Discrete Diffusion with Metric Path for Video Generation,0,
+2502.08769,Cluster and Predict Latent Patches for Improved Masked Image Modeling,1,"rning. First of this line of work, DeepCluster (Caron et al., 2018) proposed using a simple k-means to obtain pseudo-labels. Subsequently, SwAV (Caron et al., 2020) introduced an online clustering to replace the offline k-means. DINO (Caron et al., 202"
+2410.16048,Speech Synthesis From Continuous Features Using Per-Token Latent Diffusion,0,
+2301.02379,CodeTalker: Speech-Driven 3D Facial Animation with Discrete Motion Prior,0,
+2409.02529,Sample what you cant compress,0,
+2610.22060,FeaTok: Feature-Loss Tokenization for Image Generation,0,
+2411.04406,Image Understanding Makes for A Good Tokenizer for Image Generation,0,
+2407.15835,dMel: Speech Tokenization made Simple,2,"s nature of speech signals, necessitating effective tokenization methods to discretize the input for language model-based processing. Current speech tokenization approaches can be broadly categorized into two types: semantic (content) tokens and acous || Xiv:2006.04558, 2020. [37] Andrew Rouditchenko, Ronan Collobert, and Tatiana Likhomanenko. AV-CPL: Continuous pseudo-labeling for audio-visual speech recognition. In ECCV 2024 Workshop - AVGenL: Audio-Visual Generation and Learning, 2024. [38] Paul K R"
+2502.03444,Masked Autoencoders Are Effective Tokenizers for Diffusion Models,0,
+2406.05551,Autoregressive Diffusion Transformer for Text-to-Speech Synthesis,0,
+2503.15617,CAM-Seg: A Continuous-valued Embedding Approach for Semantic Image Generation,0,
+2412.11449,Whisper-GPT -- Continuous Discrete Hybrid Representation Language Models For Speech And Music,0,
+2503.07197,Effective and Efficient Masked Image Generation Models,0,
+2503.16430,Bridging Continuous and Discrete Tokens for Autoregressive Visual Generation,0,
+2405.00420,Self-supervised Pre-training of Text Recognizers,4,"sed or self-supervised learning are able to utilize this data. Semi-supervised approaches are mostly based on pseudolabeling [26, 21, 22, 39] (also self-training) or consistency regularization [8, 25, 1]. 2 M. Kišš, M. Hradiš Examples of self-super || le to utilize this data. Semi-supervised approaches are mostly based on pseudolabeling [26, 21, 22, 39] (also self-training) or consistency regularization [8, 25, 1]. 2 M. Kišš, M. Hradiš Examples of self-supervised approaches include wav2vec 2.0 [4]"
+2212.09058,BEATs: Audio Pre-Training with Acoustic Tokenizers,0,
+2401.01885,From Audio to Photoreal Embodiment: Synthesizing Humans in Conversations,0,
+2410.16257,Elucidating the design space of language models for image generation,1,"rformance shows that BAE consistently outperforms VQGAN across all dimensions. Despite this, current language modelbased image generation methods largely rely on vector-quantization auto-encoders (Yu et al., 2022; Chang et al., 2022; Li et al., 2023;"
+2503.14259,Quantization-Free Autoregressive Action Transformer,1,"3, 2020. [28] Hao Ma, Dieter Büchler, Bernhard Schölkopf, and Michael Muehlebach. Reinforcement learning with model-based feedforward inputs for robotic table tennis. Autonomous Robots, 47 (8):1387–1403, 2023. [29] Ajay Mandlekar, Danfei Xu, Josiah Wo"
+2507.00472,ARIG: Autoregressive Interactive Head Generation for Real-Time Conversations,0,
+2505.07812,Continuous Visual Autoregressive Generation via Score Maximization,0,
+2510.12995,Continuous-Token Diffusion for Speaker-Referenced TTS in Multimodal LLMs,2,"sentations, 2020. URL https://arxiv.org/abs/2006.11477. [2] S. Bengio, O. Vinyals, N. Jaitly, and N. Shazeer. Scheduled sampling for sequence prediction with recurrent neural networks, 2015. URL https://arxiv.org/abs/1506.03099. [3] Z. Borsos, R. Marinier, D || age model for few-shot learning. 2022. [9] Y. Fang, J. Bai, J. Wang, and X. Zhang. Vector quantized diffusion model based speech bandwidth extension, 2024. URL https://arxiv.org/abs/2409.05784. [10] M. Ghazvininejad, O. Levy, Y. Liu, and L. Zettlemoye"
+2510.01478,Purrception: Variational Flow Matching for Vector-Quantized Image Generation,0,
+2405.13218,"Computational Tradeoffs in Image Synthesis: Diffusion, Masked-Token, and Next-Token Prediction",0,
+2602.09764,Self-Supervised Learning as Discrete Communication,0,
+2510.00351,Flow Autoencoders are Effective Protein Tokenizers,1,"n in Tables 1 and 2. Kanzi consistently performs best or second best across dataset categories, despite being trained entirely on synthetic data. The gap is more modest for full-backbone tokenization, but we again note the significant difference in model and data scale betw"
+2507.13032,Resurrect Mask AutoRegressive Modeling for Efficient and Scalable Image Generation,0,
+2505.13439,VTBench: Evaluating Visual Tokenizers for Autoregressive Image Generation,0,
+2305.18108,Exploration of Efficient End-to-End ASR using Discretized Input from Self-Supervised Learning,2," extract hidden embeddings. It was trained primarily on learning the masked language models by predicting the pseudo-labels while performing speech denoising simultaneously. It achieved the best results on many downstream tasks in the SUPERB [20]. Note ||  speech processing toolkit,” in Proc. Interspeech, 2018, pp. 2207–2211. [14] J. Kahn, A. Lee, and A. Hannun, “Self-training for end-to-end speech recognition,” in Proc. ICASSP, 2020, pp. 7084–7088. [15] A. Baevski et al., “Wav2vec 2.0: A framework for s"
+2502.06490,Recent Advances in Discrete Speech Tokens: A Review,4,"mance on understanding tasks, but lack the compactness, symbolic abstraction, and compatibility with language model-based generation that discrete tokens easily afford. In other words, they highlight different tradeoffs in representation learning. Des || tospeech translation (S2ST). Since semantic tokens correlate well with phonetics, they can serve as universal pseudo-labels for untranscribed languages, useful for S2TT in low-resource settings [196]. Direct S2ST using discrete tokens has garnered more"
+2608.07713,Tokenizer Generator Coupling in Medical Image Generation,0,
+2607.23366,Codebook Capacity Governs Perceptual Quality Across Resolutions in Hierarchical Discrete Video Compression,0,
+2403.13015,HyperVQ: MLR-based Vector Quantization in Hyperbolic Space,0,
+2309.00169,RepCodec: A Speech Representation Codec for Speech Tokenization,0,
+2609.29048,Where Hallucinations Live: A Cross-Architecture Circuit in VQ-Tokenized Vision-Language Models,0,
+2504.04721,Bridging the Gap Between Continuous and Informative Discrete Representations by Random Product Quantization,2," III. F RAMEWORK OF ASR BASED ON DISCRETE REPRESENTATION Fig. 1 illustrates the baseline framework of the ASR model based on discretized SSL semantic tokens. As shown in the figure, the framework consists of three main components: selfsupervised repre || on Frontend Model Embedding Layer(0) Embedding Layer(1) Embedding Layer(2) ASR model Fig. 1: Framework of ASR model based on discrete representation. embeddings Average Speech Input centriod IDs Embedding Layer(3) After the aforementioned processing, "
+2611.04764,Pixel-space video generation with U-JiT,0,
+2312.10628,T2M-HiFiGPT: Generating High Quality Human Motion from Textual Descriptions with Residual Discrete Representations,0,
+2507.22224,Generative Recommendation with Semantic IDs: A Practitioner's Handbook,0,
+2508.09857,OneVAE: Joint Discrete and Continuous Optimization Helps Discrete Video VAE Train Better,0,
+2609.09143,Studying Image Tokenizers as Visual Languages in Unified Multimodal Models,0,
+2503.22275,Make Some Noise: Towards LLM audio reasoning and generation using sound tokens,0,
+2503.22145,Tokenization of Gaze Data,0,
+2507.12825,Autoregressive Speech Enhancement via Acoustic Tokens,0,
+2505.18142,TokBench: Evaluating Your Visual Tokenizer before Visual Generation,0,
+2512.01537,Two-Dimensional Quantization for Geometry-Aware Audio Coding,0,
+2602.18904,PCA-VAE: Differentiable Subspace Quantization without Codebook Collapse,0,
+2409.14851,Disentanglement with Factor Quantized Variational Autoencoders,0,
+2509.19252,Adversarially-Refined VQ-GAN with Dense Motion Tokenization for Spatio-Temporal Heatmaps,0,
+2602.16086,LGQ: Learnable Geometric Quantization for Image Tokenization,0,
+2601.19786,Rethinking Discrete Speech Representation Tokens for Accent Generation,0,
+2312.03406,Does Vector Quantization Fail in Spatio-Temporal Forecasting? Exploring a Differentiable Sparse Soft-Vector Quantization Approach,0,
+2205.15894,VQ-AR: Vector Quantized Autoregressive Probabilistic Time Series Forecasting,0,
+2512.03301,Comparing Unsupervised and Supervised Semantic Speech Tokens: A Case Study of Child ASR,0,
+2402.01571,Spiking Music: Audio Compression with Event Based Auto-encoders,1,"ing natively (Dieleman et al., 2021). In practice, training a transformer (Défossez et al., 2022) to leverage model-based entropy code is costly and reduces the bit rate by roughly 30% with VQ-VAE. Although not negligible, this is much less than the e"
+2601.22244,Is Hierarchical Quantization Essential for Optimal Reconstruction?,0,
+2412.16326,When Worse is Better: Navigating the compression-generation tradeoff in visual tokenization,3," quantization, and backpropagate this loss to the encoder of the our stage 1 auto-encoder. We train with this model-based loss (LCRT ) in conjunction standard VQGAN 7 3.0 2.6 2.4 0 2 4 6 8 # of CRT loss layers 6.50 2.8 6.25 Avg. gFID 6.75 6.50 6.25 6. || The LARP loss is also compared with components relevant to this setup (CE + stochastic VQ + cosine distance + scheduled sampling [56]). The setup from [56] is likely more successful in conjunction with global register tokens as opposed to patch tokens (as in"
+2509.09550,Finite Scalar Quantization Enables Redundant and Transmission-Robust Neural Audio Compression at Low Bit-rates,0,
+2504.14113,Lightweight Road Environment Segmentation using Vector Quantization,0,
+2508.15860,Robust Residual Finite Scalar Quantization for Neural Compression,0,
+2611.32168,Benchmarking Protein Structure Tokenizers as Generation Targets for Language Models,1,"2], and the error accumulation that teacher-forced training hides from its own metrics has been studied since scheduled sampling [33, 34]. The structural-biology analogue of the second lesson, that a score against a reference cannot see an output that is not"
+2510.03191,Product-Quantised Image Representation for High-Quality Image Synthesis,0,
+2602.09024,Autoregressive Image Generation with Masked Bit Modeling,0,
+2306.06546,High-Fidelity Audio Compression with Improved RVQGAN,0,
+2609.24691,What Makes a Good Medical Image Tokenizer? Rethinking Reconstruction and Generation in Medical Image Tokenization,0,
+2609.02107,"A Unified Rate-Distortion Perspective on Vector, Product, and Scalar Quantization",0,
+2512.14697,Spherical Leech Quantization for Visual Tokenization and Generation,0,
+2407.04939,Balance of Number of Embedding and their Dimensions in Vector Quantization,0,
+2305.18601,BRICS: Bi-level feature Representation of Image CollectionS,0,
+2409.11184,LASERS: LAtent Space Encoding for Representations with Sparsity for Generative Modeling,0,
+2605.17085,Taming Audio VAEs via Target-KL Regularization,0,
+1507.02988,"Programmatic and direct manipulation, together at last",0,
+2107.14745,Co-Optimization of Design and Fabrication Plans for Carpentry: Supplemental Material,0,
+2006.10720,IReEn: Reverse-Engineering of Black-Box Functions via Iterative Neural Program Synthesis,0,
+2404.03172,SEPE-SQED: Symbolic Quick Error Detection by Semantically Equivalent Program Execution,0,
+2611.27570,WEIR: Watershed Exploration and Drift-Aware Prefix Shrinkage for Multi-Turn Agent Reinforcement Learning,0,
+2603.23244,Online library learning in human visual puzzle solving,0,
+1811.07531,Feature selection as Monte-Carlo Search in Growing Single Rooted Directed Acyclic Graph by Best Leaf Identification,0,
+2603.06849,Twitch: Learning Abstractions for Equational Theorem Proving,0,
+1804.04152,Learning Abstractions for Program Synthesis,0,
+2312.05531,KEN: Kernel Extensions using Natural Language,0,
+2206.06164,Metric Program Synthesis,0,
+2107.12265,Co-Optimization of Design and Fabrication Plans for Carpentry,0,
+2205.15126,Elastic Monte Carlo Tree Search with State Abstraction for Strategy Game Playing,0,
+1811.01483,Contingency-Aware Exploration in Reinforcement Learning,1,"y Motivated Reinforcement Learning. In NIPS, 2004. Alexander L. Strehl and Michael L. Littman. An analysis of model-based interval estimation for markov decision processes. Journal of Computer and System Sciences, 74(8), 2008. Haoran Tang, Rein Houtho"
+2508.10491,Contrastive ECOC: Learning Output Codes for Adversarial Defense,0,
+2606.26344,Axon: A Synthesizing Superoptimizer for Tensor Programs,0,
+2603.18477,Leveraging Large Language Models for Generalizing Peephole Optimizations,0,
+2010.14794,Seen and Unseen Emotional Style Transfer for Voice Conversion with A New Emotional Speech Dataset,1, Emotion Independent z Encoder SP Emotional Speech Latent Representation Reconstructed SP Decoder Feature Extraction Discriminator Real or not ? F0 Trained SER Deep Emotional Features Feature Extraction 3-D CNN Layers BLSTM Layer Attention Layer FC Softmax Lay
+2607.09971,TopoExplore: Homology as an Exploration Signal,0,
+2303.09032,Conditionally Optimistic Exploration for Cooperative Deep Multi-Agent Reinforcement Learning,0,
+2306.03186,Flipping Coins to Estimate Pseudocounts for Exploration in Reinforcement Learning,0,
+1801.09802,Automatically Leveraging MapReduce Frameworks for Data-Intensive Applications,0,
+2405.11535,Proving Functional Program Equivalence via Directed Lemma Synthesis,0,
+1703.01310,Count-Based Exploration with Neural Density Models,0,
+2605.16437,One-Hot Coding-Based URA With RFFI-Enabled Message Authentication,0,
+1711.09576,Extracting Automata from Recurrent Neural Networks Using Queries and Counterexamples,0,
+2310.10143,An Empirical Study of Self-Supervised Learning with Wasserstein Distance,0,
+2505.24595,BinConv: A Neural Architecture for Ordinal Encoding in Time-Series Forecasting,0,
+1711.03067,Learning K-way D-dimensional Discrete Code For Compact Embedding Representations,0,
+2201.12451,Extracting Finite Automata from RNNs Using State Merging,0,
+2004.09764,Discrete Variational Attention Models for Language Generation,0,
+2604.22979,Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction,0,
+2205.04104,ReCAB-VAE: Gumbel-Softmax Variational Inference Based on Analytic Divergence,0,
+1806.09464,Learning K-way D-dimensional Discrete Codes for Compact Embedding Representations,3,"nal graph G that takes discrete symbols as input x and outputs the predictions y, such as text classification model based on word embeddings. We also assume a taskspecific loss function L(x, y) is given. The task-oriented learning of T is to learn T s || important for the rest of the neural network to learn. For example, it is hard to imagine we can train a good model based on “KD codes” if we have φ(“table”) = φ(“cat”). However, the learning of the φ(·) also depends on the rest of network to provide "
+2606.05361,TabSODA: Tabular Diffusion based Imputation with Skip Pattern Detection and Ordinal Awareness,1,usion model. Section 3.4 combines the above modules to introduce a skip-pattern informed diffusion imputation model based on EM. Table 1: An example of an ordinal variable (AG1005FC from PATH [33]). Quantity of filtered cigars ever smoked is recorded 
+2108.02658,Sparse Communication via Mixed Distributions,1,"ameter configuration by doing a grid search on the learning rate (0.0005, 0.001, 0.002) and choosing the best model based on the value of the negative ELBO on the validation set. For the Gumbel-Softmax models, the temperature is annealed using the sch"
+2606.11656,MoGeFlow: Flowing Through Motion Codebook Geometry for Text-to-Motion Generation,0,
+1911.10036,Low-variance Black-box Gradient Estimates for the Plackett-Luce Distribution,0,
+2006.15568,Mixture of Discrete Normalizing Flows for Variational Inference,0,
+2410.14710,G2D2: Gradient-Guided Discrete Diffusion for Inverse Problem Solving,4," that uses a discrete diffusion model as a prior. Our focus is on solving inverse problems using a generative model based on a discrete diffusion model, specifically designed for discrete latent variables such as those found in vector-quantized VAE (V || n We first provide a brief overview of VQ-Diffusion (Gu et al., 2022; Tang et al., 2022), an image-generation model based on discrete diffusion processes. VQ-Diffusion generates images in a two-step process. It first produces discrete latent represent"
+1909.08994,Scalable Deep Unsupervised Clustering with Concrete GMVAEs,0,
+2311.12569,Differentiable Sampling of Categorical Distributions Using the CatLog-Derivative Trick,0,
+2510.01940,Clustering of acoustic environments with variational autoencoders,2,"nner [6], the scarcity of labels has led to the development of semi-supervised learning algorithms [8], e.g., pseudo-labeling [9], which can generate labels for unknown data based on a few labeled samples [10]. However, labels are human-imposed categor || earning for sound classification in hybrid learning environments, PLOS ONE 11 (9) (2016) 1–23. [9] D.-H. Lee, Pseudo-label: The simple and efficient semi-supervised learning method for deep neural networks, in: ICML 2013 Workshop: Challenges in Represe"
+2212.05178,State-Regularized Recurrent Neural Networks to Extract Automata and Explain Predictions,0,
+2610.33340,Compression of Vision Foundation Models for Retinal OCT via Growing-Neural-Gas Codebooks and Graph-Guided Masked Image Modeling,0,
+1904.03651,SEQˆ3: Differentiable Sequence-to-Sequence-to-Sequence Autoencoder for Unsupervised Abstractive Sentence Compression,1,"he mismatch between the forward and backward passes, but works well in practice. ST GS reportedly outperforms scheduled sampling (Goyal et al., 2017) and converges faster than reinforcement learning (Havrylov and Titov, 2017). 2.3 Reconstructor The reconstru"
+2208.05482,Modeling Diverse Chemical Reactions for Single-step Retrosynthesis via Discrete Latent Variables,0,
+2006.10680,DisARM: An Antithetic Gradient Estimator for Binary Latent Variables,0,
+2605.11881,Learning Subspace-Preserving Sparse Attention Graphs from Heterogeneous Multiview Data,7,"clustering,” IEEE Trans. Multi., pp. 1– 10, Jan. 2026. [13] G. Li, Z. Yu, K. Yang, J. Lv, and C. L. P. Chen, “Pseudo-label similarity graph-driven multi-view contrastive clustering,” IEEE Trans. Multi., pp. 1–13, Feb. 2026. [14] B. Jiang, C. Zhang, X.  || 6 207. [19] C. Liu, X. Zhang, H. Zhao, Z. Liu, X. Xi, and L. Yu, “LMCBert: An automatic academic paper rating model based on large language models and contrastive learning,” IEEE Trans. Cybern., vol. 55, no. 6, pp. 2970–2979, 2025. [20] E. Elhamifar a"
+1905.03658,Improving Discrete Latent Representations With Differentiable Approximation Bridges,0,
+1703.07370,"REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models",0,
+2010.04838,Rao-Blackwellizing the Straight-Through Gumbel-Softmax Gradient Estimator,0,
+2411.17676,Instance-Aware Graph Prompt Learning,0,
+1901.08817,State-Regularized Recurrent Neural Networks,0,
+2509.08401,Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models,0,
+2004.05462,Depthwise Discrete Representation Learning,0,
+2308.05242,Vector quantization loss analysis in VQGANs: a single-GPU ablation study for image-to-image synthesis,0,
+1905.11449,VQVAE Unsupervised Unit Discovery and Multi-scale Code2Spec Inverter for Zerospeech Challenge 2019,0,
+1802.04920,DVAE++: Discrete Variational Autoencoders with Overlapping Transformations,0,
+1903.11277,Towards Stable Symbol Grounding with Zero-Suppressed State AutoEncoder,1,"= a, g(a, s) = t̂, where g can be interpreted as a function that applies an action a to s and obtains t̂. (2) Action Discriminator (AD), a binary classifier modeling the action precondition, which takes (s, t) and returns a boolean. Combining AAE and AD yields"
+2304.00935,Learning Sparsity of Representations with Discrete Latent Variables,0,
+2402.16868,Codebook-Enabled Generative End-to-End Semantic Communication Powered by Transformer,0,
+1210.4889,Learning STRIPS Operators from Noisy and Incomplete Observations,0,
+1903.05937,Incremental Learning of Discrete Planning Domains from Continuous Perceptions,1," York, NY, USA, 9-15 July 2016, pages 4160–4164, 2016. [8] Mikael Henaff, William F. Whitney, and Yann LeCun. Model-based planning in discrete action spaces. CoRR, abs/1705.07177, 2017. [9] Leslie Pack Kaelbling, Michael L. Littman, and Andrew W. Moor"
+1907.08352,Representation Learning for Classical Planning from Partially Observed Traces,5,"ion way, we propose a novel framework based on graph neural network (GNN) integrating model-free learning and model-based planning, called LP-GNN . By embedding propositions and actions in a graph, the latent relationship between them is explored to f || ng of Learning to Plan based on GNN. LP-GNN integrates model-free learning from partially observed traces and model-based planning based on proposition-state graphs. Due to the representation way of proposition-state graphs, a new state which has not "
+2204.08327,Automatic encoding and repair of reactive high-level tasks with learned abstract representations,0,
+2206.10680,Learning Neuro-Symbolic Skills for Bilevel Planning,0,
+2208.07737,Learning Efficient Abstract Planning Models that Choose What to Predict,1," Autonomous Systems, 2011. [16] T. Lang, M. Toussaint, and K. Kersting. Exploration in relational domains for model-based reinforcement learning. The Journal of Machine Learning Research (JMLR), 2012. 9 [17] K. Mourao, L. S. Zettlemoyer, R. Petrick, a"
+2306.11434,Plausibility-Based Heuristics for Latent Space Classical Planning,0,
+2401.01123,Symbolic Manipulation Planning With Discovered Object and Relational Predicates,0,
+2509.14460,Learning Discrete Abstractions for Visual Rearrangement Tasks Using Vision-Guided Graph Coloring,1," of Control, Robot., and Autom. Syst., vol. 1, no. 1, pp. 1–28, May 2018. [2] M. Botvinick and A. Weinstein, “Model-based hierarchical reinforcement learning and human action control,” Philosophical Transactions of the Royal Society B: Biological Scie"
+2603.08599,Bilevel Planning With Learned Symbolic Abstractions From Interaction Data,1,"iction. To validate the proposed dual-model approach, we first assess the activation function in the Dynamics Model based on effect prediction performance on a test set of 20,000 transitions. As shown in Table I, the Gumbel-Sigmoid activation yields t"
+2604.19043,Learning Lifted Action Models from Unsupervised Visual Traces,18,"cally consistent states, actions, and action model that are as close as possible to the original predictions. Pseudo-labels extracted from the MILP solution are then used to guide further training. Experiments across multiple domains show that integrat ||  logical constraints of planning while remaining close to the neural model’s original predictions. We extract pseudo-labels from the MILP solution and use them to supervise further training of the deep learning framework. This feedback loop enables the"
+1908.09800,Learning Action Models from Disordered and Noisy Plan Traces,2," the MAXSAT based framework (such as ARMS) and turn to other different framework (such as AMAN, the graphical model based approach) when there was noise involved. It is, however, not specific to disorder and parallelism, as is demonstrated in our expe ||  [Zhuo and Kambhampati, 2017] Hankz Hankui Zhuo and Subbarao Kambhampati. Model-lite planning: Case-based vs. model-based approaches. Artif. Intell., 246:1–21, 2017. [Zhuo and Yang, 2014] Hankz Hankui Zhuo and Qiang Yang. Action-model acquisition for "
+1912.05492,Neural-Symbolic Descriptive Action Model from Images: The Search for STRIPS,8,"heuristic calculation at each search node. AMA2 consists of two neural networks: Action AutoEncoder (AAE) and Action Discriminator (AD). AAE is an autoencoder that learns to cluster the state transitions into a (preset) finite number of action labels. See Fig. || ions. U could be generated by applying a random action 1 ≤ a ≤ A to the states in Tr. This learning task is a Positive-Unlabeled learning task (Elkan and Noto 2008, PU-learning). While all examples in P are guaranteed to be the positive (valid) examples obta"
+2103.00589,Learning Symbolic Operators for Task and Motion Planning,1,"perties of task distributions to make TAMP more efficient. In particular, our approach can be understood as a model-based method for learning guidance in hybrid planning problems: the operators define an abstract transition model that provides guidanc"
+2204.11902,Learning First-Order Symbolic Planning Representations That Are Grounded,0,
+2605.13282,Differentiable Learning of Lifted Action Schemas for Classical Planning,2,"l symbolic states in the traces are given, possibly with noise, with the goal of solving it nearly perfectly. Model-based reinforcement learning. Model-based reinforcement learning algorithms learn controllers by also learning (stochastic) MDP models, || given, possibly with noise, with the goal of solving it nearly perfectly. Model-based reinforcement learning. Model-based reinforcement learning algorithms learn controllers by also learning (stochastic) MDP models, without making assumptions about th"
+2607.00031,Joint Discovery of Object and Action Symbols through Effect Prediction for Robotic Manipulation Planning,2,"ppearance-based similarity and fail to capture the physical dynamics of interactions. Furthermore, foundation modelbased approaches require computationally expensive training and lack data efficiency. We show that after learning functional 2 object c || ning module. [23] integrated parameterized skills and learned continuous skill-effect models. [24] proposed a model-based planner over the learned latent action space. [25] learned multi-object affordances by effect prediction and utilized the network"
+2001.11457,STRIPS Action Discovery,0,
+2012.07464,Online Action Recognition,1,"lanation of the past (Chakraborti et al. 2017; Aineto et al. 2019; Aineto, Jimenez, and Onaindia 2020). Also, model-based approaches for recognition assume a knowledge library with goals, plans or domain theories is known beforehand. We release the pr"
+2108.09586,Learning Causal Models of Autonomous Agents using Interventions,0,
+2206.03027,Learning Symbolic Operators: A Neurosymbolic Solution for Autonomous Disassembly of Electric Vehicle Battery,0,
+2207.05259,Language-Based Causal Representation Learning,0,
+2404.09631,Action Model Learning with Guarantees,1," action models is complicated and error prone, constituting one of the main bottlenecks in the application of model-based reasoning (Kambhampati 2007). Automating this process holds the promise of enabling the AI planning machinery (Ghallab, Nau, and "
+2411.14995,"Learning Lifted STRIPS Models from Action Traces Alone: A Simple, General, and Scalable Solution",0,
+1903.01153,Learning STRIPS Action Models with Classical Planning,0,
+2108.11204,Subgoal Search For Complex Reasoning Tasks,2,"yan, and Demis Hassabis. A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play. Science, 1144:1140–1144, 2018. [43] David Silver, Thomas Hubert, Julian Schrittwieser, Ioannis Antonoglou, Matthew Lai, Arthur G || umaran, Thore Graepel, Timothy P. Lillicrap, Karen Simonyan, and Demis Hassabis. Mastering chess and shogi by self-play with a general reinforcement learning algorithm. ArXiv, abs/1712.01815, 2017. [44] David Silver, Julian Schrittwieser, Karen Simo"
+2203.09634,Predicate Invention for Bilevel Planning,1," Research, 61: 215–289. Lang, T.; Toussaint, M.; and Kersting, K. 2012. Exploration in relational domains for model-based reinforcement learning. The Journal of Machine Learning Research, 13(1): 3725–3768. Lavrac, N.; and Dzeroski, S. 1994. Inductive "
+2208.01021,Deep Multi-Object Symbol Learning with Self-Attention Based Predictors,0,
+2503.21406,Neuro-Symbolic Imitation Learning: Discovering Symbolic Abstractions for Skill Learning,0,
