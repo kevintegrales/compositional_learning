@@ -164,6 +164,9 @@ def correr(t):
                 plan, x = b(0, t["cupo"], aplaza=True, p_azar=tasa[r])
             elif nom == "espera":                   # espera 2 4: tolerancia 2, espera de 4 pasos
                 plan, x = b(r, t["cupo"], aplaza=True, espera=int(regla.split()[2]))
+                tasa[regla] = x["aplazados"] / max(x["nodos"] - 1, 1)
+            elif nom == "azar-espera":              # control de `espera r e`: misma proporción y misma espera, dudosos al azar
+                plan, x = b(0, t["cupo"], aplaza=True, espera=int(regla.split()[2]), p_azar=tasa[regla.replace("azar-", "")])
             elif nom == "reintentar":               # tolerar; si se vacía la fila, empezar de nuevo con igual y lo que quede
                 plan, x = b(r, t["cupo"])
                 if plan is None and x["usadas"] < t["cupo"]:
@@ -198,11 +201,16 @@ if __name__ == "__main__":
     if modo == "piloto":
         sem, nt, reglas = range(int(sys.argv[2]) if len(sys.argv) > 2 else 1), 60, FIJAS + ["espera 2 2", "espera 2 4"]
     elif modo == "final":
-        sem, nt, reglas = range(20, 30), 60, FIJAS
+        sem, nt, reglas = range(20, 30), 60, FIJAS + ["espera 2 2", "espera 4 2", "azar-espera 2 2"]
     else:
         sys.exit(__doc__)
     T = [{**BASE[w], "n_trans": n, "ruido": u, "semilla": s, "n_tareas": nt, "reglas": reglas} for s in sem for w, n, u in CASOS]
-    F = []
+    F, f = [], AQUI / "resultados" / f"{modo}.csv"
+    if modo == "final" and f.exists():              # retomar una corrida cortada
+        with open(f) as g:
+            F = [{k: v if k in ("mundo", "regla") else float(v) if k == "ruido" else int(v) for k, v in x.items()} for x in csv.DictReader(g)]
+        hechas = {(x["mundo"], x["n_trans"], x["ruido"], x["semilla"]) for x in F}
+        T = [t for t in T if (t["mundo"], t["n_trans"], t["ruido"], t["semilla"]) not in hechas]
     for r in paralelo(correr, T):
         F += r
         guardar(f"{modo}.csv", F)
