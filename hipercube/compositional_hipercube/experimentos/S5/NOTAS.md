@@ -26,3 +26,27 @@
 - 20:23 UTC: la máquina se había apagado a los pocos minutos y la corrida no dejó ningún resultado. Se relanzó igual. Desde ahí se guarda tras cada trabajo.
 - Aviso de S1 con la corrida ya en marcha: soñar solo desde lo vivido rindió más que soñar también desde lo soñado. Aquí «igual» parte solo de lo vivido (no agrega
   filas) y los demás también parten de lo soñado. No se cambia el plan. Se revisará aparte, como exploración, con todos los filtros partiendo de lo vivido.
+- 21:12 UTC: libreta completa. 22:23 UTC: la corrida se cortó por tiempo con 68 de 70 trabajos del mapa; los 2 que faltaban se corrieron con el mismo comando.
+- **Error de análisis corregido después de correr:** `analizar.py` se caía con 9.000 predicciones, porque ahí no hay brazos despiertos (así lo dice el plan). Ahora salta los pares que no existen. No cambia ninguna cifra ni decisión. D1–D4 se recalcularon aparte, con otro código, desde los CSV: coinciden.
+- Después del plan se corrió `anclado.py` (exploración). Como revisión, `igual`, `cerca + pegar` y `recuerdos` dan idéntico que en la corrida principal, como debe ser: no agregan filas.
+
+## Resultado (semillas 20–29)
+| | Diferencia, 95 % | 98,75 % | Regla del plan |
+|---|---|---|---|
+| D1 | −3,52 ± 1,78 | ± 2,45 | no alcanza para concluir (el intervalo cruza el margen de −5) |
+| D2 | +1,87 ± 1,29 | ± 1,78 | empate |
+| D3 | −0,63 ± 0,20 | ± 0,28 | pierde el filtro |
+| D4 | +1,00 ± 0,21 | ± 0,29 | gana el voto |
+
+Las predicciones de D2, D3 y D4 se cumplieron. En D1 el signo fue el esperado, pero no se llegó a pérdida ni a empate. En el piloto D3 era el doble (−1,30): tres semillas exageraban.
+
+## Para otras ideas
+- **S9, A19, A20:** la tolerancia de noche filtra y une a la vez. Son dos perillas. En el mapa ayudó unir y costó botar; en la libreta unir dañó. Falta que el autor aclare cuál de las dos es «la regla de la noche» (`consulta` en la ficha).
+- **S9, A19:** «se guarda solo si cae en un lugar conocido» deja al agente sin sueños antes de gastar el presupuesto. Informen las predicciones realmente usadas.
+- **S9, A20:** todo filtro necesita su control al azar con la misma fracción. Sin él, `igual` y `cerca` parecían razonables.
+- **S1, S9:** soñar solo desde lo vivido rindió 0,49 ± 0,21 menos aquí (unos 37 lugares vividos) y más en S1. Miren cuántos lugares vivió el agente: al jugar, 40 a 49 % de los pasos caen en un lugar sin notas, frente a 2 a 5 % si también se sueña desde lo soñado (sin filtro).
+- **Aviso de C1:** la peor acción acierta en promedio 57, 85, 94 y 95 % con modelos de 200, 400, 800 y 1.600 paseos (`diagnostico_final.csv`). No revisamos si las copias del mapa que describe C1 explican por qué unir ayuda.
+- **Ahorro:** botar lo que el propio modelo cree improbable no gasta predicciones extra. Con el modelo de 200.000 pasos igualó al voto (−0,05 ± 0,07); con pocos datos, no.
+
+## Cómo repetir
+`bash correr_final.sh` (unas 2 horas con 4 núcleos; si se corta, sigue donde iba), `python3 anclado.py 20 30` (unos 10 minutos), `python3 analizar.py final`, `python3 figuras.py`. Los modelos se entrenan solos y se guardan en `MODELOS_A`.

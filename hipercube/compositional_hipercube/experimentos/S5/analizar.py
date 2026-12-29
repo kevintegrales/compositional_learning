@@ -17,6 +17,8 @@ def dif(d, a, b, medida, casos):
 def tabla(d, pares, medida, casos, k=1, grupos=()):
     filas = []
     for a, b in pares:
+        if not {a, b} <= set(d.filtro):      # los despiertos del mapa solo existen con 3.000 predicciones
+            continue
         for g, e in [("todos", d), *grupos]:
             m, h, h4, n, N = dif(e, a, b, medida, casos)
             filas.append({"a": a, "b": b, "caso": g, "diferencia": round(k * m, 2), "margen_95": round(k * h, 2), "margen_98,75": round(k * h4, 2), "semillas_a_favor": f"{n}/{N}"})
@@ -55,6 +57,24 @@ if __name__ == "__main__":
             sal.append(y)
     except FileNotFoundError:
         pass
+    if modo == "final":
+        c = pd.concat([pd.read_csv("resultados/libreta_final.csv").assign(donde="libre"), pd.read_csv("resultados/libreta_anclado.csv").assign(donde="ancla")])
+        c = c[(c.B > 0) & (c.filtro != "recuerdos")]
+        P = PARES + [("confianza", "azar:confianza"), ("voto", "ninguno"), ("voto", "confianza"), ("igual", "ninguno")]
+        for B, e in c[c.donde == "ancla"].groupby("B"):
+            y = tabla(e, P, "recompensa", ["n_trans"], 1, [(f"n_trans {v}", z) for v, z in e.groupby("n_trans")])
+            y.insert(0, "grupo", "exploración: solo desde lo vivido")
+            y.insert(0, "B", B)
+            y.insert(0, "mundo", "libreta")
+            sal.append(y)
+        for B, e in c.groupby("B"):
+            e = e[e.filtro.isin(["ninguno", "voto", "confianza", "oraculo"])]
+            e = e.assign(filtro=e.filtro + " " + e.donde)
+            y = tabla(e, [(f + " libre", f + " ancla") for f in ("ninguno", "voto", "confianza", "oraculo")], "recompensa", ["n_trans"], 1)
+            y.insert(0, "grupo", "exploración: libre menos ancla")
+            y.insert(0, "B", B)
+            y.insert(0, "mundo", "libreta")
+            sal.append(y)
     r = pd.concat(sal)
     r.to_csv(f"resultados/diferencias_{modo}.csv", index=False)
     print(r[r.caso == "todos"].to_string(index=False))
