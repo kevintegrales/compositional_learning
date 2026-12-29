@@ -1,0 +1,31 @@
+familia,situaciones,quien,regla,valor,pierde,aciertos,de,apuesta_menos_este,margen
+sin azar,todas,apuesta,,0.664,0.0195,8,14,0.0,0.0
+sin azar,todas,igual,0,0.6367,0.0469,7,14,0.0274,0.0161
+sin azar,todas,fija del piloto,1,0.6682,0.0154,8,14,-0.0042,0.0183
+sin azar,todas,fija mirando,1,0.6682,0.0154,8,14,-0.0042,0.0183
+sin azar,todas,al azar,,0.4977,0.1859,0,14,0.1664,0.0217
+sin azar,ya vistas,apuesta,,0.5419,0.0028,5,6,0.0,0.0
+sin azar,ya vistas,igual,0,0.5133,0.0314,3,6,0.0286,0.017
+sin azar,ya vistas,fija del piloto,1,0.5328,0.0119,4,6,0.0092,0.01
+sin azar,ya vistas,fija mirando,1,0.5328,0.0119,4,6,0.0092,0.01
+sin azar,ya vistas,al azar,,0.3854,0.1593,0,6,0.1565,0.0476
+sin azar,nuevas,apuesta,,0.7556,0.0321,3,8,0.0,0.0
+sin azar,nuevas,igual,0,0.7292,0.0585,4,8,0.0265,0.0318
+sin azar,nuevas,fija del piloto,1,0.7698,0.0179,4,8,-0.0142,0.0302
+sin azar,nuevas,fija mirando,1,0.7698,0.0179,4,8,-0.0142,0.0302
+sin azar,nuevas,al azar,,0.5819,0.2058,0,8,0.1737,0.043
+con azar,todas,apuesta,,-0.6641,0.0178,19,20,0.0,0.0
+con azar,todas,igual,0,-0.8367,0.1904,8,20,0.1727,0.0149
+con azar,todas,fija del piloto,0,-0.8367,0.1904,8,20,0.1727,0.0149
+con azar,todas,fija mirando,1,-0.7949,0.1486,8,20,0.1309,0.0162
+con azar,todas,al azar,,-0.8795,0.2332,2,20,0.2154,0.0227
+con azar,ya vistas,apuesta,,-0.7308,0.0139,9,9,0.0,0.0
+con azar,ya vistas,igual,0,-0.9031,0.1863,4,9,0.1724,0.0364
+con azar,ya vistas,fija del piloto,0,-0.9031,0.1863,4,9,0.1724,0.0364
+con azar,ya vistas,fija mirando,1,-0.8616,0.1448,5,9,0.1309,0.027
+con azar,ya vistas,al azar,,-0.9396,0.2228,2,9,0.2089,0.0348
+con azar,nuevas,apuesta,,-0.6095,0.0209,10,11,0.0,0.0
+con azar,nuevas,igual,0,-0.7824,0.1938,4,11,0.1729,0.0218
+con azar,nuevas,fija del piloto,0,-0.7824,0.1938,4,11,0.1729,0.0218
+con azar,nuevas,fija mirando,1,-0.7404,0.1518,3,11,0.1309,0.0289
+con azar,nuevas,al azar,,-0.8303,0.2417,0,11,0.2208,0.021
