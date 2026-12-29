@@ -1,4 +1,4 @@
-"""S9, mitad 2: tres perillas en la libreta (día, noche, decidir).   python tres_libreta.py control | piloto
+"""S9, mitad 2: tres perillas en la libreta (día, noche, decidir).   python tres_libreta.py control | piloto | decidir
 
 r = -1 nada, 0 igual, 1, 2 y 4 tolerar esas casillas. La automática se lee con la columna `r_auto` (puede ser 0 a 4).
 Todas hacen una pasada por lo vivido y después N correcciones: soñadas desde lo vivido, o con recuerdos reales.
@@ -92,7 +92,7 @@ def correr(t):
             e.repasar(I, A, R, J, orden, Q, C)
             base[d] = Q, C
         previo = {}
-        for caso in CASOS:
+        for caso in t.get("casos") or CASOS:
             d, noche, dec = caso
             M = dias[d][0]
             if (d, noche) not in previo:
@@ -103,6 +103,15 @@ def correr(t):
                 previo[d, noche] = Q, C, time.perf_counter() - t1
             medir("sueño", caso, rep, M, *previo[d, noche], sonadas=N)
         M, I, J = dias[0]
+        if "casos" in t:       # «decidir»: el que repasa y piensa, con otras formas de encontrar la fila al decidir
+            Q, C = np.zeros((len(M), nA)), np.zeros((len(M), nA), np.int64)
+            g = np.random.default_rng(700 + s0 + 1000 * rep)
+            e.repasar(I, A, R, J, g.permutation(n), Q, C, True)
+            e.repasar(I, A, R, J, g.integers(0, n, N), Q, C, True)
+            for x in (0, 1, 2, 3, 4):
+                gasto = medir("repaso y pensar, S1", (0, -1, x), rep, M, Q, C, 0, 1, 3)
+                medir("repaso y pensar", (0, -1, x), rep, M, Q, C, 0, int(np.clip(np.ceil(N / max(gasto * DECISIONES, 1)), 1, 40)), 3)
+            continue
         medir("nada extra", (0, -1, 0), rep, M, *base[0], 0)
         for solo in (False, True):
             Q, C = np.zeros((len(M), nA)), np.zeros((len(M), nA), np.int64)
@@ -135,6 +144,9 @@ if __name__ == "__main__":
     from tres_libreta import correr
     if sys.argv[1] == "control":       # las condiciones del piloto de S1: una repetición y 1.000 episodios
         T = [dict(datos=n, ruido=0.2, semilla=s, episodios=1000, rep=1, red=False) for s in (0, 1) for n in (500, 2000)]
+    elif sys.argv[1] == "decidir":     # después del piloto: lo que falta para leer la noche y al despierto con otra forma de decidir
+        casos = [(0, n, x) for x in (1, 3) for n in RS] + [(d, d, x) for d in (0, 1, 2, 4) for x in (2, 4) if d != x] + [(d, 0, x) for d in (1, 2, 4) for x in (2, 4)]
+        T = [dict(datos=n, ruido=u, semilla=s, episodios=1000, rep=5, red=False, casos=casos) for s in range(5) for u in (0.2, 0.4, 0.3, 0.35) for n in (500, 2000)]
     else:
         T = [dict(datos=n, ruido=u, semilla=s, episodios=1000, rep=5, red=True) for s in range(5) for u in (0.2, 0.4, 0.3, 0.35) for n in (500, 2000)]
     tanda(correr, T, f"libreta_{sys.argv[1]}")

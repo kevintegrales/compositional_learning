@@ -1,0 +1,311 @@
+============================== MAPA (metas alcanzadas, %)
+
+Perilla dia: mejor igual, peor tolerar 2, distancia 15.4
+paseos       800   400  1600  promedio
+dia                                   
+automática  47.8  18.3  56.9      41.0
+nada        59.1  22.1  68.5      49.9
+igual       66.3  24.3  78.6      56.4
+tolerar 1   49.8  19.9  59.5      43.1
+tolerar 2   47.8  18.3  56.8      41.0
+  automática - igual, promedio de situaciones                -15.4 ± 3.8   a favor 0/5
+  tolerar 1 - igual, promedio de situaciones                 -13.3 ± 3.8   a favor 0/5
+  tolerar 2 - igual, promedio de situaciones                 -15.4 ± 3.8   a favor 0/5
+
+Perilla noche: mejor tolerar 2, peor igual, distancia 8.9
+paseos       800   400  1600  promedio
+noche                                 
+automática  79.3  35.3  80.1      64.9
+nada        36.1  10.9  65.9      37.6
+igual       66.3  24.3  78.6      56.4
+tolerar 1   76.9  29.9  80.1      62.3
+tolerar 2   79.3  36.4  80.1      65.3
+  automática - igual, promedio de situaciones                +8.5 ± 6.1   a favor 5/5
+  tolerar 1 - igual, promedio de situaciones                 +5.9 ± 4.3   a favor 5/5
+  tolerar 2 - igual, promedio de situaciones                 +8.9 ± 6.1   a favor 5/5
+
+Perilla decidir: mejor tolerar 2, peor igual, distancia 3.5
+paseos         800   400  1600  promedio
+decidir                                 
+automática    70.0  26.4  83.2      59.9
+igual         66.3  24.3  78.6      56.4
+tolerar 1     69.7  26.2  83.1      59.7
+tolerar 2     70.0  26.4  83.3      59.9
+más parecido  70.0  26.5  83.3      59.9
+  automática - igual, promedio de situaciones                +3.5 ± 0.7   a favor 5/5
+  tolerar 1 - igual, promedio de situaciones                 +3.3 ± 0.7   a favor 5/5
+  tolerar 2 - igual, promedio de situaciones                 +3.5 ± 0.7   a favor 5/5
+  más parecido - igual, promedio de situaciones              +3.6 ± 0.7   a favor 5/5
+pesos {'dia': np.float64(15.400666666666673), 'noche': np.float64(8.888666666666644), 'decidir': np.float64(3.511333333333326)}
+
+Cruce día (filas) × noche, 800 paseos, por forma de decidir
+igual 
+ noche      nada  igual  tolerar 1  tolerar 2
+dia                                         
+nada        0.1   59.1       78.3       80.2
+igual      36.1   66.3       76.9       79.3
+tolerar 1  33.3   49.8       59.8       60.7
+tolerar 2  32.1   47.8       55.5       56.1
+más parecido 
+ noche      nada  igual  tolerar 1  tolerar 2
+dia                                         
+nada        0.1   62.1       83.0       85.1
+igual      38.1   70.0       81.5       84.1
+tolerar 1  40.5   61.2       74.2       75.3
+tolerar 2  39.8   59.7       70.2       70.9
+
+Noche con «el más parecido» al decidir (como A3 y S1)
+noche   igual  tolerar 1  tolerar 2  tolerar 3  tolerar 4  tolerar 6  tolerar 8  tolerar 12
+paseos                                                                                     
+400      26.5       32.7       40.0       41.5       37.9       37.5       38.0        38.0
+800      70.0       81.5       84.1       84.0       81.9       81.7       81.7        81.7
+1600     83.3       84.9       84.9       84.9       85.1       85.3       85.2        85.2
+sueños aceptados que son falsos, %
+ noche   igual  tolerar 1  tolerar 2  tolerar 3  tolerar 4  tolerar 6  tolerar 8  tolerar 12
+paseos                                                                                     
+400       0.4        0.7        1.9        4.2       12.2       12.9       13.1        13.1
+800       0.3        0.5        1.0        1.5        2.5        2.6        2.6         2.6
+1600      0.4        0.7        1.1        1.5        1.7        2.0        2.0         2.0
+sueños aceptados
+ noche   igual  tolerar 1  tolerar 2  tolerar 3  tolerar 4  tolerar 6  tolerar 8  tolerar 12
+paseos                                                                                     
+400     633.0      783.0      853.0      898.0      979.0      992.0      995.0       995.0
+800     735.0      980.0     1042.0     1072.0     1095.0     1100.0     1100.0      1100.0
+1600    944.0     1377.0     1469.0     1516.0     1534.0     1544.0     1546.0      1546.0
+  decidir igual, 400 paseos: noche tolerar 2 - igual         +12.1 ± 9.3   a favor 5/5
+  decidir igual, 800 paseos: noche tolerar 2 - igual         +13.1 ± 11.6   a favor 5/5
+  decidir igual, 1600 paseos: noche tolerar 2 - igual        +1.5 ± 2.9   a favor 2/5
+  decidir igual, 400 paseos: noche tolerar 3 - igual         +11.9 ± 8.6   a favor 5/5
+  decidir igual, 800 paseos: noche tolerar 3 - igual         +12.7 ± 12.2   a favor 5/5
+  decidir igual, 1600 paseos: noche tolerar 3 - igual        +1.5 ± 2.4   a favor 3/5
+  decidir igual, 400 paseos: noche tolerar 12 - igual        +7.3 ± 8.3   a favor 4/5
+  decidir igual, 800 paseos: noche tolerar 12 - igual        +10.3 ± 11.9   a favor 4/5
+  decidir igual, 1600 paseos: noche tolerar 12 - igual       +1.7 ± 2.8   a favor 3/5
+  decidir más parecido, 400 paseos: noche tolerar 2 - igual  +13.5 ± 9.8   a favor 5/5
+  decidir más parecido, 800 paseos: noche tolerar 2 - igual  +14.1 ± 12.2   a favor 5/5
+  decidir más parecido, 1600 paseos: noche tolerar 2 - igual +1.6 ± 3.2   a favor 2/5
+  decidir más parecido, 400 paseos: noche tolerar 3 - igual  +14.9 ± 10.2   a favor 5/5
+  decidir más parecido, 800 paseos: noche tolerar 3 - igual  +14.0 ± 13.0   a favor 5/5
+  decidir más parecido, 1600 paseos: noche tolerar 3 - igual +1.6 ± 2.7   a favor 3/5
+  decidir más parecido, 400 paseos: noche tolerar 12 - igual +11.5 ± 9.8   a favor 5/5
+  decidir más parecido, 800 paseos: noche tolerar 12 - igual +11.7 ± 13.2   a favor 4/5
+  decidir más parecido, 1600 paseos: noche tolerar 12 - igual +1.9 ± 3.1   a favor 3/5
+
+Sueño menos despierto, 100 metas gastan P
+  decidir igual, filtro igual, 400: 24 contra 21             +3.7 ± 3.7   a favor 5/5
+  decidir igual, filtro igual, 800: 66 contra 61             +5.6 ± 5.5   a favor 5/5
+  decidir igual, filtro igual, 1600: 79 contra 80            -1.1 ± 2.2   a favor 0/5
+  decidir igual, filtro tolerar 2, 400: 36 contra 26         +10.2 ± 6.9   a favor 5/5
+  decidir igual, filtro tolerar 2, 800: 79 contra 70         +8.9 ± 10.0   a favor 5/5
+  decidir igual, filtro tolerar 2, 1600: 80 contra 81        -1.3 ± 2.5   a favor 0/5
+  decidir más parecido, filtro igual, 400: 27 contra 21      +5.7 ± 5.5   a favor 5/5
+  decidir más parecido, filtro igual, 800: 70 contra 63      +7.1 ± 7.0   a favor 5/5
+  decidir más parecido, filtro igual, 1600: 83 contra 84     -1.1 ± 2.2   a favor 0/5
+  decidir más parecido, filtro tolerar 2, 400: 40 contra 26  +14.3 ± 6.1   a favor 5/5
+  decidir más parecido, filtro tolerar 2, 800: 84 contra 73  +11.5 ± 12.9   a favor 5/5
+  decidir más parecido, filtro tolerar 2, 1600: 85 contra 86 -1.3 ± 2.5   a favor 0/5
+
+Curva del despierto, 800 paseos, decidir más parecido, filtro igual: {1: np.float64(69.9), 3: np.float64(69.9), 10: np.float64(69.9), 30: np.float64(69.8), 100: np.float64(62.9), 300: np.float64(51.7), 1000: np.float64(46.3)}
+
+Modelos
+                 r_auto  r_libre  exactas  peor_accion  codigos_distintos  contradicciones
+paseos semilla                                                                           
+400    0             2        2   0.8747       0.8422             1.0000           0.1350
+       1             1        1   0.8794       0.8469             1.0000           0.0705
+       2             2        3   0.9409       0.8875             1.0000           0.0414
+       3             2        3   0.9138       0.9047             1.0000           0.0433
+       4             2        3   0.9419       0.9109             1.0000           0.1141
+800    0             2        3   0.9231       0.8922             1.0000           0.1154
+       1             2        2   0.9853       0.9781             1.0000           0.1206
+       2             2        3   0.9400       0.9219             1.0000           0.1773
+       3             2        3   0.9438       0.9328             1.0000           0.0967
+       4             2        2   0.9703       0.9484             1.0000           0.1423
+1600   0             1        1   0.9788       0.9625             1.0000           0.2017
+       1             2        3   0.9312       0.9078             0.9672           0.2089
+       2             2        2   0.9694       0.9641             1.0000           0.1667
+       3             2        2   0.9741       0.9594             1.0000           0.1638
+       4             2        2   0.9538       0.9438             0.9969           0.2078
+
+Dos corridas ya usadas de S1 (20-29 y 30-39): variación de «sueño - despierto» con 800 paseos
+  S1, 20 semillas juntas                                     +9.4 ± 2.2   a favor 20/20
+
+Cuántas semillas (margen 5 puntos)
+  soñar - despierto, igual, 800 (S1)           variación 4.80 (pesimista 5.65) | n=35: ±1.65, hace falta 7.40 | n=35: ±1.94, hace falta 7.82 | n=50: ±1.36, hace falta 7.16 | n=50: ±1.61, hace falta 7.54
+  noche tolerar 2 - igual, 800 (piloto)        variación 9.87 (pesimista 15.37) | n=35: ±3.39, hace falta 9.93 | n=35: ±5.28, hace falta 12.68 | n=50: ±2.80, hace falta 9.44 | n=50: ±4.37, hace falta 11.91
+
+============================== LIBRETA (recompensa; lo mejor posible 4,16)
+
+Perilla dia: mejor igual, peor tolerar 4, distancia 1.75
+datos        500                    2000                   promedio
+ruido        0.2   0.3  0.35   0.4   0.2   0.3  0.35   0.4         
+dia                                                                
+automática  1.06  0.33 -0.89 -1.37  2.05  1.17 -1.03 -1.32     0.00
+nada        0.55  0.49 -0.21 -1.02 -0.21 -0.18 -0.39 -0.79    -0.22
+igual       1.06  0.79 -0.14 -1.05  2.05  1.83  0.97 -0.55     0.62
+tolerar 1  -0.15 -0.30 -0.87 -1.36  0.13  0.01 -0.57 -0.99    -0.51
+tolerar 2  -0.79 -0.55 -1.03 -1.33 -0.32 -0.64 -1.10 -1.31    -0.88
+tolerar 3  -0.94 -0.92 -1.13 -1.38 -0.92 -1.01 -1.15 -1.35    -1.10
+tolerar 4  -1.02 -0.94 -1.19 -1.39 -0.96 -0.94 -1.28 -1.34    -1.13
+  automática - igual, promedio de situaciones                -0.62 ± 0.28   a favor 0/5
+  tolerar 1 - igual, promedio de situaciones                 -1.13 ± 0.29   a favor 0/5
+  tolerar 2 - igual, promedio de situaciones                 -1.50 ± 0.36   a favor 0/5
+  tolerar 3 - igual, promedio de situaciones                 -1.72 ± 0.47   a favor 0/5
+  tolerar 4 - igual, promedio de situaciones                 -1.75 ± 0.43   a favor 0/5
+
+Perilla noche: mejor automática, peor igual, distancia 0.13
+datos        500                    2000                   promedio
+ruido        0.2   0.3  0.35   0.4   0.2   0.3  0.35   0.4         
+noche                                                              
+automática  1.06  0.88  0.24 -0.87  2.05  1.82  1.07 -0.23     0.75
+nada       -0.03  0.13 -0.34 -1.09  0.95  0.93  0.44 -0.65     0.04
+igual       1.06  0.79 -0.14 -1.05  2.05  1.83  0.97 -0.55     0.62
+tolerar 1   1.18  0.82  0.10 -0.84  1.74  1.68  1.17 -0.39     0.68
+tolerar 2   1.00  0.97  0.22 -0.79  1.69  1.65  1.03 -0.18     0.70
+tolerar 3   1.10  0.97  0.27 -0.83  1.55  1.60  1.03 -0.20     0.69
+tolerar 4   0.99  1.04  0.13 -0.81  1.40  1.58  1.03 -0.23     0.64
+  automática - igual, promedio de situaciones                +0.13 ± 0.23   a favor 3/5
+  tolerar 1 - igual, promedio de situaciones                 +0.06 ± 0.36   a favor 2/5
+  tolerar 2 - igual, promedio de situaciones                 +0.08 ± 0.42   a favor 2/5
+  tolerar 3 - igual, promedio de situaciones                 +0.07 ± 0.39   a favor 2/5
+  tolerar 4 - igual, promedio de situaciones                 +0.02 ± 0.33   a favor 2/5
+
+Perilla decidir: mejor automática, peor igual, distancia 0.66
+datos        500                    2000                   promedio
+ruido        0.2   0.3  0.35   0.4   0.2   0.3  0.35   0.4         
+decidir                                                            
+automática  1.06  0.96  1.02  0.60  2.05  1.78  1.57  1.17     1.28
+nada       -1.48 -1.46 -1.46 -1.47 -1.45 -1.44 -1.44 -1.46    -1.46
+igual       1.06  0.79 -0.14 -1.05  2.05  1.83  0.97 -0.55     0.62
+tolerar 1   1.03  1.12  0.79 -0.11  2.05  1.81  1.47  0.54     1.09
+tolerar 2   1.30  1.18  1.00  0.53  1.71  1.65  1.58  1.02     1.24
+tolerar 3   1.23  1.08  0.95  0.66  1.65  1.55  1.53  1.16     1.22
+tolerar 4   1.07  1.07  0.97  0.61  1.50  1.37  1.47  1.18     1.16
+  automática - igual, promedio de situaciones                +0.66 ± 0.22   a favor 5/5
+  tolerar 1 - igual, promedio de situaciones                 +0.47 ± 0.26   a favor 5/5
+  tolerar 2 - igual, promedio de situaciones                 +0.62 ± 0.22   a favor 5/5
+  tolerar 3 - igual, promedio de situaciones                 +0.60 ± 0.24   a favor 5/5
+  tolerar 4 - igual, promedio de situaciones                 +0.53 ± 0.29   a favor 5/5
+pesos {'dia': np.float64(1.75394), 'noche': np.float64(0.1321), 'decidir': np.float64(0.6559049999999998)}
+
+La noche según cómo se decide (promedio de las ocho situaciones)
+noche      -1     0     1     2     3     4
+decidir                                    
+-1        NaN -1.46   NaN   NaN   NaN   NaN
+ 0       0.04  0.62  0.68  0.70  0.69  0.64
+ 1        NaN  1.09   NaN   NaN   NaN   NaN
+ 2       0.86  1.24  1.38  1.41  1.42  1.37
+ 3        NaN  1.22   NaN   NaN   NaN   NaN
+ 4       0.87  1.16  1.30  1.37  1.37  1.32
+
+Cruce día (filas) × noche, decidir igual
+noche    -1     0     1     2     3     4
+dia                                      
+-1    -0.50 -0.22  0.13  0.15   NaN  0.10
+ 0     0.04  0.62  0.68  0.70  0.69  0.64
+ 1    -0.56 -0.51 -0.38 -0.37   NaN -0.39
+ 2    -0.87 -0.88 -0.88 -0.88   NaN -0.83
+ 3      NaN -1.10   NaN   NaN   NaN   NaN
+ 4    -1.14 -1.13 -1.11 -1.24   NaN -1.20
+
+La misma regla en las tres
+datos  500                     2000                  
+ruido  0.20  0.30  0.35  0.40  0.20  0.30  0.35  0.40
+dia                                                  
+0      1.06  0.79 -0.14 -1.05  2.05  1.83  0.97 -0.55
+1      1.08  1.02  0.67 -0.27  1.69  1.56  1.31  0.45
+2      1.06  1.03  0.81  0.35  1.65  1.56  1.51  1.00
+3      0.81  0.10  0.84  0.37 -0.04  0.69  1.43  1.15
+4      0.68  0.84  0.59  0.55  0.15 -0.24  1.31  1.32
+
+Otras versiones, con «igual»
+datos                500                     2000                  
+ruido                0.20  0.30  0.35  0.40  0.20  0.30  0.35  0.40
+version                                                            
+nada extra          -0.62 -0.69 -1.24 -1.34  1.11  1.03  0.07 -1.10
+red                  0.97  0.76  0.57  0.18  1.23  1.06  1.08  1.00
+repaso              -0.57 -0.63 -1.15 -1.33  1.76  1.58  0.60 -1.10
+repaso y pensar      0.77  0.72  0.17  0.02  1.96  1.96  1.27  0.44
+repaso y pensar, S1  0.74  0.70  0.13 -0.05  2.01  1.94  1.26  0.36
+sueño                1.06  0.79 -0.14 -1.05  2.05  1.83  0.97 -0.55
+datos                   500                                 2000                           
+ruido                   0.20     0.30     0.35     0.40     0.20     0.30     0.35     0.40
+version                                                                                    
+nada extra               0.0      0.0      0.0      0.0      0.0      0.0      0.0      0.0
+red                  10016.0  10016.0  10016.0  10016.0  10016.0  10016.0  10016.0  10016.0
+repaso                   0.0      0.0      0.0      0.0      0.0      0.0      0.0      0.0
+repaso y pensar      14593.0  14517.0  14824.0  15552.0  11808.0  11708.0  12133.0  15068.0
+repaso y pensar, S1   7311.0   7257.0   7407.0   7776.0   2768.0   3287.0   5892.0   7531.0
+sueño                10000.0  10000.0  10000.0  10000.0  10000.0  10000.0  10000.0  10000.0
+sin fila al decidir
+ datos    500                    2000                  
+ruido    0.20  0.30  0.35  0.40 0.20  0.30  0.35  0.40
+decidir                                               
+-1       1.00  1.00  1.00  1.00  1.0  1.00  1.00  1.00
+ 0       0.04  0.06  0.41  0.74  0.0  0.03  0.20  0.59
+ 1       0.00  0.00  0.11  0.35  0.0  0.00  0.03  0.21
+ 2       0.00  0.00  0.02  0.12  0.0  0.00  0.00  0.06
+ 3       0.00  0.00  0.00  0.03  0.0  0.00  0.00  0.01
+ 4       0.00  0.00  0.00  0.00  0.0  0.00  0.00  0.00
+tolerancia automática
+              min  mean  max
+datos ruido                
+500   0.20   0.0   0.0  0.0
+      0.30   0.0   0.4  1.0
+      0.35   1.0   2.4  4.0
+      0.40   2.0   3.2  4.0
+2000  0.20   0.0   0.0  0.0
+      0.30   0.0   0.4  1.0
+      0.35   1.0   2.8  4.0
+      0.40   3.0   3.8  4.0
+
+  soñar - repaso, las ocho                                   +0.73 ± 0.17   a favor 5/5
+      ruido 0.2                                              +0.96 ± 0.26   a favor 5/5
+      ruido 0.3                                              +0.84 ± 0.32   a favor 5/5
+      ruido 0.35                                             +0.69 ± 0.15   a favor 5/5
+      ruido 0.4                                              +0.42 ± 0.15   a favor 5/5
+  soñar - repaso y pensar, S1, las ocho                      -0.26 ± 0.15   a favor 0/5
+      ruido 0.2                                              +0.19 ± 0.28   a favor 3/5
+      ruido 0.3                                              -0.01 ± 0.34   a favor 1/5
+      ruido 0.35                                             -0.28 ± 0.11   a favor 0/5
+      ruido 0.4                                              -0.95 ± 0.29   a favor 0/5
+  soñar - repaso y pensar, las ocho                          -0.29 ± 0.13   a favor 0/5
+      ruido 0.2                                              +0.19 ± 0.29   a favor 3/5
+      ruido 0.3                                              -0.03 ± 0.28   a favor 2/5
+      ruido 0.35                                             -0.30 ± 0.14   a favor 0/5
+      ruido 0.4                                              -1.03 ± 0.28   a favor 0/5
+  soñar - red, las ocho                                      -0.24 ± 0.33   a favor 1/5
+      ruido 0.2                                              +0.46 ± 0.26   a favor 5/5
+      ruido 0.3                                              +0.40 ± 0.53   a favor 4/5
+      ruido 0.35                                             -0.41 ± 0.39   a favor 0/5
+      ruido 0.4                                              -1.39 ± 0.39   a favor 0/5
+
+  decidir igual: noche tolerar 1 - igual, las ocho           +0.06 ± 0.36   a favor 2/5
+  decidir igual: noche tolerar 2 - igual, las ocho           +0.08 ± 0.42   a favor 2/5
+      ruido 0.2                                              -0.21 ± 0.48   a favor 1/5
+      ruido 0.3                                              -0.00 ± 0.64   a favor 2/5
+      ruido 0.35                                             +0.21 ± 0.50   a favor 2/5
+      ruido 0.4                                              +0.31 ± 0.27   a favor 5/5
+  decidir igual: noche tolerar 4 - igual, las ocho           +0.02 ± 0.33   a favor 2/5
+  decidir tolerar 2: noche tolerar 1 - igual, las ocho       +0.14 ± 0.18   a favor 5/5
+  decidir tolerar 2: noche tolerar 2 - igual, las ocho       +0.16 ± 0.16   a favor 5/5
+      ruido 0.2                                              +0.03 ± 0.13   a favor 2/5
+      ruido 0.3                                              +0.03 ± 0.23   a favor 2/5
+      ruido 0.35                                             +0.29 ± 0.33   a favor 4/5
+      ruido 0.4                                              +0.30 ± 0.14   a favor 5/5
+  decidir tolerar 2: noche tolerar 4 - igual, las ocho       +0.13 ± 0.11   a favor 5/5
+  decidir tolerar 4: noche tolerar 1 - igual, las ocho       +0.14 ± 0.14   a favor 5/5
+  decidir tolerar 4: noche tolerar 2 - igual, las ocho       +0.21 ± 0.16   a favor 5/5
+      ruido 0.2                                              +0.09 ± 0.17   a favor 3/5
+      ruido 0.3                                              +0.21 ± 0.24   a favor 5/5
+      ruido 0.35                                             +0.28 ± 0.24   a favor 5/5
+      ruido 0.4                                              +0.28 ± 0.15   a favor 5/5
+  decidir tolerar 4: noche tolerar 4 - igual, las ocho       +0.16 ± 0.11   a favor 5/5
+
+Cuántas semillas (margen 0,2)
+  noche tolerar 2 - igual, decidir igual, las ocho variación 0.34 (pesimista 0.53) | n=35: ±0.12, hace falta 0.37 | n=35: ±0.18, hace falta 0.46 | n=50: ±0.10, hace falta 0.35 | n=50: ±0.15, hace falta 0.44
+  noche tolerar 2 - igual, decidir tolerar 2, las ocho variación 0.13 (pesimista 0.20) | n=35: ±0.04, hace falta 0.26 | n=35: ±0.07, hace falta 0.30 | n=50: ±0.04, hace falta 0.26 | n=50: ±0.06, hace falta 0.29
+  noche tolerar 2 - igual, decidir tolerar 4, las ocho variación 0.13 (pesimista 0.20) | n=35: ±0.04, hace falta 0.26 | n=35: ±0.07, hace falta 0.30 | n=50: ±0.04, hace falta 0.26 | n=50: ±0.06, hace falta 0.29
+  soñar - repasar y pensar, igual, las ocho    variación 0.11 (pesimista 0.17) | n=35: ±0.04, hace falta 0.25 | n=35: ±0.06, hace falta 0.28 | n=50: ±0.03, hace falta 0.25 | n=50: ±0.05, hace falta 0.28
+
+Suerte al soñar: desviación entre repeticiones del mismo modelo 0.3 | entre semillas, ya promediadas las 5 repeticiones 0.41 | error de juego 0.064
+segundos de entrenar un modelo {500: 60.0, 2000: 53.0}

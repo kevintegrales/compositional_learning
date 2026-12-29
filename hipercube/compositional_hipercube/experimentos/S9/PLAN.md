@@ -77,3 +77,8 @@ De noche, tolerar 2 fue lo mejor en 400 y 800 paseos, y era el borde de lo proba
 
 ## Segunda exploración del mapa
 Ni tolerar 12 rompe el mapa. Causa probable: con 800 paseos el agente ya pisó el 98 % de los lugares, y con 400 el 89 %. Casi no queda un lugar desconocido con el que un sueño se pueda confundir. Se agrega `tres_mapa.py poco`, con 100 y 200 paseos, para ver si ahí tolerar sí hace daño. Es la quinta situación del mapa y se cuenta como exploración.
+
+## Cambio después del piloto de la libreta (exploración)
+- La perilla de decidir pesó mucho: con ruido 0,4 y «igual», el agente no halla fila en 59 a 74 % de las decisiones. El que piensa usa el modelo justo en esos casos y por eso le gana al que sueña. Falta la comparación pareja: **los dos con la misma forma de decidir**. Se agrega `tres_libreta.py decidir`, con los mismos modelos y semillas 0–4.
+- Se agrega también guardar de día con tolerancia **y** decidir con tolerancia: si solo se tolera de día, las filas unidas ya no se encuentran al decidir con «igual», y parte del daño sería eso.
+- La regla escrita para la tolerancia fija da **2 en el mapa y 1 en la libreta** (0,70 y 0,68 están a menos de 0,05: gana la menor).
