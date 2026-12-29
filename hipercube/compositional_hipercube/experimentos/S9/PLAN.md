@@ -74,3 +74,6 @@ Al comprobar el programa (semillas 0 y 1; una situación más con ruido 0,4):
 
 ## Cambio después del piloto del mapa (exploración)
 De noche, tolerar 2 fue lo mejor en 400 y 800 paseos, y era el borde de lo probado. Para no elegir una tolerancia por falta de alternativas se agrega `tres_mapa.py ancho`: de noche, tolerar 0 a 12, con las mismas semillas 0–4 y las mismas metas. También se mide cuán separados están los códigos de lugares distintos. La regla para elegir la tolerancia fija no cambia.
+
+## Segunda exploración del mapa
+Ni tolerar 12 rompe el mapa. Causa probable: con 800 paseos el agente ya pisó el 98 % de los lugares, y con 400 el 89 %. Casi no queda un lugar desconocido con el que un sueño se pueda confundir. Se agrega `tres_mapa.py poco`, con 100 y 200 paseos, para ver si ahí tolerar sí hace daño. Es la quinta situación del mapa y se cuenta como exploración.

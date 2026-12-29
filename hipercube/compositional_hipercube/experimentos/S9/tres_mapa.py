@@ -1,4 +1,4 @@
-"""S9, mitad 1: tres perillas en el mapa (día, noche, decidir).   python tres_mapa.py piloto | control | ancho
+"""S9, mitad 1: tres perillas en el mapa (día, noche, decidir).   python tres_mapa.py piloto | control | ancho | poco
 
 r = -1 nada, 0 igual, 1 y 2 tolerar, 99 (solo al decidir) el lugar más parecido sin límite, como en A3 y S1.
 La regla automática no se corre aparte: siempre es 0, 1 o 2, así que se lee con la columna `r_auto`.
@@ -62,7 +62,7 @@ def correr(t):
             "codigos_distintos": round(len(np.unique(L, axis=0)) / len(L), 4), "contradicciones": round(contradicciones(m, S, A, Z), 4), "seg_modelo": round(seg_modelo, 1)}
     if "noches" in t:        # «ancho»: cuán separados están los códigos limpios de lugares distintos (mide el mundo; el agente no lo ve)
         sep = np.array([np.sort(np.abs(L.astype(np.int16) - z).sum(1))[1] for z in L])
-        fijo |= {"vecino_min": int(sep.min()), **{f"vecino_{k}": round(float((sep <= k).mean()), 4) for k in (2, 4, 6, 8)}, "vecino_mediana": float(np.median(sep))}
+        fijo |= {"lugares_vistos": round(len(np.unique(S)) / len(m.sig), 4), "vecino_min": int(sep.min()), **{f"vecino_{k}": round(float((sep <= k).mean()), 4) for k in (2, 4, 6, 8)}, "vecino_mediana": float(np.median(sep))}
     filas = []
 
     def exito(i, plan):
@@ -120,6 +120,8 @@ if __name__ == "__main__":
         T = [dict(paseos=n, semilla=s, n_tareas=100, despierto=True) for s in (0, 1) for n in (400, 800, 1600)]
     elif sys.argv[1] == "ancho":      # después del piloto: tolerar 2 era el borde de la grilla y ganaba; ¿dónde se rompe?
         T = [dict(paseos=n, semilla=s, n_tareas=300, despierto=False, dias=(0,), noches=(0, 1, 2, 3, 4, 6, 8, 12)) for s in range(5) for n in (800, 400, 1600)]
+    elif sys.argv[1] == "poco":       # con 800 paseos el agente ya pisó casi todos los lugares: ¿y si quedan muchos sin conocer?
+        T = [dict(paseos=n, semilla=s, n_tareas=300, despierto=False, dias=(0,), noches=(-1, 0, 1, 2, 3, 4, 6, 8, 12)) for s in range(5) for n in (200, 100)]
     else:
         T = [dict(paseos=n, semilla=s, n_tareas=300, despierto=True) for s in range(5) for n in (800, 400, 1600)]
     tanda(correr, T, f"mapa_{sys.argv[1]}")
