@@ -1,0 +1,9 @@
+clave,lector1,lector2,final,motivo
+1903.11277,frontera,no,frontera,"Hay cita de que usa AMA2, la parte de Latplan que aprende con pares generados"
+1912.05492,frontera,no,frontera,Hay cita de las transiciones falsas con que aprende
+2106.04615,frontera,no,no,Cita del segundo lector: aprende de trayectorias fijas; la búsqueda no entrena la red
+2209.06356,duda,frontera,frontera,"Cita de los dos: aprende sobre pares hipotéticos, sin fase aparte"
+2404.18464,duda,no,no,"Simulador dado, no aprendido"
+2407.19532,sí,duda,duda,El texto no dice cómo aprende la política de IRIS
+2503.20425,duda,no,no,No describe pasos inventados para aprender
+2612.12052,sí,frontera,frontera,Resuelve el modelo sin muestrear pasos; así lo fija el plan

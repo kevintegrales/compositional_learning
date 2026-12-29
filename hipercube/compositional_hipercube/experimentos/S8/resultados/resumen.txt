@@ -1,0 +1,33 @@
+Trabajos revisados: 499. Final: {'no_filtro': 231, 'no': 181, 'sin_texto': 46, 'frontera': 14, 'sí': 26, 'duda': 1}
+  mapa: {'no_filtro': 203, 'no': 118, 'sin_texto': 29, 'frontera': 5, 'sí': 7}
+  direccion_a: {'no_filtro': 28, 'no': 51, 'sin_texto': 16, 'frontera': 6, 'sí': 3}
+  busqueda: {'frontera': 3, 'no': 12, 'sí': 16, 'duda': 1, 'sin_texto': 1}
+Acuerdo entre lectores: 49 de 57; en los 15 `no` mezclados: 15
+Combinaciones usadas durmiendo: antes 6 de 24; ahora 9, y 10 contando lo que no tuvo segunda lectura
+  000000 | 213 | 47 | 4 | 0 | 8 | 0 | 2203.11024;2505.22772;2508.13922;2609.22175
+  000100 | 68 | 11 | 1 | 0 | 3 | 0 | 2502.04296
+  001000 | 24 | 3 | 0 | 0 | 9 | 0 | 
+  001100 | 1 | 0 | 0 | 0 | 4 | 0 | 
+  100000 | 11 | 0 | 0 | 0 | 3 | 0 | 
+  100010 | 72 | 0 | 1 | 0 | 17 | 16 | 2303.10725
+  100011 | 20 | 0 | 0 | 1 | 6 | 0 | s2_0367b1f4541e
+  100100 | 1 | 0 | 0 | 0 | 0 | 0 | 
+  100110 | 1 | 0 | 0 | 0 | 2 | 0 | 
+  100111 | 2 | 0 | 0 | 0 | 2 | 0 | 
+  101000 | 5 | 0 | 0 | 0 | 0 | 0 | 
+  101010 | 7 | 0 | 0 | 0 | 1 | 0 | 
+  101011 | 0 | 0 | 0 | 0 | 5 | 0 | 
+  101100 | 0 | 0 | 0 | 0 | 0 | 0 | 
+  101110 | 12 | 0 | 1 | 0 | 7 | 0 | 2010.05767
+  101111 | 0 | 0 | 0 | 0 | 3 | 0 | 
+  110010 | 19 | 1 | 0 | 0 | 2 | 0 | 
+  110011 | 5 | 0 | 0 | 0 | 4 | 0 | 
+  110110 | 3 | 0 | 1 | 0 | 4 | 0 | 2508.13922
+  110111 | 0 | 0 | 0 | 0 | 1 | 0 | 
+  111010 | 6 | 1 | 0 | 0 | 2 | 0 | 
+  111011 | 3 | 0 | 0 | 0 | 6 | 0 | 
+  111110 | 49 | 8 | 5 | 0 | 11 | 0 | 2203.11024;2411.10175;2503.08872;2503.21047;2609.40003
+  111111 | 7 | 0 | 0 | 0 | 4 | 0 | 
+100010 dudosos: 2003.11859;2011.14960;2601.17523;agliari2019dreamrig;agliari2023unlearn;bazhenov2026src;benedetti2022unlearn;golden2022sleep;gonzalez2020sleep;krishnan2019sleep;krishnan2024unsup;kubo2025eqprop;llmdream2026;marinari2026dreaming;singh2022cls;sleephomeo2026;tadros2022src
+100011 dudosos: 1912.05492;2502.13006;2612.12052;llmdream2026;marinari2026dreaming;shinde2026scm
+111111 dudosos: 1802.04325;behrouz2026llmsleep;hasselt2019parametric;llmdream2026

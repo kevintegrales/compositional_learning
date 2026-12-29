@@ -1,0 +1,16 @@
+clave,sueno,estados,igualdad,cita
+2206.04384,frontera,aprendidos,aproximada,we check whether the minimal distance in the metric space from the existing vertices to the checking state
+2010.08891,frontera,aprendidos,aproximada,This compilation uses k-nearest neighbor (kNN) queries to define the reward and transition functions
+2310.06513,frontera,aprendidos,aproximada,encourages nodes that have the same candidate actions with similar value distribution expectations to be aggregated
+2610.25600,frontera,aprendidos,aproximada,The vector quantizer then assigns each state to the code it reaches in the fewest controller calls
+2502.01591,sí,aprendidos,aproximada,"if the nearest neighbor is too far away, we add a new code equal to"
+2209.06356,frontera,dados,aproximada,equivalent effect abstraction maps state-action pairs into equivalent hypothetical state-action pairs using the transition models defined
+2007.00717,frontera,dados,aproximada,the splitting threshold is defined to be: split a ball once we have that
+1802.04325,frontera,aprendidos,exacta,creating a tabular representation with a dense transition graph (i.e. where the same state is revisited multiple times)
+1705.00154,frontera,aprendidos,exacta,removing the known positive examples from the generated pairs
+s2_0367b1f4541e,sí,aprendidos,exacta,"During training and search, two latent states are considered equal if 100% of the bits in the latent state are equal (ficha previa, sección 5; no reabierto)"
+2308.13661,frontera,dados,exacta,We directly apply the default Python hashing function to hash the observations and predicted future observations
+2612.12052,frontera,dados,exacta,"indexed by the visit count nt , leaving unvisited coordinates unchanged"
+2602.02799,sí,dados,exacta,a lookup table with the keys being the abstract states and the values being the corresponding low-level states
+2502.13006,sí,dados,exacta,remove every sequence of actions in the plan that start and end in the same state
+hasselt2019parametric,sí (101),dados,exacta,We learnt a tabular forward model that generates transitions
