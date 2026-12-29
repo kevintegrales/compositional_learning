@@ -64,3 +64,15 @@ aprendidos y dados. La tabla entrega las 24 combinaciones claras.
 
 ## Límites conocidos
 Los dos lectores son modelos de lenguaje. Solo cuenta lo que un paper dice en su texto. La búsqueda no es exhaustiva.
+
+## Cambios después de subir el plan
+Ninguno se hizo para obtener un resultado; el criterio de la tabla no cambió después del piloto.
+1. **El filtro dejó pasar una familia.** No reconoció a Latplan (1903.11277 y 1912.05492). Se agregó una segunda red de palabras (`2b_filtro_ampliado.py`), que
+   marcó 54 de los 233 descartados; solo esos dos importaban.
+2. **La revisión de 30 descartados fue débil:** se leyó solo título y resumen. 1912.05492 estaba en esa muestra y se nos pasó.
+3. **Títulos ya recolectados.** La regla escrita daba 1348, casi todos de imágenes médicas. Se pidió además un término de igualdad o de códigos: 195.
+4. **Piloto.** Se aclararon dos cosas: una pérdida auxiliar de modelo del mundo no es sueño, y lo que solo sale en la bibliografía no cuenta.
+5. **Segundo lector:** se agregaron 5 dudosos de los 101 y se le preguntó también si, dormido, el sistema iguala estados.
+6. **Bits de los papers nuevos.** Los puso un solo lector. El segundo confirmó el sueño, no los bits.
+7. **DeepCubeAI** no tiene texto en la copia de arXiv y su sitio está bloqueado. Se usa la cita de nuestra ficha y se cuenta aparte.
+8. **Conteo de búsqueda.** De los resultados y títulos se bajaron 33 papers. Quedaron fuera por no poder abrirlos MIRAGE y Steckelmacher y Nowé (2024).
