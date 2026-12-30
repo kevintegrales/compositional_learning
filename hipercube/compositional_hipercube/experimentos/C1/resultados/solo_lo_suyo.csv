@@ -1,0 +1,241 @@
+semilla,de,a,pieza,distinto,parametros_de_mas
+0,000000,000100,modos,nada,3840
+0,000000,001000,perdida,nada,0
+0,000000,100000,capacidad,codificador codigos,0
+0,000100,001100,perdida,nada,0
+0,000100,100100,capacidad,codificador codigos,0
+0,001000,001100,modos,nada,3840
+0,001000,101000,capacidad,codificador codigos,0
+0,001100,101100,capacidad,codificador codigos,0
+0,100000,100010,redondeo,codificador codigos,0
+0,100000,100100,modos,nada,3840
+0,100000,101000,perdida,nada,0
+0,100010,100011,identidad,nada,0
+0,100010,100110,modos,nada,3840
+0,100010,101010,perdida,nada,0
+0,100010,110010,geometria,nada,0
+0,100011,100111,modos,nada,3840
+0,100011,101011,perdida,nada,0
+0,100011,110011,geometria,nada,0
+0,100100,100110,redondeo,codificador codigos,0
+0,100100,101100,perdida,nada,0
+0,100110,100111,identidad,nada,0
+0,100110,101110,perdida,nada,0
+0,100110,110110,geometria,nada,0
+0,100111,101111,perdida,nada,0
+0,100111,110111,geometria,nada,0
+0,101000,101010,redondeo,codificador codigos,0
+0,101000,101100,modos,nada,3840
+0,101010,101011,identidad,nada,0
+0,101010,101110,modos,nada,3840
+0,101010,111010,geometria,nada,0
+0,101011,101111,modos,nada,3840
+0,101011,111011,geometria,nada,0
+0,101100,101110,redondeo,codificador codigos,0
+0,101110,101111,identidad,nada,0
+0,101110,111110,geometria,nada,0
+0,101111,111111,geometria,nada,0
+0,110010,110011,identidad,nada,0
+0,110010,110110,modos,nada,3840
+0,110010,111010,perdida,nada,0
+0,110011,110111,modos,nada,3840
+0,110011,111011,perdida,nada,0
+0,110110,110111,identidad,nada,0
+0,110110,111110,perdida,nada,0
+0,110111,111111,perdida,nada,0
+0,111010,111011,identidad,nada,0
+0,111010,111110,modos,nada,3840
+0,111011,111111,modos,nada,3840
+0,111110,111111,identidad,nada,0
+1,000000,000100,modos,nada,3840
+1,000000,001000,perdida,nada,0
+1,000000,100000,capacidad,codificador codigos,0
+1,000100,001100,perdida,nada,0
+1,000100,100100,capacidad,codificador codigos,0
+1,001000,001100,modos,nada,3840
+1,001000,101000,capacidad,codificador codigos,0
+1,001100,101100,capacidad,codificador codigos,0
+1,100000,100010,redondeo,codificador codigos,0
+1,100000,100100,modos,nada,3840
+1,100000,101000,perdida,nada,0
+1,100010,100011,identidad,nada,0
+1,100010,100110,modos,nada,3840
+1,100010,101010,perdida,nada,0
+1,100010,110010,geometria,nada,0
+1,100011,100111,modos,nada,3840
+1,100011,101011,perdida,nada,0
+1,100011,110011,geometria,nada,0
+1,100100,100110,redondeo,codificador codigos,0
+1,100100,101100,perdida,nada,0
+1,100110,100111,identidad,nada,0
+1,100110,101110,perdida,nada,0
+1,100110,110110,geometria,nada,0
+1,100111,101111,perdida,nada,0
+1,100111,110111,geometria,nada,0
+1,101000,101010,redondeo,codificador codigos,0
+1,101000,101100,modos,nada,3840
+1,101010,101011,identidad,nada,0
+1,101010,101110,modos,nada,3840
+1,101010,111010,geometria,nada,0
+1,101011,101111,modos,nada,3840
+1,101011,111011,geometria,nada,0
+1,101100,101110,redondeo,codificador codigos,0
+1,101110,101111,identidad,nada,0
+1,101110,111110,geometria,nada,0
+1,101111,111111,geometria,nada,0
+1,110010,110011,identidad,nada,0
+1,110010,110110,modos,nada,3840
+1,110010,111010,perdida,nada,0
+1,110011,110111,modos,nada,3840
+1,110011,111011,perdida,nada,0
+1,110110,110111,identidad,nada,0
+1,110110,111110,perdida,nada,0
+1,110111,111111,perdida,nada,0
+1,111010,111011,identidad,nada,0
+1,111010,111110,modos,nada,3840
+1,111011,111111,modos,nada,3840
+1,111110,111111,identidad,nada,0
+2,000000,000100,modos,nada,3840
+2,000000,001000,perdida,nada,0
+2,000000,100000,capacidad,codificador codigos,0
+2,000100,001100,perdida,nada,0
+2,000100,100100,capacidad,codificador codigos,0
+2,001000,001100,modos,nada,3840
+2,001000,101000,capacidad,codificador codigos,0
+2,001100,101100,capacidad,codificador codigos,0
+2,100000,100010,redondeo,codificador codigos,0
+2,100000,100100,modos,nada,3840
+2,100000,101000,perdida,nada,0
+2,100010,100011,identidad,nada,0
+2,100010,100110,modos,nada,3840
+2,100010,101010,perdida,nada,0
+2,100010,110010,geometria,nada,0
+2,100011,100111,modos,nada,3840
+2,100011,101011,perdida,nada,0
+2,100011,110011,geometria,nada,0
+2,100100,100110,redondeo,codificador codigos,0
+2,100100,101100,perdida,nada,0
+2,100110,100111,identidad,nada,0
+2,100110,101110,perdida,nada,0
+2,100110,110110,geometria,nada,0
+2,100111,101111,perdida,nada,0
+2,100111,110111,geometria,nada,0
+2,101000,101010,redondeo,codificador codigos,0
+2,101000,101100,modos,nada,3840
+2,101010,101011,identidad,nada,0
+2,101010,101110,modos,nada,3840
+2,101010,111010,geometria,nada,0
+2,101011,101111,modos,nada,3840
+2,101011,111011,geometria,nada,0
+2,101100,101110,redondeo,codificador codigos,0
+2,101110,101111,identidad,nada,0
+2,101110,111110,geometria,nada,0
+2,101111,111111,geometria,nada,0
+2,110010,110011,identidad,nada,0
+2,110010,110110,modos,nada,3840
+2,110010,111010,perdida,nada,0
+2,110011,110111,modos,nada,3840
+2,110011,111011,perdida,nada,0
+2,110110,110111,identidad,nada,0
+2,110110,111110,perdida,nada,0
+2,110111,111111,perdida,nada,0
+2,111010,111011,identidad,nada,0
+2,111010,111110,modos,nada,3840
+2,111011,111111,modos,nada,3840
+2,111110,111111,identidad,nada,0
+3,000000,000100,modos,nada,3840
+3,000000,001000,perdida,nada,0
+3,000000,100000,capacidad,codificador codigos,0
+3,000100,001100,perdida,nada,0
+3,000100,100100,capacidad,codificador codigos,0
+3,001000,001100,modos,nada,3840
+3,001000,101000,capacidad,codificador codigos,0
+3,001100,101100,capacidad,codificador codigos,0
+3,100000,100010,redondeo,codificador codigos,0
+3,100000,100100,modos,nada,3840
+3,100000,101000,perdida,nada,0
+3,100010,100011,identidad,nada,0
+3,100010,100110,modos,nada,3840
+3,100010,101010,perdida,nada,0
+3,100010,110010,geometria,nada,0
+3,100011,100111,modos,nada,3840
+3,100011,101011,perdida,nada,0
+3,100011,110011,geometria,nada,0
+3,100100,100110,redondeo,codificador codigos,0
+3,100100,101100,perdida,nada,0
+3,100110,100111,identidad,nada,0
+3,100110,101110,perdida,nada,0
+3,100110,110110,geometria,nada,0
+3,100111,101111,perdida,nada,0
+3,100111,110111,geometria,nada,0
+3,101000,101010,redondeo,codificador codigos,0
+3,101000,101100,modos,nada,3840
+3,101010,101011,identidad,nada,0
+3,101010,101110,modos,nada,3840
+3,101010,111010,geometria,nada,0
+3,101011,101111,modos,nada,3840
+3,101011,111011,geometria,nada,0
+3,101100,101110,redondeo,codificador codigos,0
+3,101110,101111,identidad,nada,0
+3,101110,111110,geometria,nada,0
+3,101111,111111,geometria,nada,0
+3,110010,110011,identidad,nada,0
+3,110010,110110,modos,nada,3840
+3,110010,111010,perdida,nada,0
+3,110011,110111,modos,nada,3840
+3,110011,111011,perdida,nada,0
+3,110110,110111,identidad,nada,0
+3,110110,111110,perdida,nada,0
+3,110111,111111,perdida,nada,0
+3,111010,111011,identidad,nada,0
+3,111010,111110,modos,nada,3840
+3,111011,111111,modos,nada,3840
+3,111110,111111,identidad,nada,0
+4,000000,000100,modos,nada,3840
+4,000000,001000,perdida,nada,0
+4,000000,100000,capacidad,codificador codigos,0
+4,000100,001100,perdida,nada,0
+4,000100,100100,capacidad,codificador codigos,0
+4,001000,001100,modos,nada,3840
+4,001000,101000,capacidad,codificador codigos,0
+4,001100,101100,capacidad,codificador codigos,0
+4,100000,100010,redondeo,codificador codigos,0
+4,100000,100100,modos,nada,3840
+4,100000,101000,perdida,nada,0
+4,100010,100011,identidad,nada,0
+4,100010,100110,modos,nada,3840
+4,100010,101010,perdida,nada,0
+4,100010,110010,geometria,nada,0
+4,100011,100111,modos,nada,3840
+4,100011,101011,perdida,nada,0
+4,100011,110011,geometria,nada,0
+4,100100,100110,redondeo,codificador codigos,0
+4,100100,101100,perdida,nada,0
+4,100110,100111,identidad,nada,0
+4,100110,101110,perdida,nada,0
+4,100110,110110,geometria,nada,0
+4,100111,101111,perdida,nada,0
+4,100111,110111,geometria,nada,0
+4,101000,101010,redondeo,codificador codigos,0
+4,101000,101100,modos,nada,3840
+4,101010,101011,identidad,nada,0
+4,101010,101110,modos,nada,3840
+4,101010,111010,geometria,nada,0
+4,101011,101111,modos,nada,3840
+4,101011,111011,geometria,nada,0
+4,101100,101110,redondeo,codificador codigos,0
+4,101110,101111,identidad,nada,0
+4,101110,111110,geometria,nada,0
+4,101111,111111,geometria,nada,0
+4,110010,110011,identidad,nada,0
+4,110010,110110,modos,nada,3840
+4,110010,111010,perdida,nada,0
+4,110011,110111,modos,nada,3840
+4,110011,111011,perdida,nada,0
+4,110110,110111,identidad,nada,0
+4,110110,111110,perdida,nada,0
+4,110111,111111,perdida,nada,0
+4,111010,111011,identidad,nada,0
+4,111010,111110,modos,nada,3840
+4,111011,111111,modos,nada,3840
+4,111110,111111,identidad,nada,0
