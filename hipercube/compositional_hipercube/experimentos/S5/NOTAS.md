@@ -42,6 +42,7 @@ Las predicciones de D2, D3 y D4 se cumplieron. En D1 el signo fue el esperado, p
 
 ## Para otras ideas
 - **S9, A19, A20:** la tolerancia de noche filtra y une a la vez. Son dos perillas. En el mapa ayudó unir y costó botar; en la libreta unir dañó. Falta que el autor aclare cuál de las dos es «la regla de la noche» (`consulta` en la ficha).
+- **S9, A19 (corregido tras la revisión):** unir sin botar rindió más, pero gastando 3.000 predicciones contra unas 1.700. No es prueba de que botar elija mal.
 - **S9, A19:** «se guarda solo si cae en un lugar conocido» deja al agente sin sueños antes de gastar el presupuesto. Informen las predicciones realmente usadas.
 - **S9, A20:** todo filtro necesita su control al azar con la misma fracción. Sin él, `igual` y `cerca` parecían razonables.
 - **S1, S9:** soñar solo desde lo vivido rindió 0,49 ± 0,21 menos aquí (unos 37 lugares vividos) y más en S1. Miren cuántos lugares vivió el agente: al jugar, 40 a 49 % de los pasos caen en un lugar sin notas, frente a 2 a 5 % si también se sueña desde lo soñado (sin filtro).
@@ -50,3 +51,28 @@ Las predicciones de D2, D3 y D4 se cumplieron. En D1 el signo fue el esperado, p
 
 ## Cómo repetir
 `bash correr_final.sh` (unas 2 horas con 4 núcleos; si se corta, sigue donde iba), `python3 anclado.py 20 30` (unos 10 minutos), `python3 analizar.py final`, `python3 figuras.py`. Los modelos se entrenan solos y se guardan en `MODELOS_A`.
+
+## Revisión escéptica (30 de diciembre, posterior al plan)
+Informe: `revisiones/S5_esceptico.md` en los archivos del proyecto. Veredicto: se sostiene con reservas. Recalculamos todo lo que sigue desde sus CSV y los nuestros: coincide. Sus cifras usan las semillas 50–59, que quedan usadas.
+
+| | 20–29 | 50–59, revisor | Azar con el mismo gasto, 50–59 |
+|---|---|---|---|
+| D1 | −3,52 ± 1,78 | −4,37 ± 2,48 | +1,60 ± 0,44, empate |
+| D2 | +1,87 ± 1,29 | +1,69 ± 1,21 | +4,15 ± 1,16, no alcanza |
+| D3 | −0,63 ± 0,20 | −0,72 ± 0,41 | no aplica |
+| D4 | +1,00 ± 0,21 | +1,13 ± 0,17 | no aplica |
+
+**Aceptado y corregido en la ficha**
+1. El filtro pierde en el mapa porque se queda sin lugares desde donde soñar, no por elegir peor. Decíamos que era «parte» de la desventaja; con el mismo gasto, el signo de D1 se da vuelta.
+2. «Eran descubrimientos» era falso en el mapa. De los lugares abiertos sin filtro, los nuevos de verdad fueron 140 de 2.052, 48 de 1.208, 6 de 1.073 y 0,5 de 1.158 (200, 400, 800 y 1.600 paseos). Se mide sobre lo que se abre sin filtro; no se contó directamente sobre lo botado. El plan también habla de «descubrimientos»: queda como se escribió, es la hipótesis de entonces.
+3. D3 cae a −0,20 ± 0,11 (−0,31 ± 0,14 en las nuevas) si todos sueñan solo desde lo vivido.
+4. El filtro perfecto rinde menos que el voto (0,37 ± 0,18; 0,59 ± 0,14 en las nuevas). Cortar la cadena de errores no basta como explicación. Limitar las filas recupera 27 % de la ventaja.
+
+**Una precisión.** El 0,25 ± 0,21 del voto no sale de cobrarle solo las predicciones: con eso queda en 0,43 ± 0,10 aquí y 0,45 ± 0,13 en las nuevas, todavía sobre el margen de 0,2. Baja a 0,25 cuando, además, el rival es un modelo entrenado el triple.
+
+**No se repite exacto en otra máquina.** Con la semilla 20 y el mismo comando, al revisor ninguna fila le coincidió por completo. En su máquina, cambiar las instrucciones del procesador cambia el modelo entrenado, así que probablemente es eso; no está confirmado. Las cuatro diferencias de esa semilla conservaron signo y tamaño parecido.
+
+## Pendiente (no se corrió): por qué S1 y S5 difieren
+En `libreta.py`, cambiar solo `dias`: 5, 25 y 100 (100, 500 y 2.000 pasos vividos). Comparar «solo desde lo vivido» (`anclado.py`) con «también desde lo soñado», sin filtro. No hay que entrenar modelos nuevos.
+- Si con 25 o 100 gana lo vivido, la causa es cuánto vivió el agente.
+- Si no, mirar lo demás: S1 usa ruido 0,2, vive pasos sueltos desde lugares al azar y hace primero una pasada de día.
