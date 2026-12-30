@@ -1,0 +1,40 @@
+
+== sin azar
+Situaciones en que la apuesta supera a la fija (1): 4; iguales: 4; peores: 6
+Tratando cada situación como un dato: -0.0042 ± 0.0160
+Situaciones en que las diez semillas apuestan lo mismo: 0 de 14
+Las 12 fórmulas del piloto, en estos datos (valor promedio):
+        uno  muchos
+1    0.6335  0.6261
+3    0.6411  0.6535
+10   0.6615  0.6676
+30   0.6602  0.6640
+100  0.6635  0.6708
+300  0.6585  0.6632
+  apuesta menos «copiar la mejor r del piloto con ruido más parecido»: +0.0185 ± 0.0134
+  apuesta menos «copiar la mejor r del piloto con ruido+tam más parecido»: +0.0138 ± 0.0104
+  apuesta menos «copiar la mejor r del piloto con ruido+tam+n_trans más parecido»: +0.0302 ± 0.0206
+  apuesta menos igual: +0.0274 ± 0.0136
+
+== con azar
+Situaciones en que la apuesta supera a la fija (0): 14; iguales: 6; peores: 0
+Tratando cada situación como un dato: +0.1727 ± 0.1035
+Situaciones en que las diez semillas apuestan lo mismo: 10 de 20
+Las 12 fórmulas del piloto, en estos datos (valor promedio):
+        uno  muchos
+1   -0.6973 -0.6852
+3   -0.6590 -0.7312
+10  -0.6641 -0.7788
+30  -0.7100 -0.8151
+100 -0.7878 -0.8349
+300 -0.8370 -0.8362
+  apuesta menos «copiar la mejor r del piloto con ruido más parecido»: +0.1244 ± 0.0153
+  apuesta menos «copiar la mejor r del piloto con ruido+tam más parecido»: -0.0013 ± 0.0088
+  apuesta menos «copiar la mejor r del piloto con ruido+tam+n_trans más parecido»: -0.0002 ± 0.0133
+  apuesta menos igual: +0.1727 ± 0.0125
+
+== falla_siempre (sin azar): correlación de Spearman entre modelos
+        falla  igual  pierde
+falla    1.00  -0.33    0.03
+igual   -0.33   1.00   -0.18
+pierde   0.03  -0.18    1.00
