@@ -8,7 +8,7 @@
 
 ## 1. Las ideas y el orden sugerido
 
-**Primero, una corrección de rumbo.** La dirección A casi no usaba sueño-vigilia: la mayoría de sus ideas comparan estados al *planificar*, y eso no es soñar. Al contar qué piezas se usan mientras el sistema duerme, el hueco resultó mayor que el que habíamos marcado (6 de 24 combinaciones; ninguna de las dos puntas de A simple). Por eso **el autor decidió poner sueño-vigilia en el centro del experimento definitivo**: la misma pregunta, ¿igual o parecido?, medida en lo que aprende dormido. Diseño en `web/apunte/91_experimento_central.md`; definición en `02_sueno_vigilia.md`.
+**Primero, una corrección de rumbo.** La dirección A casi no usaba sueño-vigilia: la mayoría de sus ideas comparan estados al *planificar*, y eso no es soñar. Al contar qué piezas se usan mientras el sistema duerme, el hueco pareció mayor que el que habíamos marcado. [Corregido por S8: son 9 de 24 combinaciones, no 6; `100010` aparece en un trabajo y `100011`, en ninguno con seguridad]. Por eso **el autor decidió poner sueño-vigilia en el centro del experimento definitivo**: la misma pregunta, ¿igual o parecido?, medida en lo que aprende dormido. Diseño en `web/apunte/91_experimento_central.md`; definición en `02_sueno_vigilia.md`.
 
 ### Ola 1: se puede partir ya, nada depende de nada
 | Idea | Qué es | Por qué primero |
