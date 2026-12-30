@@ -1,0 +1,68 @@
+1. Mapa: peso de cada perilla (igual, tolerar 1 y 2), promedio de tamaños, y tolerar 2 - igual
+ 0-4, decidir 0: día 15.4, noche 8.9
+     400: noche tolerar 2 - igual                            +12.1 ± 9.3   a favor 5/5 | día                                                        -5.9 ± 6.7   a favor 0/5 | igual - tolerar 2 juntas                                   -1.8 ± 10.2   a favor 3/5
+     800: noche tolerar 2 - igual                            +13.1 ± 11.6   a favor 5/5 | día                                                        -18.5 ± 10.9   a favor 0/5 | igual - tolerar 2 juntas                                   +10.2 ± 16.6   a favor 3/5
+     1600: noche tolerar 2 - igual                           +1.5 ± 2.9   a favor 2/5 | día                                                        -21.8 ± 4.7   a favor 0/5 | igual - tolerar 2 juntas                                   +19.6 ± 5.6   a favor 5/5
+ 0-4, decidir 99: día 8.0, noche 9.7
+     400: noche tolerar 2 - igual                            +13.5 ± 9.8   a favor 5/5 | día                                                        -3.5 ± 6.1   a favor 1/5 | igual - tolerar 2 juntas                                   -6.5 ± 7.9   a favor 1/5
+     800: noche tolerar 2 - igual                            +14.1 ± 12.2   a favor 5/5 | día                                                        -10.3 ± 9.5   a favor 0/5 | igual - tolerar 2 juntas                                   -0.9 ± 16.9   a favor 2/5
+     1600: noche tolerar 2 - igual                           +1.6 ± 3.2   a favor 2/5 | día                                                        -10.3 ± 8.1   a favor 0/5 | igual - tolerar 2 juntas                                   +7.1 ± 10.4   a favor 3/5
+ 40-49, decidir 0: día 17.3, noche 7.3
+     400: noche tolerar 2 - igual                            +12.3 ± 4.5   a favor 10/10 | día                                                        -6.8 ± 2.8   a favor 0/10 | igual - tolerar 2 juntas                                   -2.5 ± 4.8   a favor 4/10
+     800: noche tolerar 2 - igual                            +7.9 ± 3.4   a favor 9/10 | día                                                        -21.3 ± 9.6   a favor 0/10 | igual - tolerar 2 juntas                                   +16.5 ± 11.4   a favor 9/10
+     1600: noche tolerar 2 - igual                           +1.7 ± 2.4   a favor 6/10 | día                                                        -23.8 ± 10.5   a favor 0/10 | igual - tolerar 2 juntas                                   +21.9 ± 10.7   a favor 10/10
+ 40-49, decidir 99: día 11.1, noche 8.4
+     400: noche tolerar 2 - igual                            +14.5 ± 6.4   a favor 10/10 | día                                                        -4.8 ± 2.8   a favor 1/10 | igual - tolerar 2 juntas                                   -7.8 ± 6.5   a favor 2/10
+     800: noche tolerar 2 - igual                            +8.8 ± 3.7   a favor 10/10 | día                                                        -15.4 ± 11.0   a favor 2/10 | igual - tolerar 2 juntas                                   +9.0 ± 13.1   a favor 6/10
+     1600: noche tolerar 2 - igual                           +1.8 ± 2.6   a favor 6/10 | día                                                        -13.2 ± 13.3   a favor 2/10 | igual - tolerar 2 juntas                                   +10.6 ± 13.9   a favor 5/10
+ predicciones de la noche según la regla del día
+ paseos     400      800      1600
+dia                              
+-1      14800.0  29600.0  59200.0
+ 0       1633.0   1663.0   2055.0
+ 1       1136.0    724.0    455.0
+ 2       1050.0    567.0    187.0
+
+2. Libreta: la noche, por ruido y por forma de decidir
+   0-4: decidir 0, noche tolerar 1 - igual                   +0.06 ± 0.36   a favor 2/5 | por ruido: 0.2: -0.10 ± 0.27, 0.3: -0.06 ± 0.71, 0.35: +0.22 ± 0.50, 0.4: +0.19 ± 0.21
+   0-4: decidir 0, noche tolerar 2 - igual                   +0.08 ± 0.42   a favor 2/5 | por ruido: 0.2: -0.21 ± 0.48, 0.3: -0.00 ± 0.64, 0.35: +0.21 ± 0.50, 0.4: +0.31 ± 0.27
+   0-4: decidir 2, noche tolerar 1 - igual                   +0.14 ± 0.18   a favor 5/5 | por ruido: 0.2: +0.01 ± 0.22, 0.3: +0.10 ± 0.10, 0.35: +0.23 ± 0.34, 0.4: +0.21 ± 0.16
+   0-4: decidir 2, noche tolerar 2 - igual                   +0.16 ± 0.16   a favor 5/5 | por ruido: 0.2: +0.03 ± 0.13, 0.3: +0.03 ± 0.23, 0.35: +0.29 ± 0.33, 0.4: +0.30 ± 0.14
+   0-4: decidir 4, noche tolerar 1 - igual                   +0.14 ± 0.14   a favor 5/5 | por ruido: 0.2: +0.08 ± 0.28, 0.3: +0.15 ± 0.20, 0.35: +0.17 ± 0.24, 0.4: +0.18 ± 0.17
+   0-4: decidir 4, noche tolerar 2 - igual                   +0.21 ± 0.16   a favor 5/5 | por ruido: 0.2: +0.09 ± 0.17, 0.3: +0.21 ± 0.24, 0.35: +0.28 ± 0.24, 0.4: +0.28 ± 0.15
+   40-49: decidir 0, noche tolerar 1 - igual                 +0.06 ± 0.10   a favor 6/10 | por ruido: 0.2: -0.28 ± 0.25, 0.3: +0.07 ± 0.37, 0.35: +0.24 ± 0.13, 0.4: +0.20 ± 0.06
+   40-49: decidir 0, noche tolerar 2 - igual                 +0.09 ± 0.11   a favor 6/10 | por ruido: 0.2: -0.24 ± 0.27, 0.3: +0.05 ± 0.35, 0.35: +0.25 ± 0.16, 0.4: +0.29 ± 0.09
+   40-49: decidir 2, noche tolerar 1 - igual                 +0.18 ± 0.07   a favor 10/10 | por ruido: 0.2: +0.13 ± 0.12, 0.3: +0.15 ± 0.14, 0.35: +0.17 ± 0.06, 0.4: +0.26 ± 0.10
+   40-49: decidir 2, noche tolerar 2 - igual                 +0.19 ± 0.07   a favor 10/10 | por ruido: 0.2: +0.17 ± 0.14, 0.3: +0.13 ± 0.15, 0.35: +0.14 ± 0.07, 0.4: +0.32 ± 0.13
+   40-49: decidir 4, noche tolerar 1 - igual                 +0.15 ± 0.06   a favor 10/10 | por ruido: 0.2: +0.07 ± 0.15, 0.3: +0.23 ± 0.13, 0.35: +0.10 ± 0.12, 0.4: +0.21 ± 0.09
+   40-49: decidir 4, noche tolerar 2 - igual                 +0.20 ± 0.09   a favor 10/10 | por ruido: 0.2: +0.07 ± 0.15, 0.3: +0.25 ± 0.17, 0.35: +0.15 ± 0.11, 0.4: +0.32 ± 0.10
+   juntas (15): decidir 0, noche tolerar 1 - igual           +0.06 ± 0.11   a favor 8/15 | por ruido: 0.2: -0.22 ± 0.17, 0.3: +0.03 ± 0.29, 0.35: +0.23 ± 0.14, 0.4: +0.20 ± 0.06
+   juntas (15): decidir 0, noche tolerar 2 - igual           +0.09 ± 0.12   a favor 8/15 | por ruido: 0.2: -0.23 ± 0.20, 0.3: +0.03 ± 0.27, 0.35: +0.24 ± 0.16, 0.4: +0.30 ± 0.08
+   juntas (15): decidir 2, noche tolerar 1 - igual           +0.17 ± 0.06   a favor 15/15 | por ruido: 0.2: +0.09 ± 0.10, 0.3: +0.14 ± 0.09, 0.35: +0.19 ± 0.09, 0.4: +0.25 ± 0.07
+   juntas (15): decidir 2, noche tolerar 2 - igual           +0.18 ± 0.06   a favor 15/15 | por ruido: 0.2: +0.12 ± 0.10, 0.3: +0.10 ± 0.11, 0.35: +0.19 ± 0.10, 0.4: +0.31 ± 0.09
+   juntas (15): decidir 4, noche tolerar 1 - igual           +0.15 ± 0.05   a favor 15/15 | por ruido: 0.2: +0.07 ± 0.12, 0.3: +0.20 ± 0.09, 0.35: +0.12 ± 0.09, 0.4: +0.20 ± 0.07
+   juntas (15): decidir 4, noche tolerar 2 - igual           +0.20 ± 0.07   a favor 15/15 | por ruido: 0.2: +0.07 ± 0.10, 0.3: +0.24 ± 0.12, 0.35: +0.19 ± 0.10, 0.4: +0.31 ± 0.07
+
+3. Empate, ganar o no concluir entre reglas de la noche con 50 semillas (decidir tolerar 2, tolerar 1 - igual, margen 0,2)
+ 0-4: 0.138, variación 0.15: empate 0.84, gana 0.00, no alcanza 0.16 | variación pesimista: empate 0.48, gana 0.00, no alcanza 0.52
+ 40-49: 0.181, variación 0.09: empate 0.31, gana 0.00, no alcanza 0.69 | variación pesimista: empate 0.20, gana 0.00, no alcanza 0.80
+ juntas (15): 0.166, variación 0.11: empate 0.57, gana 0.00, no alcanza 0.43 | variación pesimista: empate 0.42, gana 0.00, no alcanza 0.58
+
+4. Rival que mira siempre un paso adelante (40-49)
+   decidir 0: soñar con igual - repaso y pensar (13877)      -0.39 ± 0.12   a favor 0/10
+   decidir 0: soñar con igual - mirar siempre 1 (8000)       -0.25 ± 0.14   a favor 0/10
+   decidir 0: soñar con igual - mirar siempre 2 (16000)      -0.35 ± 0.13   a favor 0/10
+   decidir 2: soñar con igual - repaso y pensar (13470)      +0.34 ± 0.12   a favor 10/10
+   decidir 2: soñar con igual - mirar siempre 1 (8000)       +0.29 ± 0.11   a favor 10/10
+   decidir 2: soñar con igual - mirar siempre 2 (16000)      +0.20 ± 0.10   a favor 9/10
+   decidir 4: soñar con igual - repaso y pensar (13289)      +0.38 ± 0.12   a favor 10/10
+   decidir 4: soñar con igual - mirar siempre 1 (8000)       +0.26 ± 0.15   a favor 10/10
+   decidir 4: soñar con igual - mirar siempre 2 (16000)      +0.19 ± 0.15   a favor 9/10
+
+5. Qué tamaño decide en el mapa: soñar - despierto en S1 (20 semillas), y ventaja que hace falta con 50 semillas
+   soñar - despierto (S1) (400, 800, 1600)                   +5.1 ± 0.9   a favor 20/20 | hace falta 5.8 (pesimista 5.9) | probabilidad de declarar si lo visto es cierto 0.06
+   soñar - despierto (S1) (800,)                             +9.4 ± 2.2   a favor 20/20 | hace falta 7.0 (pesimista 7.3) | probabilidad de declarar si lo visto es cierto 1.00
+   soñar - despierto (S1) (400, 800)                         +7.5 ± 1.3   a favor 20/20 | hace falta 6.1 (pesimista 6.3) | probabilidad de declarar si lo visto es cierto 1.00
+   noche tolerar 2 - igual (15 semillas) (400, 800, 1600)    +8.8 ± 2.3   a favor 15/15 | hace falta 6.7 (pesimista 7.1) | probabilidad de declarar si lo visto es cierto 1.00
+   noche tolerar 2 - igual (15 semillas) (800,)              +10.6 ± 4.0   a favor 15/15 | hace falta 8.0 (pesimista 8.6) | probabilidad de declarar si lo visto es cierto 1.00
+   noche tolerar 2 - igual (15 semillas) (400, 800)          +12.4 ± 3.2   a favor 15/15 | hace falta 7.4 (pesimista 7.9) | probabilidad de declarar si lo visto es cierto 1.00
