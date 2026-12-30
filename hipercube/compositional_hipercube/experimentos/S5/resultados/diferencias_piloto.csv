@@ -1,0 +1,597 @@
+mundo,B,grupo,a,b,caso,diferencia,margen_95,"margen_98,75",semillas_a_favor
+mapa,3000,experiencia,igual,azar:igual,todos,1.96,8.24,16.97,2/3
+mapa,3000,experiencia,igual,azar:igual,paseos 200,-0.17,0.72,1.48,0/3
+mapa,3000,experiencia,igual,azar:igual,paseos 400,0.5,16.8,34.6,1/3
+mapa,3000,experiencia,igual,azar:igual,paseos 800,4.17,15.73,32.39,2/3
+mapa,3000,experiencia,igual,azar:igual,paseos 1600,3.33,12.06,24.84,2/3
+mapa,3000,experiencia,cerca + pegar,azar:cerca + pegar,todos,-3.83,5.31,10.93,0/3
+mapa,3000,experiencia,cerca + pegar,azar:cerca + pegar,paseos 200,-2.17,3.99,8.22,0/3
+mapa,3000,experiencia,cerca + pegar,azar:cerca + pegar,paseos 400,-16.5,12.42,25.58,0/3
+mapa,3000,experiencia,cerca + pegar,azar:cerca + pegar,paseos 800,-0.33,7.17,14.77,1/3
+mapa,3000,experiencia,cerca + pegar,azar:cerca + pegar,paseos 1600,3.67,11.54,23.77,3/3
+mapa,3000,experiencia,voto + pegar,azar:voto + pegar,todos,-5.38,6.23,12.84,0/3
+mapa,3000,experiencia,voto + pegar,azar:voto + pegar,paseos 200,-0.17,0.72,1.48,0/3
+mapa,3000,experiencia,voto + pegar,azar:voto + pegar,paseos 400,-16.17,29.43,60.6,0/3
+mapa,3000,experiencia,voto + pegar,azar:voto + pegar,paseos 800,-6.67,27.95,57.55,1/3
+mapa,3000,experiencia,voto + pegar,azar:voto + pegar,paseos 1600,1.5,9.86,20.3,1/3
+mapa,3000,experiencia,ninguno + pegar,cerca + pegar,todos,8.58,2.8,5.77,3/3
+mapa,3000,experiencia,ninguno + pegar,cerca + pegar,paseos 200,4.0,4.97,10.23,3/3
+mapa,3000,experiencia,ninguno + pegar,cerca + pegar,paseos 400,27.33,18.97,39.07,3/3
+mapa,3000,experiencia,ninguno + pegar,cerca + pegar,paseos 800,4.33,18.81,38.73,2/3
+mapa,3000,experiencia,ninguno + pegar,cerca + pegar,paseos 1600,-1.33,5.74,11.81,0/3
+mapa,3000,experiencia,ninguno + pegar,igual,todos,16.33,3.42,7.04,3/3
+mapa,3000,experiencia,ninguno + pegar,igual,paseos 200,6.0,7.45,15.35,3/3
+mapa,3000,experiencia,ninguno + pegar,igual,paseos 400,44.67,15.97,32.89,3/3
+mapa,3000,experiencia,ninguno + pegar,igual,paseos 800,15.67,19.3,39.73,3/3
+mapa,3000,experiencia,ninguno + pegar,igual,paseos 1600,-1.0,2.48,5.12,0/3
+mapa,3000,experiencia,oraculo + pegar,ninguno + pegar,todos,0.58,1.29,2.66,2/3
+mapa,3000,experiencia,oraculo + pegar,ninguno + pegar,paseos 200,1.0,4.3,8.86,1/3
+mapa,3000,experiencia,oraculo + pegar,ninguno + pegar,paseos 400,-0.33,1.43,2.95,0/3
+mapa,3000,experiencia,oraculo + pegar,ninguno + pegar,paseos 800,0.33,1.43,2.95,1/3
+mapa,3000,experiencia,oraculo + pegar,ninguno + pegar,paseos 1600,1.33,5.74,11.81,1/3
+mapa,3000,experiencia,ninguno + pegar,ninguno,todos,13.17,9.05,18.64,3/3
+mapa,3000,experiencia,ninguno + pegar,ninguno,paseos 200,5.0,4.97,10.23,3/3
+mapa,3000,experiencia,ninguno + pegar,ninguno,paseos 400,36.67,20.23,41.66,3/3
+mapa,3000,experiencia,ninguno + pegar,ninguno,paseos 800,14.0,17.91,36.89,3/3
+mapa,3000,experiencia,ninguno + pegar,ninguno,paseos 1600,-3.0,15.51,31.95,1/3
+mapa,3000,experiencia,cerca + pegar,igual,todos,7.75,2.15,4.43,3/3
+mapa,3000,experiencia,cerca + pegar,igual,paseos 200,2.0,2.48,5.12,3/3
+mapa,3000,experiencia,cerca + pegar,igual,paseos 400,17.33,10.04,20.67,3/3
+mapa,3000,experiencia,cerca + pegar,igual,paseos 800,11.33,21.13,43.51,3/3
+mapa,3000,experiencia,cerca + pegar,igual,paseos 1600,0.33,3.79,7.81,1/3
+mapa,3000,experiencia,voto,azar:voto,todos,-0.88,3.5,7.21,0/3
+mapa,3000,experiencia,voto,azar:voto,paseos 200,0.5,2.15,4.43,1/3
+mapa,3000,experiencia,voto,azar:voto,paseos 400,-3.67,8.81,18.15,0/3
+mapa,3000,experiencia,voto,azar:voto,paseos 800,-1.0,3.73,7.67,1/3
+mapa,3000,experiencia,voto,azar:voto,paseos 1600,0.67,16.16,33.28,2/3
+mapa,3000,experiencia,cerca,azar:cerca,todos,-0.54,3.93,8.1,1/3
+mapa,3000,experiencia,cerca,azar:cerca,paseos 200,-0.33,2.59,5.32,1/3
+mapa,3000,experiencia,cerca,azar:cerca,paseos 400,-1.67,9.65,19.87,1/3
+mapa,3000,experiencia,cerca,azar:cerca,paseos 800,-1.33,5.87,12.09,1/3
+mapa,3000,experiencia,cerca,azar:cerca,paseos 1600,1.17,3.79,7.81,2/3
+mapa,3000,experiencia,oraculo,ninguno,todos,0.08,0.36,0.74,1/3
+mapa,3000,experiencia,oraculo,ninguno,paseos 200,0.0,0.0,0.0,0/3
+mapa,3000,experiencia,oraculo,ninguno,paseos 400,0.33,1.43,2.95,1/3
+mapa,3000,experiencia,oraculo,ninguno,paseos 800,0.0,0.0,0.0,0/3
+mapa,3000,experiencia,oraculo,ninguno,paseos 1600,0.0,0.0,0.0,0/3
+mapa,3000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,todos,22.75,7.53,15.51,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,paseos 200,6.33,6.25,12.87,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,paseos 400,46.33,38.51,79.3,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,paseos 800,32.0,23.7,48.8,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,paseos 1600,6.33,8.72,17.96,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,todos,10.83,5.74,11.81,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,paseos 200,1.67,2.87,5.91,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,paseos 400,26.0,30.12,62.02,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,paseos 800,10.0,2.48,5.12,3/3
+mapa,3000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,paseos 1600,5.67,11.74,24.17,3/3
+mapa,3000,experiencia,igual,despierto reparte: igual,todos,7.58,4.23,8.71,3/3
+mapa,3000,experiencia,igual,despierto reparte: igual,paseos 200,0.0,0.0,0.0,0/3
+mapa,3000,experiencia,igual,despierto reparte: igual,paseos 400,7.67,21.42,44.1,2/3
+mapa,3000,experiencia,igual,despierto reparte: igual,paseos 800,16.67,8.72,17.96,3/3
+mapa,3000,experiencia,igual,despierto reparte: igual,paseos 1600,6.0,4.97,10.23,3/3
+mapa,3000,experiencia,igual,despierto regala: igual,todos,0.0,0.0,0.0,0/3
+mapa,3000,experiencia,igual,despierto regala: igual,paseos 200,0.0,0.0,0.0,0/3
+mapa,3000,experiencia,igual,despierto regala: igual,paseos 400,0.0,0.0,0.0,0/3
+mapa,3000,experiencia,igual,despierto regala: igual,paseos 800,0.0,0.0,0.0,0/3
+mapa,3000,experiencia,igual,despierto regala: igual,paseos 1600,0.0,0.0,0.0,0/3
+mapa,3000,calidad (mapa de 800),igual,azar:igual,todos,5.83,14.45,29.76,2/3
+mapa,3000,calidad (mapa de 800),igual,azar:igual,modelo 200,5.17,3.99,8.22,3/3
+mapa,3000,calidad (mapa de 800),igual,azar:igual,modelo 400,5.83,16.54,34.06,3/3
+mapa,3000,calidad (mapa de 800),igual,azar:igual,modelo 800,4.17,15.73,32.39,2/3
+mapa,3000,calidad (mapa de 800),igual,azar:igual,modelo 1600,8.17,27.7,57.04,2/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,todos,0.33,1.4,2.88,2/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,modelo 200,-1.83,11.27,23.21,1/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,modelo 400,-0.67,7.59,15.63,1/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,modelo 800,-0.33,7.17,14.77,1/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,modelo 1600,4.17,9.4,19.37,3/3
+mapa,3000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,todos,-1.17,5.12,10.55,1/3
+mapa,3000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,modelo 200,-3.5,8.14,16.77,0/3
+mapa,3000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,modelo 400,-4.33,19.81,40.79,1/3
+mapa,3000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,modelo 800,-6.67,27.95,57.55,1/3
+mapa,3000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,modelo 1600,9.83,3.99,8.22,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,todos,3.17,5.06,10.42,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,modelo 200,2.33,7.99,16.44,2/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,modelo 400,5.0,2.48,5.12,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,modelo 800,4.33,18.81,38.73,2/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,modelo 1600,1.0,2.48,5.12,2/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,igual,todos,10.75,3.23,6.65,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,igual,modelo 200,8.33,23.08,47.53,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,igual,modelo 400,14.67,2.87,5.91,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,igual,modelo 800,15.67,19.3,39.73,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,igual,modelo 1600,4.33,3.79,7.81,3/3
+mapa,3000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,todos,1.92,3.42,7.04,3/3
+mapa,3000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,modelo 200,7.0,15.51,31.95,3/3
+mapa,3000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,modelo 400,1.33,5.17,10.65,2/3
+mapa,3000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,modelo 800,0.33,1.43,2.95,1/3
+mapa,3000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,modelo 1600,-1.0,4.3,8.86,0/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,ninguno,todos,9.08,7.81,16.09,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,ninguno,modelo 200,8.67,20.68,42.59,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,ninguno,modelo 400,13.0,6.57,13.53,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,ninguno,modelo 800,14.0,17.91,36.89,3/3
+mapa,3000,calidad (mapa de 800),ninguno + pegar,ninguno,modelo 1600,0.67,7.59,15.63,1/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,igual,todos,7.58,8.27,17.03,3/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,igual,modelo 200,6.0,15.51,31.95,3/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,igual,modelo 400,9.67,3.79,7.81,3/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,igual,modelo 800,11.33,21.13,43.51,3/3
+mapa,3000,calidad (mapa de 800),cerca + pegar,igual,modelo 1600,3.33,6.25,12.87,3/3
+mapa,3000,calidad (mapa de 800),voto,azar:voto,todos,0.29,6.31,12.98,2/3
+mapa,3000,calidad (mapa de 800),voto,azar:voto,modelo 200,-1.5,2.15,4.43,0/3
+mapa,3000,calidad (mapa de 800),voto,azar:voto,modelo 400,-1.33,16.21,33.38,1/3
+mapa,3000,calidad (mapa de 800),voto,azar:voto,modelo 800,-1.0,3.73,7.67,1/3
+mapa,3000,calidad (mapa de 800),voto,azar:voto,modelo 1600,5.0,15.51,31.95,2/3
+mapa,3000,calidad (mapa de 800),cerca,azar:cerca,todos,1.54,1.9,3.91,3/3
+mapa,3000,calidad (mapa de 800),cerca,azar:cerca,modelo 200,2.17,4.7,9.68,2/3
+mapa,3000,calidad (mapa de 800),cerca,azar:cerca,modelo 400,2.33,9.4,19.37,2/3
+mapa,3000,calidad (mapa de 800),cerca,azar:cerca,modelo 800,-1.33,5.87,12.09,1/3
+mapa,3000,calidad (mapa de 800),cerca,azar:cerca,modelo 1600,3.0,10.76,22.15,3/3
+mapa,3000,calidad (mapa de 800),oraculo,ninguno,todos,0.25,1.08,2.22,2/3
+mapa,3000,calidad (mapa de 800),oraculo,ninguno,modelo 200,0.0,2.48,5.12,1/3
+mapa,3000,calidad (mapa de 800),oraculo,ninguno,modelo 400,0.33,1.43,2.95,1/3
+mapa,3000,calidad (mapa de 800),oraculo,ninguno,modelo 800,0.0,0.0,0.0,0/3
+mapa,3000,calidad (mapa de 800),oraculo,ninguno,modelo 1600,0.67,2.87,5.91,1/3
+mapa,9000,experiencia,igual,azar:igual,todos,-0.29,2.29,4.71,1/3
+mapa,9000,experiencia,igual,azar:igual,paseos 200,-0.33,0.72,1.48,0/3
+mapa,9000,experiencia,igual,azar:igual,paseos 400,-5.83,10.42,21.45,0/3
+mapa,9000,experiencia,igual,azar:igual,paseos 800,1.17,8.72,17.96,2/3
+mapa,9000,experiencia,igual,azar:igual,paseos 1600,3.83,10.04,20.67,2/3
+mapa,9000,experiencia,cerca + pegar,azar:cerca + pegar,todos,-4.21,3.96,8.15,0/3
+mapa,9000,experiencia,cerca + pegar,azar:cerca + pegar,paseos 200,-3.67,8.81,18.15,0/3
+mapa,9000,experiencia,cerca + pegar,azar:cerca + pegar,paseos 400,-19.0,11.98,24.67,0/3
+mapa,9000,experiencia,cerca + pegar,azar:cerca + pegar,paseos 800,-0.33,14.13,29.09,1/3
+mapa,9000,experiencia,cerca + pegar,azar:cerca + pegar,paseos 1600,6.17,10.34,21.3,3/3
+mapa,9000,experiencia,voto + pegar,azar:voto + pegar,todos,-5.25,5.0,10.29,0/3
+mapa,9000,experiencia,voto + pegar,azar:voto + pegar,paseos 200,-0.17,0.72,1.48,0/3
+mapa,9000,experiencia,voto + pegar,azar:voto + pegar,paseos 400,-15.83,26.56,54.7,0/3
+mapa,9000,experiencia,voto + pegar,azar:voto + pegar,paseos 800,-7.0,22.77,46.88,1/3
+mapa,9000,experiencia,voto + pegar,azar:voto + pegar,paseos 1600,2.0,11.04,22.73,2/3
+mapa,9000,experiencia,ninguno + pegar,cerca + pegar,todos,9.67,4.23,8.71,3/3
+mapa,9000,experiencia,ninguno + pegar,cerca + pegar,paseos 200,7.33,16.91,34.82,3/3
+mapa,9000,experiencia,ninguno + pegar,cerca + pegar,paseos 400,31.0,17.39,35.81,3/3
+mapa,9000,experiencia,ninguno + pegar,cerca + pegar,paseos 800,2.67,19.92,41.03,2/3
+mapa,9000,experiencia,ninguno + pegar,cerca + pegar,paseos 1600,-2.33,6.25,12.87,0/3
+mapa,9000,experiencia,ninguno + pegar,igual,todos,17.42,5.28,10.88,3/3
+mapa,9000,experiencia,ninguno + pegar,igual,paseos 200,9.33,19.3,39.73,3/3
+mapa,9000,experiencia,ninguno + pegar,igual,paseos 400,48.33,10.04,20.67,3/3
+mapa,9000,experiencia,ninguno + pegar,igual,paseos 800,14.0,25.21,51.92,3/3
+mapa,9000,experiencia,ninguno + pegar,igual,paseos 1600,-2.0,4.3,8.86,0/3
+mapa,9000,experiencia,oraculo + pegar,ninguno + pegar,todos,2.33,2.8,5.77,3/3
+mapa,9000,experiencia,oraculo + pegar,ninguno + pegar,paseos 200,1.0,0.0,0.0,3/3
+mapa,9000,experiencia,oraculo + pegar,ninguno + pegar,paseos 400,2.67,8.72,17.96,2/3
+mapa,9000,experiencia,oraculo + pegar,ninguno + pegar,paseos 800,3.33,7.17,14.77,2/3
+mapa,9000,experiencia,oraculo + pegar,ninguno + pegar,paseos 1600,2.33,6.25,12.87,2/3
+mapa,9000,experiencia,ninguno + pegar,ninguno,todos,11.17,4.41,9.07,3/3
+mapa,9000,experiencia,ninguno + pegar,ninguno,paseos 200,6.67,13.68,28.17,3/3
+mapa,9000,experiencia,ninguno + pegar,ninguno,paseos 400,32.0,6.57,13.53,3/3
+mapa,9000,experiencia,ninguno + pegar,ninguno,paseos 800,9.33,18.31,37.71,3/3
+mapa,9000,experiencia,ninguno + pegar,ninguno,paseos 1600,-3.33,11.2,23.07,1/3
+mapa,9000,experiencia,cerca + pegar,igual,todos,7.75,2.15,4.43,3/3
+mapa,9000,experiencia,cerca + pegar,igual,paseos 200,2.0,2.48,5.12,3/3
+mapa,9000,experiencia,cerca + pegar,igual,paseos 400,17.33,10.04,20.67,3/3
+mapa,9000,experiencia,cerca + pegar,igual,paseos 800,11.33,21.13,43.51,3/3
+mapa,9000,experiencia,cerca + pegar,igual,paseos 1600,0.33,3.79,7.81,1/3
+mapa,9000,experiencia,voto,azar:voto,todos,-4.13,7.24,14.9,0/3
+mapa,9000,experiencia,voto,azar:voto,paseos 200,0.33,2.59,5.32,1/3
+mapa,9000,experiencia,voto,azar:voto,paseos 400,-11.0,20.67,42.57,0/3
+mapa,9000,experiencia,voto,azar:voto,paseos 800,-6.67,13.68,28.17,0/3
+mapa,9000,experiencia,voto,azar:voto,paseos 1600,0.83,17.23,35.47,1/3
+mapa,9000,experiencia,cerca,azar:cerca,todos,0.62,4.57,9.42,2/3
+mapa,9000,experiencia,cerca,azar:cerca,paseos 200,0.0,4.48,9.22,1/3
+mapa,9000,experiencia,cerca,azar:cerca,paseos 400,0.67,15.53,31.98,2/3
+mapa,9000,experiencia,cerca,azar:cerca,paseos 800,-0.5,2.15,4.43,0/3
+mapa,9000,experiencia,cerca,azar:cerca,paseos 1600,2.33,3.79,7.81,3/3
+mapa,9000,experiencia,oraculo,ninguno,todos,1.33,4.7,9.68,2/3
+mapa,9000,experiencia,oraculo,ninguno,paseos 200,-0.33,1.43,2.95,0/3
+mapa,9000,experiencia,oraculo,ninguno,paseos 400,4.33,12.25,25.23,3/3
+mapa,9000,experiencia,oraculo,ninguno,paseos 800,0.33,1.43,2.95,1/3
+mapa,9000,experiencia,oraculo,ninguno,paseos 1600,1.0,4.3,8.86,1/3
+mapa,9000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,todos,18.5,6.48,13.35,3/3
+mapa,9000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,paseos 200,8.33,16.91,34.82,3/3
+mapa,9000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,paseos 400,44.33,36.62,75.41,3/3
+mapa,9000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,paseos 800,18.0,23.96,49.33,3/3
+mapa,9000,experiencia,ninguno + pegar,despierto reparte: ninguno + pegar,paseos 1600,3.33,5.74,11.81,3/3
+mapa,9000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,todos,10.83,6.46,13.31,3/3
+mapa,9000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,paseos 200,4.0,13.14,27.07,2/3
+mapa,9000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,paseos 400,29.33,19.3,39.73,3/3
+mapa,9000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,paseos 800,6.33,7.17,14.77,3/3
+mapa,9000,experiencia,ninguno + pegar,despierto regala: ninguno + pegar,paseos 1600,3.67,8.72,17.96,2/3
+mapa,9000,experiencia,igual,despierto reparte: igual,todos,2.92,2.8,5.77,3/3
+mapa,9000,experiencia,igual,despierto reparte: igual,paseos 200,0.0,0.0,0.0,0/3
+mapa,9000,experiencia,igual,despierto reparte: igual,paseos 400,3.0,7.45,15.35,2/3
+mapa,9000,experiencia,igual,despierto reparte: igual,paseos 800,6.0,8.96,18.44,3/3
+mapa,9000,experiencia,igual,despierto reparte: igual,paseos 1600,2.67,7.17,14.77,3/3
+mapa,9000,experiencia,igual,despierto regala: igual,todos,0.0,0.0,0.0,0/3
+mapa,9000,experiencia,igual,despierto regala: igual,paseos 200,0.0,0.0,0.0,0/3
+mapa,9000,experiencia,igual,despierto regala: igual,paseos 400,0.0,0.0,0.0,0/3
+mapa,9000,experiencia,igual,despierto regala: igual,paseos 800,0.0,0.0,0.0,0/3
+mapa,9000,experiencia,igual,despierto regala: igual,paseos 1600,0.0,0.0,0.0,0/3
+mapa,9000,calidad (mapa de 800),igual,azar:igual,todos,4.62,12.78,26.31,2/3
+mapa,9000,calidad (mapa de 800),igual,azar:igual,modelo 200,5.17,3.99,8.22,3/3
+mapa,9000,calidad (mapa de 800),igual,azar:igual,modelo 400,4.17,18.31,37.71,2/3
+mapa,9000,calidad (mapa de 800),igual,azar:igual,modelo 800,1.17,8.72,17.96,2/3
+mapa,9000,calidad (mapa de 800),igual,azar:igual,modelo 1600,8.0,26.02,53.59,2/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,todos,0.87,3.5,7.21,2/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,modelo 200,-0.67,13.16,27.11,1/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,modelo 400,-2.0,9.94,20.46,1/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,modelo 800,-0.33,14.13,29.09,1/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,azar:cerca + pegar,modelo 1600,6.5,7.56,15.56,3/3
+mapa,9000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,todos,-1.33,2.93,6.04,0/3
+mapa,9000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,modelo 200,-3.5,8.14,16.77,0/3
+mapa,9000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,modelo 400,-4.83,21.42,44.1,1/3
+mapa,9000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,modelo 800,-7.0,22.77,46.88,1/3
+mapa,9000,calidad (mapa de 800),voto + pegar,azar:voto + pegar,modelo 1600,10.0,3.29,6.77,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,todos,1.67,7.77,15.99,2/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,modelo 200,1.33,6.25,12.87,2/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,modelo 400,3.67,9.4,19.37,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,modelo 800,2.67,19.92,41.03,2/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,cerca + pegar,modelo 1600,-1.0,6.57,13.53,1/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,igual,todos,9.25,0.62,1.28,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,igual,modelo 200,7.33,20.83,42.9,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,igual,modelo 400,13.33,5.74,11.81,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,igual,modelo 800,14.0,25.21,51.92,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,igual,modelo 1600,2.33,8.72,17.96,2/3
+mapa,9000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,todos,4.58,5.74,11.81,3/3
+mapa,9000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,modelo 200,9.0,15.51,31.95,3/3
+mapa,9000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,modelo 400,4.33,10.34,21.3,3/3
+mapa,9000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,modelo 800,3.33,7.17,14.77,2/3
+mapa,9000,calidad (mapa de 800),oraculo + pegar,ninguno + pegar,modelo 1600,1.67,5.17,10.65,2/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,ninguno,todos,6.08,3.64,7.49,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,ninguno,modelo 200,7.33,16.54,34.06,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,ninguno,modelo 400,8.67,11.2,23.07,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,ninguno,modelo 800,9.33,18.31,37.71,3/3
+mapa,9000,calidad (mapa de 800),ninguno + pegar,ninguno,modelo 1600,-1.0,2.48,5.12,0/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,igual,todos,7.58,8.27,17.03,3/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,igual,modelo 200,6.0,15.51,31.95,3/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,igual,modelo 400,9.67,3.79,7.81,3/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,igual,modelo 800,11.33,21.13,43.51,3/3
+mapa,9000,calidad (mapa de 800),cerca + pegar,igual,modelo 1600,3.33,6.25,12.87,3/3
+mapa,9000,calidad (mapa de 800),voto,azar:voto,todos,-2.96,10.27,21.15,1/3
+mapa,9000,calidad (mapa de 800),voto,azar:voto,modelo 200,-2.5,6.45,13.29,0/3
+mapa,9000,calidad (mapa de 800),voto,azar:voto,modelo 400,-3.5,17.08,35.16,1/3
+mapa,9000,calidad (mapa de 800),voto,azar:voto,modelo 800,-6.67,13.68,28.17,0/3
+mapa,9000,calidad (mapa de 800),voto,azar:voto,modelo 1600,0.83,28.33,58.34,2/3
+mapa,9000,calidad (mapa de 800),cerca,azar:cerca,todos,2.21,2.6,5.36,3/3
+mapa,9000,calidad (mapa de 800),cerca,azar:cerca,modelo 200,2.5,8.14,16.77,2/3
+mapa,9000,calidad (mapa de 800),cerca,azar:cerca,modelo 400,2.67,7.99,16.44,2/3
+mapa,9000,calidad (mapa de 800),cerca,azar:cerca,modelo 800,-0.5,2.15,4.43,0/3
+mapa,9000,calidad (mapa de 800),cerca,azar:cerca,modelo 1600,4.17,7.99,16.44,3/3
+mapa,9000,calidad (mapa de 800),oraculo,ninguno,todos,0.17,3.42,7.04,2/3
+mapa,9000,calidad (mapa de 800),oraculo,ninguno,modelo 200,0.33,2.87,5.91,2/3
+mapa,9000,calidad (mapa de 800),oraculo,ninguno,modelo 400,-0.67,7.17,14.77,2/3
+mapa,9000,calidad (mapa de 800),oraculo,ninguno,modelo 800,0.33,1.43,2.95,1/3
+mapa,9000,calidad (mapa de 800),oraculo,ninguno,modelo 1600,0.67,5.17,10.65,1/3
+libreta,1000,modelo,igual,azar:igual,todos,-0.8,0.39,0.8,0/3
+libreta,1000,modelo,igual,azar:igual,n_trans 1500,-0.51,0.46,0.94,0/3
+libreta,1000,modelo,igual,azar:igual,n_trans 5000,-0.72,1.23,2.54,0/3
+libreta,1000,modelo,igual,azar:igual,n_trans 200000,-1.17,0.39,0.8,0/3
+libreta,1000,modelo,cerca + pegar,azar:cerca + pegar,todos,-0.74,0.42,0.87,0/3
+libreta,1000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 1500,-0.49,0.73,1.51,0/3
+libreta,1000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 5000,-0.58,0.7,1.45,0/3
+libreta,1000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 200000,-1.14,0.43,0.89,0/3
+libreta,1000,modelo,voto + pegar,azar:voto + pegar,todos,0.17,0.53,1.1,2/3
+libreta,1000,modelo,voto + pegar,azar:voto + pegar,n_trans 1500,0.13,0.9,1.85,2/3
+libreta,1000,modelo,voto + pegar,azar:voto + pegar,n_trans 5000,0.06,0.74,1.52,1/3
+libreta,1000,modelo,voto + pegar,azar:voto + pegar,n_trans 200000,0.33,0.6,1.24,3/3
+libreta,1000,modelo,ninguno + pegar,cerca + pegar,todos,0.86,0.63,1.29,3/3
+libreta,1000,modelo,ninguno + pegar,cerca + pegar,n_trans 1500,0.65,1.51,3.11,2/3
+libreta,1000,modelo,ninguno + pegar,cerca + pegar,n_trans 5000,0.52,0.31,0.64,3/3
+libreta,1000,modelo,ninguno + pegar,cerca + pegar,n_trans 200000,1.41,0.55,1.13,3/3
+libreta,1000,modelo,ninguno + pegar,igual,todos,0.74,1.1,2.27,3/3
+libreta,1000,modelo,ninguno + pegar,igual,n_trans 1500,0.55,2.35,4.84,2/3
+libreta,1000,modelo,ninguno + pegar,igual,n_trans 5000,0.37,0.91,1.88,2/3
+libreta,1000,modelo,ninguno + pegar,igual,n_trans 200000,1.28,0.97,2.0,3/3
+libreta,1000,modelo,oraculo + pegar,ninguno + pegar,todos,0.14,0.49,1.01,3/3
+libreta,1000,modelo,oraculo + pegar,ninguno + pegar,n_trans 1500,0.13,0.54,1.12,2/3
+libreta,1000,modelo,oraculo + pegar,ninguno + pegar,n_trans 5000,0.14,1.38,2.84,1/3
+libreta,1000,modelo,oraculo + pegar,ninguno + pegar,n_trans 200000,0.14,0.41,0.85,2/3
+libreta,1000,modelo,ninguno + pegar,ninguno,todos,-0.34,0.68,1.4,0/3
+libreta,1000,modelo,ninguno + pegar,ninguno,n_trans 1500,-0.47,1.38,2.85,0/3
+libreta,1000,modelo,ninguno + pegar,ninguno,n_trans 5000,-0.66,0.74,1.53,0/3
+libreta,1000,modelo,ninguno + pegar,ninguno,n_trans 200000,0.12,0.5,1.02,1/3
+libreta,1000,modelo,cerca + pegar,igual,todos,-0.12,0.51,1.04,1/3
+libreta,1000,modelo,cerca + pegar,igual,n_trans 1500,-0.1,0.88,1.81,1/3
+libreta,1000,modelo,cerca + pegar,igual,n_trans 5000,-0.14,0.73,1.5,1/3
+libreta,1000,modelo,cerca + pegar,igual,n_trans 200000,-0.12,0.53,1.09,0/3
+libreta,1000,modelo,voto,azar:voto,todos,0.3,0.24,0.49,3/3
+libreta,1000,modelo,voto,azar:voto,n_trans 1500,0.61,0.45,0.93,3/3
+libreta,1000,modelo,voto,azar:voto,n_trans 5000,-0.02,0.72,1.49,1/3
+libreta,1000,modelo,voto,azar:voto,n_trans 200000,0.32,0.58,1.19,3/3
+libreta,1000,modelo,cerca,azar:cerca,todos,-0.69,0.2,0.4,0/3
+libreta,1000,modelo,cerca,azar:cerca,n_trans 1500,-0.36,0.69,1.41,0/3
+libreta,1000,modelo,cerca,azar:cerca,n_trans 5000,-0.62,0.78,1.61,0/3
+libreta,1000,modelo,cerca,azar:cerca,n_trans 200000,-1.07,0.61,1.25,0/3
+libreta,1000,modelo,oraculo,ninguno,todos,0.02,0.38,0.79,2/3
+libreta,1000,modelo,oraculo,ninguno,n_trans 1500,0.04,0.3,0.62,2/3
+libreta,1000,modelo,oraculo,ninguno,n_trans 5000,-0.13,1.16,2.4,2/3
+libreta,1000,modelo,oraculo,ninguno,n_trans 200000,0.16,0.43,0.88,2/3
+libreta,1000,modelo,confianza,azar:confianza,todos,0.03,0.44,0.9,2/3
+libreta,1000,modelo,confianza,azar:confianza,n_trans 1500,-0.2,0.99,2.04,1/3
+libreta,1000,modelo,confianza,azar:confianza,n_trans 5000,-0.0,0.84,1.74,2/3
+libreta,1000,modelo,confianza,azar:confianza,n_trans 200000,0.3,0.26,0.54,3/3
+libreta,1000,modelo,voto,confianza,todos,0.2,0.73,1.51,2/3
+libreta,1000,modelo,voto,confianza,n_trans 1500,0.64,1.16,2.38,3/3
+libreta,1000,modelo,voto,confianza,n_trans 5000,0.04,1.35,2.78,1/3
+libreta,1000,modelo,voto,confianza,n_trans 200000,-0.08,0.38,0.78,1/3
+libreta,1000,modelo,voto pagado,ninguno,todos,-0.51,0.15,0.3,0/3
+libreta,1000,modelo,voto pagado,ninguno,n_trans 1500,-0.42,0.92,1.89,0/3
+libreta,1000,modelo,voto pagado,ninguno,n_trans 5000,-0.64,0.18,0.38,0/3
+libreta,1000,modelo,voto pagado,ninguno,n_trans 200000,-0.48,0.8,1.65,0/3
+libreta,1000,modelo,voto,ninguno,todos,0.11,0.3,0.63,2/3
+libreta,1000,modelo,voto,ninguno,n_trans 1500,0.22,0.4,0.82,3/3
+libreta,1000,modelo,voto,ninguno,n_trans 5000,-0.03,0.57,1.17,2/3
+libreta,1000,modelo,voto,ninguno,n_trans 200000,0.14,1.05,2.17,2/3
+libreta,1000,modelo,confianza,ninguno,todos,-0.09,0.56,1.15,1/3
+libreta,1000,modelo,confianza,ninguno,n_trans 1500,-0.42,0.83,1.72,0/3
+libreta,1000,modelo,confianza,ninguno,n_trans 5000,-0.07,1.24,2.56,1/3
+libreta,1000,modelo,confianza,ninguno,n_trans 200000,0.22,0.68,1.39,2/3
+libreta,1000,modelo,voto,recuerdos,todos,1.24,0.99,2.04,3/3
+libreta,1000,modelo,voto,recuerdos,n_trans 1500,1.26,1.07,2.2,3/3
+libreta,1000,modelo,voto,recuerdos,n_trans 5000,1.1,0.7,1.43,3/3
+libreta,1000,modelo,voto,recuerdos,n_trans 200000,1.38,1.27,2.61,3/3
+libreta,1000,modelo,ninguno,recuerdos,todos,1.13,0.75,1.55,3/3
+libreta,1000,modelo,ninguno,recuerdos,n_trans 1500,1.04,0.77,1.58,3/3
+libreta,1000,modelo,ninguno,recuerdos,n_trans 5000,1.12,1.0,2.06,3/3
+libreta,1000,modelo,ninguno,recuerdos,n_trans 200000,1.23,0.87,1.79,3/3
+libreta,1000,modelo,ninguno + pegar,recuerdos,todos,0.8,1.41,2.91,3/3
+libreta,1000,modelo,ninguno + pegar,recuerdos,n_trans 1500,0.58,2.13,4.38,2/3
+libreta,1000,modelo,ninguno + pegar,recuerdos,n_trans 5000,0.47,1.45,2.98,2/3
+libreta,1000,modelo,ninguno + pegar,recuerdos,n_trans 200000,1.35,0.78,1.6,3/3
+libreta,1000,modelo,igual,recuerdos,todos,0.06,0.41,0.85,2/3
+libreta,1000,modelo,igual,recuerdos,n_trans 1500,0.03,0.53,1.08,2/3
+libreta,1000,modelo,igual,recuerdos,n_trans 5000,0.09,0.7,1.45,2/3
+libreta,1000,modelo,igual,recuerdos,n_trans 200000,0.07,1.03,2.13,1/3
+libreta,1000,modelo,igual,ninguno,todos,-1.07,0.54,1.11,0/3
+libreta,1000,modelo,igual,ninguno,n_trans 1500,-1.02,1.13,2.33,0/3
+libreta,1000,modelo,igual,ninguno,n_trans 5000,-1.03,0.88,1.8,0/3
+libreta,1000,modelo,igual,ninguno,n_trans 200000,-1.17,1.43,2.95,0/3
+libreta,3000,modelo,igual,azar:igual,todos,-0.99,0.1,0.21,0/3
+libreta,3000,modelo,igual,azar:igual,n_trans 1500,-0.57,0.18,0.38,0/3
+libreta,3000,modelo,igual,azar:igual,n_trans 5000,-1.09,0.53,1.09,0/3
+libreta,3000,modelo,igual,azar:igual,n_trans 200000,-1.3,0.78,1.61,0/3
+libreta,3000,modelo,cerca + pegar,azar:cerca + pegar,todos,-0.83,0.56,1.15,0/3
+libreta,3000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 1500,-0.59,1.19,2.46,0/3
+libreta,3000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 5000,-0.49,0.37,0.77,0/3
+libreta,3000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 200000,-1.43,0.88,1.82,0/3
+libreta,3000,modelo,voto + pegar,azar:voto + pegar,todos,0.15,0.38,0.77,2/3
+libreta,3000,modelo,voto + pegar,azar:voto + pegar,n_trans 1500,0.02,1.07,2.21,1/3
+libreta,3000,modelo,voto + pegar,azar:voto + pegar,n_trans 5000,-0.03,0.22,0.46,1/3
+libreta,3000,modelo,voto + pegar,azar:voto + pegar,n_trans 200000,0.46,0.92,1.9,3/3
+libreta,3000,modelo,ninguno + pegar,cerca + pegar,todos,0.9,0.42,0.85,3/3
+libreta,3000,modelo,ninguno + pegar,cerca + pegar,n_trans 1500,0.63,1.36,2.8,2/3
+libreta,3000,modelo,ninguno + pegar,cerca + pegar,n_trans 5000,0.73,0.55,1.13,3/3
+libreta,3000,modelo,ninguno + pegar,cerca + pegar,n_trans 200000,1.34,0.41,0.83,3/3
+libreta,3000,modelo,ninguno + pegar,igual,todos,0.74,0.5,1.04,3/3
+libreta,3000,modelo,ninguno + pegar,igual,n_trans 1500,0.46,1.45,2.99,2/3
+libreta,3000,modelo,ninguno + pegar,igual,n_trans 5000,0.44,0.35,0.72,3/3
+libreta,3000,modelo,ninguno + pegar,igual,n_trans 200000,1.32,0.39,0.8,3/3
+libreta,3000,modelo,oraculo + pegar,ninguno + pegar,todos,0.22,0.24,0.49,3/3
+libreta,3000,modelo,oraculo + pegar,ninguno + pegar,n_trans 1500,0.24,0.1,0.22,3/3
+libreta,3000,modelo,oraculo + pegar,ninguno + pegar,n_trans 5000,-0.13,0.54,1.12,1/3
+libreta,3000,modelo,oraculo + pegar,ninguno + pegar,n_trans 200000,0.55,0.72,1.49,3/3
+libreta,3000,modelo,ninguno + pegar,ninguno,todos,-0.44,0.46,0.95,0/3
+libreta,3000,modelo,ninguno + pegar,ninguno,n_trans 1500,-0.54,1.33,2.73,0/3
+libreta,3000,modelo,ninguno + pegar,ninguno,n_trans 5000,-0.85,0.69,1.43,0/3
+libreta,3000,modelo,ninguno + pegar,ninguno,n_trans 200000,0.08,0.33,0.69,1/3
+libreta,3000,modelo,cerca + pegar,igual,todos,-0.16,0.1,0.2,0/3
+libreta,3000,modelo,cerca + pegar,igual,n_trans 1500,-0.17,0.4,0.83,0/3
+libreta,3000,modelo,cerca + pegar,igual,n_trans 5000,-0.29,0.52,1.07,0/3
+libreta,3000,modelo,cerca + pegar,igual,n_trans 200000,-0.02,0.08,0.15,0/3
+libreta,3000,modelo,voto,azar:voto,todos,0.7,0.91,1.88,3/3
+libreta,3000,modelo,voto,azar:voto,n_trans 1500,0.74,1.68,3.47,3/3
+libreta,3000,modelo,voto,azar:voto,n_trans 5000,0.67,0.69,1.42,3/3
+libreta,3000,modelo,voto,azar:voto,n_trans 200000,0.69,0.66,1.37,3/3
+libreta,3000,modelo,cerca,azar:cerca,todos,-0.96,0.85,1.76,0/3
+libreta,3000,modelo,cerca,azar:cerca,n_trans 1500,-0.59,0.95,1.97,0/3
+libreta,3000,modelo,cerca,azar:cerca,n_trans 5000,-0.93,1.49,3.07,0/3
+libreta,3000,modelo,cerca,azar:cerca,n_trans 200000,-1.37,0.8,1.64,0/3
+libreta,3000,modelo,oraculo,ninguno,todos,0.24,0.35,0.72,3/3
+libreta,3000,modelo,oraculo,ninguno,n_trans 1500,0.4,0.34,0.69,3/3
+libreta,3000,modelo,oraculo,ninguno,n_trans 5000,0.05,0.47,0.96,1/3
+libreta,3000,modelo,oraculo,ninguno,n_trans 200000,0.26,0.6,1.23,3/3
+libreta,3000,modelo,confianza,azar:confianza,todos,0.21,0.85,1.74,2/3
+libreta,3000,modelo,confianza,azar:confianza,n_trans 1500,-0.13,1.54,3.16,2/3
+libreta,3000,modelo,confianza,azar:confianza,n_trans 5000,0.12,1.25,2.57,2/3
+libreta,3000,modelo,confianza,azar:confianza,n_trans 200000,0.63,0.14,0.29,3/3
+libreta,3000,modelo,voto,confianza,todos,0.5,0.37,0.76,3/3
+libreta,3000,modelo,voto,confianza,n_trans 1500,0.81,0.89,1.83,3/3
+libreta,3000,modelo,voto,confianza,n_trans 5000,0.69,0.93,1.92,3/3
+libreta,3000,modelo,voto,confianza,n_trans 200000,0.01,0.08,0.16,2/3
+libreta,3000,modelo,voto pagado,ninguno,todos,-0.21,0.21,0.43,0/3
+libreta,3000,modelo,voto pagado,ninguno,n_trans 1500,0.11,0.25,0.51,3/3
+libreta,3000,modelo,voto pagado,ninguno,n_trans 5000,-0.54,0.56,1.15,0/3
+libreta,3000,modelo,voto pagado,ninguno,n_trans 200000,-0.19,0.76,1.56,1/3
+libreta,3000,modelo,voto,ninguno,todos,0.54,0.51,1.05,3/3
+libreta,3000,modelo,voto,ninguno,n_trans 1500,0.61,0.95,1.96,3/3
+libreta,3000,modelo,voto,ninguno,n_trans 5000,0.42,0.67,1.37,3/3
+libreta,3000,modelo,voto,ninguno,n_trans 200000,0.6,0.65,1.35,3/3
+libreta,3000,modelo,confianza,ninguno,todos,0.04,0.67,1.38,2/3
+libreta,3000,modelo,confianza,ninguno,n_trans 1500,-0.2,0.55,1.13,1/3
+libreta,3000,modelo,confianza,ninguno,n_trans 5000,-0.28,1.21,2.49,1/3
+libreta,3000,modelo,confianza,ninguno,n_trans 200000,0.6,0.73,1.51,3/3
+libreta,3000,modelo,voto,recuerdos,todos,2.0,0.37,0.76,3/3
+libreta,3000,modelo,voto,recuerdos,n_trans 1500,1.77,0.45,0.93,3/3
+libreta,3000,modelo,voto,recuerdos,n_trans 5000,2.03,0.07,0.14,3/3
+libreta,3000,modelo,voto,recuerdos,n_trans 200000,2.19,1.12,2.31,3/3
+libreta,3000,modelo,ninguno,recuerdos,todos,1.45,0.84,1.72,3/3
+libreta,3000,modelo,ninguno,recuerdos,n_trans 1500,1.16,0.83,1.71,3/3
+libreta,3000,modelo,ninguno,recuerdos,n_trans 5000,1.61,0.7,1.45,3/3
+libreta,3000,modelo,ninguno,recuerdos,n_trans 200000,1.59,1.32,2.72,3/3
+libreta,3000,modelo,ninguno + pegar,recuerdos,todos,1.02,1.28,2.64,3/3
+libreta,3000,modelo,ninguno + pegar,recuerdos,n_trans 1500,0.62,2.13,4.38,2/3
+libreta,3000,modelo,ninguno + pegar,recuerdos,n_trans 5000,0.76,0.78,1.6,3/3
+libreta,3000,modelo,ninguno + pegar,recuerdos,n_trans 200000,1.66,1.32,2.71,3/3
+libreta,3000,modelo,igual,recuerdos,todos,0.28,0.78,1.6,2/3
+libreta,3000,modelo,igual,recuerdos,n_trans 1500,0.16,0.69,1.42,2/3
+libreta,3000,modelo,igual,recuerdos,n_trans 5000,0.32,0.91,1.88,2/3
+libreta,3000,modelo,igual,recuerdos,n_trans 200000,0.34,0.93,1.91,2/3
+libreta,3000,modelo,igual,ninguno,todos,-1.18,0.09,0.19,0/3
+libreta,3000,modelo,igual,ninguno,n_trans 1500,-1.0,0.32,0.66,0/3
+libreta,3000,modelo,igual,ninguno,n_trans 5000,-1.29,0.51,1.05,0/3
+libreta,3000,modelo,igual,ninguno,n_trans 200000,-1.24,0.47,0.98,0/3
+libreta,10000,modelo,igual,azar:igual,todos,-1.3,0.33,0.67,0/3
+libreta,10000,modelo,igual,azar:igual,n_trans 1500,-0.99,1.19,2.45,0/3
+libreta,10000,modelo,igual,azar:igual,n_trans 5000,-1.34,1.07,2.21,0/3
+libreta,10000,modelo,igual,azar:igual,n_trans 200000,-1.58,0.99,2.04,0/3
+libreta,10000,modelo,cerca + pegar,azar:cerca + pegar,todos,-0.85,0.89,1.83,0/3
+libreta,10000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 1500,-0.45,2.29,4.72,1/3
+libreta,10000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 5000,-0.4,0.89,1.83,1/3
+libreta,10000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 200000,-1.71,0.83,1.72,0/3
+libreta,10000,modelo,voto + pegar,azar:voto + pegar,todos,0.81,0.77,1.59,3/3
+libreta,10000,modelo,voto + pegar,azar:voto + pegar,n_trans 1500,0.45,1.67,3.43,3/3
+libreta,10000,modelo,voto + pegar,azar:voto + pegar,n_trans 5000,0.28,0.99,2.04,2/3
+libreta,10000,modelo,voto + pegar,azar:voto + pegar,n_trans 200000,1.7,0.35,0.73,3/3
+libreta,10000,modelo,ninguno + pegar,cerca + pegar,todos,0.82,0.6,1.24,3/3
+libreta,10000,modelo,ninguno + pegar,cerca + pegar,n_trans 1500,0.5,2.19,4.5,2/3
+libreta,10000,modelo,ninguno + pegar,cerca + pegar,n_trans 5000,0.45,0.55,1.13,3/3
+libreta,10000,modelo,ninguno + pegar,cerca + pegar,n_trans 200000,1.51,0.49,1.0,3/3
+libreta,10000,modelo,ninguno + pegar,igual,todos,0.75,0.91,1.88,3/3
+libreta,10000,modelo,ninguno + pegar,igual,n_trans 1500,0.48,2.39,4.93,2/3
+libreta,10000,modelo,ninguno + pegar,igual,n_trans 5000,0.23,0.65,1.34,3/3
+libreta,10000,modelo,ninguno + pegar,igual,n_trans 200000,1.53,0.46,0.95,3/3
+libreta,10000,modelo,oraculo + pegar,ninguno + pegar,todos,0.28,0.45,0.92,3/3
+libreta,10000,modelo,oraculo + pegar,ninguno + pegar,n_trans 1500,0.17,0.12,0.24,3/3
+libreta,10000,modelo,oraculo + pegar,ninguno + pegar,n_trans 5000,-0.01,0.8,1.65,2/3
+libreta,10000,modelo,oraculo + pegar,ninguno + pegar,n_trans 200000,0.68,0.72,1.48,3/3
+libreta,10000,modelo,ninguno + pegar,ninguno,todos,-0.72,0.14,0.29,0/3
+libreta,10000,modelo,ninguno + pegar,ninguno,n_trans 1500,-0.77,1.71,3.51,0/3
+libreta,10000,modelo,ninguno + pegar,ninguno,n_trans 5000,-1.29,1.25,2.58,0/3
+libreta,10000,modelo,ninguno + pegar,ninguno,n_trans 200000,-0.09,0.39,0.8,0/3
+libreta,10000,modelo,cerca + pegar,igual,todos,-0.07,0.41,0.84,1/3
+libreta,10000,modelo,cerca + pegar,igual,n_trans 1500,-0.01,0.29,0.6,1/3
+libreta,10000,modelo,cerca + pegar,igual,n_trans 5000,-0.22,0.95,1.96,1/3
+libreta,10000,modelo,cerca + pegar,igual,n_trans 200000,0.02,0.07,0.14,1/3
+libreta,10000,modelo,voto,azar:voto,todos,1.23,0.6,1.24,3/3
+libreta,10000,modelo,voto,azar:voto,n_trans 1500,1.07,1.88,3.87,3/3
+libreta,10000,modelo,voto,azar:voto,n_trans 5000,1.04,0.88,1.81,3/3
+libreta,10000,modelo,voto,azar:voto,n_trans 200000,1.58,0.84,1.73,3/3
+libreta,10000,modelo,cerca,azar:cerca,todos,-1.02,0.24,0.49,0/3
+libreta,10000,modelo,cerca,azar:cerca,n_trans 1500,-0.76,1.04,2.15,0/3
+libreta,10000,modelo,cerca,azar:cerca,n_trans 5000,-0.9,1.07,2.19,0/3
+libreta,10000,modelo,cerca,azar:cerca,n_trans 200000,-1.4,1.56,3.22,0/3
+libreta,10000,modelo,oraculo,ninguno,todos,0.46,0.36,0.75,3/3
+libreta,10000,modelo,oraculo,ninguno,n_trans 1500,0.3,0.4,0.83,3/3
+libreta,10000,modelo,oraculo,ninguno,n_trans 5000,0.48,0.85,1.75,3/3
+libreta,10000,modelo,oraculo,ninguno,n_trans 200000,0.6,0.4,0.82,3/3
+libreta,10000,modelo,confianza,azar:confianza,todos,0.54,0.36,0.74,3/3
+libreta,10000,modelo,confianza,azar:confianza,n_trans 1500,-0.18,0.87,1.78,1/3
+libreta,10000,modelo,confianza,azar:confianza,n_trans 5000,0.34,1.58,3.25,2/3
+libreta,10000,modelo,confianza,azar:confianza,n_trans 200000,1.45,1.55,3.18,3/3
+libreta,10000,modelo,voto,confianza,todos,0.64,0.84,1.73,3/3
+libreta,10000,modelo,voto,confianza,n_trans 1500,0.92,1.86,3.83,3/3
+libreta,10000,modelo,voto,confianza,n_trans 5000,0.95,1.57,3.23,3/3
+libreta,10000,modelo,voto,confianza,n_trans 200000,0.05,2.08,4.29,2/3
+libreta,10000,modelo,voto pagado,ninguno,todos,0.34,0.44,0.9,3/3
+libreta,10000,modelo,voto pagado,ninguno,n_trans 1500,0.42,1.15,2.36,2/3
+libreta,10000,modelo,voto pagado,ninguno,n_trans 5000,0.34,0.99,2.04,3/3
+libreta,10000,modelo,voto pagado,ninguno,n_trans 200000,0.26,0.47,0.97,3/3
+libreta,10000,modelo,voto,ninguno,todos,0.95,0.8,1.65,3/3
+libreta,10000,modelo,voto,ninguno,n_trans 1500,0.69,1.75,3.61,2/3
+libreta,10000,modelo,voto,ninguno,n_trans 5000,0.93,0.82,1.69,3/3
+libreta,10000,modelo,voto,ninguno,n_trans 200000,1.23,0.96,1.98,3/3
+libreta,10000,modelo,confianza,ninguno,todos,0.31,0.29,0.59,3/3
+libreta,10000,modelo,confianza,ninguno,n_trans 1500,-0.23,0.55,1.13,1/3
+libreta,10000,modelo,confianza,ninguno,n_trans 5000,-0.02,2.08,4.29,1/3
+libreta,10000,modelo,confianza,ninguno,n_trans 200000,1.19,1.56,3.21,3/3
+libreta,10000,modelo,voto,recuerdos,todos,2.71,0.36,0.75,3/3
+libreta,10000,modelo,voto,recuerdos,n_trans 1500,2.12,0.9,1.86,3/3
+libreta,10000,modelo,voto,recuerdos,n_trans 5000,2.75,0.72,1.49,3/3
+libreta,10000,modelo,voto,recuerdos,n_trans 200000,3.26,1.3,2.68,3/3
+libreta,10000,modelo,ninguno,recuerdos,todos,1.76,1.04,2.14,3/3
+libreta,10000,modelo,ninguno,recuerdos,n_trans 1500,1.43,0.97,1.99,3/3
+libreta,10000,modelo,ninguno,recuerdos,n_trans 5000,1.81,1.27,2.61,3/3
+libreta,10000,modelo,ninguno,recuerdos,n_trans 200000,2.03,0.91,1.88,3/3
+libreta,10000,modelo,ninguno + pegar,recuerdos,todos,1.04,1.17,2.4,3/3
+libreta,10000,modelo,ninguno + pegar,recuerdos,n_trans 1500,0.66,2.39,4.92,2/3
+libreta,10000,modelo,ninguno + pegar,recuerdos,n_trans 5000,0.52,1.13,2.33,3/3
+libreta,10000,modelo,ninguno + pegar,recuerdos,n_trans 200000,1.94,0.84,1.72,3/3
+libreta,10000,modelo,igual,recuerdos,todos,0.3,0.26,0.53,3/3
+libreta,10000,modelo,igual,recuerdos,n_trans 1500,0.18,0.41,0.84,2/3
+libreta,10000,modelo,igual,recuerdos,n_trans 5000,0.29,0.6,1.23,3/3
+libreta,10000,modelo,igual,recuerdos,n_trans 200000,0.42,0.41,0.85,3/3
+libreta,10000,modelo,igual,ninguno,todos,-1.46,0.78,1.61,0/3
+libreta,10000,modelo,igual,ninguno,n_trans 1500,-1.25,1.23,2.53,0/3
+libreta,10000,modelo,igual,ninguno,n_trans 5000,-1.52,0.86,1.78,0/3
+libreta,10000,modelo,igual,ninguno,n_trans 200000,-1.62,0.51,1.04,0/3
+libreta,30000,modelo,igual,azar:igual,todos,-1.52,0.36,0.74,0/3
+libreta,30000,modelo,igual,azar:igual,n_trans 1500,-0.97,0.9,1.85,0/3
+libreta,30000,modelo,igual,azar:igual,n_trans 5000,-1.63,0.54,1.11,0/3
+libreta,30000,modelo,igual,azar:igual,n_trans 200000,-1.95,0.77,1.58,0/3
+libreta,30000,modelo,cerca + pegar,azar:cerca + pegar,todos,-1.19,0.11,0.22,0/3
+libreta,30000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 1500,-0.91,1.02,2.1,0/3
+libreta,30000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 5000,-0.71,1.84,3.78,0/3
+libreta,30000,modelo,cerca + pegar,azar:cerca + pegar,n_trans 200000,-1.95,0.77,1.59,0/3
+libreta,30000,modelo,voto + pegar,azar:voto + pegar,todos,0.85,1.22,2.52,3/3
+libreta,30000,modelo,voto + pegar,azar:voto + pegar,n_trans 1500,0.55,2.17,4.47,3/3
+libreta,30000,modelo,voto + pegar,azar:voto + pegar,n_trans 5000,0.27,2.27,4.68,2/3
+libreta,30000,modelo,voto + pegar,azar:voto + pegar,n_trans 200000,1.72,0.56,1.16,3/3
+libreta,30000,modelo,ninguno + pegar,cerca + pegar,todos,0.85,0.36,0.75,3/3
+libreta,30000,modelo,ninguno + pegar,cerca + pegar,n_trans 1500,0.5,2.62,5.39,2/3
+libreta,30000,modelo,ninguno + pegar,cerca + pegar,n_trans 5000,0.6,1.32,2.72,3/3
+libreta,30000,modelo,ninguno + pegar,cerca + pegar,n_trans 200000,1.45,1.0,2.05,3/3
+libreta,30000,modelo,ninguno + pegar,igual,todos,0.71,1.15,2.37,3/3
+libreta,30000,modelo,ninguno + pegar,igual,n_trans 1500,0.31,3.26,6.72,2/3
+libreta,30000,modelo,ninguno + pegar,igual,n_trans 5000,0.29,0.75,1.54,3/3
+libreta,30000,modelo,ninguno + pegar,igual,n_trans 200000,1.51,0.81,1.67,3/3
+libreta,30000,modelo,oraculo + pegar,ninguno + pegar,todos,0.57,0.97,1.99,3/3
+libreta,30000,modelo,oraculo + pegar,ninguno + pegar,n_trans 1500,0.58,1.17,2.42,3/3
+libreta,30000,modelo,oraculo + pegar,ninguno + pegar,n_trans 5000,0.16,1.15,2.36,2/3
+libreta,30000,modelo,oraculo + pegar,ninguno + pegar,n_trans 200000,0.98,1.44,2.96,3/3
+libreta,30000,modelo,ninguno + pegar,ninguno,todos,-0.88,0.68,1.4,0/3
+libreta,30000,modelo,ninguno + pegar,ninguno,n_trans 1500,-0.97,2.39,4.93,0/3
+libreta,30000,modelo,ninguno + pegar,ninguno,n_trans 5000,-1.35,1.28,2.64,0/3
+libreta,30000,modelo,ninguno + pegar,ninguno,n_trans 200000,-0.32,1.37,2.83,0/3
+libreta,30000,modelo,cerca + pegar,igual,todos,-0.14,0.81,1.67,1/3
+libreta,30000,modelo,cerca + pegar,igual,n_trans 1500,-0.19,0.69,1.43,0/3
+libreta,30000,modelo,cerca + pegar,igual,n_trans 5000,-0.3,1.71,3.53,1/3
+libreta,30000,modelo,cerca + pegar,igual,n_trans 200000,0.06,0.25,0.51,1/3
+libreta,30000,modelo,voto,azar:voto,todos,1.62,1.13,2.32,3/3
+libreta,30000,modelo,voto,azar:voto,n_trans 1500,1.12,3.06,6.3,2/3
+libreta,30000,modelo,voto,azar:voto,n_trans 5000,1.72,0.6,1.23,3/3
+libreta,30000,modelo,voto,azar:voto,n_trans 200000,2.02,0.76,1.56,3/3
+libreta,30000,modelo,cerca,azar:cerca,todos,-0.98,0.15,0.3,0/3
+libreta,30000,modelo,cerca,azar:cerca,n_trans 1500,-0.54,1.55,3.2,1/3
+libreta,30000,modelo,cerca,azar:cerca,n_trans 5000,-0.84,0.68,1.41,0/3
+libreta,30000,modelo,cerca,azar:cerca,n_trans 200000,-1.58,1.85,3.8,0/3
+libreta,30000,modelo,oraculo,ninguno,todos,0.62,0.72,1.48,3/3
+libreta,30000,modelo,oraculo,ninguno,n_trans 1500,0.46,0.75,1.54,3/3
+libreta,30000,modelo,oraculo,ninguno,n_trans 5000,0.59,0.43,0.88,3/3
+libreta,30000,modelo,oraculo,ninguno,n_trans 200000,0.8,1.29,2.66,3/3
+libreta,30000,modelo,confianza,azar:confianza,todos,0.81,0.3,0.62,3/3
+libreta,30000,modelo,confianza,azar:confianza,n_trans 1500,0.07,0.8,1.64,1/3
+libreta,30000,modelo,confianza,azar:confianza,n_trans 5000,0.48,1.32,2.71,2/3
+libreta,30000,modelo,confianza,azar:confianza,n_trans 200000,1.89,0.41,0.84,3/3
+libreta,30000,modelo,voto,confianza,todos,0.86,0.71,1.47,3/3
+libreta,30000,modelo,voto,confianza,n_trans 1500,0.92,2.83,5.83,2/3
+libreta,30000,modelo,voto,confianza,n_trans 5000,1.68,0.6,1.23,3/3
+libreta,30000,modelo,voto,confianza,n_trans 200000,-0.02,0.41,0.85,2/3
+libreta,30000,modelo,voto pagado,ninguno,todos,0.8,0.7,1.45,3/3
+libreta,30000,modelo,voto pagado,ninguno,n_trans 1500,0.59,1.43,2.95,3/3
+libreta,30000,modelo,voto pagado,ninguno,n_trans 5000,0.83,0.67,1.39,3/3
+libreta,30000,modelo,voto pagado,ninguno,n_trans 200000,0.97,1.09,2.24,3/3
+libreta,30000,modelo,voto,ninguno,todos,1.42,0.72,1.49,3/3
+libreta,30000,modelo,voto,ninguno,n_trans 1500,0.85,2.32,4.79,2/3
+libreta,30000,modelo,voto,ninguno,n_trans 5000,1.77,0.34,0.69,3/3
+libreta,30000,modelo,voto,ninguno,n_trans 200000,1.63,0.56,1.14,3/3
+libreta,30000,modelo,confianza,ninguno,todos,0.56,0.11,0.23,3/3
+libreta,30000,modelo,confianza,ninguno,n_trans 1500,-0.08,0.52,1.06,1/3
+libreta,30000,modelo,confianza,ninguno,n_trans 5000,0.1,0.93,1.92,1/3
+libreta,30000,modelo,confianza,ninguno,n_trans 200000,1.65,0.28,0.58,3/3
+libreta,30000,modelo,voto,recuerdos,todos,3.32,0.73,1.51,3/3
+libreta,30000,modelo,voto,recuerdos,n_trans 1500,2.37,2.06,4.24,3/3
+libreta,30000,modelo,voto,recuerdos,n_trans 5000,3.68,0.36,0.75,3/3
+libreta,30000,modelo,voto,recuerdos,n_trans 200000,3.92,1.87,3.85,3/3
+libreta,30000,modelo,ninguno,recuerdos,todos,1.91,0.87,1.79,3/3
+libreta,30000,modelo,ninguno,recuerdos,n_trans 1500,1.52,0.93,1.91,3/3
+libreta,30000,modelo,ninguno,recuerdos,n_trans 5000,1.91,0.47,0.96,3/3
+libreta,30000,modelo,ninguno,recuerdos,n_trans 200000,2.29,1.31,2.71,3/3
+libreta,30000,modelo,ninguno + pegar,recuerdos,todos,1.03,1.42,2.92,3/3
+libreta,30000,modelo,ninguno + pegar,recuerdos,n_trans 1500,0.55,3.32,6.83,2/3
+libreta,30000,modelo,ninguno + pegar,recuerdos,n_trans 5000,0.56,1.21,2.48,3/3
+libreta,30000,modelo,ninguno + pegar,recuerdos,n_trans 200000,1.97,1.44,2.97,3/3
+libreta,30000,modelo,igual,recuerdos,todos,0.32,0.32,0.66,3/3
+libreta,30000,modelo,igual,recuerdos,n_trans 1500,0.23,0.23,0.48,3/3
+libreta,30000,modelo,igual,recuerdos,n_trans 5000,0.26,0.51,1.06,3/3
+libreta,30000,modelo,igual,recuerdos,n_trans 200000,0.46,0.65,1.34,3/3
+libreta,30000,modelo,igual,ninguno,todos,-1.59,0.7,1.45,0/3
+libreta,30000,modelo,igual,ninguno,n_trans 1500,-1.29,0.91,1.88,0/3
+libreta,30000,modelo,igual,ninguno,n_trans 5000,-1.64,0.55,1.13,0/3
+libreta,30000,modelo,igual,ninguno,n_trans 200000,-1.83,1.01,2.08,0/3
