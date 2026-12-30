@@ -29,19 +29,26 @@ En parte. A simple y A complejo son **modelos**, y un modelo no es de día ni de
 
 La búsqueda sí incluyó trabajos de sueño-vigilia: 101 de los que están en el mapa. Pero al buscar los rincones menos explorados, el sueño fue solo un tema más, «memoria y sueño», al lado de imágenes o audio. No preguntamos qué piezas se usan **mientras** el sistema duerme.
 
-Al contarlo ahora, el hueco es más grande que el que habíamos marcado:
+Lo contamos en dos pasos. Primero, solo en esos 101 trabajos: 6 de las 24 combinaciones claras se usaban al dormir. Después [[S8]] revisó otros 499, y el hueco resultó más chico:
 
-::: barras Combinaciones claras (24 en total) según se usan o no en los trabajos de sueño-vigilia
-se usan en la fase de sueño | 6 *
-no aparecen en la fase de sueño | 18
+::: barras Combinaciones claras (24 en total) según se usan o no mientras el sistema duerme
+se usan en la fase de sueño | 9 *
+no las encontramos en la fase de sueño | 15
 :::
 
-Entre las que no aparecen están `100010` y `100011`, las dos puntas de A simple, y `111111`, la meta de A complejo. La base de A complejo, `111110`, sí aparece en 8 trabajos.
+- `100010`, A simple sin igualdad, aparece en **1** trabajo: SIESTA, que repasa recuerdos reales guardados como códigos.
+- `100011`, A simple con igualdad, no aparece en ninguno con seguridad. Hay 9 dudosos.
+- `111111`, la meta de A complejo, tampoco. Hay 5 dudosos.
+- `111110`, la base de A complejo, aparece en 13.
 
-La igualdad exacta se usa al dormir sobre todo con **programas**. Con estados de un mundo encontramos dos trabajos, y en los dos los estados son casillas ya dadas. **Ninguno, sin dudas, la usa sobre estados que aprendió una red.**
+**Un código de ceros y unos, ¿tiene capacidad limitada?** Decidimos que no, salvo que el trabajo use el número de unidades para limitar información. Si contara, `100010` tendría 15 trabajos, `100011` tendría 1 y las combinaciones usadas serían 10.
+
+**Aquí nos equivocamos.** Decíamos que nadie, dormido, usaba la igualdad exacta sobre estados que aprendió una red. DeepCubeAI lo hace: aprende con pasos de su propio modelo y trata dos estados como el mismo si todos sus bits coinciden (secciones 4.2 y 5 del paper).
+
+Lo que no encontramos es la **comparación**: el mismo agente dormido, una vez con {{igual}} y otra con {{parecido}}, sin cambiar nada más. Lo más cercano es PTSA, pero compara cuánto valen los estados, no sus códigos, y lo hace mientras busca, no en una fase de sueño clara.
 
 ::: nota
-**Cuidado con este cero.** Solo cubre 101 trabajos. A los que agregamos después no les anotamos si la pieza se usa de día o de noche, y varios casos quedaron con piezas dudosas. Por eso la primera tarea es [[S8]]: comprobar que el hueco es real.
+**Cuidado con los ceros.** «No encontrado» no es «no existe»: 46 trabajos no tenían texto disponible y varios casos quedaron con piezas dudosas. El detalle está en [[S8]].
 :::
 
 ## Qué cambia en el plan

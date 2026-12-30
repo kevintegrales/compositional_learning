@@ -13,7 +13,7 @@ IDEAS = [
     {"n": 3, "t": "Coser recuerdos en un mapa", "v": "A simple", "e": "Conexión con el sueño", "j": [2, 2, 2],
      "q": "¿Puede el modelo unir paseos cortos en un mapa grande mientras duerme?",
      "h": "De día guarda paseos y los une donde comparten un estado. De noche imagina pasos nuevos, y solo los agrega si caen en un estado conocido.",
-     "x": "Agregar la noche casi duplicó las metas alcanzadas con 800 paseos. Falta saber si fue por dormir: el agente que solo vive tampoco usa su modelo al decidir. El experimento central agrega ese control.", "c": "SoRB, Value Memory Graph, CSCG"},
+     "x": "Agregar la noche casi duplicó las metas alcanzadas con 800 paseos. Pero no todo fue por dormir: con semillas nuevas (idea S1 del apunte), un agente despierto que gastó lo mismo llegó a 67 %, contra 77 % del que soñó y 39 % sin nada extra.", "c": "SoRB, Value Memory Graph, CSCG"},
     {"n": 4, "t": "Un árbol que reconoce resultados", "v": "A complejo", "e": "En el diseño final", "j": [3, 2, 2],
      "q": "Cuando el futuro tiene azar, ¿dos sorteos parecidos son el mismo resultado?",
      "h": "El modelo sortea futuros por capas y junta los que considera repetidos. Así aprovecha mejor un número fijo de predicciones.",
@@ -71,15 +71,15 @@ NOTAS_HUECO = {
 PASOS = {
     "modelo": [
         ["Construir", [["Tres mundos pequeños con la verdad conocida", "listo"], ["Modelo de A simple", "listo"], ["Modelo de A complejo, con azar", "listo"], ["La perilla: nada, igual o parecido", "listo"], ["Medir temblor y separación del código", "listo"]]],
-        ["Probar en pequeño", [["Siete pilotos", "listo"], ["Diseño de los dos experimentos", "listo"], ["Reglas nuevas con azar (idea 9)", "listo"], ["Reglas nuevas sin azar (idea 8)", "idea8"], ["Poner sueño-vigilia en el centro", "listo"], ["Comprobar que soñar gana al mismo esfuerzo despierto", "falta"], ["Elegir las tres reglas que pasan al final", "listo"]]],
+        ["Probar en pequeño", [["Siete pilotos", "listo"], ["Diseño de los dos experimentos", "listo"], ["Reglas nuevas con azar (idea 9)", "listo"], ["Reglas nuevas sin azar (idea 8)", "idea8"], ["Poner sueño-vigilia en el centro", "listo"], ["Comparar soñar con el mismo esfuerzo despierto (S1)", "listo"], ["Ensayo general del experimento central (S9), en revisión", "ahora"], ["Elegir las tres reglas que pasan al final", "listo"]]],
         ["Confirmar", [["Plan escrito y cerrado antes de correr", "falta"], ["Experimento central, sin azar", "falta"], ["Experimento central, con azar", "falta"], ["Mundos más grandes", "falta"], ["Escribir los resultados", "falta"]]],
     ],
     "pasos": [
         {"id": "idea8", "t": "Terminar la comparación de A simple", "d": "Faltan las últimas corridas de la idea 8. Con ella tendremos el orden final de las reglas nuevas.", "g": 1, "q": "Solo cómputo"},
-        {"id": "ola1", "t": "Probar muchas ideas en paralelo", "d": "Hay 38 ideas por probar. La primera tanda son seis, y tres tratan de sueño-vigilia: comprobar si el hueco del sueño es real, comparar soñar con practicar lo mismo sin soñar y botar los sueños malos.", "g": 2, "q": "Varios agentes a la vez"},
-        {"id": "control", "t": "Comprobar que soñar sirve", "d": "Comparar al agente que sueña con otro que gasta el mismo esfuerzo despierto. Sin esto, una mejora podría venir solo de trabajar más.", "g": 2, "q": "Horas de cómputo"},
+        {"id": "ola1", "t": "Cerrar la primera tanda de ideas", "d": "Las seis ideas ya se corrieron y cinco están revisadas. Falta revisar A11 (aplazar) y el piloto del ensayo general, S9.", "g": 1, "q": "Revisión de otro agente"},
+        {"id": "control", "t": "Responder las preguntas del plan final", "d": "El ensayo general dejó cinco decisiones para el autor. La principal: cómo encuentra el agente su lugar al decidir, porque eso cambia quién gana.", "g": 1, "q": "Decisión del autor"},
         {"id": "leer", "t": "Cerrar las lecturas pendientes", "d": "Leer Stochastic MuZero, que es cercano a la versión con azar, y completar la revisión humana de diez papers.", "g": 2, "q": "Lectura humana"},
-        {"id": "plan", "t": "Fijar el plan definitivo", "d": "Dejar por escrito el método, la medida principal y el criterio para decidir, antes de ver un resultado nuevo.", "g": 1, "q": "Depende del control anterior"},
+        {"id": "plan", "t": "Fijar el plan definitivo", "d": "Dejar por escrito el método, la medida principal y el criterio para decidir, antes de ver un resultado nuevo.", "g": 1, "q": "Depende de esas decisiones"},
         {"id": "simple", "t": "Correr la mitad sin azar", "d": "El agente completa un mapa de noche y después busca metas en Llaves. Con lo que varían los pilotos harían falta unas 35 semillas para bajar el margen de error a 5 puntos.", "g": 2, "q": "Horas de cómputo"},
         {"id": "complejo", "t": "Correr la mitad con azar", "d": "El agente anota lo que sueña en una libreta. Si coincide con la otra mitad, la conclusión no depende de un solo algoritmo.", "g": 2, "q": "Horas de cómputo"},
         {"id": "grande", "t": "Probar en mundos más grandes", "d": "Ver si la regla del hueco también vale fuera de los mundos de juguete. Es la parte más incierta.", "g": 3, "q": "Depende de lo que salga"},
