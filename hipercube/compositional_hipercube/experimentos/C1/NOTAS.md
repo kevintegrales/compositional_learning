@@ -52,12 +52,29 @@ La primera vez salieron 22 de 24. En `001100` y `101100` (clasificar sin redonde
 - **Alcance.** Solo cambian las cuatro combinaciones con clasificación y sin redondeo. En `111110`, `100010` y `000100` volví a entrenar y salieron idénticos bit a bit, así que la comparación con los originales, hecha antes, sigue valiendo.
 
 ### Resultado final de las pruebas 1 a 3 (semillas 0–4, con el arreglo)
-- Examen: 120 de 120. Pares: los 48, con cinco semillas, cambian solo lo previsto; «modos» suma 3.840 parámetros.
-- Entrenan 240 de 240. El peor caso predice un paso con 0,38 de la distancia de «no me moví» (`100010`, semilla 2, con azar).
+- Examen: 24 de 24 en cinco semillas. Son 80 modelos distintos, no 120: la pieza 6 no cambia el modelo. Mide poco (ver «Tras la revisión»).
+- Los 48 pares, con cinco semillas, cambian lo previsto, salvo pérdida sin redondeo (ver abajo). «Modos» suma 3.840 parámetros.
+- Entrenan 160 de 160 modelos distintos (240 filas en `cubo.csv`). El peor caso predice un paso con 0,38 de la distancia de «no me moví» (`100010`, semilla 2, con azar).
 - Los costos de `cubo.csv` son de semillas de ajuste: no sirven para concluir qué pieza ayuda.
+
+### Tras la revisión escéptica
+Comprobé los seis puntos con los modelos ya guardados, sin entrenar nada; los seis se confirman.
+- **El examen ve que la perilla está conectada, no que la pieza funcione.** Con pesos al azar en la dinámica acierta 24 de 24 (semillas 0 y 1; la revisión, 23 en la 30). Geometría, pérdida e identidad se leen de funciones armadas con la etiqueta. Para identidad es lo natural, porque vive en el planificador. Cambiando la dinámica por la de la otra pérdida acierta 22 y 17, y los errores son en modos o redondeo.
+- **Un matiz:** con la dinámica entrenada con «modos» al revés, la revisión obtuvo 24 de 24. A mí me da 19 y 20: a veces lo nota, pero no se puede contar con eso.
+- **Pérdida sin redondeo:** en 4 de sus 12 pares cambia también el objetivo, por el sorteo entre casilleros. La huella se toma antes del sorteo y no lo ve.
+- **A simple con «nada»:** el mapa real da las mismas metas en las diez semillas. No cuenta como repetición.
+- **A complejo:** el error a un paso es 0,076 contra 0,035, peor en las diez semillas. No sé la causa.
+- **Capacidad:** el límite es de 32 × 3 = 96 bits y hay 236 estados. Con redondeo, `111110` usa en promedio 1,6 y 1,7 niveles por casilla (semillas 0 y 1), y de 32 casillas, 19 y 15 no cambian nunca.
+
+**Pendiente en el código (no se tocó):**
+1. `examen.py`: medir también lo aprendido, por ejemplo el error a un paso y el peso de cada alternativa, y rechazar un modelo sin entrenar. Corregir su descripción.
+2. `banco.py`: tomar una huella del objetivo después del sorteo, para que `solo_lo_suyo.csv` lo muestre.
+3. `banco.py`, `revisar()`: los mensajes dicen que las otras 40 son imposibles. La rúbrica solo las llama dudosas.
+4. Para C2: decidir si capacidad se estudia con menos casillas o menos niveles, para que el límite se sienta.
 
 ## Para otras ideas
 - **A10, A11, S1, S5 y S9: el acierto a un paso no predice si «igual» funciona.** Con 99,4 % de pasos exactos, la búsqueda bajó al 40 %. Importa si algún error es *sistemático*, porque desde ahí nacen copias del mapa. Conviene medir, desde el código limpio de cada estado y con cada acción, si la predicción es exacta.
-- **B, C y H: una pieza prendida puede no hacer nada, y la pérdida no avisa.** Antes de comparar conviene correr `examen.py`, que mira el comportamiento y no la etiqueta.
+- **B, C y H: una pieza prendida puede no hacer nada, y la pérdida no avisa.** `examen.py` descubrió un caso extremo, pero no basta: no nota una pieza que casi no actúa ni un modelo sin entrenar. Hay que medir además el efecto de la pieza, como el error a un paso con y sin ella.
+- **C2: la perilla de capacidad casi no aprieta** (96 bits para 236 estados). Que no cambie nada no probaría que la pieza no importa.
 - **C2 y C3: los ajustes se eligieron mirando `111111`** y pueden favorecerla. Las piezas 1 y 5 también cambian el codificador.
-- **Todas: comparar banco contra banco.** Con identidad, el banco es 0,115 peor en costo que A complejo original, en las diez semillas.
+- **Todas: comparar banco contra banco.** Con identidad, el banco es 0,115 peor en costo que A complejo original (27 % más), en las diez semillas.
