@@ -1,0 +1,568 @@
+clave,grupo,arxiv,titulo,texto
+abbas2020selective,sueno,2007.02418,Selective Dyna-Style Planning Under Limited Model Capacity,ok
+agliari2019dreamrig,sueno,1812.09077,Dreaming neural networks: rigorous results,ok
+agliari2023unlearn,sueno,2308.01421,"Regularization, early-stopping and dreaming: a Hopfield-like setup to address generalization and overfitting",ok
+alonso2024diamond,sueno,2405.12399,Diffusion for World Modeling: Visual Details Matter in Atari,ok
+atkinson2018pseudo,sueno,1812.02464,Pseudo-Rehearsal: Achieving Deep Reinforcement Learning without Catastrophic Forgetting,ok
+bazhenov2026src,sueno,2606.08447,Not Just After One: Sleep-Inspired Replay Prevents Catastrophic Forgetting After Sequential Tasks,ok
+behrouz2026llmsleep,sueno,2606.03979,Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories,ok
+benedetti2022unlearn,sueno,2201.00032,Supervised perceptron learning vs unsupervised Hebbian unlearning: approaching optimal memory retrieval in Hopfield-like networks,ok
+bornschein2015rws,sueno,1406.2751,Reweighted Wake-Sleep,ok
+buckman2018steve,sueno,1807.01675,Sample-Efficient Reinforcement Learning with Stochastic Ensemble Value Expansion,ok
+capone2022dream,sueno,2205.10044,Towards biologically plausible Dreaming and Planning in recurrent spiking networks,ok
+caselles2018continual,sueno,1810.03880,Continual State Representation Learning for Reinforcement Learning using Generative Replay,ok
+caselles2019strigger,sueno,1902.09434,S-TRIGGER: Continual State Representation Learning via Self-Triggered Generative Replay,ok
+chen2025dreamgym,sueno,2511.03773,Scaling Agent Learning via Experience Synthesis (DreamGym),ok
+clavera2020maac,sueno,2005.08068,Model-Augmented Actor-Critic: Backpropagating through Paths,ok
+cohen2025simulus,sueno,2502.11537,Simulus: Combining Improvements in Sample-Efficient World Model Agents,ok
+daniels2022wakesleep,sueno,2208.05056,Model-Free Generative Replay for Lifelong Reinforcement Learning: Application to Starcraft-2,ok
+deperrois2022dreaming,sueno,2109.04261,Learning cortical representations through perturbed and adversarial dreaming,ok
+ding2026dynaweb,sueno,2601.22149,DynaWeb: Model-Based Reinforcement Learning of Web Agents,ok
+dream2learn2026,sueno,2603.01935,Dream2Learn: Structured Generative Dreaming for Continual Learning,ok
+ellis2021dreamcoder,sueno,2006.08381,"DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning (título del PDF arXiv v1; la versión PLDI 2021 se titula «DreamCoder: Bootstrapping Inductive Program Synthesis with Wake-Sleep Library Learning»)",ok
+ellis2023codeit,sueno,2402.04858,"CodeIt: Self-Improving Language Models with Prioritized Hindsight Replay (Butt, Manczak, Wiggers, Rainone, Zhang, Defferrard, Cohen; el identificador ellis2023codeit del corpus no corresponde al primer autor)",ok
+fachechi2019dream,sueno,1810.12217,Dreaming neural networks: forgetting spurious memories and reinforcing pure ones,ok
+feinberg2018mve,sueno,1803.00101,Model-Based Value Expansion for Efficient Model-Free Reinforcement Learning,ok
+franceschelli2024dream,sueno,2403.07979,Do Agents Dream of Electric Sheep?: Improving Generalization in RL through Generative Learning,ok
+golden2022sleep,sueno,,Sleep prevents catastrophic forgetting in spiking neural networks by forming a joint synaptic weight representation,sin_arxiv
+gonzalez2020sleep,sueno,,Can sleep protect memories from catastrophic forgetting?,sin_arxiv
+guzel2025imagined,sueno,2509.13341,Imagined Autocurricula,ok
+ha2018worldmodels,sueno,1803.10122,World Models,ok
+hafner2020dreamerv1,sueno,1912.01603,Dream to Control: Learning Behaviors by Latent Imagination,ok
+hafner2021dreamerv2,sueno,2010.02193,Mastering Atari with Discrete World Models (DreamerV2),ok
+hafner2025dreamerv3,sueno,2301.04104,Mastering Diverse Domains through World Models (DreamerV3),ok
+hamrick2021planning,sueno,2011.04021,On the role of planning in model-based deep reinforcement learning,ok
+hasselt2019parametric,sueno,1906.05243,When to use parametric models in reinforcement learning?,ok
+hewitt2020mws,sueno,2007.03132,Learning to learn generative programs with Memoised Wake-Sleep,ok
+jafferjee2020hallucinating,sueno,2006.04363,"Mitigating Value Hallucination in Dyna-Style Planning via Multistep Predecessor Models (arXiv v2, antes «Hallucinating Value: A Pitfall of Dyna-style Planning with Imperfect Environment Models»)",ok
+janner2019mbpo,sueno,1906.08253,When to Trust Your Model: Model-Based Policy Optimization,ok
+jayasinghe2026robots,sueno,2606.17493,When Robots Sleep: Offline Skill Consolidation for Shared-Policy Robot Learning,ok
+jones2021plad,sueno,2011.13045,PLAD: Learning to Infer Shape Programs with Pseudo-Labels and Approximate Distributions,ok
+jones2023shapecoder,sueno,2305.05661,ShapeCoder: Discovering Abstractions for Visual Programs from Unstructured Primitives,ok
+kaiser2020simple,sueno,1903.00374,Model Based Reinforcement Learning for Atari (SimPLe),ok
+kemker2018fearnet,sueno,1711.10563,FearNet: Brain-Inspired Model for Incremental Learning,ok
+ketz2019world,sueno,1903.02647,Continual Learning Using World Models for Pseudo-Rehearsal,ok
+kidambi2020morel,sueno,2005.05951,MOReL: Model-Based Offline Reinforcement Learning,ok
+kim2025birstudy,sueno,2509.00047,Teaching AI to Remember: Insights from Brain-Inspired Replay in Continual Learning,ok
+krishnan2019sleep,sueno,1908.02240,Biologically inspired sleep algorithm for artificial neural networks,ok
+krishnan2024unsup,sueno,2410.16154,Unsupervised Replay Strategies for Continual Learning with Limited Data,ok
+kubo2025eqprop,sueno,2508.14081,Toward Lifelong Learning in Equilibrium Propagation: Sleep-like and Awake Rehearsal for Enhanced Stability,ok
+kurutach2018metrpo,sueno,1802.10592,Model-Ensemble Trust-Region Policy Optimization,ok
+lai2020bmpo,sueno,2007.01995,Bidirectional Model-based Policy Optimization,ok
+le2019rws,sueno,1805.10469,Revisiting Reweighted Wake-Sleep for Models with Stochastic Control Flow,ok
+lee2026sleep,sueno,2605.26099,Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference,ok
+lesort2019genmodels,sueno,1812.09111,Generative Models from the perspective of Continual Learning,ok
+li2026dreamersac,sueno,2608.10386,Dreamer-SAC: Off-Policy Learning in Latent World Models for Sample-Efficient Autonomous Driving,ok
+lin2025sleeptime,sueno,2504.13171,Sleep-time Compute: Beyond Inference Scaling at Test-time,ok
+liu2024teach,sueno,,A complementary learning systems model of how sleep moderates retrieval practice effects,sin_arxiv
+llmdream2026,sueno,2611.21648,Can an LLM dream? Testing the overfitted brain hypothesis on an agent with text memory,ok
+lu2023synther,sueno,2303.06614,Synthetic Experience Replay,ok
+lu2026memdream,sueno,2609.34545,Remember Before You're Asked: MemDream for Self-Probing Memory Evolution,ok
+marinari2026dreaming,sueno,2603.09384,Dreaming improves memorization in a Hopfield model with bounded synaptic strength,ok
+meo2025gitstorm,sueno,2410.07836,Masked Generative Priors Improve World Models Sequence Modelling Capabilities (GIT-STORM),ok
+nijjer2026dreamrehearsal,sueno,2607.19749,"The World Model Remembers, the Actor Forgets: Dream Rehearsal for Continual Model-Based RL",ok
+okada2022dreamingv2,sueno,2203.00494,DreamingV2: Reinforcement Learning with Discrete World Models without Reconstruction,ok
+palenicek2022revisitingmve,sueno,2203.14660,Revisiting Model-based Value Expansion,ok
+pan2019hillclimb,sueno,1906.07791,Hill Climbing on Value Estimates for Search-control in Dyna,ok
+pan2020m2ac,sueno,2010.04893,Trust the Model When It Is Confident: Masked Model-based Actor-Critic,ok
+peng2018deepdynaq,sueno,1801.06176,Deep Dyna-Q: Integrating Planning for Task-Completion Dialogue Policy Learning,ok
+ramapuram2019gai,sueno,1904.13255,Generative Adversarial Imagination for Sample Efficient Deep Reinforcement Learning,ok
+robine2023twm,sueno,2303.07109,Transformer-based World Models Are Happy With 100k Interactions,ok
+robinson2022sleep,sueno,2209.05245,"Continual learning benefits from multiple sleep mechanisms: NREM, REM, and Synaptic Downscaling",ok
+schrittwieser2020muzero,sueno,1911.08265,"Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model (MuZero)",ok
+sekar2020plan2explore,sueno,2005.05960,Planning to Explore via Self-Supervised World Models,ok
+seslr2025,sueno,2507.02901,Online Continual Learning via Spiking Neural Networks with Sleep Enhanced Latent Replay,ok
+shin2017dgr,sueno,1705.08690,Continual Learning with Deep Generative Replay,ok
+shinde2026scm,sueno,2604.20943,SCM: Sleep-Consolidated Memory with Algorithmic Forgetting for Large Language Models,ok
+singh2022cls,sueno,,A model of autonomous interactions between hippocampus and neocortex driving sleep-dependent memory consolidation,sin_arxiv
+sleephomeo2026,sueno,2601.08447,Sleep-Based Homeostatic Regularization for Stabilizing Spike-Timing-Dependent Plasticity in Recurrent Spiking Neural Networks,ok
+sorrenti2023wscl,sueno,2401.08623,Wake-Sleep Consolidated Learning,ok
+spens2025offline,sueno,,Modelling the Control of Offline Processing with Reinforcement Learning,sin_arxiv
+sun2019lamol,sueno,1909.03329,LAMOL: LAnguage MOdeling for Lifelong Language Learning,ok
+tadros2022src,sueno,,Sleep-like unsupervised replay reduces catastrophic forgetting in artificial neural networks,sin_arxiv
+thiele2017spikingws,sueno,1703.06290,"A wake-sleep algorithm for recurrent, spiking neural networks",ok
+trappe2026phasor,sueno,2601.04362,Phasor Agents: Oscillatory Graphs with Three-Factor Plasticity and Sleep-Staged Learning,ok
+tziafas2024lrll,sueno,2406.18746,Lifelong Robot Library Learning: Bootstrapping Composable and Generalizable Skills for Embodied Control with Language Models,ok
+vandeven2018rtf,sueno,1809.10635,Generative replay with feedback connections as a general strategy for continual learning,ok
+vandeven2020bir,sueno,,Brain-inspired replay for continual learning with artificial neural networks,sin_arxiv
+wang2020dmve,sueno,2009.09593,Dynamic Horizon Value Estimation for Model-based Reinforcement Learning,ok
+wang2024ad3,sueno,2403.09976,AD3: Implicit Action is the Key for World Models to Distinguish the Diverse Visual Distractors,ok
+weber2017i2a,sueno,1707.06203,Imagination-Augmented Agents for Deep Reinforcement Learning,ok
+wong2026probdream,sueno,2603.04715,Probabilistic Dreaming for World Models,ok
+wu2018memoryreplaygan,sueno,1809.02058,Memory Replay GANs: learning to generate images from new categories without forgetting,ok
+xie2026sleepgate,sueno,2603.14517,Learning to Forget: Sleep-Inspired Memory Consolidation for Resolving Proactive Interference in Large Language Models (SleepGate),ok
+ye2021efficientzero,sueno,2111.00210,Mastering Atari Games with Limited Data (EfficientZero),ok
+ye2026autodreamer,sueno,2605.20616,Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents,ok
+yu2020mopo,sueno,2005.13239,MOPO: Model-based Offline Policy Optimization,ok
+yu2021combo,sueno,2102.08363,COMBO: Conservative Offline Model-Based Policy Optimization,ok
+zahn2026dreaming,sueno,2607.16256,Discovery by Dreaming: Cross-Domain Recombination in Artificial Memory,ok
+zhang2022genGap,sueno,2205.11640,Generalization Gap in Amortized Inference,ok
+zhang2026dreamprover,sueno,2604.26311,DreamProver: Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent,ok
+zhao2024ssr,sueno,2403.01244,Mitigating Catastrophic Forgetting in Large Language Models with Self-Synthesized Rehearsal,ok
+zheng2023ensemble,sueno,2302.01244,Is Model Ensemble Necessary? Model-based RL via a Single Model with Lipschitz Regularized Value Function,ok
+alemi2017vib,general,1612.00410,Deep Variational Information Bottleneck,ok
+assran2023ijepa,general,2301.08243,Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture,ok
+baek2025discretejepa,general,2506.14373,Discrete JEPA: Learning Discrete Token Representations without Reconstruction,ok
+baevski2019effectiveness,general,1911.03912,Effectiveness of Self-Supervised Pre-Training for Speech Recognition,ok
+baevski2020wav2vec2,general,2006.11477,wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations,ok
+boduljak2025vfmf,general,2512.11225,VFMF: World Modeling by Forecasting Vision Foundation Model Features,ok
+bruce2024genie,general,2402.15391,Genie: Generative Interactive Environments,ok
+bu2025laof,general,2511.16407,LAOF: Robust Latent Action Learning with Optical Flow Constraints,ok
+caron2020swav,general,2006.09882,Unsupervised Learning of Visual Features by Contrasting Cluster Assignments (SwAV),ok
+caron2021dino,general,2104.14294,Emerging Properties in Self-Supervised Vision Transformers (DINO),ok
+chen2025softvq,general,2412.10958,SoftVQ-VAE: Efficient 1-Dimensional Continuous Tokenizer,ok
+czech2021mcgs,general,2012.11045,Monte-Carlo Graph Search for AlphaZero,ok
+dhariwal2020jukebox,general,2005.00341,Jukebox: A Generative Model for Music,ok
+energymlip2025,general,2512.01160,From Regression to Classification: Exploring the Benefits of Categorical Representations of Energy in MLIPs,ok
+fan2024fluid,general,2410.13863,Fluid: Scaling Autoregressive Text-to-image Generative Models with Continuous Tokens,ok
+farebrother2024,general,2403.03950,Stop Regressing: Training Value Functions via Classification for Scalable Deep RL,ok
+fifty2025rotation,general,2410.06424,Restructuring Vector Quantization with the Rotation Trick,ok
+fu2018dorn,general,,Deep Ordinal Regression Network for Monocular Depth Estimation,sin_arxiv
+garrido2026,general,2601.05230,Learning Latent Action World Models In The Wild,ok
+ghahremani2018age,general,,End-to-End Deep Neural Network Age Estimation,sin_arxiv
+gilles2021home,general,2105.10968,HOME: Heatmap Output for future Motion Estimation,ok
+girase2021loki,general,,LOKI: Long Term and Key Intentions for Trajectory Prediction,sin_arxiv
+guo2021softthenhard,general,2104.05168,Soft then Hard: Rethinking the Quantization in Neural Image Compression,ok
+hansen2024tdmpc2,general,2310.16828,"TD-MPC2: Scalable, Robust World Models for Continuous Control",ok
+hauri2021,general,2008.07870,Multi-Modal Trajectory Prediction of NBA Players,ok
+imani2018,general,1806.04613,Improving Regression Performance with Distributional Losses,ok
+imani2024histloss,general,2402.13425,Investigating the Histogram Loss in Regression,ok
+li2024mar,general,2406.11838,Autoregressive Image Generation without Vector Quantization,ok
+liang2025clam,general,2505.04999,CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations,ok
+lin2026ifsq,general,2601.17124,iFSQ: Improving FSQ for Image Generation with 1 Line of Code,ok
+lin2026latentactionsupervision,general,2605.04678,From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models,ok
+liu2023etmvsnet,general,,When Epipolar Constraint Meets Non-Local Operators in Multi-View Stereo,sin_arxiv
+lpwm2026,general,2608.22764,LpWM: A Case for Sparse Representations in World Models,ok
+macfarlane2026nli,general,2604.18907,Gradient-Based Program Synthesis with Neurally Interpreted Languages,ok
+makhzani2013ksparse,general,1312.5663,k-Sparse Autoencoders,ok
+mao2022,general,2111.10493,Discrete Representations Strengthen Vision Transformer Robustness,ok
+mentzer2024fsq,general,2309.15505,Finite Scalar Quantization: VQ-VAE Made Simple,ok
+meyer2024,general,2312.01203,Harnessing Discrete Representations for Continual Reinforcement Learning,ok
+nakhaei2026temporal,general,2603.02935,Temporal Consistency Improves Generalization in Contextual Offline Meta Reinforcement Learning,ok
+nikulin2025lapdistractors,general,2502.00379,Latent Action Learning Requires Supervision in the Presence of Distractors,ok
+niu2016ordinalcnn,general,,Ordinal Regression With Multiple Output CNN for Age Estimation,sin_arxiv
+oord2017vqvae,general,1711.00937,Neural Discrete Representation Learning,ok
+orbis2025,general,2507.13162,Orbis: Overcoming Challenges of Long-Horizon Prediction in Driving World Models,ok
+pan2021fta,general,1911.08068,Fuzzy Tiling Activations: A Simple Approach to Learning Sparse Representations Online,ok
+porcher2026flowwm,general,2606.29059,Flow Matching in Feature Space for Stochastic World Modeling,ok
+scannell2025dcwm,general,2503.00653,Discrete Codebook World Models for Continuous Control,ok
+schmidt2024lapo,general,2312.10812,Learning to Act without Actions (LAPO),ok
+smap2026,general,2603.25249,Semantic-Aware Prefix Learning for Token-Efficient Image Generation,ok
+song2025decodingreg,general,2501.19383,Decoding-based Regression,ok
+song2026mopjepa,general,2607.05238,Branch-JEPA: Finite-Support Predictive Distributions for JEPA World Models (el corpus lo llama MoP-JEPA),ok
+startclassifying2026,general,2608.02181,Start Classifying: Categorical Critics for LLM Reinforcement Learning,ok
+supports2026,general,2607.01880,Learning the Supports for Categorical Critic in Reinforcement Learning,ok
+tang2017simhash,general,1611.04717,#Exploration: A Study of Count-Based Exploration for Deep Reinforcement Learning,ok
+tang2021socialcollapse,general,,Exploring Social Posterior Collapse in Variational Autoencoder for Interaction Modeling,sin_arxiv
+wan2023socs,general,,SOCS: Semantically-Aware Object Coordinate Space for Category-Level 6D Object Pose Estimation under Large Shape Variations,sin_arxiv
+wang2018hcrnet,general,,HCR-Net: A Hybrid of Classification and Regression Network for Object Pose Estimation,sin_arxiv
+wang2024comparativestudyspeech,general,2411.08742,A Comparative Study of Discrete Speech Tokens for Semantic-Related Tasks with Large Language Models,ok
+wang2025speechdisc,general,2508.17863,Speech Discrete Tokens or Continuous Features? A Comparative Analysis for Spoken Language Understanding in SpeechLLMs,ok
+wang2026highfreqlatent,general,2605.24931,Learning High-Frequency Continuous Action Chunks in Latent Space,ok
+xing2017diagnosing,general,,Diagnosing deep learning models for high accuracy age estimation from a single image,sin_arxiv
+xu2025gaussianq,general,2512.06609,Training-Free Vector Quantization via Gaussian VAEs,ok
+ye2023misc,general,,Bootstrap Motion Forecasting With Self-Consistent Constraints,sin_arxiv
+yu2022vitvqgan,general,2110.04627,Vector-quantized Image Modeling with Improved VQGAN,ok
+yu2024magvit2,general,2310.05737,Language Model Beats Diffusion: Tokenizer is Key to Visual Generation (MAGVIT-v2),ok
+yu2024multitask,general,2405.16728,Towards Multi-Task Multi-Modal Models: A Video Generative Perspective,ok
+zeghidour2021soundstream,general,2107.03312,SoundStream: An End-to-End Neural Audio Codec,ok
+zeng2021lanercnn,general,2101.06653,LaneRCNN: Distributed Representations for Graph-Centric Motion Forecasting,ok
+zhang2024vfclass,general,2406.06309,Is Value Functions Estimation with Classification Plug-and-play for Offline Reinforcement Learning?,ok
+zhao2021tnt,general,,TNT: Target-driven Trajectory Prediction,sin_arxiv
+zhu2025contrec,general,2504.12007,Diffusion Generative Recommendation with Continuous Tokens (ContRec),ok
+zou2026lossless,general,2610.37662,Can Discrete Tokens Serve as Semantically Lossless Representations of Visual Signals?,ok
+s2_2fae769324b1,ampliacion,,Scalable Distributed Monte-Carlo Tree Search,sin_arxiv
+s2_386c5f525557,ampliacion,,Information Set MCTS for Hearts with Transposition Detection and Data-Driven Reward Estimation,sin_arxiv
+s2_54cb726595cd,ampliacion,,Rethinking Exploration in Reinforcement Learning with Effective Metric-Based Exploration Bonus,sin_arxiv
+s2_60b05c7dfc15,ampliacion,,Evaluation of Convolutionary Neural Networks Modeling of DNA Sequences using Ordinal versus one-hot Encoding Method,sin_arxiv
+s2_ae1be5096615,ampliacion,,Improving AlphaZero Using Monte-Carlo Graph Search,sin_arxiv
+s2_17796493091a,ampliacion,,SemRegex: A Semantics-Based Approach for Generating Regular Expressions from Natural Language Specifications,sin_arxiv
+s2_5063817d3bc0,ampliacion,,Whisper-GPT: A Hybrid Generative LLM For Speech And Music,sin_arxiv
+s2_63e4257d3766,ampliacion,,Drug-drug interaction prediction with Wasserstein Adversarial Autoencoder-based knowledge graph embeddings,sin_arxiv
+s2_8c1cef162d3c,ampliacion,,ECO-3D: Equivariant Contrastive Learning for Pre-training on Perturbed 3D Point Cloud,sin_arxiv
+s2_3e6a1cc5ab85,ampliacion,,Autoregressive Motion Generation with Gaussian Mixture-Guided Latent Sampling,sin_arxiv
+s2_1db72c35bca5,ampliacion,,Learning An End-to-End Structure for Retrieval in Large-Scale Recommendations,sin_arxiv
+s2_2bed04e018f8,ampliacion,,ArchetypeTrader: Reinforcement Learning for Selecting and Refining Learnable Strategic Archetypes in Quantitative Trading,sin_arxiv
+s2_ccba6298127d,ampliacion,,Game-Tree Search over High-Level Game States in RTS Games,sin_arxiv
+2402.12275,ampliacion,2402.12275,"WorldCoder, a Model-Based LLM Agent: Building World Models by Writing Code and Interacting with the Environment",ok
+2209.06356,ampliacion,2209.06356,Using Forwards-Backwards Models to Approximate MDP Homomorphisms,ok
+2605.16725,ampliacion,2605.16725,Baba in Wonderland: Online Self-Supervised Dynamics Discovery for Executable World Models,ok
+2301.08562,ampliacion,2301.08562,Latent Autoregressive Source Separation,ok
+2410.12490,ampliacion,2410.12490,Stabilize the Latent Space for Image Autoregressive Modeling: A Unified Perspective,ok
+2503.02379,ampliacion,2503.02379,Teaching Metric Distance to Discrete Autoregressive Language Models,ok
+2605.28360,ampliacion,2605.28360,Prompt Codebooks: Discrete Compositional Optimization for Language Model Instruction Refinement,ok
+2509.22161,ampliacion,2509.22161,Pushing Toward the Simplex Vertices: A Simple Remedy for Code Collapse in Smoothed Vector Quantization,ok
+2510.02291,ampliacion,2510.02291,Test-Time Anchoring for Discrete Diffusion Posterior Sampling,ok
+2508.11836,ampliacion,2508.11836,Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video,ok
+2509.22220,ampliacion,2509.22220,StableToken: A Noise-Robust Semantic Speech Tokenizer for Resilient SpeechLLMs,ok
+2606.06832,ampliacion,2606.06832,STRIPS-WM: Learning Grounded Propositional STRIPS-style World Models from Images,ok
+2510.04220,ampliacion,2510.04220,MASC: Boosting Autoregressive Image Generation with a Manifold-Aligned Semantic Clustering,ok
+2610.09178,ampliacion,2610.09178,CAP: Codebook-Aligned Prediction for Tokenized Robot Policies,ok
+2505.10562,ampliacion,2505.10562,End-to-End Vision Tokenizer Tuning,ok
+2203.13055,ampliacion,2203.13055,Bailando: 3D Dance Generation by Actor-Critic GPT with Choreographic Memory,ok
+2307.14988,ampliacion,2307.14988,Incrementally-Computable Neural Networks: Efficient Inference for Dynamic Inputs,ok
+2610.08085,ampliacion,2610.08085,DirectSpeech2LLM: A Simple End-to-End Framework to Mitigate Prompt Overfitting in Speech-LLMs,ok
+1611.00712,ampliacion,1611.00712,The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables,ok
+2612.27569,ampliacion,2612.27569,Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals,no_esta
+2310.05718,ampliacion,2310.05718,EdVAE: Mitigating Codebook Collapse with Evidential Discrete Variational Autoencoders,ok
+2409.16211,ampliacion,2409.16211,MaskBit: Embedding-free Image Generation via Bit Tokens,ok
+2512.18368,ampliacion,2512.18368,Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation,ok
+2510.13704,ampliacion,2510.13704,Simplicial Embeddings Improve Sample Efficiency in Actor-Critic Agents,ok
+2508.10719,ampliacion,2508.10719,Exploiting Discriminative Codebook Prior for Autoregressive Image Generation,ok
+2603.13389,ampliacion,2603.13389,Logit-Conditioned Diffusion Decoding for Frozen Discrete-Token VLMs,ok
+2606.32039,ampliacion,2606.32039,GEAR: Guided End-to-End AutoRegression for Image Synthesis,ok
+2411.06070,ampliacion,2411.06070,GFT: Graph Foundation Model with Transferable Tree Vocabulary,ok
+2503.04900,ampliacion,2503.04900,Extracting Symbolic Sequences from Visual Representations via Self-Supervised Learning,ok
+2110.14363,ampliacion,2110.14363,VQ-GNN: A Universal Framework to Scale up Graph Neural Networks using Vector Quantization,ok
+2506.23347,ampliacion,2506.23347,CycleVAR: Repurposing Autoregressive Model for Unsupervised One-Step Image Translation,ok
+2309.15800,ampliacion,2309.15800,"Exploring Speech Recognition, Translation, and Understanding with Discrete Speech Units: A Comparative Study",ok
+2604.23522,ampliacion,2604.23522,Beyond Static Collision Handling: Adaptive Semantic ID Learning for Multimodal Recommendation at Industrial Scale,ok
+2603.00632,ampliacion,2603.00632,Stop Treating Collisions Equally: Qualification-Aware Semantic ID Learning for Recommendation at Industrial Scale,ok
+2605.03413,ampliacion,2605.03413,Learning to Theorize the World from Observation,ok
+2509.22925,ampliacion,2509.22925,Soft-Di[M]O: Improving One-Step Discrete Image Generation with Soft Embeddings,ok
+2212.11296,ampliacion,2212.11296,Towards Neural Variational Monte Carlo That Scales Linearly with System Size,ok
+2607.27357,ampliacion,2607.27357,Shared Semantic Codebook Distillation for Unpaired Cross-Modal Medical Classification,ok
+2506.13355,ampliacion,2506.13355,Dirichlet-Constrained Variational Codebook Learning for Temporally Coherent Video Face Restoration,ok
+2503.07493,ampliacion,2503.07493,V2Flow: Unifying Visual Tokenization and Large Language Model Vocabularies for Autoregressive Image Generation,ok
+2204.00616,ampliacion,2204.00616,Simplicial Embeddings in Self-Supervised Learning and Downstream Classification,ok
+2612.37439,ampliacion,2612.37439,BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering,no_esta
+2501.03469,ampliacion,2501.03469,Information-Maximized Soft Variable Discretization for Self-Supervised Image Representation Learning,ok
+2211.15089,ampliacion,2211.15089,Continuous diffusion for categorical data,ok
+2312.02116,ampliacion,2312.02116,GIVT: Generative Infinite-Vocabulary Transformers,ok
+2506.21022,ampliacion,2506.21022,Instella-T2I: Pushing the Limits of 1D Discrete Latent Space Image Generation,ok
+2112.09133,ampliacion,2112.09133,Masked Feature Prediction for Self-Supervised Visual Pre-Training,ok
+2506.03682,ampliacion,2506.03682,How PARTs assemble into wholes: Learning the relative composition of images,ok
+2609.30647,ampliacion,2609.30647,Conditional Predictive Sufficient Statistics for Visual Representation Learning,ok
+2608.13183,ampliacion,2608.13183,A Controlled Study of Self-Supervised Image and Video Pretraining under Limited Resources,ok
+2603.13227,ampliacion,2603.13227,Representation Learning for Spatiotemporal Physical Systems,ok
+2512.24497,ampliacion,2512.24497,What Drives Success in Physical Planning with Joint-Embedding Predictive World Models?,ok
+2609.22175,ampliacion,2609.22175,Contrastive World Models,ok
+2502.02996,ampliacion,2502.02996,"Building Bridges between Regression, Clustering, and Classification",ok
+1606.04934,ampliacion,1606.04934,Improved Variational Inference with Inverse Autoregressive Flow,ok
+2612.07941,ampliacion,2612.07941,Denoising Predictive Coding: End-to-End Generative World Models,ok
+2106.13871,ampliacion,2106.13871,Transflower,ok
+2605.15618,ampliacion,2605.15618,Latent Video Prediction for World Modeling: An Evaluation Uncovering Intriguing Favorable Evidence,ok
+2612.07087,ampliacion,2612.07087,Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning,ok
+1603.08155,ampliacion,1603.08155,Perceptual Losses for Real-Time Style Transfer and Super-Resolution,ok
+2503.17155,ampliacion,2503.17155,D2C: Unlocking the Potential of Continuous Autoregressive Image Generation with Discrete Tokens,ok
+2310.00311,ampliacion,2310.00311,Efficient Planning with Latent Diffusion,ok
+2606.25610,ampliacion,2606.25610,The Galaxy's Guide to the Tokenizer: A Benchmark for Scientific Foundation Models,ok
+2510.24717,ampliacion,2510.24717,Uniform Discrete Diffusion with Metric Path for Video Generation,ok
+2502.08769,ampliacion,2502.08769,Cluster and Predict Latent Patches for Improved Masked Image Modeling,ok
+2610.30129,ampliacion,2610.30129,Rethinking Video Autoencoders for Interactive World Models,ok
+2502.20388,ampliacion,2502.20388,Beyond Next-Token: Next-X Prediction for Autoregressive Visual Generation,ok
+2511.12181,ampliacion,2511.12181,MixAR: Mixture Autoregressive Image Generation,ok
+2410.10812,ampliacion,2410.10812,HART: Efficient Visual Generation with Hybrid Autoregressive Transformer,ok
+2610.02860,ampliacion,2610.02860,"Counterfactual Action Evaluation, Observation Bottlenecks, and Representation Geometry in Joint-Embedding Predictive World Models",ok
+2410.16048,ampliacion,2410.16048,Speech Synthesis From Continuous Features Using Per-Token Latent Diffusion,ok
+2301.02379,ampliacion,2301.02379,CodeTalker: Speech-Driven 3D Facial Animation with Discrete Motion Prior,ok
+2409.02529,ampliacion,2409.02529,Sample what you cant compress,ok
+2610.22060,ampliacion,2610.22060,FeaTok: Feature-Loss Tokenization for Image Generation,ok
+2411.04406,ampliacion,2411.04406,Image Understanding Makes for A Good Tokenizer for Image Generation,ok
+2505.22772,ampliacion,2505.22772,Calibrated Value-Aware Model Learning with Probabilistic Environment Models,ok
+2509.06926,ampliacion,2509.06926,Continuous Audio Language Models,ok
+2602.04805,ampliacion,2602.04805,SkinTokens: A Learned Compact Representation for Unified Autoregressive Rigging,ok
+2407.15835,ampliacion,2407.15835,dMel: Speech Tokenization made Simple,ok
+2110.14565,ampliacion,2110.14565,DreamerPro: Reconstruction-Free Model-Based Reinforcement Learning with Prototypical Representations,ok
+2502.03444,ampliacion,2502.03444,Masked Autoencoders Are Effective Tokenizers for Diffusion Models,ok
+2406.05551,ampliacion,2406.05551,Autoregressive Diffusion Transformer for Text-to-Speech Synthesis,ok
+2503.15617,ampliacion,2503.15617,CAM-Seg: A Continuous-valued Embedding Approach for Semantic Image Generation,ok
+2611.24781,ampliacion,2611.24781,Reconstruction vs. Prediction Pre-Training of Discrete Video Representations for Continuous Control,ok
+2412.11449,ampliacion,2412.11449,Whisper-GPT -- Continuous Discrete Hybrid Representation Language Models For Speech And Music,ok
+2503.07197,ampliacion,2503.07197,Effective and Efficient Masked Image Generation Models,ok
+2503.16430,ampliacion,2503.16430,Bridging Continuous and Discrete Tokens for Autoregressive Visual Generation,ok
+2405.00420,ampliacion,2405.00420,Self-supervised Pre-training of Text Recognizers,ok
+2606.09605,ampliacion,2606.09605,Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction,ok
+2212.09058,ampliacion,2212.09058,BEATs: Audio Pre-Training with Acoustic Tokenizers,ok
+2604.04913,ampliacion,2604.04913,A Frame is Worth One Token: Efficient Generative World Modeling with Delta Tokens,ok
+2603.03276,ampliacion,2603.03276,Beyond Language Modeling: An Exploration of Multimodal Pretraining,ok
+2508.13922,ampliacion,2508.13922,Categorical Policies: Multimodal Policy Learning and Exploration in Continuous Control,ok
+2612.29152,ampliacion,2612.29152,AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction,no_esta
+2401.01885,ampliacion,2401.01885,From Audio to Photoreal Embodiment: Synthesizing Humans in Conversations,ok
+2603.15150,ampliacion,2603.15150,SNCE: Geometry-Aware Supervision for Scalable Discrete Image Generation,ok
+2605.19354,ampliacion,2605.19354,Next-Acceleration-Scale Prediction for Autoregressive MRI Reconstruction,ok
+2602.18532,ampliacion,2602.18532,VLANeXt Family: A Systematic Study of VLA Models from Core Recipes to Emerging Paradigms,ok
+2410.16257,ampliacion,2410.16257,Elucidating the design space of language models for image generation,ok
+2503.14259,ampliacion,2503.14259,Quantization-Free Autoregressive Action Transformer,ok
+2507.00472,ampliacion,2507.00472,ARIG: Autoregressive Interactive Head Generation for Real-Time Conversations,ok
+2505.07812,ampliacion,2505.07812,Continuous Visual Autoregressive Generation via Score Maximization,ok
+2407.15447,ampliacion,2407.15447,SIGMA: Sinkhorn-Guided Masked Video Modeling,ok
+2608.19613,ampliacion,2608.19613,What Matters for Latent Actions in Robot Learning,ok
+2510.12995,ampliacion,2510.12995,Continuous-Token Diffusion for Speaker-Referenced TTS in Multimodal LLMs,ok
+2510.01478,ampliacion,2510.01478,Purrception: Variational Flow Matching for Vector-Quantized Image Generation,ok
+2405.13218,ampliacion,2405.13218,"Computational Tradeoffs in Image Synthesis: Diffusion, Masked-Token, and Next-Token Prediction",ok
+2602.09764,ampliacion,2602.09764,Self-Supervised Learning as Discrete Communication,ok
+2510.00351,ampliacion,2510.00351,Flow Autoencoders are Effective Protein Tokenizers,ok
+2310.03004,ampliacion,2310.03004,Soft Convex Quantization: Revisiting Vector Quantization with Convex Optimization,ok
+2302.07950,ampliacion,2302.07950,Self-organising Neural Discrete Representation Learning à la Kohonen,ok
+2507.13032,ampliacion,2507.13032,Resurrect Mask AutoRegressive Modeling for Efficient and Scalable Image Generation,ok
+2610.33540,ampliacion,2610.33540,Patch-Derived or Register Tokens? Comparing Variable-Length Image Tokenizers,ok
+2405.08417,ampliacion,2405.08417,Neural Speech Coding for Real-Time Communications Using Constant Bitrate Scalar Quantization,ok
+2505.13439,ampliacion,2505.13439,VTBench: Evaluating Visual Tokenizers for Autoregressive Image Generation,ok
+2305.18108,ampliacion,2305.18108,Exploration of Efficient End-to-End ASR using Discretized Input from Self-Supervised Learning,ok
+2502.06490,ampliacion,2502.06490,Recent Advances in Discrete Speech Tokens: A Review,ok
+2608.07713,ampliacion,2608.07713,Tokenizer Generator Coupling in Medical Image Generation,ok
+2607.23366,ampliacion,2607.23366,Codebook Capacity Governs Perceptual Quality Across Resolutions in Hierarchical Discrete Video Compression,ok
+2403.13015,ampliacion,2403.13015,HyperVQ: MLR-based Vector Quantization in Hyperbolic Space,ok
+2307.14151,ampliacion,2307.14151,Learning Disentangled Discrete Representations,ok
+2510.23118,ampliacion,2510.23118,Quantizing Space and Time: Fusing Time Series and Images for Earth Observation,ok
+2309.00169,ampliacion,2309.00169,RepCodec: A Speech Representation Codec for Speech Tokenization,ok
+2609.29048,ampliacion,2609.29048,Where Hallucinations Live: A Cross-Architecture Circuit in VQ-Tokenized Vision-Language Models,ok
+2504.04721,ampliacion,2504.04721,Bridging the Gap Between Continuous and Informative Discrete Representations by Random Product Quantization,ok
+2610.08526,ampliacion,2610.08526,WareFly-VLA: A Vision-Language-Action Framework for UAV Navigation and Human Tracking in Smart Warehouses,ok
+2611.04764,ampliacion,2611.04764,Pixel-space video generation with U-JiT,ok
+2312.10628,ampliacion,2312.10628,T2M-HiFiGPT: Generating High Quality Human Motion from Textual Descriptions with Residual Discrete Representations,ok
+2303.06424,ampliacion,2303.06424,Regularized Vector Quantization for Tokenized Image Synthesis,ok
+2407.15843,ampliacion,2407.15843,CarFormer: Self-Driving with Learned Object-Centric Representations,ok
+2507.22224,ampliacion,2507.22224,Generative Recommendation with Semantic IDs: A Practitioner's Handbook,ok
+2402.01203,ampliacion,2402.01203,Neural Language of Thought Models,ok
+2508.09857,ampliacion,2508.09857,OneVAE: Joint Discrete and Continuous Optimization Helps Discrete Video VAE Train Better,ok
+2609.09143,ampliacion,2609.09143,Studying Image Tokenizers as Visual Languages in Unified Multimodal Models,ok
+2503.22275,ampliacion,2503.22275,Make Some Noise: Towards LLM audio reasoning and generation using sound tokens,ok
+2503.22145,ampliacion,2503.22145,Tokenization of Gaze Data,ok
+2507.12825,ampliacion,2507.12825,Autoregressive Speech Enhancement via Acoustic Tokens,ok
+2505.18142,ampliacion,2505.18142,TokBench: Evaluating Your Visual Tokenizer before Visual Generation,ok
+2512.01537,ampliacion,2512.01537,Two-Dimensional Quantization for Geometry-Aware Audio Coding,ok
+2606.09725,ampliacion,2606.09725,Disentanglement with Holographic Reduced Representations,ok
+2602.18904,ampliacion,2602.18904,PCA-VAE: Differentiable Subspace Quantization without Codebook Collapse,ok
+2409.14851,ampliacion,2409.14851,Disentanglement with Factor Quantized Variational Autoencoders,ok
+2611.09598,ampliacion,2611.09598,Transformer-FSQ: Discrete Latents for Extreme KV-Cache Compression,ok
+2509.19252,ampliacion,2509.19252,Adversarially-Refined VQ-GAN with Dense Motion Tokenization for Spatio-Temporal Heatmaps,ok
+2608.03127,ampliacion,2608.03127,DigitCode: Symbolic Tokenization of Hand Motion by Anatomical Units,ok
+2602.16086,ampliacion,2602.16086,LGQ: Learnable Geometric Quantization for Image Tokenization,ok
+2601.19786,ampliacion,2601.19786,Rethinking Discrete Speech Representation Tokens for Accent Generation,ok
+2503.01206,ampliacion,2503.01206,Action Tokenizer Matters in In-Context Imitation Learning,ok
+2312.03406,ampliacion,2312.03406,Does Vector Quantization Fail in Spatio-Temporal Forecasting? Exploring a Differentiable Sparse Soft-Vector Quantization Approach,ok
+2611.17905,ampliacion,2611.17905,Cracks in Embeddings: Robustness and Stability of JEPA-Based Chest X-Ray Representations,ok
+2205.15894,ampliacion,2205.15894,VQ-AR: Vector Quantized Autoregressive Probabilistic Time Series Forecasting,ok
+2608.21012,ampliacion,2608.21012,From a Static Multi-Level Small Semantic Codebook to a Dynamic Single-Level Large Semantic Codebook for Generative Recommendation,ok
+2512.03301,ampliacion,2512.03301,Comparing Unsupervised and Supervised Semantic Speech Tokens: A Case Study of Child ASR,ok
+2402.01571,ampliacion,2402.01571,Spiking Music: Audio Compression with Event Based Auto-encoders,ok
+2601.22244,ampliacion,2601.22244,Is Hierarchical Quantization Essential for Optimal Reconstruction?,ok
+2412.16326,ampliacion,2412.16326,When Worse is Better: Navigating the compression-generation tradeoff in visual tokenization,ok
+2509.09550,ampliacion,2509.09550,Finite Scalar Quantization Enables Redundant and Transmission-Robust Neural Audio Compression at Low Bit-rates,ok
+2504.14113,ampliacion,2504.14113,Lightweight Road Environment Segmentation using Vector Quantization,ok
+2505.17006,ampliacion,2505.17006,CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning,ok
+2508.15860,ampliacion,2508.15860,Robust Residual Finite Scalar Quantization for Neural Compression,ok
+2410.24177,ampliacion,2410.24177,DC-Spin: A Speaker-invariant Speech Tokenizer for Spoken Language Models,ok
+2611.32168,ampliacion,2611.32168,Benchmarking Protein Structure Tokenizers as Generation Targets for Language Models,ok
+2510.03191,ampliacion,2510.03191,Product-Quantised Image Representation for High-Quality Image Synthesis,ok
+2602.09024,ampliacion,2602.09024,Autoregressive Image Generation with Masked Bit Modeling,ok
+2306.06546,ampliacion,2306.06546,High-Fidelity Audio Compression with Improved RVQGAN,ok
+2609.24691,ampliacion,2609.24691,What Makes a Good Medical Image Tokenizer? Rethinking Reconstruction and Generation in Medical Image Tokenization,ok
+2609.02107,ampliacion,2609.02107,"A Unified Rate-Distortion Perspective on Vector, Product, and Scalar Quantization",ok
+2512.14697,ampliacion,2512.14697,Spherical Leech Quantization for Visual Tokenization and Generation,ok
+2407.04939,ampliacion,2407.04939,Balance of Number of Embedding and their Dimensions in Vector Quantization,ok
+2305.18601,ampliacion,2305.18601,BRICS: Bi-level feature Representation of Image CollectionS,ok
+2409.11184,ampliacion,2409.11184,LASERS: LAtent Space Encoding for Representations with Sparsity for Generative Modeling,ok
+2605.17085,ampliacion,2605.17085,Taming Audio VAEs via Target-KL Regularization,ok
+2411.10175,ampliacion,2411.10175,The Surprising Ineffectiveness of Pre-Trained Visual Representations for Model-Based Reinforcement Learning,ok
+2410.06438,ampliacion,2410.06438,Leroy: Library Learning for Imperative Programming Languages,ok
+1507.02988,ampliacion,1507.02988,"Programmatic and direct manipulation, together at last",ok
+2107.14745,ampliacion,2107.14745,Co-Optimization of Design and Fabrication Plans for Carpentry: Supplemental Material,ok
+1706.08090,ampliacion,1706.08090,Count-Based Exploration in Feature Space for Reinforcement Learning,ok
+2001.00119,ampliacion,2001.00119,Long-Term Visitation Value for Deep Exploration in Sparse Reward Reinforcement Learning,ok
+2405.06906,ampliacion,2405.06906,Finding structure in logographic writing with library learning,ok
+2006.10720,ampliacion,2006.10720,IReEn: Reverse-Engineering of Black-Box Functions via Iterative Neural Program Synthesis,ok
+2404.03172,ampliacion,2404.03172,SEPE-SQED: Symbolic Quick Error Detection by Semantically Equivalent Program Execution,ok
+2509.09675,ampliacion,2509.09675,CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models,ok
+2511.20297,ampliacion,2511.20297,Improving Language Agents through BREW,ok
+2611.27570,ampliacion,2611.27570,WEIR: Watershed Exploration and Drift-Aware Prefix Shrinkage for Multi-Turn Agent Reinforcement Learning,ok
+2605.09985,ampliacion,2605.09985,Prospective Compression in Human Abstraction Learning,ok
+2603.23244,ampliacion,2603.23244,Online library learning in human visual puzzle solving,ok
+1703.01260,ampliacion,1703.01260,EX2: Exploration with Exemplar Models for Deep Reinforcement Learning,ok
+1811.07531,ampliacion,1811.07531,Feature selection as Monte-Carlo Search in Growing Single Rooted Directed Acyclic Graph by Best Leaf Identification,ok
+2603.06849,ampliacion,2603.06849,Twitch: Learning Abstractions for Equational Theorem Proving,ok
+1804.04152,ampliacion,1804.04152,Learning Abstractions for Program Synthesis,ok
+2312.05531,ampliacion,2312.05531,KEN: Kernel Extensions using Natural Language,ok
+2510.16614,ampliacion,2510.16614,Count Counts: Motivating Exploration in LLM Reasoning with Count-based Intrinsic Rewards,ok
+2405.15143,ampliacion,2405.15143,Intelligent Go-Explore: Standing on the Shoulders of Giant Foundation Models,ok
+1606.01868,ampliacion,1606.01868,Unifying Count-Based Exploration and Intrinsic Motivation,ok
+1710.02210,ampliacion,1710.02210,Exploration in Feature Space for Reinforcement Learning,ok
+2206.06164,ampliacion,2206.06164,Metric Program Synthesis,ok
+2610.39508,ampliacion,2610.39508,Compile Away Uncertainty: Self-Evolving Agent Skills via Programmatic Compilation,ok
+2107.12265,ampliacion,2107.12265,Co-Optimization of Design and Fabrication Plans for Carpentry,ok
+2012.08621,ampliacion,2012.08621,BeBold: Exploration Beyond the Boundary of Explored Regions,ok
+1807.11622,ampliacion,1807.11622,Count-Based Exploration with the Successor Representation,ok
+2205.15126,ampliacion,2205.15126,Elastic Monte Carlo Tree Search with State Abstraction for Strategy Game Playing,ok
+1811.01483,ampliacion,1811.01483,Contingency-Aware Exploration in Reinforcement Learning,ok
+2508.10491,ampliacion,2508.10491,Contrastive ECOC: Learning Output Codes for Adversarial Defense,ok
+2606.26344,ampliacion,2606.26344,Axon: A Synthesizing Superoptimizer for Tensor Programs,ok
+2501.12735,ampliacion,2501.12735,Online Preference Alignment for Language Models via Count-based Exploration,ok
+2603.18477,ampliacion,2603.18477,Leveraging Large Language Models for Generalizing Peephole Optimizations,ok
+2611.11057,ampliacion,2611.11057,Symbolic Synthesis with Token-Level LLM Guidance,ok
+2010.14794,ampliacion,2010.14794,Seen and Unseen Emotional Style Transfer for Voice Conversion with A New Emotional Speech Dataset,ok
+2602.00929,ampliacion,2602.00929,Learning Abstractions for Hierarchical Planning in Program-Synthesis Agents,ok
+2607.09971,ampliacion,2607.09971,TopoExplore: Homology as an Exploration Signal,ok
+2303.09032,ampliacion,2303.09032,Conditionally Optimistic Exploration for Cooperative Deep Multi-Agent Reinforcement Learning,ok
+2306.03186,ampliacion,2306.03186,Flipping Coins to Estimate Pseudocounts for Exploration in Reinforcement Learning,ok
+1801.09802,ampliacion,1801.09802,Automatically Leveraging MapReduce Frameworks for Data-Intensive Applications,ok
+2405.11535,ampliacion,2405.11535,Proving Functional Program Equivalence via Directed Lemma Synthesis,ok
+2603.10971,ampliacion,2603.10971,ContactExplorer: Contact Coverage-Guided Exploration for General-Purpose Dexterous Manipulation,ok
+2208.14928,ampliacion,2208.14928,Cell-Free Latent Go-Explore,ok
+1703.01310,ampliacion,1703.01310,Count-Based Exploration with Neural Density Models,ok
+2403.13761,ampliacion,2403.13761,HierCode: A Lightweight Hierarchical Codebook for Zero-shot Chinese Text Recognition,ok
+2605.16437,ampliacion,2605.16437,One-Hot Coding-Based URA With RFFI-Enabled Message Authentication,ok
+2310.06513,ampliacion,2310.06513,Accelerating Monte Carlo Tree Search with Probability Tree State Abstraction,ok
+2301.11490,ampliacion,2301.11490,Neural Episodic Control with State Abstraction,ok
+1711.09576,ampliacion,1711.09576,Extracting Automata from Recurrent Neural Networks Using Queries and Counterexamples,ok
+1707.00524,ampliacion,1707.00524,Hashing Over Predicted Future Frames for Informed Exploration of Deep Reinforcement Learning,ok
+2611.18485,ampliacion,2611.18485,Interactive Program Induction with Language Model Priors,ok
+2301.05635,ampliacion,2301.05635,Time-Myopic Go-Explore: Learning A State Representation for the Go-Explore Paradigm,ok
+2310.10143,ampliacion,2310.10143,An Empirical Study of Self-Supervised Learning with Wasserstein Distance,ok
+2505.24595,ampliacion,2505.24595,BinConv: A Neural Architecture for Ordinal Encoding in Time-Series Forecasting,ok
+1711.03067,ampliacion,1711.03067,Learning K-way D-dimensional Discrete Code For Compact Embedding Representations,ok
+2201.12451,ampliacion,2201.12451,Extracting Finite Automata from RNNs Using State Merging,ok
+2004.09764,ampliacion,2004.09764,Discrete Variational Attention Models for Language Generation,ok
+2604.22979,ampliacion,2604.22979,Towards Causally Interpretable Wi-Fi CSI-Based Human Activity Recognition with Discrete Latent Compression and LTL Rule Extraction,ok
+1705.00154,ampliacion,1705.00154,Classical Planning in Deep Latent Space: Bridging the Subsymbolic-Symbolic Boundary,ok
+2205.04104,ampliacion,2205.04104,ReCAB-VAE: Gumbel-Softmax Variational Inference Based on Analytic Divergence,ok
+1806.09464,ampliacion,1806.09464,Learning K-way D-dimensional Discrete Codes for Compact Embedding Representations,ok
+2107.00110,ampliacion,2107.00110,Classical Planning in Deep Latent Space,ok
+2606.05361,ampliacion,2606.05361,TabSODA: Tabular Diffusion based Imputation with Skip Pattern Detection and Ordinal Awareness,ok
+2308.08577,ampliacion,2308.08577,AffectEcho: Speaker Independent and Language-Agnostic Emotion and Affect Transfer for Speech Synthesis,ok
+2108.02658,ampliacion,2108.02658,Sparse Communication via Mixed Distributions,ok
+2606.11656,ampliacion,2606.11656,MoGeFlow: Flowing Through Motion Codebook Geometry for Text-to-Motion Generation,ok
+1911.10036,ampliacion,1911.10036,Low-variance Black-box Gradient Estimates for the Plackett-Luce Distribution,ok
+2203.11024,ampliacion,2203.11024,Multi-view dreaming: multi-view world model with contrastive learning,ok
+2612.40566,ampliacion,2612.40566,Generalizable Generative Recommendation with Relationship-Aware Code Indices,no_esta
+2106.08056,ampliacion,2106.08056,Coupled Gradient Estimators for Discrete Latent Variables,ok
+2006.15568,ampliacion,2006.15568,Mixture of Discrete Normalizing Flows for Variational Inference,ok
+2410.14710,ampliacion,2410.14710,G2D2: Gradient-Guided Discrete Diffusion for Inverse Problem Solving,ok
+1909.08994,ampliacion,1909.08994,Scalable Deep Unsupervised Clustering with Concrete GMVAEs,ok
+2311.12569,ampliacion,2311.12569,Differentiable Sampling of Categorical Distributions Using the CatLog-Derivative Trick,ok
+2510.01940,ampliacion,2510.01940,Clustering of acoustic environments with variational autoencoders,ok
+2502.04296,ampliacion,2502.04296,Learning Real-World Action-Video Dynamics with Heterogeneous Masked Autoregression,ok
+2509.24716,ampliacion,2509.24716,Discrete Variational Autoencoding via Policy Search,ok
+2212.05178,ampliacion,2212.05178,State-Regularized Recurrent Neural Networks to Extract Automata and Explain Predictions,ok
+2010.08713,ampliacion,2010.08713,CQ-VAE: Coordinate Quantized VAE for Uncertainty Estimation with Application to Disk Shape Analysis from Lumbar Spine MRI Images,ok
+2610.33340,ampliacion,2610.33340,Compression of Vision Foundation Models for Retinal OCT via Growing-Neural-Gas Codebooks and Graph-Guided Masked Image Modeling,ok
+2611.18761,ampliacion,2611.18761,"Frame First, Decode Once: Object-Centric Coordinates and Single-Pass Decoding for System-1 World Models",ok
+2511.13988,ampliacion,2511.13988,B2F: End-to-End Body-to-Face Motion Generation with Style Reference,ok
+1904.03651,ampliacion,1904.03651,SEQˆ3: Differentiable Sequence-to-Sequence-to-Sequence Autoencoder for Unsupervised Abstractive Sentence Compression,ok
+2208.05482,ampliacion,2208.05482,Modeling Diverse Chemical Reactions for Single-step Retrosynthesis via Discrete Latent Variables,ok
+2609.15865,ampliacion,2609.15865,CoFi-CLM: A Coarse-to-Fine Channel Language Model for Finite-Bit CSI Feedback,ok
+2006.10680,ampliacion,2006.10680,DisARM: An Antithetic Gradient Estimator for Binary Latent Variables,ok
+2605.11881,ampliacion,2605.11881,Learning Subspace-Preserving Sparse Attention Graphs from Heterogeneous Multiview Data,ok
+1905.03658,ampliacion,1905.03658,Improving Discrete Latent Representations With Differentiable Approximation Bridges,ok
+1703.07370,ampliacion,1703.07370,"REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models",ok
+2010.04838,ampliacion,2010.04838,Rao-Blackwellizing the Straight-Through Gumbel-Softmax Gradient Estimator,ok
+2411.17676,ampliacion,2411.17676,Instance-Aware Graph Prompt Learning,ok
+1901.08817,ampliacion,1901.08817,State-Regularized Recurrent Neural Networks,ok
+2612.29959,ampliacion,2612.29959,CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting,no_esta
+2509.08401,ampliacion,2509.08401,Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models,ok
+2004.05462,ampliacion,2004.05462,Depthwise Discrete Representation Learning,ok
+2308.05242,ampliacion,2308.05242,Vector quantization loss analysis in VQGANs: a single-GPU ablation study for image-to-image synthesis,ok
+1905.11449,ampliacion,1905.11449,VQVAE Unsupervised Unit Discovery and Multi-scale Code2Spec Inverter for Zerospeech Challenge 2019,ok
+1802.04920,ampliacion,1802.04920,DVAE++: Discrete Variational Autoencoders with Overlapping Transformations,ok
+2509.10468,ampliacion,2509.10468,Learning Decomposed Contextual Token Representations from Pretrained and Collaborative Signals for Generative Recommendation,ok
+1903.11277,ampliacion,1903.11277,Towards Stable Symbol Grounding with Zero-Suppressed State AutoEncoder,ok
+2304.00935,ampliacion,2304.00935,Learning Sparsity of Representations with Discrete Latent Variables,ok
+2611.25378,ampliacion,2611.25378,WiFo-D: Wireless Foundation Model Based on Discrete Representations,ok
+2506.07350,ampliacion,2506.07350,FastMap: Real-Time Semantic Map Completion via Bitwise Masked Modeling,ok
+2402.16868,ampliacion,2402.16868,Codebook-Enabled Generative End-to-End Semantic Communication Powered by Transformer,ok
+1902.08093,ampliacion,1902.08093,Unsupervised Grounding of Plannable First-Order Logic Representation from Images,ok
+1210.4889,direccion_a,1210.4889,Learning STRIPS Operators from Noisy and Incomplete Observations,ok
+1810.07096,direccion_a,1810.07096,Incremental learning abstract discrete planning domains and mappings to continuous perceptions,ok
+1903.05937,direccion_a,1903.05937,Incremental Learning of Discrete Planning Domains from Continuous Perceptions,ok
+1907.08352,direccion_a,1907.08352,Representation Learning for Classical Planning from Partially Observed Traces,ok
+1910.02227,direccion_a,1910.02227,Making sense of sensory input,ok
+2004.12850,direccion_a,2004.12850,Learning Neural-Symbolic Descriptive Planning Models via Cube-Space Priors: The Voyage Home (to STRIPS),ok
+2008.11649,direccion_a,2008.11649,Discrete Word Embedding for Logical Natural Language Understanding,ok
+2102.07456,direccion_a,2102.07456,Neuro-algorithmic Policies enable Fast Combinatorial Generalization,ok
+2106.04615,direccion_a,2106.04615,Vector Quantized Models for Planning,ok
+2109.06737,direccion_a,2109.06737,Comparing Reconstruction- and Contrastive-based Models for Visual Task Planning,ok
+2204.08327,direccion_a,2204.08327,Automatic encoding and repair of reactive high-level tasks with learned abstract representations,ok
+2206.10680,direccion_a,2206.10680,Learning Neuro-Symbolic Skills for Bilevel Planning,ok
+2208.07737,direccion_a,2208.07737,Learning Efficient Abstract Planning Models that Choose What to Predict,ok
+2306.11434,direccion_a,2306.11434,Plausibility-Based Heuristics for Latent Space Classical Planning,ok
+2401.01123,direccion_a,2401.01123,Symbolic Manipulation Planning With Discovered Object and Relational Predicates,ok
+2409.11756,direccion_a,2409.11756,Synthesizing Evolving Symbolic Representations for Autonomous Systems,ok
+2502.08697,direccion_a,2502.08697,Bilevel Learning for Bilevel Planning,ok
+2505.08444,direccion_a,2505.08444,Extracting Visual Plans from Unlabeled Videos via Symbolic Guidance,ok
+2509.14460,direccion_a,2509.14460,Learning Discrete Abstractions for Visual Rearrangement Tasks Using Vision-Guided Graph Coloring,ok
+2603.08599,direccion_a,2603.08599,Bilevel Planning With Learned Symbolic Abstractions From Interaction Data,ok
+2604.19043,direccion_a,2604.19043,Learning Lifted Action Models from Unsupervised Visual Traces,ok
+2611.22470,direccion_a,2611.22470,Escaping Latent Traps by Remembering: Training-Free Episodic Kernel Repulsion for World-Model Planning,ok
+2612.12812,direccion_a,2612.12812,Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization,ok
+s2_2a84e524a859,direccion_a,,Learning Games from Videos Guided by Descriptive Complexity,sin_arxiv
+s2_48e43bb9d484,direccion_a,,Learning First-Order Symbolic Planning Representations from Plain Graphs,sin_arxiv
+s2_9dbfe1598131,direccion_a,,On-line Learning of Planning Domains from Sensor Data in PAL: Scaling up to Large State Spaces,sin_arxiv
+s2_e85576244eb0,direccion_a,,Neuro-Symbolic Learning of Lifted Action Models from Visual Traces,sin_arxiv
+1607.07489,direccion_a,1607.07489,Automatic Construction of Statechart-Based Anomaly Detection Models for Multi-Threaded Industrial Control Systems,ok
+1811.10097,direccion_a,1811.10097,Planning in Dynamic Environments with Conditional Autoregressive Models,ok
+1908.09800,direccion_a,1908.09800,Learning Action Models from Disordered and Noisy Plan Traces,ok
+1912.05492,direccion_a,1912.05492,Neural-Symbolic Descriptive Action Model from Images: The Search for STRIPS,ok
+2005.05712,direccion_a,2005.05712,Goal Recognition over Imperfect Domain Models,ok
+2011.12491,direccion_a,2011.12491,World Model as a Graph: Learning Latent Landmarks for Planning,ok
+2103.00589,direccion_a,2103.00589,Learning Symbolic Operators for Task and Motion Planning,ok
+2110.06149,direccion_a,2110.06149,Planning from Pixels in Environments with Combinatorially Hard Search Spaces,ok
+2204.11902,direccion_a,2204.11902,Learning First-Order Symbolic Planning Representations That Are Grounded,ok
+2207.05018,direccion_a,2207.05018,Learning Temporally Extended Skills in Continuous Domains as Symbolic Actions for Planning,ok
+2209.15457,direccion_a,2209.15457,Scheduling for Urban Air Mobility using Safe Learning,ok
+2306.17204,direccion_a,2306.17204,Learning Environment Models with Continuous Stochastic Dynamics,ok
+2402.11871,direccion_a,2402.11871,From Real World to Logic and Back: Learning Generalizable Relational Concepts For Long Horizon Robot Planning,ok
+2410.23156,direccion_a,2410.23156,VisualPredicator: Learning Abstract World Models with Neuro-Symbolic Predicates for Robot Planning,ok
+2502.13006,direccion_a,2502.13006,"Integrating Reinforcement Learning, Action Model Learning, and Numeric Planning for Tackling Complex Tasks",ok
+2511.18203,direccion_a,2511.18203,SkillWrapper: Generative Predicate Invention for Task-level Robot Planning,ok
+2603.25903,direccion_a,2603.25903,Emergent Neural Automaton Policies: Learning Symbolic Structure from Visuomotor Trajectories,ok
+2605.13282,direccion_a,2605.13282,Differentiable Learning of Lifted Action Schemas for Classical Planning,ok
+2607.00031,direccion_a,2607.00031,Joint Discovery of Object and Action Symbols through Effect Prediction for Robotic Manipulation Planning,ok
+2612.06076,direccion_a,2612.06076,Exploration through Splicing,ok
+s2_0367b1f4541e,direccion_a,,Learning Discrete World Models for Heuristic Search,sin_arxiv
+s2_323a88d4def2,direccion_a,,Width-Based Planning and Active Learning for Atari,sin_arxiv
+s2_53a84773cff7,direccion_a,,Constructing Symbolic Representations for High-Level Planning,sin_arxiv
+s2_cdf50f42fb4c,direccion_a,,Domain Model Acquisition in the Presence of Static Relations in the LOP System,sin_arxiv
+s2_f1ccfb2b0fe4,direccion_a,,Learning Operators with Ignore Effects for Bilevel Planning in Continuous Domains,sin_arxiv
+1905.04411,direccion_a,1905.04411,Learning Robotic Manipulation through Visual Planning and Acting,ok
+1909.05546,direccion_a,1909.05546,Learning First-Order Symbolic Representations for Planning from the Structure of the State Space,ok
+2001.11457,direccion_a,2001.11457,STRIPS Action Discovery,ok
+2007.00717,direccion_a,2007.00717,Adaptive Discretization for Model-Based Reinforcement Learning,ok
+2012.07464,direccion_a,2012.07464,Online Action Recognition,ok
+2103.02554,direccion_a,2103.02554,Enabling Visual Action Planning for Object Manipulation Through Latent Space Roadmap,ok
+2108.09586,direccion_a,2108.09586,Learning Causal Models of Autonomous Agents using Interventions,ok
+2203.02583,direccion_a,2203.02583,Online Learning of Reusable Abstract Models for Object Goal Navigation,ok
+2206.03027,direccion_a,2206.03027,Learning Symbolic Operators: A Neurosymbolic Solution for Autonomous Disassembly of Electric Vehicle Battery,ok
+2207.05259,direccion_a,2207.05259,Language-Based Causal Representation Learning,ok
+2210.01426,direccion_a,2210.01426,Continuous Monte Carlo Graph Search,ok
+2308.04867,direccion_a,2308.04867,Learning Type-Generalized Actions for Symbolic Planning,ok
+2404.09631,direccion_a,2404.09631,Action Model Learning with Guarantees,ok
+2411.14995,direccion_a,2411.14995,"Learning Lifted STRIPS Models from Action Traces Alone: A Simple, General, and Scalable Solution",ok
+2502.21186,direccion_a,2502.21186,Scalable Decision-Making in Stochastic Environments through Learned Temporal Abstraction,ok
+2508.21449,direccion_a,2508.21449,Learning Lifted Action Models From Traces of Incomplete Actions and States,ok
+2602.02283,direccion_a,2602.02283,Choice-Model-Assisted Q-learning for Delayed-Feedback Revenue Management,ok
+2604.08685,direccion_a,2604.08685,RAMP: Hybrid DRL for Online Learning of Numeric Action Models,ok
+2605.15975,direccion_a,2605.15975,Learning Bilevel Policies over Symbolic World Models for Long-Horizon Planning,ok
+2610.04767,direccion_a,2610.04767,Flow Policies as Actions of Skill-Level World Models: Learned and Symbolic Abstractions for Long-Horizon Planning,ok
+2612.09464,direccion_a,2612.09464,Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation,ok
+s2_128156830ca4,direccion_a,,Artificial Intelligence and Machine Learning for Autonomous Agents that Learn to Plan and Operate in Unpredictable Dynamic Environments,sin_arxiv
+s2_3772cdcdbacc,direccion_a,,Asking the Right Questions: Learning Interpretable Action Models Through Query Answering,sin_arxiv
+s2_74ddb06ed636,direccion_a,,LatRec: Recognizing Goals in Latent Space (Student Abstract),sin_arxiv
+s2_d9cb686c0c48,direccion_a,,Robust Neuro-Symbolic Goal and Plan Recognition,sin_arxiv
+1804.00062,direccion_a,1804.00062,Visual Robot Task Planning,ok
+1903.01153,direccion_a,1903.01153,Learning STRIPS Action Models with Classical Planning,ok
+1906.08857,direccion_a,1906.08857,Deep neuroevolution of recurrent and discrete world models,ok
+1909.13072,direccion_a,1909.13072,Regression Planning Networks,ok
+2002.12336,direccion_a,2002.12336,Hallucinative Topological Memory for Zero-Shot Visual Planning,ok
+2007.05367,direccion_a,2007.05367,Evaluating the Apperception Engine,ok
+2012.13037,direccion_a,2012.13037,SPOTTER: Extending Symbolic Planning Operators through Targeted Reinforcement Learning,ok
+2105.14074,direccion_a,2105.14074,Learning Neuro-Symbolic Relational Transition Models for Bilevel Planning,ok
+2108.11204,direccion_a,2108.11204,Subgoal Search For Complex Reasoning Tasks,ok
+2203.09634,direccion_a,2203.09634,Predicate Invention for Bilevel Planning,ok
+2206.04384,direccion_a,2206.04384,Value Memory Graph: A Graph-Structured World Model for Offline Reinforcement Learning,ok
+2208.01021,direccion_a,2208.01021,Deep Multi-Object Symbol Learning with Self-Attention Based Predictors,ok
+2211.15666,direccion_a,2211.15666,Learning Visual Planning Models from Partially Observed Images,ok
+2309.00889,direccion_a,2309.00889,Discovering Predictive Relational Object Symbols With Symbolic Attentive Layers,ok
+2408.11816,direccion_a,2408.11816,Efficient Exploration and Discriminative World Model Learning with an Object-Centric Abstraction,ok
+2501.00296,direccion_a,2501.00296,From Pixels to Predicates: Learning Symbolic World Models via Pretrained Vision-Language Models,ok
+2503.21406,direccion_a,2503.21406,Neuro-Symbolic Imitation Learning: Discovering Symbolic Abstractions for Skill Learning,ok
+2509.11233,direccion_a,2509.11233,TransZero: Parallel Tree Expansion in MuZero using Transformer Networks,ok
+2602.04557,direccion_a,2602.04557,Textual Planning with Explicit Latent Transitions,ok
+2604.18701,direccion_a,2604.18701,Curiosity-Critic: Cumulative Prediction Error Improvement as a Tractable Intrinsic Reward for World Model Training,ok
+2605.18627,direccion_a,2605.18627,Learning Lifted Action Models from Traces with Minimal Information About Actions and States,ok
+2610.25600,direccion_a,2610.25600,Vector-Quantized World Model: Latent Feedback Motion Planning for Robot Manipulation,ok
+2612.12052,direccion_a,2612.12052,Implicit-Euler Value Iteration: Long-Horizon Planning via Stable Integration of the Bellman Residual Flow,ok
+s2_2894584f72e7,direccion_a,,Action Model Learning from Noisy Traces: a Probabilistic Approach,sin_arxiv
+s2_424cf0cdf801,direccion_a,,Inventing Relational State and Action Abstractions for Effective and Efficient Bilevel Planning,sin_arxiv
+s2_92718337ffcb,direccion_a,,Self-Supervised Learning of Scene-Graph Representations for Robotic Sequential Manipulation Planning,sin_arxiv
+s2_e7fd62576c2a,direccion_a,,From Pixels to Predicates: Learning Symbolic World Models via Pretrained VLMs,sin_arxiv
