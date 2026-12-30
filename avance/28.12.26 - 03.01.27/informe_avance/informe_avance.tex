@@ -1,0 +1,406 @@
+% Compilar dos veces con pdfLaTeX: pdflatex informe_avance
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.12}
+\raggedbottom
+\usepackage[indent=0pt]{parskip}
+\usepackage{array,tabularx,longtable,booktabs}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt,parsep=0pt}
+\usepackage{needspace}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\raggedright}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\raggedright}{}{0pt}{}
+\titlespacing*{\section}{0pt}{16pt}{5pt}
+\titlespacing*{\subsection}{0pt}{12pt}{4pt}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[colorlinks=true,urlcolor=blue!60!black,pdftitle={Informe de avance: aprender dormido}]{hyperref}
+
+% Colores de las tablas y los mapas
+\definecolor{verde}{HTML}{CAECC8}
+\definecolor{azul}{HTML}{CCE3FD}
+\definecolor{rojo}{HTML}{F9BEBE}
+\definecolor{cabecera}{HTML}{F2F2F2}
+\definecolor{trazo}{HTML}{2A78D6}
+\definecolor{fondo}{HTML}{E4EEF9}
+\definecolor{linea}{HTML}{B5B3A8}
+\definecolor{gris}{HTML}{555555}
+
+\newcommand{\bits}[1]{\mbox{\texttt{#1}}}  % combinación de piezas o código
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\renewcommand{\arraystretch}{1.25}
+\newenvironment{tabla}{\par\medskip\noindent\begin{minipage}{\linewidth}\small\setstretch{1}}{\end{minipage}\par\medskip}
+
+% Piezas de los mapas conceptuales
+\tikzset{
+  mapa/.style={x=1cm,y=1cm,font=\sffamily\footnotesize},
+  caja/.style={draw=linea,rounded corners=3pt,line width=.6pt,align=center,text width=3.9cm,minimum height=1.45cm,inner sep=3pt},
+  clave/.style={caja,draw=trazo,fill=fondo,line width=1pt},
+  op/.style={draw=linea,rounded corners=3pt,line width=.6pt,align=left,text width=7.6cm,minimum height=1.1cm,inner sep=5pt,anchor=west},
+  opclave/.style={op,draw=trazo,fill=fondo,line width=1pt},
+  f/.style={-{Latex[length=2mm]},draw=linea!80!black,line width=.6pt},
+  e/.style={font=\sffamily\scriptsize,text=gris,inner sep=2pt}}
+\newcommand{\cj}[2]{\textbf{#1}\\[1pt]{\scriptsize\color{gris}#2}}
+\newenvironment{dibujo}{\par\medskip\noindent\begin{minipage}{\linewidth}\centering}{\end{minipage}\par\medskip}
+
+\title{\vspace{-1.2cm}Informe de avance: aprender dormido}
+\author{Kevin Cardemil}
+\date{29 de diciembre de 2026}
+
+\begin{document}
+\maketitle
+
+
+
+Cuando un agente sueña, ¿debe exigir que un estado sea igual a uno conocido, o basta con que se parezca? A esa pregunta llegamos siguiendo un mapa de la literatura, y este informe recorre ese camino. Al final deja planteadas dos direcciones para seguir.
+
+\begin{enumerate}
+  \item \textbf{Literatura:} leímos 291 papers más. Comparar estados por igualdad exacta es habitual en programas y casi no se usa en modelos de mundo.
+  \item \textbf{Modelos:} probamos dos, uno sin azar y otro con azar. La mejor regla para reconocer estados depende de cuánto cambia el código de un mismo estado.
+  \item \textbf{Por decidir:} seguir comparando una pieza a la vez, o crear un modelo con una combinación que casi nadie ha usado.
+\end{enumerate}
+
+\needspace{7\baselineskip}
+\section*{Qué se ha probado}
+
+Durante el semestre clasificamos elementos de investigaciones con seis piezas que pueden estar o no: \textbf{1} capacidad limitada, \textbf{2} código entregado como índice, \textbf{3} pérdida de clasificación, \textbf{4} varios futuros posibles, \textbf{5} redondeo y \textbf{6} identidad exacta.
+
+Profundizamos la investigación que teníamos, partiendo desde papers semillas y siguiendo un procedimiento reproducible en base a reglas. Partimos de 34 papers conocidos y seguimos sus citas en ambos sentidos. Como las citas casi no traían trabajos sobre las piezas 2 y 6, agregamos 16 consultas dirigidas.
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+\rowcolor{cabecera}
+ & \textbf{Antes} & \textbf{Ahora} \\ \midrule
+Combinaciones usadas por algún trabajo, sin dudas & 17 & 28 \\ \addlinespace[1pt]
+Pares comparados cambiando una única pieza & 5 & 14 \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+Una decisión importante para saber en qué dirección avanzar apareció al \textbf{separar por dominio (de lo más importante)}. Esto permitió, por ejemplo, saber que la identidad exacta está en 35 de 39 trabajos de programas y en 19 de 31 de búsqueda, pero \textbf{solo en 4 de 96 de modelos de mundo y control}. Así, podríamos centrarnos en ella en modelos de mundo y control, que es lo que justamente hicimos.
+
+Buscamos a fondo solo ese hueco: 702 candidatos y 110 textos leídos. Siete papers ya usan igualdad exacta con estados aprendidos por una red, entre ellos \href{https://rlj.cs.umass.edu/2024/papers/RLJ_RLC_2024_225.pdf}{DeepCubeAI} y \href{https://arxiv.org/abs/2606.06832}{STRIPS-WM}. No encontramos ninguno que \textbf{compare} esos códigos cambiando solo la regla, igual o parecido, dentro del mismo modelo. (Lo más cercano es \href{https://arxiv.org/abs/2310.06513}{PTSA}: al buscar, junta estados cuyos \emph{valores} son iguales o parecidos. Acelera 2,00~$\pm$~0,26 veces con igualdad y 2,37~$\pm$~0,50 con tolerancia (tabla 2), pero los márgenes se cruzan y la tolerancia se eligió por dar el mejor valor.)
+
+Un mismo sistema puede usar una combinación despierto y otra dormido. Por ejemplo, puede exigir igualdad al planificar, pero no al aprender de sus sueños. Como nos interesa el sueño (porque en principio buscamos desarrollar un \emph{algoritmo de sueño-vigilia}), hicimos un segundo conteo: qué combinación usa cada sistema justo cuando aprende de datos soñados o repasados. En ese momento aparecen solo 9 de las 24 combinaciones con sentido claro.
+
+\textbf{Conclusión (y lo que avanzamos la última semana):} usar la igualdad no sería nuevo, pero compararla con el parecido, cambiando solo la regla sobre los códigos de un modelo de mundo, sí parece serlo.
+
+\needspace{7\baselineskip}
+\section*{Encontré otra forma de explorar el grafo en función de por dónde buscamos avanzar}
+
+De las 64 combinaciones, 24 tienen un sentido claro. La tabla cuenta cuántos trabajos tienen un modelo con cada una, no cuántos la comparan con otra, y en qué dominio, con las menos usadas arriba. Entre paréntesis va el total de trabajos del dominio.
+
+\begin{itemize}
+  \item \textbf{Verde:} el dominio más prometedor (sugerido por LLM, abajo se explica más) para cada una de las cinco menos usadas.
+  \item \textbf{Azul:} las combinaciones que probamos nosotros, en su dominio. (Probé esas porque el objetivo que tenía antes era buscar combinaciones en vez de desarrollar un modelo con codificación que no haya aparecido antes [¡esa es una duda que le tengo!])
+\end{itemize}
+
+\begin{tabla}\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}lRRRRRRRRR@{}}
+\toprule
+\rowcolor{cabecera}
+{\scriptsize Combinación} & {\scriptsize Veces usada} & {\scriptsize Control (96)} & {\scriptsize Imagen y video (98)} & {\scriptsize Memoria y sueño (50)} & {\scriptsize Repre\-senta\-ción (42)} & {\scriptsize Programas (39)} & {\scriptsize Audio y voz (38)} & {\scriptsize Búsqueda (31)} & {\scriptsize Otros} \\ \midrule
+\bits{101100} & 0 & 0 & \cellcolor{verde}0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\bits{101011} & 0 & 0 & 0 & 0 & 0 & \cellcolor{verde}0 & 0 & 0 & 0 \\
+\bits{101111} & 0 & 0 & 0 & 0 & 0 & \cellcolor{verde}0 & 0 & 0 & 0 \\
+\bits{110111} & 0 & 0 & 0 & 0 & 0 & 0 & \cellcolor{verde}0 & 0 & 0 \\
+\bits{100100} & 1 & 1 & \cellcolor{verde}0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\bits{001100} & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 \\
+\bits{100110} & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 \\
+\bits{100111} & 2 & 1 & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\
+\bits{110110} & 3 & 1 & 0 & 0 & 1 & 0 & 0 & 0 & 2 \\
+\bits{111011} & 3 & 0 & 0 & 0 & 0 & 2 & 0 & 0 & 1 \\
+\bits{101000} & 5 & 1 & 0 & 0 & 2 & 0 & 1 & 0 & 1 \\
+\bits{110011} & 5 & 0 & 0 & 0 & 0 & 0 & 2 & 2 & 1 \\
+\bits{111010} & 6 & 0 & 0 & 1 & 1 & 2 & 1 & 0 & 1 \\
+\bits{101010} & 7 & 1 & 1 & 0 & 1 & 0 & 0 & 0 & 4 \\
+\bits{111111} & 7 & \cellcolor{azul}0 & 1 & 0 & 0 & 1 & 1 & 0 & 5 \\
+\bits{100000} & 11 & 4 & 3 & 0 & 2 & 0 & 1 & 0 & 1 \\
+\bits{101110} & 12 & 1 & 10 & 0 & 1 & 0 & 0 & 0 & 1 \\
+\bits{110010} & 19 & 3 & 1 & 1 & 3 & 0 & 6 & 0 & 6 \\
+\bits{100011} & 20 & \cellcolor{azul}0 & 0 & 0 & 0 & 15 & 0 & 3 & 2 \\
+\bits{001000} & 24 & 9 & 0 & 1 & 4 & 0 & 1 & 0 & 10 \\
+\bits{111110} & 49 & 10 & 30 & 0 & 4 & 1 & 2 & 0 & 5 \\
+\bits{000100} & 68 & 21 & 26 & 5 & 0 & 0 & 6 & 0 & 12 \\
+\bits{100010} & 72 & 7 & 31 & 0 & 7 & 1 & 13 & 2 & 13 \\
+\bits{000000} & 213 & 73 & 25 & 21 & 20 & 3 & 19 & 17 & 43 \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+(Un trabajo puede contar en dos dominios, así que las filas pueden sumar más que el total.) Tres combinaciones empatan con un solo trabajo; tomamos \bits{100100} como quinta porque es la única cuyo caso está confirmado.
+
+\textbf{Cómo elegimos el verde.} Miramos las combinaciones que difieren en una sola pieza y marcamos el dominio donde más se usan, en proporción a su tamaño. Si allí ya funciona casi la misma receta, probar la que falta cuesta menos. Con eso, el modelo de lenguaje (LLM) recomienda:
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{l L{4.2cm} L{2.9cm} Y}
+\toprule
+\rowcolor{cabecera}
+\textbf{Combinación} & \textbf{En qué consiste} & \textbf{Dominio y usos vecinos} & \textbf{Hacia dónde recomienda ir el LLM} \\ \midrule
+\bits{101100} & Clasifica y conserva varios futuros, sin redondear & Imagen y video, 10 & Es la mejor candidata nueva: tampoco sospechamos que alguien ya la use \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\bits{101011} & Clasifica, predice un solo futuro y exige igualdad & Programas, 17 & Usarla como puente entre nuestros dos modelos \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\bits{101111} & Igual que \bits{111111}, pero el código es un vector & Programas, 5 & Revisar antes si Memoised Wake-Sleep ya la usa \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\bits{110111} & Hace varias apuestas sin clasificar & Audio y voz, 3 & No seguirla por ahora: WorldCoder probablemente ya la usa \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\bits{100100} & Comprime y conserva varios futuros & Imagen y video, 29 & Medir si conviene entregar toda la duda o solo el promedio \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+\textbf{Cuánto creerle.} Los conteos se pueden revisar. El verde y las recomendaciones son conjeturas: que nadie use una combinación también puede significar que no sirve. En \bits{101111} y \bits{110111} la señal es débil, porque el segundo dominio queda muy cerca.
+
+\needspace{4\baselineskip}
+\subsection*{Las que ya habíamos descartado como improbables en el informe no aparecieron como recomendadas, así que es señal de que son más confiables las propuestas en verde}
+
+El informe de la IPre marcó 40 de las 64 combinaciones como improbables, porque sus piezas parecen contradecirse (sección 2.4). \textbf{Ninguna está en la tabla de arriba:} las 24 que mostramos son justo las que ese estudio dejó en pie. Por eso ninguna verde queda en rojo, y el cruce tampoco descarta alguna de las cinco menos usadas.
+
+\begingroup\small\setstretch{1}
+\begin{longtable}{@{}L{5.0cm} L{5.4cm} L{4.6cm}@{}}
+\toprule
+\rowcolor{cabecera}
+\textbf{Por qué parecía improbable} & \textbf{Nadie la usa} & \textbf{Alguien la usa (trabajos)} \\ \midrule
+\endhead
+Exige igualdad sin limitar el código: casi nada se repite & \cellcolor{rojo}\bits{000101} \bits{000111} \bits{001001} \bits{001011} \bits{001101} \bits{010001} \bits{010011} \bits{010101} \bits{010111} \bits{011001} \bits{011011} \bits{011101} \bits{011111} & \cellcolor{rojo}\bits{000001} (9), \bits{000011} (4), \bits{001111} (3) \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+Entrega un índice sin redondear y además exige igualdad & \cellcolor{rojo}\bits{110001} \bits{110101} \bits{111001} \bits{111101} & Ninguna \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+Entrega un índice sin elegir un código, con capacidad limitada & \cellcolor{rojo}\bits{110000} \bits{111000} \bits{111100} & \cellcolor{rojo}\bits{110100} (1) \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+Lo mismo, sin limitar la capacidad & \cellcolor{rojo}\bits{011000} & \cellcolor{rojo}\bits{010000} (5), \bits{011100} (2), \bits{010100} (1) \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+Compara por igualdad un estado que no se redondea & \cellcolor{rojo}\bits{100101} \bits{101001} \bits{101101} & \cellcolor{rojo}\bits{100001} (2) \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+Redondea sin limitar la capacidad y entrega un vector & \cellcolor{rojo}\bits{000110} \bits{001010} \bits{001110} & \cellcolor{rojo}\bits{000010} (4) \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+Redondea sin limitar la capacidad y entrega un índice & \cellcolor{rojo}\bits{010110} \bits{011010} & \cellcolor{rojo}\bits{011110} (3), \bits{010010} (1) \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\textbf{Improbable no quiere decir que falló.} Fue una conjetura escrita antes de mirar los datos, y 11 de las 40 tienen algún uso. El mismo informe la corrigió: son poco exploradas, no imposibles (sección 3.4). DreamCoder, por ejemplo, está en \bits{001111}. Que alguien las use tampoco prueba que sean mejores.
+
+\textbf{Qué sigue pareciendo factible.} De las cinco menos usadas, las cinco: sus piezas no se contradicen y todas se pueden entrenar. Se distinguen por otras razones:
+
+\begin{itemize}
+  \item \bits{101100} y \bits{100100} ya aparecían como prometedoras en un resumen anterior del mapa, también como conjetura.
+  \item \bits{101011} tiene un solo caso, y las dos revisiones no coinciden en él.
+  \item \bits{101111} y \bits{110111} podrían no ser nuevas: hay que revisar antes Memoised Wake-Sleep y WorldCoder.
+  \item Entre las rojas, ese mismo resumen veía prometedoras \bits{000001} y \bits{100001}, porque permiten probar la igualdad sin redondear el estado.
+\end{itemize}
+
+\textbf{Qué probamos nosotros:} \bits{100011} (A simple, más adelante explicado) y \bits{111111} (A complejo). No son las menos usadas, pero ningún trabajo de control cae con seguridad en ellas. Construir una de las cinco de arriba es la segunda dirección que planteamos al final.
+
+\needspace{7\baselineskip}
+\section*{Los modelos que probamos (muy preliminar y que probablemente cambie por la dirección en que avancemos)}
+
+Son dos modelos, ambos en el dominio de \textbf{modelos de mundo y control}. Los dos viven un rato, duermen y después deciden (no tienen un ciclo de sueño-vigilia que se repita [esto es algo que podríamos cambiar, para ir más en la dirección de DreamCoder]). En cada uno, el modelo se entrena una vez, se congela y lo único que hace es cambiar la regla para reconocer estados.
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{L{2.8cm} Y Y}
+\toprule
+\rowcolor{cabecera}
+ & \textbf{A simple} & \textbf{A complejo} \\ \midrule
+\textbf{Mundo} & \emph{Llaves}: un laberinto con palancas y puertas, sin azar & \emph{Resbalón}: una cuadrícula con monedas y trampas, donde a veces se resbala \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Combinación} & \bits{100010}, y \bits{100011} si exige igualdad & \bits{111110}, y \bits{111111} si exige igualdad \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Qué aprende dormido} & Un mapa del laberinto & Una libreta con cuánto vale cada acción \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Variación 1: la regla} & Igual, tolerancia fija o automática & Igual, tolerancia fija o automática \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Variación 2: la dificultad} & Cuánto vivió: 400, 800 o 1.600 paseos & Cuánto cambia el código de un mismo estado: cuatro niveles \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Rival despierto} & Gasta las mismas predicciones al buscar el camino & Hace las mismas correcciones con recuerdos reales \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Qué medimos} & Metas alcanzadas & Recompensa tras 10.000 sueños \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+\textbf{Las tres reglas.} El modelo describe cada estado con un código, que es una lista de números. Por ruido, un mismo estado puede recibir códigos algo distintos, por ejemplo \bits{2~0~3~1} y \bits{2~0~3~2}. La regla decide si dos códigos cuentan como el mismo estado:
+
+\begin{itemize}
+  \item \textbf{Igual:} solo si todos los números coinciden. En el ejemplo, serían dos estados distintos.
+  \item \textbf{Tolerancia fija:} también si la diferencia no pasa de un límite que elegimos nosotros. Con límite 1, en el ejemplo serían el mismo. En A simple la diferencia suma cuánto se aleja cada número; en A complejo cuenta cuántos números cambian.
+  \item \textbf{Automática:} igual que la anterior, pero el límite se calcula con los datos de entrenamiento. Compara cuánto varía el código de un mismo estado con cuánto se separan los de estados distintos, y elige el límite que menos se equivoca. Confundir dos estados distintos pesa 10 veces más que no reconocer uno repetido.
+\end{itemize}
+
+\needspace{4\baselineskip}
+\subsection*{A simple: completar un mapa (laberinto)}
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[anchor=west,font=\sffamily\small\bfseries] at (-2.1,1.35) {A simple: ¿qué pasos soñados merecen entrar al mapa?};
+\node[caja] (dia) at (0,0) {\cj{De día: vive}{Da paseos cortos por un\\laberinto con puertas}};
+\node[caja] (mod) at (5.6,0) {\cj{Modelo de mundo}{Predice un solo lugar\\para cada acción}};
+\node[caja] (noc) at (11.2,0) {\cj{De noche: sueña}{Imagina un paso que\\nunca dio}};
+\node[clave] (preg) at (11.2,-2.9) {\cj{¿Ya conozco este lugar?}{Igual: el mismo código\\Fija: tolera diferencias\\Automática: se ajusta sola}};
+\node[caja] (mem) at (5.6,-2.9) {\cj{Mapa}{Lugares que conoce y\\pasos que los unen}};
+\node[caja] (dec) at (5.6,-5.6) {\cj{Al decidir}{Busca en el mapa un\\camino hasta la meta}};
+\node[caja] (no) at (11.2,-5.6) {\cj{El sueño se descarta}{No agrega nada\\al mapa}};
+\draw[f] (dia) -- node[e,above]{enseña} (mod);
+\draw[f] (mod) -- node[e,above]{imagina} (noc);
+\draw[f] (noc) -- node[e,right]{se pregunta} (preg);
+\draw[f] (preg) -- node[e,above]{sí} (mem);
+\draw[f] (dia) |- node[e,above,pos=.75]{arma} (mem);
+\draw[f] (mem) -- node[e,right]{guía} (dec);
+\draw[f] (preg) -- node[e,right]{no} (no);
+\end{tikzpicture}
+\end{dibujo}
+
+
+\needspace{4\baselineskip}
+\subsection*{A complejo: corregir una libreta (tabla con números)}
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[anchor=west,font=\sffamily\small\bfseries] at (-2.1,1.35) {A complejo: ¿en qué fila busca cuánto vale lo que soñó?};
+\node[caja] (dia) at (0,0) {\cj{De día: vive}{Pocos episodios, con\\resbalones y premios}};
+\node[caja] (mod) at (5.6,0) {\cj{Modelo de mundo}{Sortea un futuro posible\\y predice el premio}};
+\node[caja] (noc) at (11.2,0) {\cj{De noche: sueña}{Prueba una acción y cae\\en otra situación}};
+\node[clave] (preg) at (11.2,-2.9) {\cj{¿Qué fila le toca?}{Igual: el mismo código\\Fija: tolera diferencias\\Automática: se ajusta sola}};
+\node[caja] (mem) at (5.6,-2.9) {\cj{Libreta}{Cuánto vale cada acción\\en cada situación}};
+\node[caja] (dec) at (5.6,-5.6) {\cj{Al decidir}{Elige la acción que más\\vale según la libreta}};
+\node[caja] (no) at (11.2,-5.6) {\cj{Abre una fila nueva}{Esa situación parte\\valiendo cero}};
+\draw[f] (dia) -- node[e,above]{enseña} (mod);
+\draw[f] (mod) -- node[e,above]{imagina} (noc);
+\draw[f] (noc) -- node[e,right]{se pregunta} (preg);
+\draw[f] (preg) -- node[e,above]{corrige} (mem);
+\draw[f] (dia) |- node[e,above,pos=.75]{inicia} (mem);
+\draw[f] (mem) -- node[e,right]{guía} (dec);
+\draw[f] (preg) -- node[e,right]{si no la hay} (no);
+\end{tikzpicture}
+\end{dibujo}
+
+
+\needspace{4\baselineskip}
+\subsection*{Las variaciones}
+
+Además de la regla, podemos cambiar otras piezas de a una. Estas otras variaciones ya se pueden entrenar, pero todavía no comparamos cuál funciona mejor.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[anchor=west,font=\sffamily\small\bfseries] at (-1.8,1.1) {Cada variación cambia una sola pieza};
+\node[caja,text width=3.3cm,minimum height=3.9cm] (s) at (0,-1.4) {\textbf{A simple}\\[2pt]100010\\[4pt]{\scriptsize\color{gris}Mundo sin azar\\Predice un solo futuro}};
+\node[opclave] (s1) at (5,0) {\cj{100011 · experimento central, sin azar}{Al soñar, ¿exigir igualdad o basta que se parezca?}};
+\node[op] (s2) at (5,-1.4) {\cj{101010}{¿Es mejor elegir el próximo código que acercarse a él?}};
+\node[op] (s3) at (5,-2.8) {\cj{110010}{Con la misma información, ¿importa cómo se escribe?}};
+\node[caja,text width=3.3cm,minimum height=4.6cm] (c) at (0,-6.4) {\textbf{A complejo}\\[2pt]111110\\[4pt]{\scriptsize\color{gris}Mundo con azar\\Clasifica y sortea}};
+\node[opclave] (c1) at (5,-4.65) {\cj{111111 · experimento central, con azar}{La misma pregunta cuando el futuro no es seguro}};
+\node[op,text width=5.8cm] (c2) at (6.8,-6.4) {\cj{101111}{¿Sirve la igualdad si hay códigos vecinos?}};
+\node[op] (c3) at (5,-8.1) {\cj{111010}{Si clasifica bien, ¿hace falta además sortear?}};
+\draw[f] (s.east|-s1) -- node[e,above]{exige igualdad} (s1.west);
+\draw[f] (s.east|-s2) -- node[e,above]{clasifica} (s2.west);
+\draw[f] (s.east|-s3) -- node[e,above]{entrega un índice} (s3.west);
+\draw[f] (c.east|-c1) -- node[e,above]{exige igualdad} (c1.west);
+\draw[f] (5.7,0|-c1.south) |- (c2.west);
+\node[e,anchor=west] at (5.75,-5.5) {entrega un vector};
+\draw[f] (c.east|-c3) -- node[e,above]{deja de sortear} (c3.west);
+\node[e,anchor=west] at (-1.8,-9.1) {En color, el experimento central. Las demás son propuestas y no incluyen sueño.};
+\end{tikzpicture}
+\end{dibujo}
+
+
+\needspace{7\baselineskip}
+\section*{Los mejores resultados}
+
+Todo se probó en mundos pequeños, donde se conoce la verdad y cada error se puede contar. Los~$\pm$~son intervalos del 95~\% entre semillas de aleatoriedad.
+
+\needspace{4\baselineskip}
+\subsection*{A simple, sin azar}
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{L{4.6cm} Y Y}
+\toprule
+\rowcolor{cabecera}
+\textbf{Qué se hizo} & \textbf{Mejor resultado} & \textbf{Cuánto creerle} \\ \midrule
+\textbf{Buscar un camino.} Imagina recorridos y descarta los lugares que ya visitó & Llega al 96~\% de las metas; sin reconocer lugares, al 14~\% & Piloto. Exigir igualdad y tolerar un poco empatan \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Completar un mapa dormido.} De noche agrega pasos que nunca dio & Con 800 paseos llega al 77~\%; pensando lo mismo despierto, al 67~\%; sin nada extra, al 39~\% & Repetido con otras semillas. En promedio gana 5,1~$\pm$~1,5 puntos, sin superar con claridad el margen de 5 fijado antes \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+\needspace{4\baselineskip}
+\subsection*{A complejo, con azar}
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{L{4.6cm} Y Y}
+\toprule
+\rowcolor{cabecera}
+\textbf{Qué se hizo} & \textbf{Mejor resultado} & \textbf{Cuánto creerle} \\ \midrule
+\textbf{Ajustar la regla sola.} Mide cuánto cambia el código y elige cuánto tolerar & Pierde 0,53 de recompensa; exigiendo igualdad, 0,74 & 8 semillas nuevas. Sobre la mejor tolerancia fija, la ventaja es pequeña \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Elegir la regla antes de correr.} Mide el código y apuesta qué regla ganará & Pierde 0,17~$\pm$~0,01 menos que exigir siempre igualdad; en situaciones nuevas, 0,09~$\pm$~0,05 menos & Revisado con reservas. No se demostró que supere a tolerar siempre 1. Sin azar no aportó \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Corregir una libreta dormido.} Anota cuánto vale lo que sueña & Gana 1,01~$\pm$~0,27 más de recompensa que repasar recuerdos, de un máximo de 4,16 & Repetido con otras semillas. Si el despierto también usa el modelo, la ventaja baja a 0,34~$\pm$~0,17 y no alcanza para concluir \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Creer un sueño por votación.} Lo guarda si otros dos modelos lo creen posible & Gana 1,00~$\pm$~0,21 más que descartar la misma cantidad al azar & Repetido con otras semillas. Frente a un solo modelo entrenado el triple, y pagando todas sus predicciones, la ventaja baja a 0,25~$\pm$~0,21 y no alcanza para concluir. Desaparece si todo sueño parte de algo vivido \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+El gráfico muestra el resultado de ajustar la regla sola.
+
+\begin{dibujo}
+\begin{tikzpicture}[x=3.4cm,y=4cm,font=\sffamily\footnotesize]
+\node[anchor=west,font=\sffamily\small\bfseries] at (-.35,1.58) {Cuando el código cambia mucho, exigir igualdad sale caro};
+\node[anchor=west,text=gris] at (-.35,1.45) {Recompensa perdida frente a la mejor decisión posible. Menos es mejor.};
+\draw[linea] (-.2,0) -- (3.2,0);
+\node[below] at (0,0) {100~\%};
+\node[below] at (1,0) {93~\%};
+\node[below] at (2,0) {47~\%};
+\node[below] at (3,0) {10~\%};
+\node[below,text=gris] at (1.5,-.13) {Con qué frecuencia un mismo estado recibe el mismo código};
+\draw[gris,line width=.9pt] (0,0.4) -- (1,0.48) -- (2,0.83) -- (3,1.25);
+\fill[gris] (0,0.4) circle[radius=1.8pt];
+\fill[gris] (1,0.48) circle[radius=1.8pt];
+\fill[gris] (2,0.83) circle[radius=1.8pt];
+\fill[gris] (3,1.25) circle[radius=1.8pt];
+\node[right=3pt,text=gris] at (3,1.25) {Igual: 1,25};
+\draw[gris,dashed,line width=.9pt] (0,0.46) -- (1,0.47) -- (2,0.56) -- (3,0.82);
+\fill[gris] (0,0.46) circle[radius=1.8pt];
+\fill[gris] (1,0.47) circle[radius=1.8pt];
+\fill[gris] (2,0.56) circle[radius=1.8pt];
+\fill[gris] (3,0.82) circle[radius=1.8pt];
+\node[right=3pt,text=gris] at (3,0.82) {Tolerar 2: 0,82};
+\draw[trazo,line width=1.4pt] (0,0.4) -- (1,0.48) -- (2,0.57) -- (3,0.67);
+\fill[trazo] (0,0.4) circle[radius=1.8pt];
+\fill[trazo] (1,0.48) circle[radius=1.8pt];
+\fill[trazo] (2,0.57) circle[radius=1.8pt];
+\fill[trazo] (3,0.67) circle[radius=1.8pt];
+\node[right=3pt,text=trazo] at (3,0.67) {Automática: 0,67};
+\node[below=3pt,text=gris] at (0,.40) {0,40};
+\end{tikzpicture}
+\end{dibujo}
+
+
+«Tolerar 2» acepta códigos que difieren en hasta dos casillas. La regla automática mide cuánto cambia el código y elige sola la tolerancia. En promedio pierde 0,21~$\pm$~0,04 menos que exigir igualdad.
+
+\textbf{Qué aprendimos.} La igualdad rinde bien con códigos estables y pierde ventaja cuando cambian. Y buena parte de lo que se gana al soñar viene de tener un modelo, no de dormir. En la literatura pasa algo parecido: 272 de 341 comparaciones favorecen al sueño, pero en 279 el que sueña no entrena la misma cantidad que el otro.
+
+\textbf{Qué no ayudó.} Aceptar solo los sueños que caen en un lugar conocido dañó la libreta: 0,63~$\pm$~0,20 menos que descartar al azar. La mitad o más de esa pérdida viene de no poder soñar desde lugares nuevos. En el mapa, con el mismo gasto, ese filtro no elige peor que el azar. Aplazar los estados dudosos empató con exigir igualdad (provisorio). Reconocer por partes con igualdad exacta acertó 16~\% en escenas con más objetos, contra 57~\% de una red.
+
+\textbf{Límites que conviene tener presentes}
+
+\begin{itemize}
+  \item La lectura de papers, su clasificación y los experimentos los hicieron modelos de lenguaje, con segundas revisiones también hechas por modelos. Falta mi clasificación independiente de diez papers (todavía pendiente para confiar en el grafo construido!).
+  \item «No lo encontramos» no significa que no exista. En la búsqueda sobre igualdad quedaron 79 papers sin copia accesible.
+  \item Los mundos son pequeños. Nada de esto garantiza lo mismo en problemas grandes.
+\end{itemize}
+
+\needspace{7\baselineskip}
+\section*{Dos direcciones para seguir}
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{L{2.8cm} Y Y}
+\toprule
+\rowcolor{cabecera}
+ & \textbf{1. Comparar una pieza} & \textbf{2. Crear un modelo nuevo} \\ \midrule
+\textbf{Qué es} & Tomar un modelo y cambiar solo una pieza, en una comparación que no encontramos en la literatura & Construir un modelo con una combinación que casi nadie ha usado \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Qué respondería} & Cuánto aporta esa pieza y cuándo conviene & Si esa combinación sirve, y en qué dominio \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Qué tenemos} & Dos modelos y los resultados de arriba & Un solo modelo con seis perillas, una por pieza. Ya entrena las 24 combinaciones claras, incluidas las cinco menos usadas. Está revisado con reservas: sirve para comparar sus versiones entre sí, pero puesto como A complejo con igualdad rinde peor que el original (costo 0,54 contra 0,43) \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Qué falta} & El experimento final: tres reglas durante el sueño, con semillas que nadie ha usado & Elegir combinación y dominio, y medir si supera a sus vecinas. Que entrene no dice que sirva. Antes hay que ajustar la perilla de capacidad, que hoy casi no limita el código \\ \arrayrulecolor{black!15}\midrule\arrayrulecolor{black}
+\textbf{Riesgo} & Que las diferencias sean chicas: varias reglas casi empatan & Que nadie la use porque no sirve, o que ya exista y no la hayamos encontrado \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+Todo lo anterior va en la primera dirección. La segunda nace de la tabla de combinaciones, mirando las menos usadas (dentro de lo que encontramos).
+
+\end{document}
