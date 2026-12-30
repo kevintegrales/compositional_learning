@@ -1,0 +1,155 @@
+METAS ALCANZADAS, %
+                  promedio  (llaves, 1500, 0.1)  (llaves, 3000, 0.1)  (llaves, 6000, 0.1)  (llaves, 200000, 0.1)  (llaves, 200000, 0.2)  (rompecabezas, 5000, 0.1)  (rompecabezas, 10000, 0.1)  (rompecabezas, 200000, 0.1)
+regla                                                                                                                                                                                                                     
+igual                47.2                  5.7                 18.7                 78.0                   97.5                   54.5                        3.8                        25.7                         93.8
+tolerar 1            49.2                  5.8                 21.5                 87.2                   97.5                   54.3                        4.8                        27.2                         95.0
+tolerar 2            39.8                  5.5                 26.8                 87.0                   94.8                   42.3                        4.0                         9.0                         48.8
+tolerar 4             8.7                  2.3                  5.0                  8.0                    7.3                    2.7                        2.0                         6.3                         35.7
+aplazar 1            49.2                  5.8                 21.5                 87.2                   97.5                   54.3                        4.8                        27.2                         95.0
+aplazar 2            43.4                  5.5                 26.8                 88.3                   97.7                   55.0                        4.0                        10.0                         59.7
+aplazar 4            38.2                  2.3                 13.3                 72.2                   97.5                   50.3                        2.2                         8.5                         59.5
+azar 2               38.8                  1.5                 13.0                 77.5                   97.5                   51.3                        1.7                         9.7                         58.3
+reintentar 2         45.7                  5.5                 26.8                 88.5                   97.7                   54.2                        4.0                        11.2                         77.5
+iman 1               52.4                  8.5                 30.8                 90.8                  100.0                   57.8                        4.5                        28.2                         98.7
+espera 2 2           47.8                  5.8                 22.2                 80.2                   97.5                   54.8                        4.7                        25.0                         91.8
+espera 4 2           45.8                  4.7                 16.0                 76.2                   97.5                   53.5                        4.8                        25.3                         88.3
+azar-espera 2 2      44.9                  4.3                 15.5                 77.8                   97.5                   52.7                        4.2                        21.2                         86.0
+
+Plan falso (cree llegar y no llega), %
+ mundo           llaves                           rompecabezas              
+n_trans         1500   3000   6000   200000            5000   10000  200000
+ruido              0.1    0.1    0.1    0.1  0.2          0.1    0.1    0.1
+regla                                                                      
+igual              0.3    1.0    0.0    0.0  1.8          0.0    0.0    0.0
+tolerar 1          0.2    0.7    0.0    0.0  2.3          0.0    0.0    0.2
+tolerar 2          0.3    0.3    0.0    0.0  2.0          0.0    0.0    0.0
+tolerar 4          0.3    0.2    0.0    0.0  0.2          0.0    0.0    0.0
+aplazar 1          0.2    0.7    0.0    0.0  2.7          0.0    0.0    0.2
+aplazar 2          0.3    0.3    0.0    0.0  2.5          0.0    0.0    0.0
+aplazar 4          0.3    0.3    0.2    0.0  0.8          0.0    0.0    0.0
+azar 2             0.5    0.5    0.2    0.0  2.5          0.0    0.0    0.2
+reintentar 2       0.3    0.3    0.0    0.0  2.2          0.0    0.0    0.0
+iman 1             1.0    1.5    0.0    0.0  5.5          0.0    0.0    0.2
+espera 2 2         0.3    0.3    0.0    0.0  2.2          0.0    0.0    0.0
+espera 4 2         0.5    0.5    0.2    0.0  1.5          0.0    0.0    0.0
+azar-espera 2 2    0.2    0.7    0.3    0.0  2.3          0.0    0.0    0.0
+
+TAREAS EN QUE SE ABRE LA SEGUNDA FILA, %
+ mundo           llaves                            rompecabezas              
+n_trans         1500   3000   6000   200000             5000   10000  200000
+ruido              0.1    0.1    0.1    0.1   0.2          0.1    0.1    0.1
+regla                                                                       
+igual              0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+tolerar 1          0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+tolerar 2          0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+tolerar 4          0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+aplazar 1          0.0    0.5    1.0    0.0   2.8          0.3    0.3    0.0
+aplazar 2          0.0    2.7    3.5    2.8  23.8          1.8    5.5   29.3
+aplazar 4          5.8   68.0   86.7   92.3  92.5          9.8   24.0   51.3
+azar 2            16.2   45.7   12.3    2.5  52.0          3.8    7.7    6.0
+reintentar 2       0.0    2.8    3.5    4.7  23.8          1.8    5.5   29.3
+iman 1             0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+espera 2 2        99.0   90.0   40.2    8.2  86.7         98.0   97.5   71.8
+espera 4 2       100.0   98.5   95.7   96.7  99.3         99.3   97.8   80.5
+azar-espera 2 2  100.0   93.2   39.7    7.5  83.8         99.0   98.3   72.7
+
+Metas alcanzadas tras abrirla, % de todas las tareas
+ mundo           llaves                            rompecabezas              
+n_trans         1500   3000   6000   200000             5000   10000  200000
+ruido              0.1    0.1    0.1    0.1   0.2          0.1    0.1    0.1
+regla                                                                       
+igual              0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+tolerar 1          0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+tolerar 2          0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+tolerar 4          0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+aplazar 1          0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+aplazar 2          0.0    0.0    1.3    2.8  12.7          0.0    1.0   10.8
+aplazar 4          0.0    8.3   64.2   90.2  47.7          0.2    2.2   23.8
+azar 2             0.0    1.0    2.7    2.0  18.0          0.2    0.7    2.0
+reintentar 2       0.0    0.0    1.5    2.8  11.8          0.0    2.2   28.7
+iman 1             0.0    0.0    0.0    0.0   0.0          0.0    0.0    0.0
+espera 2 2         4.8   12.5   20.3    7.5  41.7          3.5   22.5   63.7
+espera 4 2         4.7   14.7   71.8   94.2  53.0          4.2   23.2   68.8
+azar-espera 2 2    4.3    8.8   17.7    6.8  36.7          3.3   19.5   58.7
+
+Parte del presupuesto gastada al abrirla (mediana)
+ mundo           llaves                            rompecabezas              
+n_trans         1500   3000   6000   200000             5000   10000  200000
+ruido              0.1    0.1    0.1    0.1   0.2          0.1    0.1    0.1
+regla                                                                       
+espera 2 2        0.02   0.03   0.07   0.05  0.03         0.00    0.0   0.00
+espera 4 2        0.01   0.01   0.01   0.01  0.01         0.00    0.0   0.00
+azar-espera 2 2   0.01   0.01   0.01   0.03  0.01         0.00    0.0   0.00
+aplazar 4         0.01   0.02   0.02   0.02  0.01         0.00    0.0   0.01
+azar 2            0.00   0.01   0.01   0.24  0.01         0.00    0.0   0.00
+aplazar 1          NaN   0.07   0.76    NaN  0.76         0.01    0.0    NaN
+aplazar 2          NaN   0.04   0.57   0.07  0.07         0.00    0.0   0.10
+reintentar 2       NaN   0.04   0.57   0.16  0.07         0.00    0.0   0.10
+
+De los dudosos abiertos, parte que era de verdad un estado nuevo
+ regla
+igual                NaN
+tolerar 1            NaN
+tolerar 2            NaN
+tolerar 4            NaN
+aplazar 1          0.120
+aplazar 2          0.813
+aplazar 4          0.934
+azar 2             0.935
+reintentar 2         NaN
+iman 1               NaN
+espera 2 2         0.092
+espera 4 2         0.157
+azar-espera 2 2    0.120
+
+DIFERENCIAS DENTRO DE LA SEMILLA, promedio de las ocho situaciones, puntos
+  espera 2 2 - aplazar 1       -1.4 ± 1.0
+  espera 2 2 - aplazar 4       +9.5 ± 2.1
+  espera 2 2 - azar 2          +8.9 ± 2.7
+  espera 2 2 - azar-espera 2 2 +2.9 ± 1.1
+  espera 2 2 - espera 4 2      +2.0 ± 0.9
+  espera 2 2 - igual           +0.5 ± 0.9
+  espera 2 2 - iman 1          -4.7 ± 1.1
+  espera 2 2 - reintentar 2    +2.1 ± 2.0
+  espera 2 2 - tolerar 1       -1.4 ± 1.0
+  espera 2 2 - tolerar 2       +8.0 ± 3.4
+  espera 2 2 - tolerar 4       +39.1 ± 5.0
+  espera 2 2 - aplazar 2       +4.4 ± 2.7
+  aplazar 2  - aplazar 1       -5.8 ± 3.0
+  aplazar 2  - aplazar 4       +5.1 ± 2.8
+  aplazar 2  - azar 2          +4.6 ± 2.3
+  aplazar 2  - azar-espera 2 2 -1.5 ± 2.9
+  aplazar 2  - espera 4 2      -2.4 ± 3.3
+  aplazar 2  - igual           -3.8 ± 3.5
+  aplazar 2  - iman 1          -9.0 ± 3.0
+  aplazar 2  - reintentar 2    -2.3 ± 1.3
+  aplazar 2  - tolerar 1       -5.8 ± 3.0
+  aplazar 2  - tolerar 2       +3.6 ± 1.8
+  aplazar 2  - tolerar 4       +34.7 ± 4.5
+  aplazar 1  - tolerar 1       +0.0 ± 0.0
+  aplazar 4  - tolerar 4       +29.6 ± 5.3
+  aplazar 4  - igual           -9.0 ± 2.2
+  tolerar 1  - igual           +2.0 ± 1.4
+  iman 1     - tolerar 1       +3.3 ± 0.8
+  espera 4 2 - tolerar 4       +37.1 ± 5.3
+  espera 4 2 - igual           -1.4 ± 0.5
+
+POR SITUACIÓN: espera 2 2 contra las reglas fijas; al final, cuánto queda bajo la mejor de las tres
+  ('llaves', 1500, 0.1) igual +0.2 ± 0.9 | tolerar 1 -0.0 ± 0.8 | tolerar 2 +0.3 ± 0.5 | bajo la mejor (tolerar 1): 0.0
+  ('llaves', 3000, 0.1) igual +3.5 ± 2.3 | tolerar 1 +0.7 ± 1.6 | tolerar 2 -4.7 ± 4.8 | bajo la mejor (tolerar 2): 4.7
+  ('llaves', 6000, 0.1) igual +2.2 ± 2.7 | tolerar 1 -7.0 ± 7.5 | tolerar 2 -6.8 ± 9.0 | bajo la mejor (tolerar 1): 7.0
+  ('llaves', 200000, 0.1) igual +0.0 ± 0.0 | tolerar 1 +0.0 ± 0.0 | tolerar 2 +2.7 ± 6.5 | bajo la mejor (igual): 0.0
+  ('llaves', 200000, 0.2) igual +0.3 ± 0.9 | tolerar 1 +0.5 ± 1.6 | tolerar 2 +12.5 ± 13.6 | bajo la mejor (igual): -0.3
+  ('rompecabezas', 5000, 0.1) igual +0.8 ± 2.3 | tolerar 1 -0.2 ± 0.4 | tolerar 2 +0.7 ± 1.2 | bajo la mejor (tolerar 1): 0.2
+  ('rompecabezas', 10000, 0.1) igual -0.7 ± 1.7 | tolerar 1 -2.2 ± 2.1 | tolerar 2 +16.0 ± 14.5 | bajo la mejor (tolerar 1): 2.2
+  ('rompecabezas', 200000, 0.1) igual -2.0 ± 3.5 | tolerar 1 -3.2 ± 3.2 | tolerar 2 +43.0 ± 21.5 | bajo la mejor (tolerar 1): 3.2
+
+POR SITUACIÓN: aplazar 2 contra las reglas fijas; al final, cuánto queda bajo la mejor de las tres
+  ('llaves', 1500, 0.1) igual -0.2 ± 0.7 | tolerar 1 -0.3 ± 1.1 | tolerar 2 +0.0 ± 0.0 | bajo la mejor (tolerar 1): 0.3
+  ('llaves', 3000, 0.1) igual +8.2 ± 6.5 | tolerar 1 +5.3 ± 4.0 | tolerar 2 +0.0 ± 0.0 | bajo la mejor (tolerar 2): 0.0
+  ('llaves', 6000, 0.1) igual +10.3 ± 10.6 | tolerar 1 +1.2 ± 3.6 | tolerar 2 +1.3 ± 3.0 | bajo la mejor (tolerar 1): -1.2
+  ('llaves', 200000, 0.1) igual +0.2 ± 0.4 | tolerar 1 +0.2 ± 0.4 | tolerar 2 +2.8 ± 6.4 | bajo la mejor (igual): -0.2
+  ('llaves', 200000, 0.2) igual +0.5 ± 1.0 | tolerar 1 +0.7 ± 1.4 | tolerar 2 +12.7 ± 14.1 | bajo la mejor (igual): -0.5
+  ('rompecabezas', 5000, 0.1) igual +0.2 ± 2.5 | tolerar 1 -0.8 ± 1.5 | tolerar 2 +0.0 ± 0.0 | bajo la mejor (tolerar 1): 0.8
+  ('rompecabezas', 10000, 0.1) igual -15.7 ± 13.7 | tolerar 1 -17.2 ± 15.1 | tolerar 2 +1.0 ± 1.5 | bajo la mejor (tolerar 1): 17.2
+  ('rompecabezas', 200000, 0.1) igual -34.2 ± 17.7 | tolerar 1 -35.3 ± 17.6 | tolerar 2 +10.8 ± 7.0 | bajo la mejor (tolerar 1): 35.3
