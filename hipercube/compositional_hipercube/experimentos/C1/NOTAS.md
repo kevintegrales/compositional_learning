@@ -9,7 +9,7 @@
 - **Capacidad sin redondeo = ruido uniforme** de ancho igual a la separación entre L niveles. El valor cabe en un rango de 2 y el ruido mide 2/(L−1): el canal deja pasar a lo sumo log2(L) bits, lo mismo que L niveles. El ruido también está al imaginar; si no, el límite sería solo de entrenamiento.
 - **Opción marcada y número con el mismo tamaño.** El número se repite L veces y se divide por √L. No agrega información y las dos redes tienen los mismos parámetros. Es la salida al problema que anuncia B1.
 - **Las dos pérdidas usan la misma salida** de d×L números: la regresión los suma, la clasificación los toma como probabilidades.
-- **Modos = mezcla de M = 4 alternativas** sobre el código completo. Con una sola, la fórmula se vuelve exactamente el error cuadrático o la entropía cruzada. Dentro de la alternativa sorteada se toma el nivel más probable de cada casilla.
+- **Modos = mezcla de M alternativas** (8 al final) sobre el código completo. Con una sola, la fórmula se vuelve exactamente el error cuadrático o la entropía cruzada. Dentro de la alternativa sorteada se toma el nivel más probable de cada casilla.
 - **Sin modos se pide una predicción por acción** y no tres: serían tres copias. Con el mismo presupuesto, esos modelos buscan más hondo.
 - **La pieza 6 se apaga con «nada»** por defecto; `tolerancia=` da «parecido».
 - **La recompensa** se aprende igual en las 24 (clasificando entre sus valores): no es parte de ninguna pieza.
@@ -51,6 +51,13 @@ La primera vez salieron 22 de 24. En `001100` y `101100` (clasificar sin redonde
 - **Arreglo.** Sortear uno de los dos casilleros; en promedio es el mismo número. La distancia a un paso bajó de 0,187 a 0,082 en `101100` (piloto corto, semilla 0). Suavizar la mezcla (dos valores) no sirvió. Tomar el casillero más cercano también funcionaba (0,072), pero cambia el número en promedio.
 - **Alcance.** Solo cambian las cuatro combinaciones con clasificación y sin redondeo. En `111110`, `100010` y `000100` volví a entrenar y salieron idénticos bit a bit, así que la comparación con los originales, hecha antes, sigue valiendo.
 
+### Resultado final de las pruebas 1 a 3 (semillas 0–4, con el arreglo)
+- Examen: 120 de 120. Pares: los 48, con cinco semillas, cambian solo lo previsto; «modos» suma 3.840 parámetros.
+- Entrenan 240 de 240. El peor caso predice un paso con 0,38 de la distancia de «no me moví» (`100010`, semilla 2, con azar).
+- Los costos de `cubo.csv` son de semillas de ajuste: no sirven para concluir qué pieza ayuda.
+
 ## Para otras ideas
 - **A10, A11, S1, S5 y S9: el acierto a un paso no predice si «igual» funciona.** Con 99,4 % de pasos exactos, la búsqueda bajó al 40 %. Importa si algún error es *sistemático*, porque desde ahí nacen copias del mapa. Conviene medir, desde el código limpio de cada estado y con cada acción, si la predicción es exacta.
 - **B, C y H: una pieza prendida puede no hacer nada, y la pérdida no avisa.** Antes de comparar conviene correr `examen.py`, que mira el comportamiento y no la etiqueta.
+- **C2 y C3: los ajustes se eligieron mirando `111111`** y pueden favorecerla. Las piezas 1 y 5 también cambian el codificador.
+- **Todas: comparar banco contra banco.** Con identidad, el banco es 0,115 peor en costo que A complejo original, en las diez semillas.
