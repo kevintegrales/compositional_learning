@@ -12,3 +12,8 @@
 {'semilla': 26, 'nivel': 'h7', 'codigo_estable': 0.991, 'codigos_distintos': 0.999, 'version': '101011_noche_unica', 'metas': 0.21, 'metas_nuevas': 0.143, 'metas_conocidas': 0.275, 'gasto': 716.81, 'un_paso': 0.998, 'esfuerzo_noche': 233679.0}
 {'semilla': 26, 'nivel': 'h7', 'codigo_estable': 0.991, 'codigos_distintos': 0.999, 'version': '101011_cuanto_falta', 'metas': 0.11, 'metas_nuevas': 0.082, 'metas_conocidas': 0.137, 'gasto': 753.8, 'un_paso': 0.998, 'esfuerzo_noche': 78580.0}
 {'semilla': 26, 'nivel': 'h7', 'codigo_estable': 0.991, 'codigos_distintos': 0.999, 'version': '100011_cuanto_falta', 'metas': 0.0, 'metas_nuevas': 0.0, 'metas_conocidas': 0.0, 'gasto': 804.0, 'un_paso': 0.949, 'esfuerzo_noche': 78580.0}
+{'semilla': 26, 'nivel': 'h7', 'codigo_estable': 0.991, 'codigos_distintos': 0.999, 'version': '101011_vivido', 'metas': 0.07, 'metas_nuevas': 0.061, 'metas_conocidas': 0.078, 'gasto': 776.91, 'un_paso': 0.998, 'esfuerzo_noche': 78580.0}
+{'semilla': 26, 'nivel': 'h7', 'codigo_estable': 0.991, 'codigos_distintos': 0.999, 'version': '101011_despierto1', 'metas': 0.12, 'metas_nuevas': 0.082, 'metas_conocidas': 0.157, 'gasto': 1497.98, 'un_paso': 0.998, 'esfuerzo_noche': 0.0}
+{'semilla': 26, 'nivel': 'h7', 'codigo_estable': 0.991, 'codigos_distintos': 0.999, 'version': '101011_despierto3', 'metas': 0.25, 'metas_nuevas': 0.204, 'metas_conocidas': 0.294, 'gasto': 2644.62, 'un_paso': 0.998, 'esfuerzo_noche': 0.0}
+{'semilla': 26, 'nivel': 'h7', 'codigo_estable': 0.991, 'codigos_distintos': 0.999, 'version': '101011_despierto10', 'metas': 0.6, 'metas_nuevas': 0.51, 'metas_conocidas': 0.686, 'gasto': 5306.56, 'un_paso': 0.998, 'esfuerzo_noche': 0.0}
+listo ['noche', 'h7', '26'] 816 s
