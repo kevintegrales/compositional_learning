@@ -1,0 +1,11 @@
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110111', 'intentos': 100, 'error': 0.146, 'gestos_probados': 84}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110111', 'intentos': 300, 'error': 0.128, 'gestos_probados': 184}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110111', 'intentos': 1000, 'error': 0.104, 'gestos_probados': 389}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110111', 'intentos': 3000, 'error': 0.087, 'gestos_probados': 738}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110011', 'intentos': 100, 'error': 0.18, 'gestos_probados': 70}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110011', 'intentos': 300, 'error': 0.196, 'gestos_probados': 158}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110011', 'intentos': 1000, 'error': 0.192, 'gestos_probados': 381}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110011', 'intentos': 3000, 'error': 0.192, 'gestos_probados': 715}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 100, 'error': 0.123, 'gestos_probados': 78}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 300, 'error': 0.124, 'gestos_probados': 140}
+{'semilla': 25, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 1000, 'error': 0.123, 'gestos_probados': 270}

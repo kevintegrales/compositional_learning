@@ -73,6 +73,7 @@
 \author{Kevin Cardemil}
 \date{31 de diciembre de 2026}
 
+\input{tablas_dificil}
 \begin{document}
 \maketitle
 \vspace{-6mm}
@@ -95,7 +96,9 @@ Audio y voz & 5. Balbuceo & \bits{110111} & Qué hacer con la boca para lograr u
 \end{tabularx}
 \end{tabla}
 
-\textbf{Qué dicen las primeras pruebas.} Los seis se construyeron en miniatura. \textbf{Recetas} es el más prometedor: al aprender de noche pasó de lograr el 59~\% de las metas a casi el 100~\%, y clasificar le hace falta. La identidad exacta quedó a medias: comparar códigos es indispensable, pero exigir que sean idénticos no mostró ventaja. \textbf{Contar} es el segundo. Los otros cuatro funcionan, pero no gracias a la combinación que los distingue. El detalle está en «Resultados».
+\textbf{Qué dicen las primeras pruebas.} Los seis se construyeron en miniatura. \textbf{Recetas} es el más prometedor: al aprender de noche pasó de lograr el 59~\% de las metas a casi el 100~\%, y clasificar le hace falta. La identidad exacta quedó a medias: comparar códigos es indispensable, pero exigir que sean idénticos no mostró ventaja. \textbf{Contar} es el segundo. Los otros cuatro funcionan, pero no gracias a la combinación que los distingue.
+
+\textbf{Qué pasó en mundos más complejos.} Recetas pasó la prueba que nos habíamos puesto antes de correrla: dormir y clasificar siguieron ayudando. Pero también apareció su límite. Con 7 discos solo alcanza el 20~\% de las metas, aun después de diez noches, y en Hanói pensar más de día llega más lejos que dormir, aunque gasta mucho más en cada tarea. Contar siguió aprendiendo hasta con 30 palabras, siempre que \emph{no} repase lo propio. El detalle está en «Mundos más complejos».
 
 \textbf{Qué son aquí «los tres cuadrados verdes».} La tabla del informe tiene cinco celdas verdes, pero caen en \textbf{tres dominios}: imagen y video, programas, y audio y voz. Por eso hay dos modelos por dominio. Imagen y programas tienen dos celdas verdes cada uno, así que cada modelo toma una. Audio tiene una sola, y sus dos modelos la comparten. Así quedan cubiertas las cinco.
 
@@ -564,7 +567,7 @@ Los~$\pm$ son intervalos del 95~\% para la diferencia entre dos versiones con la
 \begin{tabularx}{\linewidth}{@{}L{2.2cm}L{1.6cm}YY@{}}
 \toprule
 \rowcolor{cabecera}\textbf{Modelo} & \textbf{¿Funciona?} & \textbf{¿Su combinación hace falta?} & \textbf{¿Queda algo nuevo?} \\ \midrule
-\cellcolor{verde}3. Recetas & Sí & \textbf{En parte.} Clasificar sí. Comparar códigos también, pero «parecido» empató con «idéntico» & DeepCubeAI ya aprende de pasos imaginados; queda probar si clasificar da una ventaja \\ \sep
+\cellcolor{verde}3. Recetas & Sí & \textbf{En parte.} Clasificar sí. Comparar códigos también, pero «parecido» empató con «idéntico» & DeepCubeAI ya aprende de pasos imaginados; nos distingue clasificar \\ \sep
 \cellcolor{verde}4. Contar & Sí & \textbf{En parte.} La red entrenada de noche ayuda; el cajón y la forma de entregar las piezas, no se sabe & La combinación quizá no; el uso para aprender a contar, posiblemente \\ \sep
 1. Escondite & Sí & \textbf{No.} Conservar varias alternativas es clave, pero clasificar no aportó & Poco \\ \sep
 2. Enfoque & Sí & \textbf{Casi no.} Crecer mejora un punto & Poco, si la ventaja no crece en problemas más difíciles \\ \sep
@@ -632,32 +635,103 @@ Propone al azar, sin red ni noche & 61~\% & 54~\% \\
   \item \textbf{Primeras palabras.} Con poco ruido halla casi todas las palabras (puntaje 0,98 de 1). Con ruido medio obtiene 0,75; una sola apuesta, 0,60; y clasificar, 0,88. Con mucho ruido fallan todas.
 \end{itemize}
 
+\clearpage
+\section*{Mundos más complejos}
+
+Después de elegir, llevamos los seis a mundos más difíciles. La pregunta y la regla para decidir se escribieron antes de comparar. Los números en \textbf{negrita} son diferencias cuyo intervalo no incluye el cero.
+
+\subsection*{Recetas: pasa la prueba, con un límite claro}
+
+Sigue teniendo solo 800 predicciones por tarea, pero ahora hay hasta 181.440 posiciones. La tabla muestra el \textbf{porcentaje de metas alcanzadas} (\semRecetas{} semillas, 100 tareas en cada una).
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}YL{1.2cm}L{1.3cm}L{1.4cm}L{1.9cm}L{2.2cm}L{2.2cm}@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Mundo (posiciones)} & \textbf{Solo día} & \textbf{1 noche} & \textbf{10 noches} & \textbf{1 noche, sin clasificar} & \textbf{Estilo DeepCubeAI} & \textbf{Despierto, costo de 10 noches} \\ \midrule
+\filasRecetas
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+«Sin clasificar» castiga distancia y duerme igual que Recetas. «Estilo DeepCubeAI» además aprende cuántos pasos faltan; es una versión reducida nuestra, \textbf{no el modelo original}, que con mucho más entrenamiento resuelve casi todo. «Despierto» no duerme: reparte entre sus tareas las predicciones que costaron las diez noches.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}YL{2.5cm}L{2.7cm}L{3.1cm}L{2.7cm}@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Diferencia en puntos} & \textbf{Dormir, contra solo día} & \textbf{Clasificar, contra distancia} & \textbf{Qué instrucción, contra cuánto falta} & \textbf{Dormir, contra pensar más} \\ \midrule
+\filasRecetasDif
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+\begin{itemize}
+  \item \textbf{La regla se cumple.} Pedía que dormir y clasificar ayudaran a la vez en al menos tres de los cinco mundos. Ocurrió en cuatro.
+  \item \textbf{Clasificar importa porque evita errores chicos.} Con 7 discos, el predictor acierta el 99,6~\% de los pasos si clasifica y el 93,9~\% si castiga distancia. En una receta larga, esos errores se acumulan.
+  \item \textbf{Dormir no siempre conviene más que pensar.} En Hanói, usar despierto el costo de las diez noches llega a más metas en cuanto el mundo tiene 6 discos. En el rompecabezas, mucho más grande, gana dormir. Y el costo de dormir se paga una vez, mientras que pensar más se paga en cada tarea.
+  \item \textbf{Qué se aprende de noche es menos claro.} Aprender «qué instrucción sigue» ganó en Hanói; aprender «cuánto falta» ganó en el rompecabezas.
+  \item \textbf{«Idéntico» y «parecido» volvieron a empatar} en los cinco mundos, incluso con fotos ruidosas. La pieza 6 sigue sin demostrarse; lo que sí hace falta es comparar códigos.
+  \item \textbf{No es solo memoria.} En las posiciones que nunca fueron meta durante la noche le va parecido que en las demás.
+\end{itemize}
+
+\subsection*{Contar: le va mejor si no repasa lo propio}
+
+Ahora hay 10, 20 o 30 palabras y muchas más reglas posibles. La medida son las cantidades bien nombradas, en promedio durante 120 días (\semContar{} semillas). «Al azar» propone reglas sin red, pero prueba 300 más por día para igualar el esfuerzo.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}YL{1.8cm}L{1.4cm}L{1.4cm}L{3cm}L{3cm}@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Mundo} & \textbf{Sueña y repasa} & \textbf{Solo sueña} & \textbf{Al azar} & \textbf{Solo sueña, contra repasar} & \textbf{Solo sueña, contra azar} \\ \midrule
+\filasContar
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+\textbf{Repasar lo propio lo deja pegado} en su primera idea equivocada. Ya lo sospechábamos y aquí se ve claro con 30 palabras. Soñando solo con reglas inventadas terminó sabiendo contar en todas las corridas. Su ventaja frente al azar solo es segura con 30 palabras. Las etapas de los niños siguen sin aparecer de forma confiable.
+
+\subsection*{Los otros cuatro}
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{2.4cm}L{2.5cm}L{1.3cm}YL{1.2cm}L{3cm}@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Modelo y medida} & \textbf{Mundo} & \textbf{Modelo} & \textbf{Rival} & \textbf{Rival} & \textbf{Diferencia} \\ \midrule
+\filasOtros
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+{\footnotesize Medidas. Primeras palabras: puntaje del vocabulario, de 0 a 100, más es mejor. Balbuceo: error tras 300 intentos, menos es mejor. Escondite: porcentaje de lugares imposibles, menos es mejor. Enfoque: porcentaje de bocas bien formadas, más es mejor. Hay \semOtros{} semillas según el mundo.}
+
+\begin{itemize}
+  \item \textbf{Enfoque es la sorpresa.} Con solo 600 ejemplos, partir borroso ayuda bastante más que antes. Pero en la otra medida, que compara el conjunto de caras con las reales (energía), no hay ventaja, y sin ruido sale mejor. Es una pista, no una conclusión.
+  \item \textbf{Balbuceo} ya empata con la libreta sola cuando oye con ruido, pero todavía no la supera.
+  \item \textbf{Escondite y Primeras palabras} siguen perdiendo frente a versiones con otra combinación.
+\end{itemize}
+
 \section*{Hacia dónde avanzar}
 
-\textbf{Nuestra recomendación es Recetas.} Es donde la noche dio la mejora más grande y estable, y donde clasificar sí hace falta. Además duerme de verdad: aprende de caminos imaginados. Y se conecta con lo que ya hicimos en el laberinto.
+\textbf{Seguimos recomendando Recetas,} con una pregunta más precisa: \emph{¿cuándo conviene dormir en vez de pensar más?} Es donde la noche dio la mejora más estable y donde clasificar hace falta, y esa pregunta sigue abierta después de esta noche de pruebas.
 
 \begin{enumerate}
-  \item \textbf{Diferenciarlo de DeepCubeAI.} Leímos STRIPS-WM completo y no tiene noche. DeepCubeAI sí tiene algo parecido, así que hay que mostrar que clasificar da una ventaja.
-  \item \textbf{Agrandar el mundo.} Con 243 posiciones, buscar en todas cuesta 1.458 predicciones. Hay que pasar a más discos y evaluar en posiciones que la intuición nunca vio, porque aquí pudo memorizar parte del juego.
-  \item \textbf{Poner a prueba la identidad exacta.} Con fotos más ruidosas los códigos variarán, y ahí se verá si «idéntico» conviene más que «parecido», o si es al revés.
-  \item \textbf{Repetir muchas noches.} Hoy hay una sola. Falta ver si alternar día y noche mejora, como en DreamCoder.
+  \item \textbf{Medir cuándo se paga la noche.} Comparar dormir y pensar más según el tamaño del mundo y la cantidad de tareas. Hasta aquí, el mundo más grande favorece a dormir, pero es un solo caso.
+  \item \textbf{Compararse con DeepCubeAI de verdad.} Es el pariente más cercano y aquí solo usamos una versión reducida. Clasificar es la diferencia que más se sostiene.
+  \item \textbf{Llegar más lejos en recetas largas.} Con 7 discos falla casi siempre. Ese es el lugar para mejorar.
+  \item \textbf{Decidir la pieza 6.} En siete pruebas «idéntico» no superó a «parecido». Quizá convenga soltarla.
 \end{enumerate}
 
-\textbf{La alternativa es Contar}, si pesa más el desarrollo de la mente. Su pregunta es más atractiva, pero le falta reproducir las etapas y probablemente comparte combinación con Memoised Wake-Sleep. También se pueden unir: Recetas ya usa una idea de Contar, aprender de noche con ejemplos inventados por el propio modelo.
-
+\textbf{La alternativa es Contar}, si pesa más el desarrollo de la mente. Conviene quitarle el repaso, que no cambia su código. Le falta reproducir las etapas de los niños, y probablemente comparte combinación con Memoised Wake-Sleep.
 
 \section*{Límites}
 
 \begin{itemize}
   \item \textbf{Los modelos son propuestas de un modelo de lenguaje.} También lo son los códigos marcados como nuestros.
-  \item \textbf{No todo se leyó completo.} En los trabajos que ya estaban en el proyecto usamos sus fichas. De los demás (ADEPT, Flow Matching, Vogelsang, Elman, Rohde y Plaut, Piantadosi, Moulin-Frier, Georges, Guzmán-Rivera, PARSER, Kamper, Klahr, Wynn, Saffran y Baillargeon) consultamos resúmenes y descripciones en buscadores. Conviene leer los que inspiren el modelo elegido.
+  \item \textbf{No todo se leyó completo.} De STRIPS-WM leímos el texto completo, y de DeepCubeAI, la mayor parte. En los demás trabajos que ya estaban en el proyecto usamos sus fichas. Del resto (ADEPT, Flow Matching, Vogelsang, Elman, Rohde y Plaut, Piantadosi, Moulin-Frier, Georges, Guzmán-Rivera, PARSER, Kamper, Klahr, Wynn, Saffran y Baillargeon) consultamos resúmenes y descripciones en buscadores. Conviene leer los que inspiren el modelo elegido.
   \item \textbf{La búsqueda de parientes fue breve.} «No lo encontramos» no significa que no exista.
-  \item \textbf{Hicimos más de 20 comparaciones,} así que alguna pudo salir bien por suerte. Solo Recetas y Contar se repitieron con otras semillas, y nadie más ha revisado estos resultados.
+  \item \textbf{Hicimos más de 60 comparaciones,} así que alguna pudo salir bien por suerte. Importa el patrón, no un número suelto. Los mundos más complejos tienen menos semillas que la primera vuelta, y nadie más ha revisado estos resultados.
   \item \textbf{Los mundos de prueba son de juguete y los diseñamos junto con los modelos.} Sirven para elegir una dirección, no para afirmar que un modelo funciona en problemas reales.
 \end{itemize}
 
 \section*{Referencias que no tienen enlace arriba}
-{\small
+{\footnotesize\setlength{\parskip}{0pt}
 \begin{itemize}
   \item Baillargeon, R., Spelke, E. S. y Wasserman, S. (1985). Object permanence in five-month-old infants. \emph{Cognition}, 20, 191--208.
   \item Elman, J. L. (1993). Learning and development in neural networks: the importance of starting small. \emph{Cognition}, 48, 71--99.

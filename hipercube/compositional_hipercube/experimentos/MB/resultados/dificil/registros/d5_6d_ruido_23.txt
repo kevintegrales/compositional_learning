@@ -1,0 +1,25 @@
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110111', 'intentos': 100, 'error': 0.189, 'gestos_probados': 89}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110111', 'intentos': 300, 'error': 0.146, 'gestos_probados': 213}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110111', 'intentos': 1000, 'error': 0.111, 'gestos_probados': 448}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110111', 'intentos': 3000, 'error': 0.093, 'gestos_probados': 739}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110011', 'intentos': 100, 'error': 0.212, 'gestos_probados': 86}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110011', 'intentos': 300, 'error': 0.197, 'gestos_probados': 187}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110011', 'intentos': 1000, 'error': 0.18, 'gestos_probados': 390}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110011', 'intentos': 3000, 'error': 0.211, 'gestos_probados': 695}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 100, 'error': 0.149, 'gestos_probados': 81}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 300, 'error': 0.154, 'gestos_probados': 144}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 1000, 'error': 0.129, 'gestos_probados': 260}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 3000, 'error': 0.106, 'gestos_probados': 464}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 100, 'error': 0.164, 'gestos_probados': 94}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 300, 'error': 0.142, 'gestos_probados': 253}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 1000, 'error': 0.12, 'gestos_probados': 632}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 3000, 'error': 0.092, 'gestos_probados': 949}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'libreta_vecinos', 'intentos': 100, 'error': 0.165, 'gestos_probados': 94}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'libreta_vecinos', 'intentos': 300, 'error': 0.145, 'gestos_probados': 253}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'libreta_vecinos', 'intentos': 1000, 'error': 0.126, 'gestos_probados': 632}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'libreta_vecinos', 'intentos': 3000, 'error': 0.126, 'gestos_probados': 949}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'gesto_ideal', 'intentos': 100, 'error': 0.044, 'gestos_probados': 0}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'gesto_ideal', 'intentos': 300, 'error': 0.044, 'gestos_probados': 0}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'gesto_ideal', 'intentos': 1000, 'error': 0.044, 'gestos_probados': 0}
+{'semilla': 23, 'nivel': '6d_ruido', 'version': 'gesto_ideal', 'intentos': 3000, 'error': 0.044, 'gestos_probados': 0}
+listo ['noche', '6d_ruido', '23'] 339 s

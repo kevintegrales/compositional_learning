@@ -43,3 +43,11 @@ Cambios del ensayo, antes de comparar:
 
 **Lectura.** STRIPS-WM (v2, CoRL 2026) se leyó completo desde el espejo público de arXiv en Google. No tiene noche ni guía aprendida: busca a ciegas, en anchura. Su rival WM-BFS (sección 6) busca en códigos FSQ con un predictor entrenado con error cuadrático: es casi nuestra versión `100011` de día. DeepCubeAI (RLJ 2024) sí aprende una guía solo con pasos imaginados y compara estados por igualdad exacta. **Es el pariente más cercano de Recetas y faltaba en el PDF.**
 - **Error propio en `d3` (07:26 UTC).** Una sangría mal puesta hacía caer las primeras corridas de Recetas al medir al rival despierto. Lo anterior a ese punto vale. La repetición reconstruye las mismas redes, comprueba que reproduce el resultado de día y mide solo los despiertos.
+
+## Resultados de los mundos complejos (parcial, mañana del 31-12)
+
+- La máquina se apagó entre las 8:50 y las 10:30 UTC; la cola se retomó. Informe parcial con 6 semillas (3 en Escondite y Enfoque).
+- Regla de decisión de Recetas: se cumple en 4 de 5 mundos (falla en 5 discos, donde clasificar no se distingue de distancia).
+- En contra: con 6 y 7 discos, pensar más de día con el costo de 10 noches alcanza más metas que dormir. En el rompecabezas gana dormir. «Idéntico» y «parecido» empatan en los cinco.
+- Contar: repasar lo propio estorba (claro en 30 palabras). Contra azar con igual esfuerzo solo gana con claridad en 30.
+- Tablas del PDF: `python3 tablas_pdf.py` y recompilar.

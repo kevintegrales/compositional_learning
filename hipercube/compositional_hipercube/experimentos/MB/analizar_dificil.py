@@ -18,13 +18,14 @@ PARES = {"d3": [(C + "noche1", C + "dia"), (C + "noche1", D + "noche1"), (C + "n
          "d4": [("101111", v) for v in ("solo_suenos", "101110", "111111", "azar", "azar_mismo_esfuerzo")] + [("solo_suenos", "azar_mismo_esfuerzo")], "d6": [("110111", v) for v in ("110011_sorpresa", "110110", "111111", "ref_transiciones", "ref_silabas_dadas")],
          "d5": [("110111", v) for v in ("110011", "110110", "libreta_sola", "libreta_vecinos")], "d1": [("101100", v) for v in ("100100", "101000", "001100")], "d2": [("100100_crece", v) for v in ("100100_adulto", "100100_al_reves", "000100", "100000")]}
 MED = {"d3": ["metas", "metas_nuevas", "gasto"], "d4": ["aciertos", "final", "en_orden"], "d6": ["f1_vocabulario"], "d1": ["distancia", "imposibles"], "d2": ["energia", "bien_formadas"]}
-for m in ("d3", "d4", "d6", "d5", "d1", "d2"):
-    d = leer(m, ["intentos"] if m == "d5" else [])
-    if d is None: continue
-    print("\n=====", m)
-    for n, e in d.groupby("nivel", sort=False):
-        if m == "d5":
-            for i, f in e.groupby("intentos"): tabla(f, "error", PARES[m], f"{n} {i} intentos")
-        else:
-            for med in MED[m]: tabla(e, med, PARES[m], n)
-        if m == "d3": print("   un paso:", e[e.version.isin([C + "dia", D + "dia"])].groupby("version").un_paso.mean().round(3).to_dict(), "código estable", round(e.codigo_estable.mean(), 3))
+if __name__ == "__main__":
+    for m in ("d3", "d4", "d6", "d5", "d1", "d2"):
+        d = leer(m, ["intentos"] if m == "d5" else [])
+        if d is None: continue
+        print("\n=====", m)
+        for n, e in d.groupby("nivel", sort=False):
+            if m == "d5":
+                for i, f in e.groupby("intentos"): tabla(f, "error", PARES[m], f"{n} {i} intentos")
+            else:
+                for med in MED[m]: tabla(e, med, PARES[m], n)
+            if m == "d3": print("   un paso:", e[e.version.isin([C + "dia", D + "dia"])].groupby("version").un_paso.mean().round(3).to_dict(), "código estable", round(e.codigo_estable.mean(), 3))
