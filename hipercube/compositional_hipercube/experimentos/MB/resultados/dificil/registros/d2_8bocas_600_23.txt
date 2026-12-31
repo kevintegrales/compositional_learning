@@ -1,3 +1,6 @@
 {'semilla': 23, 'nivel': '8bocas_600', 'version': '100100_crece', 'energia': 0.267, 'bien_formadas': 0.772, 'error_proporcion': 0.182}
 {'semilla': 23, 'nivel': '8bocas_600', 'version': '100100_adulto', 'energia': 0.253, 'bien_formadas': 0.582, 'error_proporcion': 0.159}
 {'semilla': 23, 'nivel': '8bocas_600', 'version': '100100_al_reves', 'energia': 0.254, 'bien_formadas': 0.681, 'error_proporcion': 0.161}
+{'semilla': 23, 'nivel': '8bocas_600', 'version': '000100', 'energia': 0.185, 'bien_formadas': 0.345, 'error_proporcion': 0.153}
+{'semilla': 23, 'nivel': '8bocas_600', 'version': '100000', 'energia': 0.244, 'bien_formadas': 0.503, 'error_proporcion': 0.151}
+listo ['noche', '8bocas_600', '23'] 695 s
