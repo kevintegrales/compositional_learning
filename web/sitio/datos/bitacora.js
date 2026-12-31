@@ -1,6 +1,6 @@
 // Bitácora del modelo. Para actualizar la página basta cambiar este archivo.
 const DATOS = {
-  actualizado: "2026-12-30T05:00:00Z",
+  actualizado: "2026-12-31T05:10:00Z",
   ahora: "Terminó la primera tanda de ideas. Soñar gana a repasar recuerdos cuando se ha vivido poco; frente a pensar más al decidir, la ventaja es chica y no alcanza para concluir. Todo está revisado; falta responder siete preguntas y fijar el plan final.",
   pasos: [
     ["Pregunta", "listo", "Revisamos papers hasta encontrar qué falta por medir."],
@@ -18,7 +18,7 @@ const DATOS = {
     ["A10 · Predecir la regla ganadora", "terminada", "Con azar, medir el código elige mejor que usar siempre «igual», pero no mostró acertar más que copiar lo que ganó en pruebas previas. Sin azar, empata con tolerar 1."],
     ["S5 · Botar los sueños malos", "terminada", "Guardar solo lo que cae en un lugar conocido no rinde más que botar al azar. En la libreta ayudó el voto de tres modelos, pero con el esfuerzo igualado no alcanza para concluir."],
     ["C1 · El banco de las seis perillas", "terminada", "Las 24 combinaciones entrenan. Sirve para comparar banco contra banco; frente a A complejo original es peor."],
-    ["A11 · Aplazar en vez de descartar", "terminada", "No superó a «igual» ni a tolerar 1, tampoco con cuatro veces más presupuesto. Cerrarla espera la decisión del autor."],
+    ["A11 · Aplazar en vez de descartar", "terminada", "No superó a «igual» ni a tolerar 1, tampoco con cuatro veces más presupuesto. Cerrada el 31 de diciembre."],
     ["S9 · Ensayo general del experimento central", "terminada", "Solo piloto, repetido con diez semillas por la revisión. De día conviene «igual»; de noche, en el mapa, conviene tolerar un poco. En la libreta depende del temblor y de cómo se decide."],
     ["Idea 8 · seis formas nuevas de reconocer (A simple)", "terminada", "Primero quedó la siesta con el imán: 62 % de metas contra 52 % de «igual». La ventaja cambia mucho entre semillas y no alcanza para declararla ganadora."],
     ["Idea 9 · cuatro formas nuevas con azar (A complejo)", "terminada", "Las tres reglas que se ajustan solas superaron a «igual» y a la mejor tolerancia fija, en promedio. El imán falló."]
@@ -35,8 +35,8 @@ const DATOS = {
   ],
   // [fecha, decisión, por qué, "vigente" | "cambiada" | "abierta"]
   decisiones: [
+    ["2026-12-31", "Cerrar la idea de aplazar (A11)", "No superó a «igual» ni a tolerar 1, tampoco con más presupuesto. Queda sin probar en una búsqueda que estime cuánto falta para la meta.", "vigente"],
     ["2026-12-30", "¿Cómo queda el plan del experimento definitivo?", "El ensayo general dejó siete preguntas. La principal es cómo encuentra el agente su lugar al decidir, porque eso cambia quién gana.", "abierta"],
-    ["2026-12-30", "¿Cerramos la idea de aplazar (A11)?", "No ayudó. Queda la duda de si serviría en una búsqueda que estime cuánto falta para la meta.", "abierta"],
     ["2026-12-29", "Un código de ceros y unos no cuenta como capacidad limitada", "Es la regla que ya usaba la rúbrica de sueño-vigilia. Solo cuenta si el trabajo usa el número de unidades para limitar información.", "vigente"],
     ["2026-12-27", "Poner sueño-vigilia en el centro del experimento definitivo", "La mayoría de las ideas de A planifican, y planificar no es soñar. La pregunta sigue siendo igual o parecido, pero medida en lo que aprende dormido: el mapa y la libreta.", "vigente"],
     ["2026-12-27", "Comparar el sueño con el mismo esfuerzo despierto", "En nuestro piloto, el agente que no duerme tampoco usa su modelo. La mejora de 39 % a 72 % puede venir de eso y no de dormir.", "vigente"],
