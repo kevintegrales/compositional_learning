@@ -1,0 +1,4 @@
+{'semilla': 21, 'nivel': '8bocas', 'version': '100100_crece', 'energia': 0.021, 'bien_formadas': 0.983, 'error_proporcion': 0.068}
+{'semilla': 21, 'nivel': '8bocas', 'version': '100100_adulto', 'energia': 0.03, 'bien_formadas': 0.947, 'error_proporcion': 0.057}
+{'semilla': 21, 'nivel': '8bocas', 'version': '100100_al_reves', 'energia': 0.035, 'bien_formadas': 0.954, 'error_proporcion': 0.062}
+{'semilla': 21, 'nivel': '8bocas', 'version': '000100', 'energia': 0.032, 'bien_formadas': 0.93, 'error_proporcion': 0.051}

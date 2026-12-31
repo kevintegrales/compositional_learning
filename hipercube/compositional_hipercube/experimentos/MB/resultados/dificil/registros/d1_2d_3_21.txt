@@ -1,1 +1,5 @@
 {'semilla': 21, 'nivel': '2d_3', 'version': '101100', 'distancia': 0.062, 'imposibles': 0.233, 'imposibles_real': 0.0, 'error_vision': 0.033}
+{'semilla': 21, 'nivel': '2d_3', 'version': '100100', 'distancia': 0.058, 'imposibles': 0.032, 'imposibles_real': 0.0, 'error_vision': 0.033}
+{'semilla': 21, 'nivel': '2d_3', 'version': '101000', 'distancia': 0.569, 'imposibles': 0.625, 'imposibles_real': 0.0, 'error_vision': 0.033}
+{'semilla': 21, 'nivel': '2d_3', 'version': '001100', 'distancia': 0.064, 'imposibles': 0.264, 'imposibles_real': 0.0, 'error_vision': 0.028}
+listo ['noche', '2d_3', '21'] 706 s
