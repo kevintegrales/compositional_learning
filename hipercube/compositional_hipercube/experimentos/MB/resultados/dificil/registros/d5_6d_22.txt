@@ -1,0 +1,25 @@
+{'semilla': 22, 'nivel': '6d', 'version': '110111', 'intentos': 100, 'error': 0.113, 'gestos_probados': 81}
+{'semilla': 22, 'nivel': '6d', 'version': '110111', 'intentos': 300, 'error': 0.097, 'gestos_probados': 160}
+{'semilla': 22, 'nivel': '6d', 'version': '110111', 'intentos': 1000, 'error': 0.089, 'gestos_probados': 370}
+{'semilla': 22, 'nivel': '6d', 'version': '110111', 'intentos': 3000, 'error': 0.083, 'gestos_probados': 646}
+{'semilla': 22, 'nivel': '6d', 'version': '110011', 'intentos': 100, 'error': 0.199, 'gestos_probados': 72}
+{'semilla': 22, 'nivel': '6d', 'version': '110011', 'intentos': 300, 'error': 0.198, 'gestos_probados': 133}
+{'semilla': 22, 'nivel': '6d', 'version': '110011', 'intentos': 1000, 'error': 0.199, 'gestos_probados': 351}
+{'semilla': 22, 'nivel': '6d', 'version': '110011', 'intentos': 3000, 'error': 0.193, 'gestos_probados': 632}
+{'semilla': 22, 'nivel': '6d', 'version': '110110', 'intentos': 100, 'error': 0.157, 'gestos_probados': 71}
+{'semilla': 22, 'nivel': '6d', 'version': '110110', 'intentos': 300, 'error': 0.124, 'gestos_probados': 132}
+{'semilla': 22, 'nivel': '6d', 'version': '110110', 'intentos': 1000, 'error': 0.113, 'gestos_probados': 263}
+{'semilla': 22, 'nivel': '6d', 'version': '110110', 'intentos': 3000, 'error': 0.113, 'gestos_probados': 461}
+{'semilla': 22, 'nivel': '6d', 'version': 'libreta_sola', 'intentos': 100, 'error': 0.096, 'gestos_probados': 93}
+{'semilla': 22, 'nivel': '6d', 'version': 'libreta_sola', 'intentos': 300, 'error': 0.082, 'gestos_probados': 258}
+{'semilla': 22, 'nivel': '6d', 'version': 'libreta_sola', 'intentos': 1000, 'error': 0.06, 'gestos_probados': 634}
+{'semilla': 22, 'nivel': '6d', 'version': 'libreta_sola', 'intentos': 3000, 'error': 0.052, 'gestos_probados': 950}
+{'semilla': 22, 'nivel': '6d', 'version': 'libreta_vecinos', 'intentos': 100, 'error': 0.146, 'gestos_probados': 93}
+{'semilla': 22, 'nivel': '6d', 'version': 'libreta_vecinos', 'intentos': 300, 'error': 0.138, 'gestos_probados': 258}
+{'semilla': 22, 'nivel': '6d', 'version': 'libreta_vecinos', 'intentos': 1000, 'error': 0.119, 'gestos_probados': 634}
+{'semilla': 22, 'nivel': '6d', 'version': 'libreta_vecinos', 'intentos': 3000, 'error': 0.127, 'gestos_probados': 950}
+{'semilla': 22, 'nivel': '6d', 'version': 'gesto_ideal', 'intentos': 100, 'error': 0.046, 'gestos_probados': 0}
+{'semilla': 22, 'nivel': '6d', 'version': 'gesto_ideal', 'intentos': 300, 'error': 0.046, 'gestos_probados': 0}
+{'semilla': 22, 'nivel': '6d', 'version': 'gesto_ideal', 'intentos': 1000, 'error': 0.046, 'gestos_probados': 0}
+{'semilla': 22, 'nivel': '6d', 'version': 'gesto_ideal', 'intentos': 3000, 'error': 0.046, 'gestos_probados': 0}
+listo ['noche', '6d', '22'] 286 s

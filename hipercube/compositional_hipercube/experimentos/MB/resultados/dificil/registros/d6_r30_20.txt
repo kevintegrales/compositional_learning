@@ -1,0 +1,8 @@
+{'semilla': 20, 'nivel': 'r30', 'version': '110111', 'f1_vocabulario': 0.276, 'precision': 0.235, 'hallazgo': 0.333, 'f1_cortes': 0.723, 'pureza': 0.976}
+{'semilla': 20, 'nivel': 'r30', 'version': '110110', 'f1_vocabulario': 0.375, 'precision': 0.3, 'hallazgo': 0.5, 'f1_cortes': 0.723, 'pureza': 0.976}
+{'semilla': 20, 'nivel': 'r30', 'version': '110011_sorpresa', 'f1_vocabulario': 0.273, 'precision': 0.3, 'hallazgo': 0.25, 'f1_cortes': 0.616, 'pureza': 0.976}
+{'semilla': 20, 'nivel': 'r30', 'version': '111111', 'f1_vocabulario': 0.387, 'precision': 0.316, 'hallazgo': 0.5, 'f1_cortes': 0.768, 'pureza': 0.976}
+{'semilla': 20, 'nivel': 'r30', 'version': '111111_entropia', 'f1_vocabulario': 0.571, 'precision': 0.5, 'hallazgo': 0.667, 'f1_cortes': 0.757, 'pureza': 0.976}
+{'semilla': 20, 'nivel': 'r30', 'version': 'ref_transiciones', 'f1_vocabulario': 0.065, 'precision': 0.053, 'hallazgo': 0.083, 'f1_cortes': 0.611, 'pureza': 0.976}
+{'semilla': 20, 'nivel': 'r30', 'version': 'ref_silabas_dadas', 'f1_vocabulario': 0.194, 'precision': 0.158, 'hallazgo': 0.25, 'f1_cortes': 0.675, 'pureza': 0.976}
+listo ['noche', 'r30', '20'] 16 s
