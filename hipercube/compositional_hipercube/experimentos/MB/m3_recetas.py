@@ -3,6 +3,7 @@ from comun import *
 from collections import Counter
 import heapq
 ND, D, L = 5, 16, 5
+SEGUNDA = sys.argv[1:2] == ['segunda']
 EST = np.array(np.unravel_index(np.arange(3 ** ND), (3,) * ND)).T  # disco 0 = el más chico
 IND = {tuple(e): i for i, e in enumerate(EST)}
 PARES = [(a, b) for a in range(3) for b in range(3) if a != b]
@@ -63,7 +64,7 @@ def correr(semilla, presupuesto=800, noches=3, ntareas=100, nuevas=4):
             if z not in memo: memo[z] = [tuple(x) for x in np.array(f(jnp.tile(jnp.array(z), (NA, 1)), jnp.arange(NA)))]
             return memo[z][:na]
         return g
-    def buscar(g, ini, meta, na, modo, guia=None, arbol=None, extra=0):
+    def buscar(g, ini, meta, na, modo, guia=None, arbol=None, extra=0, memoria=True):
         tope = presupuesto + extra
         cerca = lambda u, v: sum(abs(a - b) for a, b in zip(u, v)) <= 1
         if ini == meta: return [], 0
@@ -71,12 +72,12 @@ def correr(semilla, presupuesto=800, noches=3, ntareas=100, nuevas=4):
             cola = [(0., 0, ini, [])]; cerrados = set(); gasto = 0; n = 1
             while cola and gasto < tope:
                 c, _, z, r = heapq.heappop(cola)
-                if z in cerrados: continue
+                if memoria and z in cerrados: continue
                 cerrados.add(z); lp = guia(z, meta)
                 for a, y in enumerate(g(z, na)):
                     gasto += 1
-                    if y == meta: return r + [a], gasto
-                    if y not in cerrados: heapq.heappush(cola, (c - lp[a], n, y, r + [a])); n += 1
+                    if (y == meta) if memoria else cerca(y, meta): return r + [a], gasto
+                    if not memoria or y not in cerrados: heapq.heappush(cola, (c - lp[a], n, y, r + [a])); n += 1
             return None, gasto
         cola = [(ini, [])]; vistos = {ini}; gasto = 0; i = 0
         while i < len(cola) and gasto < tope:
@@ -94,11 +95,11 @@ def correr(semilla, presupuesto=800, noches=3, ntareas=100, nuevas=4):
                 if arbol is not None: arbol.append((ini, y, r + [a]))
         return None, gasto
     def expandir(r, mac): return [q for a in r for q in ([a] if a < 6 else expandir(mac[a - 6], mac))]
-    def dia(g, na, modo, mac, sem, guia=None, arbol=None, extra=0):
+    def dia(g, na, modo, mac, sem, guia=None, arbol=None, extra=0, memoria=True):
         q = np.random.default_rng(sem); bien = 0; gasto = 0; rec = []
         for j in range(ntareas):
             s, m = q.integers(0, len(EST), 2); zs, zm = np.array(codigo(jax.random.PRNGKey(sem * 1000 + j), jnp.array([s, m])))
-            r, c = buscar(g, tuple(map(int, zs)), tuple(map(int, zm)), na, modo, guia, arbol, extra); gasto += c
+            r, c = buscar(g, tuple(map(int, zs)), tuple(map(int, zm)), na, modo, guia, arbol, extra, memoria); gasto += c
             if r is None: continue
             u = s
             for a in expandir(r, mac): u = SIG[u, a]
@@ -111,7 +112,7 @@ def correr(semilla, presupuesto=800, noches=3, ntareas=100, nuevas=4):
     ex = semilla + 500
     for version, h, modo in [("101011_dia", g, "igual"), ("101010_sin_comparar", g, "nada"), ("101010_parecido", g, "parecido"), ("100011", gm, "igual")]:
         b, c, _ = dia(h, 6, modo, [], ex); filas.append(dict(com, version=version, metas=b, gasto=c, un_paso=acierto(h)))
-    for version in ("101011_noche", "101011_noche_azar"):
+    for version in () if SEGUNDA else ("101011_noche", "101011_noche_azar"):
         mac = []; gg = g; q = np.random.default_rng(semilla + 7)
         for n in range(noches):
             _, _, rec = dia(gg, 6 + len(mac), "igual", mac, semilla * 10 + 700 + n)
@@ -148,6 +149,8 @@ def correr(semilla, presupuesto=800, noches=3, ntareas=100, nuevas=4):
             if (z, m) not in mem: mem[z, m] = np.array(fg(jnp.array(z), jnp.array(m)))
             return mem[z, m]
         b, c, _ = dia(g, 6, "igual", [], ex, guia); filas.append(dict(com, version=version, metas=b, gasto=c, un_paso=acierto(g), esfuerzo_dia=esf))
+        if SEGUNDA:  # la misma intuición sin recordar por dónde pasó y con meta parecida
+            b, c, _ = dia(g, 6, "igual", [], ex, guia, memoria=False); filas.append(dict(com, version="101010_intuicion", metas=b, gasto=c, un_paso=acierto(g)))
         # despierto: no aprende de noche, pero recibe en cada tarea las predicciones que costó la noche
         b, c, _ = dia(g, 6, 'igual', [], ex, extra=esf / ntareas); filas.append(dict(com, version='101011_despierto', metas=b, gasto=c, un_paso=acierto(g)))
     for f in filas: f.setdefault("esfuerzo_dia", 0.)

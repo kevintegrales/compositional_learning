@@ -6,7 +6,7 @@ def tabla(d, medida, base, mas=True):
     for v in p.columns:
         x = p[base] - p[v]; m = x.mean(); e = t.ppf(.975, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x)); mejor = "" if v == base else ("a favor" if (m > e) == mas and abs(m) > e else "en contra" if abs(m) > e else "no concluye")
         print(f"{v:22s} media {p[v].mean():.3f}" + ("" if v == base else f" | {base} menos este: {m:+.3f} ± {e:.3f} {mejor}"))
-L = lambda n: pd.read_csv(f"resultados/{n}_final.csv")
+L = lambda n: pd.read_csv(f"resultados/{n}_final.csv", dtype={"version": str})
 q = sys.argv[1:] or ["m1", "m2", "m3", "m4", "m5", "m6"]
 for n in q:
     if not os.path.exists(f"resultados/{n}_final.csv"): continue

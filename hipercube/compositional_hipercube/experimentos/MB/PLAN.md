@@ -22,3 +22,10 @@ Pedido del autor (31-12-2026): dos modelos por cada dominio en verde del informe
 **Cambios del piloto** (antes de comparar): ver la tabla de `NOTAS.md`. Medida principal: ruido 0,35 en Primeras palabras y 100 intentos en Balbuceo. En Recetas se agregan «intuición» y su rival despierto.
 
 **Límites sabidos.** Son 6 modelos y unas 20 comparaciones: alguna saldrá por suerte. Los mundos los diseñé yo junto con los modelos, así que pueden favorecerlos.
+
+## Segunda vuelta (escrita después de ver la primera y antes de correrla)
+
+Con semillas 30–39, solo para los dos modelos que mejor salieron. Es exploratoria: la motivó lo que vimos.
+
+- **Recetas:** ¿se repite que la noche de intuición gana a buscar sin ella y al despierto con el mismo esfuerzo? ¿La identidad sigue haciendo falta cuando ya hay intuición (`101010_intuicion`: no recuerda por dónde pasó y acepta una meta parecida)?
+- **Contar:** ¿qué enseña la noche, los sueños inventados o el repaso del cajón? Versiones «solo sueños» y «solo repaso».

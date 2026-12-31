@@ -91,13 +91,14 @@ def correr(semilla, dias=40, por_dia=10, eval_dia=25, caj=5, pasos_noche=60, rec
             nivel = next((n for n in range(N) if not bien[n]), N); et.append(nivel)
             if version != "azar":
                 tot = pasos_noche * 64; CC, PP, SS, YY = [], [], [], []
-                suen = [previo(q) for _ in range(300)]
+                suen = [previo(q) for _ in range(300 if version != 'solo_repaso' else 0)]
                 for s in suen:
                     c = oir(q, sig(s), int(q.integers(5, 401)))
                     CC += [c] * len(s); PP += [list(s[:i]) + [-1] * (TMAX - i) for i in range(len(s))]; SS += range(len(s)); YY += s
-                if d:  # repaso: los programas del día con los datos reales
+                if d and version != 'solo_suenos':  # repaso: los programas del día con los datos reales
                     for z in cajon[:3]:
                         for _ in range(8): CC += [C] * len(z); PP += [list(z[:i]) + [-1] * (TMAX - i) for i in range(len(z))]; SS += range(len(z)); YY += z
+                if not YY: continue
                 i = q.integers(0, len(YY), tot); f4 = lambda v: jnp.array(np.array(v)[i].reshape(pasos_noche, 64, *np.array(v).shape[1:]))
                 p, o = noche(p, o, f4(CC), f4(PP), f4(SS), f4(YY), libre)
         fila = dict(semilla=semilla, version=version, costo_rec=rec, aciertos=float(np.mean(ac)), final=float(ac[-1]))
@@ -106,5 +107,6 @@ def correr(semilla, dias=40, por_dia=10, eval_dia=25, caj=5, pasos_noche=60, rec
         filas.append(fila)
     return filas
 def todo(s):
+    if sys.argv[1] == 'segunda': return correr(s, versiones=['101111', 'solo_suenos', 'solo_repaso', '101110', 'azar'])
     return [f for rec in (25., 8., 0.) for f in correr(s, rec=rec, versiones=None if rec == 25. else ["101111"])]
 if __name__ == "__main__": principal("m4", todo)
