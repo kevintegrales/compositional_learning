@@ -1,0 +1,7 @@
+{'semilla': 20, 'nivel': 'n20e', 'version': '101111', 'aciertos': 0.85, 'final': 1.0, 'dia_salto': 26, 'en_orden': 1}
+{'semilla': 20, 'nivel': 'n20e', 'version': 'solo_suenos', 'aciertos': 0.913, 'final': 1.0, 'dia_salto': 12, 'en_orden': 0}
+{'semilla': 20, 'nivel': 'n20e', 'version': '101110', 'aciertos': 0.86, 'final': 1.0, 'dia_salto': 31, 'en_orden': 1}
+{'semilla': 20, 'nivel': 'n20e', 'version': '111111', 'aciertos': 0.847, 'final': 1.0, 'dia_salto': 21, 'en_orden': 0}
+{'semilla': 20, 'nivel': 'n20e', 'version': 'azar', 'aciertos': 0.047, 'final': 0.05, 'dia_salto': 99, 'en_orden': 0}
+{'semilla': 20, 'nivel': 'n20e', 'version': 'azar_mismo_esfuerzo', 'aciertos': 0.782, 'final': 1.0, 'dia_salto': 40, 'en_orden': 0}
+listo ['noche', 'n20e', '20'] 74 s

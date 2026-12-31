@@ -11,3 +11,9 @@
 {'semilla': 21, 'nivel': 'h6r', 'codigo_estable': 0.931, 'codigos_distintos': 0.999, 'version': '100011_noche10', 'metas': 0.02, 'metas_nuevas': 0.035, 'metas_conocidas': 0.0, 'gasto': 751.84, 'un_paso': 0.974, 'esfuerzo_noche': 739248.0}
 {'semilla': 21, 'nivel': 'h6r', 'codigo_estable': 0.931, 'codigos_distintos': 0.999, 'version': '101011_noche_unica', 'metas': 0.44, 'metas_nuevas': 0.456, 'metas_conocidas': 0.419, 'gasto': 552.2, 'un_paso': 1.0, 'esfuerzo_noche': 220676.0}
 {'semilla': 21, 'nivel': 'h6r', 'codigo_estable': 0.931, 'codigos_distintos': 0.999, 'version': '101011_cuanto_falta', 'metas': 0.33, 'metas_nuevas': 0.316, 'metas_conocidas': 0.349, 'gasto': 675.85, 'un_paso': 1.0, 'esfuerzo_noche': 71505.0}
+{'semilla': 21, 'nivel': 'h6r', 'codigo_estable': 0.931, 'codigos_distintos': 0.999, 'version': '100011_cuanto_falta', 'metas': 0.02, 'metas_nuevas': 0.035, 'metas_conocidas': 0.0, 'gasto': 787.47, 'un_paso': 0.974, 'esfuerzo_noche': 71505.0}
+{'semilla': 21, 'nivel': 'h6r', 'codigo_estable': 0.931, 'codigos_distintos': 0.999, 'version': '101011_vivido', 'metas': 0.14, 'metas_nuevas': 0.158, 'metas_conocidas': 0.116, 'gasto': 746.16, 'un_paso': 1.0, 'esfuerzo_noche': 71505.0}
+{'semilla': 21, 'nivel': 'h6r', 'codigo_estable': 0.931, 'codigos_distintos': 0.999, 'version': '101011_despierto1', 'metas': 0.31, 'metas_nuevas': 0.351, 'metas_conocidas': 0.256, 'gasto': 1311.11, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
+{'semilla': 21, 'nivel': 'h6r', 'codigo_estable': 0.931, 'codigos_distintos': 0.999, 'version': '101011_despierto3', 'metas': 0.52, 'metas_nuevas': 0.544, 'metas_conocidas': 0.488, 'gasto': 1964.12, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
+{'semilla': 21, 'nivel': 'h6r', 'codigo_estable': 0.931, 'codigos_distintos': 0.999, 'version': '101011_despierto10', 'metas': 0.85, 'metas_nuevas': 0.895, 'metas_conocidas': 0.791, 'gasto': 2418.34, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
+listo ['noche', 'h6r', '21'] 710 s
