@@ -1,27 +1,4 @@
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_dia', 'metas': 0.62, 'metas_nuevas': 0.642, 'metas_conocidas': 0.596, 'gasto': 525.25, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101010_parecido', 'metas': 0.62, 'metas_nuevas': 0.642, 'metas_conocidas': 0.596, 'gasto': 521.83, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101010_sin_comparar', 'metas': 0.08, 'metas_nuevas': 0.075, 'metas_conocidas': 0.085, 'gasto': 750.77, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '100011_dia', 'metas': 0.62, 'metas_nuevas': 0.642, 'metas_conocidas': 0.596, 'gasto': 525.25, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_noche1', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 133.41, 'un_paso': 1.0, 'esfuerzo_noche': 52933.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101010_noche1_parecido', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 133.77, 'un_paso': 1.0, 'esfuerzo_noche': 52933.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_noche3', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 112.24, 'un_paso': 1.0, 'esfuerzo_noche': 84107.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_noche10', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 110.8, 'un_paso': 1.0, 'esfuerzo_noche': 170574.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '100011_noche1', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 133.79, 'un_paso': 1.0, 'esfuerzo_noche': 52933.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '100011_noche3', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 111.91, 'un_paso': 1.0, 'esfuerzo_noche': 84436.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '100011_noche10', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 110.44, 'un_paso': 1.0, 'esfuerzo_noche': 171671.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_noche_unica', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 118.13, 'un_paso': 1.0, 'esfuerzo_noche': 166555.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_cuanto_falta', 'metas': 0.97, 'metas_nuevas': 0.962, 'metas_conocidas': 0.979, 'gasto': 266.92, 'un_paso': 1.0, 'esfuerzo_noche': 52933.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '100011_cuanto_falta', 'metas': 0.99, 'metas_nuevas': 0.981, 'metas_conocidas': 1.0, 'gasto': 268.87, 'un_paso': 1.0, 'esfuerzo_noche': 52933.0}
-{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_vivido', 'metas': 0.75, 'metas_nuevas': 0.717, 'metas_conocidas': 0.787, 'gasto': 487.67, 'un_paso': 1.0, 'esfuerzo_noche': 52933.0}
 {'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_despierto1', 'metas': 0.97, 'metas_nuevas': 0.943, 'metas_conocidas': 1.0, 'gasto': 608.55, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
-Traceback (most recent call last):
-  File "/home/user/compositional_learning/hipercube/compositional_hipercube/experimentos/MB/d3_recetas.py", line 197, in <module>
-    if __name__ == "__main__": principal_dificil(correr)
-                               ~~~~~~~~~~~~~~~~~^^^^^^^^
-  File "/home/user/compositional_learning/hipercube/compositional_hipercube/experimentos/MB/comun_dificil.py", line 12, in principal_dificil
-    t = time.time(); correr(s, sys.argv[2]); print("listo", sys.argv[1:], round(time.time() - t), "s", flush=True)
-                     ~~~~~~^^^^^^^^^^^^^^^^
-  File "/home/user/compositional_learning/hipercube/compositional_hipercube/experimentos/MB/d3_recetas.py", line 196, in correr
-    anota("101011_despierto1", g, dia(g, "igual", ex, extra=esf1 / ntareas)); anota("101011_despierto3", g, dia(g, "igual", ex, extra=esf3 / ntareas)); anota("101011_despierto10", g, dia(g, "igual", ex, extra=esf10 / ntareas))
-                                                                                                                                      ^^^^
-UnboundLocalError: cannot access local variable 'esf3' where it is not associated with a value
+{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_despierto3', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 609.05, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
+{'semilla': 22, 'nivel': 'h5', 'codigo_estable': 0.999, 'codigos_distintos': 1.0, 'version': '101011_despierto10', 'metas': 1.0, 'metas_nuevas': 1.0, 'metas_conocidas': 1.0, 'gasto': 609.05, 'un_paso': 1.0, 'esfuerzo_noche': 0.0}
+listo ['noche', 'h5', '22'] 143 s
