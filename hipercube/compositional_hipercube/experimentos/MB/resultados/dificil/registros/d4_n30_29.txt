@@ -1,2 +1,7 @@
 {'semilla': 29, 'nivel': 'n30', 'version': '101111', 'aciertos': 0.111, 'final': 0.133, 'dia_salto': 99, 'en_orden': 1}
 {'semilla': 29, 'nivel': 'n30', 'version': 'solo_suenos', 'aciertos': 0.936, 'final': 1.0, 'dia_salto': 20, 'en_orden': 0}
+{'semilla': 29, 'nivel': 'n30', 'version': '101110', 'aciertos': 0.781, 'final': 1.0, 'dia_salto': 44, 'en_orden': 0}
+{'semilla': 29, 'nivel': 'n30', 'version': '111111', 'aciertos': 0.226, 'final': 1.0, 'dia_salto': 100, 'en_orden': 1}
+{'semilla': 29, 'nivel': 'n30', 'version': 'azar', 'aciertos': 0.179, 'final': 0.5, 'dia_salto': 99, 'en_orden': 0}
+{'semilla': 29, 'nivel': 'n30', 'version': 'azar_mismo_esfuerzo', 'aciertos': 0.677, 'final': 1.0, 'dia_salto': 73, 'en_orden': 0}
+listo ['noche', 'n30', '29'] 93 s
