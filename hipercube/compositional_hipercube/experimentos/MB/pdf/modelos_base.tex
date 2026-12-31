@@ -87,13 +87,15 @@ Un recién nacido ve borroso, no distingue dónde termina una palabra y no contr
 \rowcolor{cabecera}\textbf{Dominio} & \textbf{Modelo} & \textbf{Código} & \textbf{Qué aprende} \\ \midrule
 Imagen y video & 1. Escondite & \bits{101100} & Dónde puede estar un objeto que no se ve \\
  & 2. Enfoque & \bits{100100} & A completar una cara, partiendo con vista borrosa \\ \sep
-Programas & 3. Recetas & \bits{101011} & A planificar pasos y a reutilizar los que se repiten \\
+Programas & 3. Recetas & \bits{101011} & A planificar pasos y a intuir por cuál empezar \\
  & 4. Contar & \bits{101111} & Qué significan «uno», «dos», «tres»\dots \\ \sep
 Audio y voz & 5. Balbuceo & \bits{110111} & Qué hacer con la boca para lograr un sonido \\
  & 6. Primeras palabras & \bits{110111} & Dónde empieza y termina cada palabra \\
 \bottomrule
 \end{tabularx}
 \end{tabla}
+
+\textbf{Qué dicen las primeras pruebas.} Los seis se construyeron en miniatura. \textbf{Recetas} es el más prometedor: al aprender de noche pasó de lograr el 59~\% de las metas a casi el 100~\%, y clasificar le hace falta. La identidad exacta quedó a medias: comparar códigos es indispensable, pero exigir que sean idénticos no mostró ventaja. \textbf{Contar} es el segundo. Los otros cuatro funcionan, pero no gracias a la combinación que los distingue. El detalle está en «Resultados».
 
 \textbf{Qué son aquí «los tres cuadrados verdes».} La tabla del informe tiene cinco celdas verdes, pero caen en \textbf{tres dominios}: imagen y video, programas, y audio y voz. Por eso hay dos modelos por dominio. Imagen y programas tienen dos celdas verdes cada uno, así que cada modelo toma una. Audio tiene una sola, y sus dos modelos la comparten. Así quedan cubiertas las cinco.
 
@@ -273,9 +275,9 @@ Un programa es una receta: pasos en orden. Ejecutarla es exacto, así que aquí 
 
 \subsection*{Modelo 3. Recetas \quad \bits{101011}}
 
-\textbf{La escena.} Una niña juega a la Torre de Hanói: mover discos entre tres postes, de a uno y sin poner uno grande sobre uno chico. Al principio prueba. Después piensa «primero saco este, luego muevo aquel». Más tarde ya no piensa cada movimiento: «paso la torre chica» se volvió un solo paso. Con versiones de este juego se ha estudiado cómo planifican los niños de edad preescolar (Klahr y Robinson, 1981).
+\textbf{La escena.} Una niña juega a la Torre de Hanói: mover discos entre tres postes, de a uno y sin poner uno grande sobre uno chico. Al principio prueba. Después piensa «primero saco este, luego muevo aquel». Con la práctica ya no prueba todo: mira la torre y sabe, casi sin pensar, por dónde conviene empezar. Con versiones de este juego se ha estudiado cómo planifican los niños de edad preescolar (Klahr y Robinson, 1981).
 
-\textbf{El problema.} Encontrar la receta que lleva de una foto a otra, con poco tiempo para pensar, y aprender atajos con la práctica.
+\textbf{El problema.} Encontrar la receta que lleva de una foto a otra, con poco tiempo para pensar, y mejorar con la práctica.
 
 \begin{dibujo}
 \begin{tikzpicture}[mapa]
@@ -284,10 +286,10 @@ Un programa es una receta: pasos en orden. Ejecutarla es exacto, así que aquí 
 \node[caja] (c) at (10.8,0) {\cj{Predictor}{Para cada instrucción,\\un solo código siguiente}};
 \node[clave] (d) at (10.8,-2.5) {\cj{¿Ya pasé por aquí?}{Si el código es idéntico,\\no vuelve a explorar}};
 \node[caja] (g) at (5.4,-2.5) {\cj{Receta}{La lista de instrucciones\\que llega a la meta}};
-\node[clave] (h) at (0,-2.5) {\cj{De noche}{Lo que se repite pasa a\\ser una instrucción nueva}};
+\node[clave] (h) at (0,-2.5) {\cj{De noche}{Repasa lo que imaginó y\\aprende por dónde partir}};
 \draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--node[e,right]{imagina}(d); \draw[f] (d)--node[e,above]{meta}(g); \draw[f] (g)--(h);
 \draw[f] (h.south) -- ++(0,-.45) -- ++(13.5,0) |- (c.east);
-\node[e] at (6.6,-3.88) {instrucciones nuevas};
+\node[e] at (6.6,-3.88) {intuición: qué instrucción probar primero};
 \end{tikzpicture}
 \end{dibujo}
 
@@ -296,7 +298,7 @@ Un programa es una receta: pasos en orden. Ejecutarla es exacto, así que aquí 
   \item El codificador resume la foto en pocas casillas y redondea cada una a un nivel. Fotos distintas de la misma posición deberían dar el mismo código.
   \item El predictor responde, para cada instrucción, qué nivel tendrá cada casilla. Se entrena clasificando y se queda con el nivel más probable: \textbf{un solo futuro}, porque el juego no tiene azar.
   \item De día busca \emph{en anchura}: prueba recetas de un paso, luego de dos, y así. Si llega a un código que ya visitó, lo descarta. Termina cuando el código es idéntico al de la meta.
-  \item De noche repasa sus recetas. Si dos instrucciones seguidas aparecen mucho, las guarda como una sola. Mañana llegará más lejos pensando lo mismo.
+  \item De noche repasa todos los caminos que \emph{imaginó} de día, también los que no llegaron a la meta: cada uno enseña cómo llegar a donde terminó. Con eso entrena una \textbf{intuición}, una red que dice qué instrucción conviene probar primero. Mañana llegará más lejos pensando menos.
 \end{enumerate}
 
 \piezas{\bits{101011}}{\si & Pocas casillas con pocos niveles cada una}{\no & Los niveles se entregan como números: el 2 está entre el 1 y el 3}{\si & El predictor clasifica el nivel de cada casilla}{\no & Se queda con el más probable}{\si & Codificador y predictor entregan siempre niveles válidos}{\si & Descarta códigos repetidos y reconoce la meta por igualdad}
@@ -319,9 +321,11 @@ Un programa es una receta: pasos en orden. Ejecutarla es exacto, así que aquí 
 {Escribir programas buscando a ciegas es inviable: hay demasiados.}
 {Un ciclo de sueño y vigilia. Despierto resuelve tareas; dormido guarda los trozos repetidos en una \emph{biblioteca} y entrena una red que guía la búsqueda.}
 {Locus: el programa. \bits{001111} cuando la respuesta se comprueba de forma exacta.}
-{La fase que convierte lo repetido en una pieza nueva.}
+{La red que guía la búsqueda, entrenada de noche. También probamos guardar lo repetido, y no ayudó.}
 
-\textbf{Qué lo pondría en duda.} Que reconocer códigos «parecidos» funcione igual, o que los atajos nocturnos no ahorren búsqueda. También que un solo error del predictor rompa la igualdad: ya nos pasó con el banco de seis perillas.
+\textbf{Un cambio durante las pruebas.} La primera versión de la noche era otra: juntar en una sola las instrucciones que se repetían. Empeoró el resultado, porque cada instrucción nueva agrega opciones que revisar. Por eso la reemplazamos.
+
+\textbf{Qué lo pondría en duda.} Que reconocer códigos «parecidos» funcione igual, o que la noche no ahorre búsqueda. También que un solo error del predictor rompa la igualdad: ya nos pasó con el banco de seis perillas.
 
 \clearpage
 \subsection*{Modelo 4. Contar \quad \bits{101111}}
@@ -525,7 +529,7 @@ Los dos modelos comparten \bits{110111}: \textbf{varias apuestas sin clasificar}
 \rowcolor{cabecera}\textbf{Modelo} & \textbf{¿Aprende dormido?} & \textbf{Pregunta que lo decide} & \textbf{Riesgo principal} \\ \midrule
 1. Escondite & No en esta versión & ¿Imagina solo lugares posibles, y todos? & Que clasificar no aporte \\ \sep
 2. Enfoque & No en esta versión & ¿Conviene nacer con vista borrosa? & Que crecer dé lo mismo \\ \sep
-3. Recetas & Sí: repasa sus recetas & ¿La igualdad y los atajos ahorran búsqueda? & STRIPS-WM es muy parecido \\ \sep
+3. Recetas & Sí: repasa lo que imaginó & ¿La igualdad y la noche ahorran búsqueda? & STRIPS-WM es muy parecido \\ \sep
 4. Contar & Sí: sueña reglas y repasa & ¿Aparecen las etapas de los niños? & Que dependan de costos puestos a mano \\ \sep
 5. Balbuceo & Sí: repasa su libreta & ¿Varias apuestas imitan mejor que una? & Que baste la libreta \\ \sep
 6. Primeras palabras & No en esta versión & ¿El desacuerdo marca el fin de una palabra? & Que baste una apuesta \\
@@ -535,9 +539,9 @@ Los dos modelos comparten \bits{110111}: \textbf{varias apuestas sin clasificar}
 
 Aquí «dormir» tiene el sentido del informe: solo cuenta si algo \emph{aprende} con datos soñados o repasados.
 
-\textbf{Qué probaremos.} Cada modelo se construye en miniatura, en un mundo donde se conoce la respuesta correcta. Se compara con versiones de sí mismo a las que se les quita \textbf{una sola pieza}, con los mismos datos y el mismo entrenamiento, y se repite con varias semillas, es decir, con distintos puntos de partida al azar.
+\textbf{Cómo probamos.} Cada modelo se construyó en miniatura, en un mundo donde se conoce la respuesta correcta. Se comparó con versiones de sí mismo a las que casi siempre se les cambia \textbf{una sola pieza}, con los mismos datos y el mismo entrenamiento, y se repitió con diez semillas, es decir, diez puntos de partida al azar.
 
-\textbf{Cómo elegiremos.} Con tres preguntas:
+\textbf{Cómo elegimos.} Con tres preguntas:
 
 \begin{enumerate}
   \item \textbf{¿Funciona?} Resuelve su mundo de juguete.
@@ -545,7 +549,96 @@ Aquí «dormir» tiene el sentido del informe: solo cuenta si algo \emph{aprende
   \item \textbf{¿Queda algo nuevo que decir?} No existe ya un pariente que haga lo mismo.
 \end{enumerate}
 
-%RESULTADOS%
+\clearpage
+\section*{Resultados}
+
+Los~$\pm$ son intervalos del 95~\% para la diferencia entre dos versiones con la misma semilla. Si el intervalo incluye el cero, decimos que no alcanza para concluir.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{2.2cm}L{1.6cm}YY@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Modelo} & \textbf{¿Funciona?} & \textbf{¿Su combinación hace falta?} & \textbf{¿Queda algo nuevo?} \\ \midrule
+\cellcolor{verde}3. Recetas & Sí & \textbf{En parte.} Clasificar sí. Comparar códigos también, pero «parecido» empató con «idéntico» & Hay que diferenciarlo de STRIPS-WM; la noche es nuestra mejor carta \\ \sep
+\cellcolor{verde}4. Contar & Sí & \textbf{En parte.} La red entrenada de noche ayuda; el cajón y la forma de entregar las piezas, no se sabe & La combinación quizá no; el uso para aprender a contar, posiblemente \\ \sep
+1. Escondite & Sí & \textbf{No.} Conservar varias alternativas es clave, pero clasificar no aportó & Poco \\ \sep
+2. Enfoque & Sí & \textbf{Casi no.} Crecer mejora un punto & Poco, si la ventaja no crece en problemas más difíciles \\ \sep
+6. Primeras palabras & Con ruido moderado & \textbf{No.} La versión que clasifica (\bits{111111}) lo hizo mejor & La señal de desacuerdo, pero en otra combinación \\ \sep
+5. Balbuceo & Sí & \textbf{No.} La libreta sola, sin red, imitó mejor & Poco en este mundo tan simple \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+\subsection*{Recetas: el que mejor salió}
+
+El juego tiene 5 discos y 243 posiciones. En cada tarea el modelo puede hacer 800 predicciones y debe llegar de una foto a otra. Hay 100 tareas por semilla.
+
+\begin{dibujo}
+\begin{tikzpicture}[x=.062cm,y=.72cm,font=\sffamily\footnotesize]
+\node[anchor=west,font=\sffamily\small\bfseries] at (-72,1.0) {Metas alcanzadas};
+\node[anchor=west,font=\sffamily\small\bfseries] at (116,1.0) {Predicciones por tarea};
+\foreach \y/\n/\v/\g/\c in {0/Aprende de noche/100/163/trazo,-1/{Despierto, mismo esfuerzo}/97/673/linea,-2/Solo de día/59/554/linea,-3/{Sin clasificar (pieza 3)}/35/620/linea,-4/{De noche junta instrucciones}/26/687/linea,-5/{Sin comparar códigos (pieza 6)}/7/756/linea}{
+ \node[anchor=east] at (-2,\y) {\n};
+ \fill[\c] (0,\y-.28) rectangle (\v,\y+.28);
+ \node[anchor=west] at (\v,\y) {\v~\%};
+ \node[anchor=east] at (145,\y) {\g};}
+\draw[linea] (0,.45)--(0,-5.45);
+\end{tikzpicture}
+\end{dibujo}
+
+\begin{itemize}
+  \item \textbf{Dormir le sirvió.} Las metas subieron $41 \pm 3$ puntos frente a solo buscar de día. Con otras diez semillas subieron $40 \pm 4$.
+  \item \textbf{Comparado con el mismo esfuerzo despierto, casi empata en metas} ($3{,}0 \pm 1{,}5$ puntos en la primera vuelta; $1{,}8 \pm 1{,}9$ en la segunda, que no alcanza para concluir). La ventaja es el costo: 163 predicciones por tarea contra 673. La noche cuesta unas 55.500 predicciones. Frente a solo buscar de día (554 por tarea), se recuperan después de unas 142 tareas. No contamos ahí el cómputo de entrenar la intuición.
+  \item \textbf{Recordar lo visitado y comparar bien la meta siguen importando con intuición.} Sin recordar por dónde pasó, y aceptando una meta parecida, baja a 63~\% (segunda vuelta).
+  \item \textbf{Pero «igual» y «parecido» empatan} si la versión parecida también recuerda por dónde pasó: 59~\% ambas. Los códigos de una misma posición casi nunca cambiaron (coinciden el 99,9~\% de las veces), así que no había nada que tolerar.
+  \item \textbf{La clasificación importa.} Sin ella el modelo acierta el 99,4~\% de los pasos, contra el 100~\%, y eso basta para arruinar búsquedas largas.
+\end{itemize}
+
+\subsection*{Contar: la noche ayuda, pero las etapas salen a medias}
+
+La medida es cuántas cantidades del 1 al 10 nombra bien, en promedio durante 40 días. Comprende todos los números de una vez, como en el salto de los niños, y en 15 de 20 corridas eso ocurre en los primeros diez días. En dos no ocurre nunca.
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Versión} & \textbf{Semillas 20--29} & \textbf{Semillas 30--39} \\ \midrule
+Modelo completo: sueña y repasa & 88~\% & 75~\% \\
+Solo sueña reglas inventadas & -- & 88~\% \\
+Solo repasa su cajón & -- & 18~\% \\
+Sin cajón (\bits{101110}) & 84~\% & 77~\% \\
+Piezas con vectores libres (\bits{111111}) & 89~\% & -- \\
+Propone al azar, sin red ni noche & 61~\% & 54~\% \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+\begin{itemize}
+  \item \textbf{Proponer con la red entrenada de noche gana a proponer al azar:} $28 \pm 17$ y $21 \pm 18$ puntos.
+  \item \textbf{Lo que enseña son los sueños.} Repasar solo lo propio dejó al modelo pegado en su primera idea. En 2 de 10 semillas el modelo completo también se quedó pegado; soñando sin repasar, en ninguna. Esa última diferencia, $12 \pm 15$, no alcanza para concluir.
+  \item \textbf{Las etapas aparecen en orden solo a veces:} en 8 de 20 corridas pasó por al menos dos niveles, sin retroceder, antes del salto o del final. Todavía no imita bien a los niños.
+\end{itemize}
+
+\subsection*{Los otros cuatro, en breve}
+
+\begin{itemize}
+  \item \textbf{Escondite.} Predecir una sola posición fue nueve veces peor (error 0,54 contra 0,06). Pero la versión que mezcla ramas sin clasificar (\bits{100100}) tuvo menos lugares imposibles: 4,4~\% contra 8,8~\%.
+  \item \textbf{Enfoque.} Con varias alternativas las bocas se parecen a las reales; con una sola respuesta dibuja siempre lo mismo. Partir con vista borrosa dio 99,3~\% de bocas bien formadas; con vista nítida desde el inicio, 98,3~\%; sin ruido, 96,6~\%. Son diferencias pequeñas, medidas con una regla nuestra.
+  \item \textbf{Balbuceo.} Seis apuestas ganan con claridad a una: error 0,076 contra 0,126 tras 100 intentos. Sin embargo, buscar en la libreta el sonido más parecido dio 0,055.
+  \item \textbf{Primeras palabras.} Con poco ruido halla casi todas las palabras (puntaje 0,98 de 1). Con ruido medio obtiene 0,75; una sola apuesta, 0,60; y clasificar, 0,88. Con mucho ruido fallan todas.
+\end{itemize}
+
+\section*{Hacia dónde avanzar}
+
+\textbf{Nuestra recomendación es Recetas.} Es donde la noche dio la mejora más grande y estable, y donde clasificar sí hace falta. Además duerme de verdad: aprende de caminos imaginados. Y se conecta con lo que ya hicimos en el laberinto.
+
+\begin{enumerate}
+  \item \textbf{Leer STRIPS-WM completo.} Es el pariente más cercano. Si ya tiene algo como la noche, la novedad se pierde.
+  \item \textbf{Agrandar el mundo.} Con 243 posiciones, buscar en todas cuesta 1.458 predicciones. Hay que pasar a más discos y evaluar en posiciones que la intuición nunca vio, porque aquí pudo memorizar parte del juego.
+  \item \textbf{Poner a prueba la identidad exacta.} Con fotos más ruidosas los códigos variarán, y ahí se verá si «idéntico» conviene más que «parecido», o si es al revés.
+  \item \textbf{Repetir muchas noches.} Hoy hay una sola. Falta ver si alternar día y noche mejora, como en DreamCoder.
+\end{enumerate}
+
+\textbf{La alternativa es Contar}, si pesa más el desarrollo de la mente. Su pregunta es más atractiva, pero le falta reproducir las etapas y probablemente comparte combinación con Memoised Wake-Sleep. También se pueden unir: Recetas ya usa una idea de Contar, aprender de noche con ejemplos inventados por el propio modelo.
+
 
 \section*{Límites}
 
@@ -553,7 +646,8 @@ Aquí «dormir» tiene el sentido del informe: solo cuenta si algo \emph{aprende
   \item \textbf{Los modelos son propuestas de un modelo de lenguaje.} También lo son los códigos marcados como nuestros.
   \item \textbf{No todo se leyó completo.} En los trabajos que ya estaban en el proyecto usamos sus fichas. De los demás (ADEPT, Flow Matching, Vogelsang, Elman, Rohde y Plaut, Piantadosi, Moulin-Frier, Georges, Guzmán-Rivera, PARSER, Kamper, Klahr, Wynn, Saffran y Baillargeon) consultamos resúmenes y descripciones en buscadores. Conviene leer los que inspiren el modelo elegido.
   \item \textbf{La búsqueda de parientes fue breve.} «No lo encontramos» no significa que no exista.
-  \item \textbf{Los mundos de prueba son de juguete.} Sirven para elegir una dirección, no para afirmar que un modelo funciona en problemas reales.
+  \item \textbf{Hicimos más de 20 comparaciones,} así que alguna pudo salir bien por suerte. Solo Recetas y Contar se repitieron con otras semillas, y nadie más ha revisado estos resultados.
+  \item \textbf{Los mundos de prueba son de juguete y los diseñamos junto con los modelos.} Sirven para elegir una dirección, no para afirmar que un modelo funciona en problemas reales.
 \end{itemize}
 
 \section*{Referencias que no tienen enlace arriba}

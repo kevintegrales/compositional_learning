@@ -25,3 +25,7 @@ for n in q:
     if n == "m6":
         for r in (.2, .35, .5): print("\nruido", r); tabla(d[d.ruido == r], "f1_vocabulario", "110111"); 
         tabla(d[d.ruido == .35], "f1_cortes", "110111"); print(d.groupby("ruido").pureza.mean())
+if not sys.argv[1:] or "segunda" in q:
+    L2 = lambda n: pd.read_csv(f"resultados/{n}_segunda.csv", dtype={"version": str})
+    print("\n===== segunda vuelta (semillas 30-39)"); d = L2("m3"); tabla(d, "metas", "101011_intuicion"); tabla(d, "gasto", "101011_intuicion", False); e = d.esfuerzo_dia.max() and d[d.version == "101011_intuicion"].esfuerzo_dia.mean(); print("predicciones de la noche", e)
+    d = L2("m4"); tabla(d, "aciertos", "101111"); print(d.groupby("version")[["dia_salto", "final"]].agg(["mean", "median"]), d[d.dia_salto > 40].groupby("version").size())

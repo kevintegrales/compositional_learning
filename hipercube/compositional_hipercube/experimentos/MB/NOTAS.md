@@ -24,3 +24,9 @@ La medida principal de Primeras palabras es con ruido 0,35 (el nivel medio), y l
 ## Para otras ideas
 - Una señal basada en **distancia** entre opciones aguanta unidades repetidas; una basada en contar o en entropía, no.
 - Buscar con instrucciones compuestas puede empeorar si el presupuesto se cuenta en predicciones.
+
+## Segunda vuelta (semillas 30–39, exploratoria)
+
+- **Recetas.** Con intuición 99,9 % de metas; de día 60,4 % (+39,5 ± 3,5); despierto con el mismo esfuerzo 98,1 % (+1,8 ± 1,9, no concluye); sin recordar por dónde pasó y con meta parecida 63,1 % (+36,8 ± 4,2, cambia dos cosas a la vez). «Parecido» empata con «idéntico» (60,4 %): la pieza 6 no quedó demostrada.
+- **Contar.** Completo 0,754; solo sueños 0,876 (−0,121 ± 0,152, no concluye); solo repaso 0,178 (+0,577 ± 0,161); sin cajón 0,766 (no concluye); al azar 0,543 (+0,212 ± 0,184). Etapas en orden: 5 de 10, y 3 de 10 en la primera vuelta.
+- **Recomendación:** seguir con Recetas, y Contar como alternativa. Falta leer completo STRIPS-WM, un mundo más grande y fotos más ruidosas.
