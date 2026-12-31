@@ -14,3 +14,12 @@
 {'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 300, 'error': 0.13, 'gestos_probados': 256}
 {'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 1000, 'error': 0.107, 'gestos_probados': 620}
 {'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 3000, 'error': 0.093, 'gestos_probados': 945}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_vecinos', 'intentos': 100, 'error': 0.167, 'gestos_probados': 96}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_vecinos', 'intentos': 300, 'error': 0.156, 'gestos_probados': 256}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_vecinos', 'intentos': 1000, 'error': 0.141, 'gestos_probados': 620}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_vecinos', 'intentos': 3000, 'error': 0.122, 'gestos_probados': 945}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'gesto_ideal', 'intentos': 100, 'error': 0.042, 'gestos_probados': 0}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'gesto_ideal', 'intentos': 300, 'error': 0.042, 'gestos_probados': 0}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'gesto_ideal', 'intentos': 1000, 'error': 0.042, 'gestos_probados': 0}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'gesto_ideal', 'intentos': 3000, 'error': 0.042, 'gestos_probados': 0}
+listo ['noche', '6d_ruido', '24'] 308 s

@@ -1,0 +1,3 @@
+{'semilla': 25, 'nivel': '2d_3', 'version': '101100', 'distancia': 0.059, 'imposibles': 0.224, 'imposibles_real': 0.0, 'error_vision': 0.018}
+{'semilla': 25, 'nivel': '2d_3', 'version': '100100', 'distancia': 0.056, 'imposibles': 0.011, 'imposibles_real': 0.0, 'error_vision': 0.018}
+{'semilla': 25, 'nivel': '2d_3', 'version': '101000', 'distancia': 0.494, 'imposibles': 0.755, 'imposibles_real': 0.0, 'error_vision': 0.018}
