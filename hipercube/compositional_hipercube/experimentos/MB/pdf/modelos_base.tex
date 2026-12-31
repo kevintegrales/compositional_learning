@@ -314,8 +314,14 @@ Un programa es una receta: pasos en orden. Ejecutarla es exacto, así que aquí 
 \inspi{STRIPS-WM}{Ajith y Chamzas, 2026, \href{https://arxiv.org/abs/2606.06832}{arXiv 2606.06832}}
 {Pasar de fotos a un plan de varios pasos sin que nadie escriba las reglas del mundo.}
 {Aprende propiedades de sí o no, y qué necesita y qué cambia cada acción. Con eso usa un planificador clásico.}
-{Locus: el estado. \bits{101011}, pero nuestras dos revisiones no coincidieron. Es el \textbf{pariente más cercano}.}
+{Locus: el estado. \bits{101011}, pero nuestras dos revisiones no coincidieron. Se lee \bits{100011} si se mira el predictor, y \bits{101011} si se mira el clasificador de sus propiedades de sí o no.}
 {Planificar por igualdad sobre códigos aprendidos. Usamos niveles ordenados en vez de sí o no, y agregamos la noche.}
+
+\inspi{DeepCubeAI}{Agostinelli y Soltani, 2024, \href{https://rlj.cs.umass.edu/2024/papers/RLJ_RLC_2024_225.pdf}{RLJ}}
+{Resolver acertijos como el cubo de Rubik viendo solo imágenes, sin conocer las reglas.}
+{Convertir la imagen en ceros y unos, aprender cómo cambian y, solo con pasos imaginados, aprender \emph{cuánto falta} para la meta. Esa red guía la búsqueda.}
+{Locus: el estado. \bits{?00011}: predice castigando distancia y compara códigos por igualdad exacta.}
+{Es el \textbf{pariente más cercano}: ya tiene algo como nuestra noche. Nos distinguen la pieza 3 y que la intuición sale de los caminos de la búsqueda del día.}
 
 \inspi{DreamCoder}{Ellis et al., 2021, \href{https://arxiv.org/abs/2006.08381}{arXiv 2006.08381}}
 {Escribir programas buscando a ciegas es inviable: hay demasiados.}
@@ -529,7 +535,7 @@ Los dos modelos comparten \bits{110111}: \textbf{varias apuestas sin clasificar}
 \rowcolor{cabecera}\textbf{Modelo} & \textbf{¿Aprende dormido?} & \textbf{Pregunta que lo decide} & \textbf{Riesgo principal} \\ \midrule
 1. Escondite & No en esta versión & ¿Imagina solo lugares posibles, y todos? & Que clasificar no aporte \\ \sep
 2. Enfoque & No en esta versión & ¿Conviene nacer con vista borrosa? & Que crecer dé lo mismo \\ \sep
-3. Recetas & Sí: repasa lo que imaginó & ¿La igualdad y la noche ahorran búsqueda? & STRIPS-WM es muy parecido \\ \sep
+3. Recetas & Sí: repasa lo que imaginó & ¿La igualdad y la noche ahorran búsqueda? & DeepCubeAI es muy parecido \\ \sep
 4. Contar & Sí: sueña reglas y repasa & ¿Aparecen las etapas de los niños? & Que dependan de costos puestos a mano \\ \sep
 5. Balbuceo & Sí: repasa su libreta & ¿Varias apuestas imitan mejor que una? & Que baste la libreta \\ \sep
 6. Primeras palabras & No en esta versión & ¿El desacuerdo marca el fin de una palabra? & Que baste una apuesta \\
@@ -558,7 +564,7 @@ Los~$\pm$ son intervalos del 95~\% para la diferencia entre dos versiones con la
 \begin{tabularx}{\linewidth}{@{}L{2.2cm}L{1.6cm}YY@{}}
 \toprule
 \rowcolor{cabecera}\textbf{Modelo} & \textbf{¿Funciona?} & \textbf{¿Su combinación hace falta?} & \textbf{¿Queda algo nuevo?} \\ \midrule
-\cellcolor{verde}3. Recetas & Sí & \textbf{En parte.} Clasificar sí. Comparar códigos también, pero «parecido» empató con «idéntico» & Hay que diferenciarlo de STRIPS-WM; la noche es nuestra mejor carta \\ \sep
+\cellcolor{verde}3. Recetas & Sí & \textbf{En parte.} Clasificar sí. Comparar códigos también, pero «parecido» empató con «idéntico» & DeepCubeAI ya aprende de pasos imaginados; queda probar si clasificar da una ventaja \\ \sep
 \cellcolor{verde}4. Contar & Sí & \textbf{En parte.} La red entrenada de noche ayuda; el cajón y la forma de entregar las piezas, no se sabe & La combinación quizá no; el uso para aprender a contar, posiblemente \\ \sep
 1. Escondite & Sí & \textbf{No.} Conservar varias alternativas es clave, pero clasificar no aportó & Poco \\ \sep
 2. Enfoque & Sí & \textbf{Casi no.} Crecer mejora un punto & Poco, si la ventaja no crece en problemas más difíciles \\ \sep
@@ -631,7 +637,7 @@ Propone al azar, sin red ni noche & 61~\% & 54~\% \\
 \textbf{Nuestra recomendación es Recetas.} Es donde la noche dio la mejora más grande y estable, y donde clasificar sí hace falta. Además duerme de verdad: aprende de caminos imaginados. Y se conecta con lo que ya hicimos en el laberinto.
 
 \begin{enumerate}
-  \item \textbf{Leer STRIPS-WM completo.} Es el pariente más cercano. Si ya tiene algo como la noche, la novedad se pierde.
+  \item \textbf{Diferenciarlo de DeepCubeAI.} Leímos STRIPS-WM completo y no tiene noche. DeepCubeAI sí tiene algo parecido, así que hay que mostrar que clasificar da una ventaja.
   \item \textbf{Agrandar el mundo.} Con 243 posiciones, buscar en todas cuesta 1.458 predicciones. Hay que pasar a más discos y evaluar en posiciones que la intuición nunca vio, porque aquí pudo memorizar parte del juego.
   \item \textbf{Poner a prueba la identidad exacta.} Con fotos más ruidosas los códigos variarán, y ahí se verá si «idéntico» conviene más que «parecido», o si es al revés.
   \item \textbf{Repetir muchas noches.} Hoy hay una sola. Falta ver si alternar día y noche mejora, como en DreamCoder.
