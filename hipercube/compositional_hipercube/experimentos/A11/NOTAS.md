@@ -46,4 +46,4 @@ Informe, programas y CSV del revisor en `revision/`. Veredicto: se sostiene con 
 - **Comprobado aquí, sin correr experimentos:** sus tablas salen de sus CSV, y los repetidos, la separación por mundo y las cinco situaciones salen de `resultados/final.csv`. Todo coincide.
 - **Aceptado:** los cuatro puntos. No hay desacuerdos.
 - **Error propio:** «agotan el presupuesto» se leyó como «falta presupuesto», sin haber probado con más.
-- **Estado:** resultado «no ayudó». El fruto vuelve a 3 y el cierre es una propuesta: lo decide el autor.
+- **Estado:** «no ayudó». El autor decidió cerrarla el 31 de diciembre de 2026; el fruto baja de 3 a 1.
