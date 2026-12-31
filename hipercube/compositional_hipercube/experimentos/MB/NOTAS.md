@@ -51,3 +51,5 @@ Cambios del ensayo, antes de comparar:
 - En contra: con 6 y 7 discos, pensar más de día con el costo de 10 noches alcanza más metas que dormir. En el rompecabezas gana dormir. «Idéntico» y «parecido» empatan en los cinco.
 - Contar: repasar lo propio estorba (claro en 30 palabras). Contra azar con igual esfuerzo solo gana con claridad en 30.
 - Tablas del PDF: `python3 tablas_pdf.py` y recompilar.
+
+**Final (14:00 UTC).** Recetas 10 semillas por mundo; Contar 10 (7 en «20, oyendo mal»); los otros cuatro, 6. Quedaron 35 corridas sin hacer por la hora tope. La regla de Recetas se cumple en los 5 mundos (en 5 discos, clasificar por poco: +5 ± 5). Con fotos ruidosas «parecido» gana a «idéntico» por 1,1 ± 0,9 puntos. Contar soñando gana a azar en 20 y 30 palabras.

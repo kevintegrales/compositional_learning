@@ -98,7 +98,7 @@ Audio y voz & 5. Balbuceo & \bits{110111} & Qué hacer con la boca para lograr u
 
 \textbf{Qué dicen las primeras pruebas.} Los seis se construyeron en miniatura. \textbf{Recetas} es el más prometedor: al aprender de noche pasó de lograr el 59~\% de las metas a casi el 100~\%, y clasificar le hace falta. La identidad exacta quedó a medias: comparar códigos es indispensable, pero exigir que sean idénticos no mostró ventaja. \textbf{Contar} es el segundo. Los otros cuatro funcionan, pero no gracias a la combinación que los distingue.
 
-\textbf{Qué pasó en mundos más complejos.} Recetas pasó la prueba que nos habíamos puesto antes de correrla: dormir y clasificar siguieron ayudando. Pero también apareció su límite. Con 7 discos solo alcanza el 20~\% de las metas, aun después de diez noches, y en Hanói pensar más de día llega más lejos que dormir, aunque gasta mucho más en cada tarea. Contar siguió aprendiendo hasta con 30 palabras, siempre que \emph{no} repase lo propio. El detalle está en «Mundos más complejos».
+\textbf{Qué pasó en mundos más complejos.} Recetas pasó la prueba que nos habíamos puesto antes de correrla: dormir y clasificar siguieron ayudando. Pero también apareció su límite. Con 7 discos solo alcanza el 22~\% de las metas, aun después de diez noches, y en Hanói pensar más de día llega más lejos que dormir, aunque gasta mucho más en cada tarea. Contar siguió aprendiendo hasta con 30 palabras, siempre que \emph{no} repase lo propio. El detalle está en «Mundos más complejos».
 
 \textbf{Qué son aquí «los tres cuadrados verdes».} La tabla del informe tiene cinco celdas verdes, pero caen en \textbf{tres dominios}: imagen y video, programas, y audio y voz. Por eso hay dos modelos por dominio. Imagen y programas tienen dos celdas verdes cada uno, así que cada modelo toma una. Audio tiene una sola, y sus dos modelos la comparten. Así quedan cubiertas las cinco.
 
@@ -665,11 +665,12 @@ Sigue teniendo solo 800 predicciones por tarea, pero ahora hay hasta 181.440 pos
 \end{tabla}
 
 \begin{itemize}
-  \item \textbf{La regla se cumple.} Pedía que dormir y clasificar ayudaran a la vez en al menos tres de los cinco mundos. Ocurrió en cuatro.
-  \item \textbf{Clasificar importa porque evita errores chicos.} Con 7 discos, el predictor acierta el 99,6~\% de los pasos si clasifica y el 93,9~\% si castiga distancia. En una receta larga, esos errores se acumulan.
+  \item \textbf{La regla se cumple.} Pedía que dormir y clasificar ayudaran a la vez en al menos tres de los cinco mundos. Ocurrió en los cinco, aunque con 5 discos la ventaja de clasificar es apenas segura.
+  \item \textbf{Clasificar importa porque evita errores chicos.} Con 7 discos, el predictor acierta el 99,6~\% de los pasos si clasifica y el 93,7~\% si castiga distancia. En una receta larga, esos errores se acumulan.
   \item \textbf{Dormir no siempre conviene más que pensar.} En Hanói, usar despierto el costo de las diez noches llega a más metas en cuanto el mundo tiene 6 discos. En el rompecabezas, mucho más grande, gana dormir. Y el costo de dormir se paga una vez, mientras que pensar más se paga en cada tarea.
   \item \textbf{Qué se aprende de noche es menos claro.} Aprender «qué instrucción sigue» ganó en Hanói; aprender «cuánto falta» ganó en el rompecabezas.
-  \item \textbf{«Idéntico» y «parecido» volvieron a empatar} en los cinco mundos, incluso con fotos ruidosas. La pieza 6 sigue sin demostrarse; lo que sí hace falta es comparar códigos.
+  \item \textbf{«Idéntico» y «parecido» volvieron a empatar} en cuatro mundos. Con fotos ruidosas «parecido» ganó por un punto. La pieza 6 sigue sin demostrarse; lo que sí hace falta es comparar códigos.
+  \item \textbf{Alternar día y noche ayuda a veces.} Tres noches cortas ganaron a una larga con 6 discos (entre 5 y 9 puntos); en los otros mundos dieron lo mismo.
   \item \textbf{No es solo memoria.} En las posiciones que nunca fueron meta durante la noche le va parecido que en las demás.
 \end{itemize}
 
@@ -686,7 +687,7 @@ Ahora hay 10, 20 o 30 palabras y muchas más reglas posibles. La medida son las 
 \end{tabularx}
 \end{tabla}
 
-\textbf{Repasar lo propio lo deja pegado} en su primera idea equivocada. Ya lo sospechábamos y aquí se ve claro con 30 palabras. Soñando solo con reglas inventadas terminó sabiendo contar en todas las corridas. Su ventaja frente al azar solo es segura con 30 palabras. Las etapas de los niños siguen sin aparecer de forma confiable.
+\textbf{Repasar lo propio lo deja pegado} en su primera idea equivocada. Ya lo sospechábamos y aquí se ve claro con 30 palabras. Soñando solo con reglas inventadas terminó sabiendo contar en todas las corridas. Su ventaja frente al azar es segura con 20 y 30 palabras; con 10 no hay ventaja, y con 20 oyendo mal no alcanza para concluir. Las etapas de los niños siguen sin aparecer de forma confiable.
 
 \subsection*{Los otros cuatro}
 
@@ -699,7 +700,7 @@ Ahora hay 10, 20 o 30 palabras y muchas más reglas posibles. La medida son las 
 \end{tabularx}
 \end{tabla}
 
-{\footnotesize Medidas. Primeras palabras: puntaje del vocabulario, de 0 a 100, más es mejor. Balbuceo: error tras 300 intentos, menos es mejor. Escondite: porcentaje de lugares imposibles, menos es mejor. Enfoque: porcentaje de bocas bien formadas, más es mejor. Hay \semOtros{} semillas según el mundo.}
+{\footnotesize Medidas. Primeras palabras: puntaje del vocabulario, de 0 a 100, más es mejor. Balbuceo: error tras 300 intentos, menos es mejor. Escondite: porcentaje de lugares imposibles, menos es mejor. Enfoque: porcentaje de bocas bien formadas, más es mejor. Hay \semOtros{} semillas por mundo.}
 
 \begin{itemize}
   \item \textbf{Enfoque es la sorpresa.} Con solo 600 ejemplos, partir borroso ayuda bastante más que antes. Pero en la otra medida, que compara el conjunto de caras con las reales (energía), no hay ventaja, y sin ruido sale mejor. Es una pista, no una conclusión.
@@ -715,7 +716,7 @@ Ahora hay 10, 20 o 30 palabras y muchas más reglas posibles. La medida son las 
   \item \textbf{Medir cuándo se paga la noche.} Comparar dormir y pensar más según el tamaño del mundo y la cantidad de tareas. Hasta aquí, el mundo más grande favorece a dormir, pero es un solo caso.
   \item \textbf{Compararse con DeepCubeAI de verdad.} Es el pariente más cercano y aquí solo usamos una versión reducida. Clasificar es la diferencia que más se sostiene.
   \item \textbf{Llegar más lejos en recetas largas.} Con 7 discos falla casi siempre. Ese es el lugar para mejorar.
-  \item \textbf{Decidir la pieza 6.} En siete pruebas «idéntico» no superó a «parecido». Quizá convenga soltarla.
+  \item \textbf{Decidir la pieza 6.} En siete pruebas «idéntico» nunca superó a «parecido». Quizá convenga soltarla.
 \end{enumerate}
 
 \textbf{La alternativa es Contar}, si pesa más el desarrollo de la mente. Conviene quitarle el repaso, que no cambia su código. Le falta reproducir las etapas de los niños, y probablemente comparte combinación con Memoised Wake-Sleep.
@@ -726,7 +727,7 @@ Ahora hay 10, 20 o 30 palabras y muchas más reglas posibles. La medida son las 
   \item \textbf{Los modelos son propuestas de un modelo de lenguaje.} También lo son los códigos marcados como nuestros.
   \item \textbf{No todo se leyó completo.} De STRIPS-WM leímos el texto completo, y de DeepCubeAI, la mayor parte. En los demás trabajos que ya estaban en el proyecto usamos sus fichas. Del resto (ADEPT, Flow Matching, Vogelsang, Elman, Rohde y Plaut, Piantadosi, Moulin-Frier, Georges, Guzmán-Rivera, PARSER, Kamper, Klahr, Wynn, Saffran y Baillargeon) consultamos resúmenes y descripciones en buscadores. Conviene leer los que inspiren el modelo elegido.
   \item \textbf{La búsqueda de parientes fue breve.} «No lo encontramos» no significa que no exista.
-  \item \textbf{Hicimos más de 60 comparaciones,} así que alguna pudo salir bien por suerte. Importa el patrón, no un número suelto. Los mundos más complejos tienen menos semillas que la primera vuelta, y nadie más ha revisado estos resultados.
+  \item \textbf{Hicimos más de 60 comparaciones,} así que alguna pudo salir bien por suerte. Importa el patrón, no un número suelto. En los mundos más complejos, estos cuatro modelos tienen 6 semillas y no 10: Escondite, Enfoque, Balbuceo y Primeras palabras. Y nadie más ha revisado estos resultados.
   \item \textbf{Los mundos de prueba son de juguete y los diseñamos junto con los modelos.} Sirven para elegir una dirección, no para afirmar que un modelo funciona en problemas reales.
 \end{itemize}
 

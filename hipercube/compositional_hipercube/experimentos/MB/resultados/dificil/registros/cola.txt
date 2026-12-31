@@ -141,3 +141,4 @@ ok (4, 'n30', 27)
 ok (4, 'n30', 28)
 ok (4, 'n30', 29)
 ok (4, 'n20e', 26)
+TERMINADO, quedaron 35
