@@ -9,3 +9,8 @@
 {'semilla': 24, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 100, 'error': 0.168, 'gestos_probados': 79}
 {'semilla': 24, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 300, 'error': 0.142, 'gestos_probados': 146}
 {'semilla': 24, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 1000, 'error': 0.135, 'gestos_probados': 274}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': '110110', 'intentos': 3000, 'error': 0.109, 'gestos_probados': 497}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 100, 'error': 0.138, 'gestos_probados': 96}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 300, 'error': 0.13, 'gestos_probados': 256}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 1000, 'error': 0.107, 'gestos_probados': 620}
+{'semilla': 24, 'nivel': '6d_ruido', 'version': 'libreta_sola', 'intentos': 3000, 'error': 0.093, 'gestos_probados': 945}
