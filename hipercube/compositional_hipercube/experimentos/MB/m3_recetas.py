@@ -2,7 +2,7 @@
 from comun import *
 from collections import Counter
 import heapq
-ND, D, L = 5, 12, 5
+ND, D, L = 5, 16, 5
 EST = np.array(np.unravel_index(np.arange(3 ** ND), (3,) * ND)).T  # disco 0 = el más chico
 IND = {tuple(e): i for i, e in enumerate(EST)}
 PARES = [(a, b) for a in range(3) for b in range(3) if a != b]
@@ -36,7 +36,7 @@ def correr(semilla, presupuesto=800, noches=3, ntareas=100, nuevas=4):
         z = suave(p, foto(b, s)); q = z + jax.lax.stop_gradient(red(z) - z)
         borde = jnp.maximum(jnp.abs(z - jax.lax.stop_gradient(red(z))) - .08, 0).sum(-1).mean()
         z2 = suave(p, foto(d, s))
-        return ((mlp(p["d"], q) - foto(c, s)) ** 2).sum(-1).mean() + (av > .4) * (8 * borde + 4 * ((z - z2) ** 2).sum(-1).mean())
+        return ((mlp(p["d"], q) - foto(c, s)) ** 2).sum(-1).mean() + (av > .4) * (2 * borde + 4 * ((z - z2) ** 2).sum(-1).mean())
     ae = entrenar(p_ae, {"e": mlp_ini(ka, [NI, 256, 256, D]), "d": mlp_ini(kb, [D, 256, NI])}, kc, 12000, 1e-3)
     codigo = jax.jit(lambda k, s: jnp.round((suave(ae, foto(k, s)) + 1) / 2 * (L - 1)).astype(int))
     todos = codigo(jax.random.PRNGKey(semilla + 99), jnp.repeat(jnp.arange(len(EST)), 20)).reshape(len(EST), 20, D)

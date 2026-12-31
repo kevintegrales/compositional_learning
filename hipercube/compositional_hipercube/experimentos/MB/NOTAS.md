@@ -13,10 +13,13 @@
 | Recetas | 8 casillas, ruido 0,3, 8.000 pasos, 600 predicciones | 12 casillas, ruido 0,2, 12.000 pasos, 800 predicciones | con lo primero, 4–7 % de las posiciones compartían código |
 | Recetas | la noche solo junta instrucciones | se agrega otra noche: repasar los árboles imaginados y aprender qué instrucción conviene primero («intuición») | juntar instrucciones **empeoró** (0,24 contra 0,55, semilla 0): más opciones por paso y el mismo presupuesto |
 | Recetas | — | se agrega «despierto»: recibe en cada tarea las predicciones que costó la noche | regla del proyecto: mismo esfuerzo |
+| Recetas | 12 casillas, castigo de borde 8 | 16 casillas, castigo 2 | tercer y último ajuste: posiciones con código propio, de 98,8 % a 99,9 % en promedio (semillas 0–4) |
 | Contar | costo de la recursión 8 | 25, y se informan 8 y 0 | cálculo a mano: con 8 la recursión se justifica casi desde el primer día |
 | Primeras palabras | el rival que clasifica usaba entropía | usa la misma señal que el modelo: cuánto se separan las opciones | la entropía sube cuando una sílaba quedó partida en dos unidades; la comparación era injusta **a favor nuestro** |
 
 La medida principal de Primeras palabras es con ruido 0,35 (el nivel medio), y la de Balbuceo, con 100 intentos. Se fijó antes de comparar.
+
+**Un error mío.** La primera vez que comparé esos castigos, una variable pisó la semilla y todo corrió con la 242, fuera de las semillas de ajuste. No está entre las reservadas ni entre las de comparación. Lo repetí con 0–4 antes de elegir.
 
 ## Para otras ideas
 - Una señal basada en **distancia** entre opciones aguanta unidades repetidas; una basada en contar o en entropía, no.
