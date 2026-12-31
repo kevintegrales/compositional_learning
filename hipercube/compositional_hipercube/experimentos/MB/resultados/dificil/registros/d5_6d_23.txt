@@ -1,0 +1,11 @@
+{'semilla': 23, 'nivel': '6d', 'version': '110111', 'intentos': 100, 'error': 0.123, 'gestos_probados': 85}
+{'semilla': 23, 'nivel': '6d', 'version': '110111', 'intentos': 300, 'error': 0.095, 'gestos_probados': 180}
+{'semilla': 23, 'nivel': '6d', 'version': '110111', 'intentos': 1000, 'error': 0.072, 'gestos_probados': 373}
+{'semilla': 23, 'nivel': '6d', 'version': '110111', 'intentos': 3000, 'error': 0.068, 'gestos_probados': 632}
+{'semilla': 23, 'nivel': '6d', 'version': '110011', 'intentos': 100, 'error': 0.225, 'gestos_probados': 75}
+{'semilla': 23, 'nivel': '6d', 'version': '110011', 'intentos': 300, 'error': 0.17, 'gestos_probados': 158}
+{'semilla': 23, 'nivel': '6d', 'version': '110011', 'intentos': 1000, 'error': 0.174, 'gestos_probados': 359}
+{'semilla': 23, 'nivel': '6d', 'version': '110011', 'intentos': 3000, 'error': 0.178, 'gestos_probados': 658}
+{'semilla': 23, 'nivel': '6d', 'version': '110110', 'intentos': 100, 'error': 0.129, 'gestos_probados': 76}
+{'semilla': 23, 'nivel': '6d', 'version': '110110', 'intentos': 300, 'error': 0.116, 'gestos_probados': 142}
+{'semilla': 23, 'nivel': '6d', 'version': '110110', 'intentos': 1000, 'error': 0.106, 'gestos_probados': 258}
