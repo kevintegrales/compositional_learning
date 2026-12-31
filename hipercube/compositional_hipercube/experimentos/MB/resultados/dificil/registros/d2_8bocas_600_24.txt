@@ -1,0 +1,1 @@
+{'semilla': 24, 'nivel': '8bocas_600', 'version': '100100_crece', 'energia': 0.191, 'bien_formadas': 0.729, 'error_proporcion': 0.152}
