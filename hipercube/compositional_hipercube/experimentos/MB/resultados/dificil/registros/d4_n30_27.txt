@@ -1,0 +1,3 @@
+{'semilla': 27, 'nivel': 'n30', 'version': '101111', 'aciertos': 0.387, 'final': 0.6, 'dia_salto': 99, 'en_orden': 1}
+{'semilla': 27, 'nivel': 'n30', 'version': 'solo_suenos', 'aciertos': 0.811, 'final': 1.0, 'dia_salto': 26, 'en_orden': 1}
+{'semilla': 27, 'nivel': 'n30', 'version': '101110', 'aciertos': 0.068, 'final': 0.133, 'dia_salto': 99, 'en_orden': 1}

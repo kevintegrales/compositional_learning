@@ -1,0 +1,1 @@
+{'semilla': 26, 'nivel': 'n20e', 'version': '101111', 'aciertos': 0.72, 'final': 1.0, 'dia_salto': 38, 'en_orden': 1}
