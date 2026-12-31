@@ -19,4 +19,6 @@ Pedido del autor (31-12-2026): dos modelos por cada dominio en verde del informe
 
 **Se abandona** una versión si en el piloto no supera al azar después de tres ajustes.
 
+**Cambios del piloto** (antes de comparar): ver la tabla de `NOTAS.md`. Medida principal: ruido 0,35 en Primeras palabras y 100 intentos en Balbuceo. En Recetas se agregan «intuición» y su rival despierto.
+
 **Límites sabidos.** Son 6 modelos y unas 20 comparaciones: alguna saldrá por suerte. Los mundos los diseñé yo junto con los modelos, así que pueden favorecerlos.

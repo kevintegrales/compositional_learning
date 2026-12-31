@@ -1,0 +1,23 @@
+# Notas de MB
+
+## Decisiones, con su motivo
+- **Dos modelos por dominio**: las cinco celdas verdes del informe caen en tres dominios (imagen, programas, audio).
+- **Mundos con verdad conocida**, para poder contar cada error.
+- **Escondite.** El rival `100100` es una mezcla de 8 gaussianas (castiga distancia y conserva ramas), más fuerte que varias cabezas sin pesos. Para medir la nube se sortean 256 pelotas, no 16.
+- **Balbuceo.** El «oído interno» que recibe el número del gesto es una tabla: una capa lineal sobre un índice es exactamente eso.
+- **Contar.** El cajón cuenta en el esfuerzo: sin cajón se proponen 5 programas más por día.
+
+## Cambios durante el piloto (semillas 0–4)
+| Modelo | Antes | Después | Por qué |
+|---|---|---|---|
+| Recetas | 8 casillas, ruido 0,3, 8.000 pasos, 600 predicciones | 12 casillas, ruido 0,2, 12.000 pasos, 800 predicciones | con lo primero, 4–7 % de las posiciones compartían código |
+| Recetas | la noche solo junta instrucciones | se agrega otra noche: repasar los árboles imaginados y aprender qué instrucción conviene primero («intuición») | juntar instrucciones **empeoró** (0,24 contra 0,55, semilla 0): más opciones por paso y el mismo presupuesto |
+| Recetas | — | se agrega «despierto»: recibe en cada tarea las predicciones que costó la noche | regla del proyecto: mismo esfuerzo |
+| Contar | costo de la recursión 8 | 25, y se informan 8 y 0 | cálculo a mano: con 8 la recursión se justifica casi desde el primer día |
+| Primeras palabras | el rival que clasifica usaba entropía | usa la misma señal que el modelo: cuánto se separan las opciones | la entropía sube cuando una sílaba quedó partida en dos unidades; la comparación era injusta **a favor nuestro** |
+
+La medida principal de Primeras palabras es con ruido 0,35 (el nivel medio), y la de Balbuceo, con 100 intentos. Se fijó antes de comparar.
+
+## Para otras ideas
+- Una señal basada en **distancia** entre opciones aguanta unidades repetidas; una basada en contar o en entropía, no.
+- Buscar con instrucciones compuestas puede empeorar si el presupuesto se cuenta en predicciones.
