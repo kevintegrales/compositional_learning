@@ -146,6 +146,15 @@ def correr(semilla, nivel, presupuesto=800, ntareas=100):
             z, meta, r = arbol[h]
             for a in r: Z.append(z); M.append(meta); A.append(a); z = g(z)[a]
         return Z, M, A
+    def despiertos(e1, e3, e10):
+        for v, e in ((1, e1), (3, e3), (10, e10)): anota(f"101011_despierto{v}", g, dia(g, "igual", ex, extra=e / ntareas))
+    # si una corrida anterior ya midió todo menos los despiertos, solo se calculan esos (redes iguales: misma semilla)
+    r_ = f"resultados/dificil/d3_{sys.argv[1]}.csv"
+    if os.path.exists(r_):
+        previas = {f["version"]: f for f in csv.DictReader(open(r_)) if f["semilla"] == str(semilla) and f["nivel"] == nivel}
+        if "101011_vivido" in previas:
+            c = dia(g, "igual", ex); assert abs(c["metas"] - float(previas["101011_dia"]["metas"])) < 1e-9 and abs(c["gasto"] - float(previas["101011_dia"]["gasto"])) < 1e-6, "no reproduce la corrida anterior"
+            return despiertos(*(float(previas[f"101011_noche{n}"]["esfuerzo_noche"]) for n in (1, 3, 10)))
     def inicio(): p = mlp_ini(jax.random.fold_in(kd, 9), [2 * D, an, an, NA]); return p, op.init(p)
     anota("101011_dia", g, dia(g, "igual", ex)); anota("101010_parecido", g, dia(g, "parecido", ex)); anota("101010_sin_comparar", g, dia(g, "nada", ex)); anota("100011_dia", gm, dia(gm, "igual", ex))
     for nombre, h in (("101011", g), ("100011", gm)):  # diez días con sus noches
@@ -155,7 +164,7 @@ def correr(semilla, nivel, presupuesto=800, ntareas=100):
             est = dormir(est, *desplegar(h, arbol), n); guia = de_red(est[0])
             if n in (0, 2, 9): anota(f"{nombre}_noche{n + 1}", h, dia(h, "igual", ex, guia), esf)
             if n == 0 and nombre == "101011": anota("101010_noche1_parecido", g, dia(g, "parecido", ex, guia), esf); esf1 = esf
-        if n == 2 and nombre == "101011": esf3 = esf
+            if n == 2 and nombre == "101011": esf3 = esf
         if nombre == "101011": esf10 = esf
     arbol = []; e = 0.  # los mismos tres días seguidos y una sola noche larga
     for n in range(3): e += dia(g, "igual", semilla * 10 + 700 + n, None, arbol)["gasto"] * ntareas
@@ -193,5 +202,5 @@ def correr(semilla, nivel, presupuesto=800, ntareas=100):
                 j = int(q.integers(i + 1, min(i + 26, 51)))
                 if not reservada[s[j]] and s[j] != s[i]: Z.append(z[i]); M.append(z[j]); A.append(ac[i])
     est = dormir(inicio(), Z, M, A, 7); anota("101011_vivido", g, dia(g, "igual", ex, de_red(est[0])), esf1)
-    anota("101011_despierto1", g, dia(g, "igual", ex, extra=esf1 / ntareas)); anota("101011_despierto3", g, dia(g, "igual", ex, extra=esf3 / ntareas)); anota("101011_despierto10", g, dia(g, "igual", ex, extra=esf10 / ntareas))
+    despiertos(esf1, esf3, esf10)
 if __name__ == "__main__": principal_dificil(correr)

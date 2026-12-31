@@ -2,3 +2,6 @@ FALLO (3, 'h5', 22) 1
 FALLO (3, 'h5', 20) 1
 FALLO (3, 'h5', 21) 1
 FALLO (3, 'h6', 20) 1
+FALLO (3, 'h6', 21) 1
+FALLO (3, 'h6', 22) 1
+FALLO (3, 'h7', 20) 1

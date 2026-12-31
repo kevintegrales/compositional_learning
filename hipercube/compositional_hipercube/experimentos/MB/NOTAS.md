@@ -42,3 +42,4 @@ Cambios del ensayo, antes de comparar:
 - Los ensayos usan otros ajustes que la corrida final: no se comparan entre sí.
 
 **Lectura.** STRIPS-WM (v2, CoRL 2026) se leyó completo desde el espejo público de arXiv en Google. No tiene noche ni guía aprendida: busca a ciegas, en anchura. Su rival WM-BFS (sección 6) busca en códigos FSQ con un predictor entrenado con error cuadrático: es casi nuestra versión `100011` de día. DeepCubeAI (RLJ 2024) sí aprende una guía solo con pasos imaginados y compara estados por igualdad exacta. **Es el pariente más cercano de Recetas y faltaba en el PDF.**
+- **Error propio en `d3` (07:26 UTC).** Una sangría mal puesta hacía caer las primeras corridas de Recetas al medir al rival despierto. Lo anterior a ese punto vale. La repetición reconstruye las mismas redes, comprueba que reproduce el resultado de día y mide solo los despiertos.
