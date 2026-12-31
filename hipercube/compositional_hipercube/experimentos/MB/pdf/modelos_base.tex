@@ -1,0 +1,571 @@
+% Compilar dos veces con pdfLaTeX: pdflatex modelos_base
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.08}
+\raggedbottom
+\usepackage[indent=0pt]{parskip}
+\usepackage{amsmath}
+\usepackage{array,tabularx,booktabs}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt,parsep=0pt}
+\usepackage{needspace}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\raggedright}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\raggedright}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\raggedright}{}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt}{5pt}
+\titlespacing*{\subsection}{0pt}{11pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{9pt}{2pt}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[colorlinks=true,urlcolor=blue!60!black,linkcolor=blue!60!black,pdftitle={Seis modelos base}]{hyperref}
+
+\definecolor{verde}{HTML}{CAECC8}
+\definecolor{cabecera}{HTML}{F2F2F2}
+\definecolor{trazo}{HTML}{2A78D6}
+\definecolor{fondo}{HTML}{E4EEF9}
+\definecolor{linea}{HTML}{B5B3A8}
+\definecolor{gris}{HTML}{555555}
+
+\newcommand{\bits}[1]{\mbox{\texttt{#1}}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\sep}{\arrayrulecolor{black!15}\midrule\arrayrulecolor{black}}
+\newenvironment{tabla}{\par\smallskip\noindent\begin{minipage}{\linewidth}\small\setstretch{1}}{\end{minipage}\par\medskip}
+
+\tikzset{
+  mapa/.style={x=1cm,y=1cm,font=\sffamily\footnotesize},
+  caja/.style={draw=linea,rounded corners=3pt,line width=.6pt,align=center,text width=3.5cm,minimum height=1.35cm,inner sep=3pt},
+  clave/.style={caja,draw=trazo,fill=fondo,line width=1pt},
+  f/.style={-{Latex[length=2mm]},draw=linea!70!black,line width=.6pt},
+  e/.style={font=\sffamily\scriptsize,text=gris,inner sep=2pt}}
+\newcommand{\cj}[2]{\textbf{#1}\\[1pt]{\scriptsize\color{gris}#2}}
+\newenvironment{dibujo}{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering}{\end{minipage}\par\medskip}
+
+% Ficha de una inspiración: nombre, enlace, problema, herramienta, locus y código, qué tomamos
+\newcommand{\inspi}[6]{\par\smallskip\noindent\begin{minipage}{\linewidth}\small\setstretch{1}%
+\begin{tabularx}{\linewidth}{@{}L{2.5cm}Y@{}}\toprule
+\multicolumn{2}{@{}l}{\textbf{#1}\quad{\footnotesize #2}}\\ \sep
+\textcolor{gris}{Problema} & #3\\
+\textcolor{gris}{Herramienta} & #4\\
+\textcolor{gris}{Locus y código} & #5\\
+\textcolor{gris}{Qué tomamos} & #6\\ \bottomrule\end{tabularx}\end{minipage}\par\medskip}
+
+% Tabla de las seis piezas de un modelo
+\newcommand{\piezas}[7]{\begin{tabla}\begin{tabularx}{\linewidth}{@{}L{4.3cm}cY@{}}\toprule
+\rowcolor{cabecera}\textbf{Pieza} & #1 & \textbf{Dónde se ve en este modelo}\\ \midrule
+1 Capacidad limitada & #2\\ 2 Entregado como índice & #3\\ 3 Se entrena clasificando & #4\\
+4 Varias alternativas & #5\\ 5 Redondeo & #6\\ 6 Identidad exacta & #7\\ \bottomrule\end{tabularx}\end{tabla}}
+\newcommand{\si}{\cellcolor{verde}1}
+\newcommand{\no}{0}
+\newcommand{\nuestra}{\textit{(codificación nuestra)}}
+
+\title{\vspace{-1.4cm}Seis modelos base para las combinaciones menos usadas}
+\author{Kevin Cardemil}
+\date{31 de diciembre de 2026}
+
+\begin{document}
+\maketitle
+\vspace{-6mm}
+
+Un recién nacido ve borroso, no distingue dónde termina una palabra y no controla su voz. En pocos años resuelve las tres cosas y además aprende a contar. Este documento propone seis modelos pequeños inspirados en esos aprendizajes. Cada uno usa una de las combinaciones de piezas que casi nadie ha usado, según la tabla del informe de avance.
+
+\section*{Resumen}
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{@{}L{2.0cm}L{2.9cm}cY@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Dominio} & \textbf{Modelo} & \textbf{Código} & \textbf{Qué aprende} \\ \midrule
+Imagen y video & 1. Escondite & \bits{101100} & Dónde puede estar un objeto que no se ve \\
+ & 2. Enfoque & \bits{100100} & A completar una cara, partiendo con vista borrosa \\ \sep
+Programas & 3. Recetas & \bits{101011} & A planificar pasos y a reutilizar los que se repiten \\
+ & 4. Contar & \bits{101111} & Qué significan «uno», «dos», «tres»\dots \\ \sep
+Audio y voz & 5. Balbuceo & \bits{110111} & Qué hacer con la boca para lograr un sonido \\
+ & 6. Primeras palabras & \bits{110111} & Dónde empieza y termina cada palabra \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+\textbf{Qué son aquí «los tres cuadrados verdes».} La tabla del informe tiene cinco celdas verdes, pero caen en \textbf{tres dominios}: imagen y video, programas, y audio y voz. Por eso hay dos modelos por dominio. Imagen y programas tienen dos celdas verdes cada uno, así que cada modelo toma una. Audio tiene una sola, y sus dos modelos la comparten. Así quedan cubiertas las cinco.
+
+\textbf{El desarrollo de la mente.} Lo entendimos como desarrollo cognitivo: cómo aprenden los niños. El dominio de \textbf{audio y voz} queda dedicado por completo a eso. En los otros dos, los modelos también parten de algo que aprende un niño. Son inspiraciones: ninguno pretende explicar cómo funciona de verdad un cerebro.
+
+\textbf{Qué tan nuevos son.} Que una combinación sea poco usada no prueba que sirva. Además, dos de las cinco podrían estar ocupadas: Memoised Wake-Sleep probablemente ya usa \bits{101111}, y WorldCoder, \bits{110111}. Cada modelo dice cuál es su pariente más cercano.
+
+\section*{Lo mínimo para leer el resto}
+
+\subsection*{Cinco palabras}
+
+\begin{itemize}
+  \item \textbf{Red neuronal:} una función con muchos números ajustables. \emph{Entrenarla} es ajustar esos números para que se equivoque menos.
+  \item \textbf{Código:} la lista corta de números con que un modelo resume lo que ve. La red que la produce se llama \textbf{codificador}.
+  \item \textbf{Predictor:} la red que adivina un código que todavía no se ve, por ejemplo el que viene.
+  \item \textbf{Pérdida:} la medida del error al entrenar. Decide qué cuenta como «equivocarse mucho».
+  \item \textbf{Locus:} el objeto que miramos dentro del modelo para ponerle los seis dígitos. Puede ser un estado, un trozo de imagen, un sonido o un programa.
+\end{itemize}
+
+\subsection*{Las seis piezas, con un ejemplo}
+
+El modelo debe predecir en qué casilla caerá una pelota, y su código es un número entre 0 y 1.
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{@{}L{3.5cm}YY@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Pieza} & \textbf{Si vale 0} & \textbf{Si vale 1} \\ \midrule
+1 Capacidad limitada & Guarda 0,6237\dots\ con todos sus decimales & Solo se distinguen unos pocos valores, por límite de niveles o porque se agrega ruido \\ \sep
+2 Entregado como índice & La red siguiente recibe un número: 0,6 está cerca de 0,7 & Recibe «es la casilla 6 de 10»: ninguna casilla está más cerca que otra \\ \sep
+3 Se entrena clasificando & Se castiga la distancia al valor correcto & Se reparte probabilidad entre casillas y se castiga dar poca a la correcta \\ \sep
+4 Varias alternativas & Entrega una sola respuesta & Conserva varias: «quizá a la izquierda, quizá a la derecha» \\ \sep
+5 Redondeo & El valor sigue adelante tal como salió & Se cambia por el valor válido más cercano: 0,6237 pasa a 0,6 \\ \sep
+6 Identidad exacta & Nada pregunta si dos códigos son el mismo, o basta que se parezcan & Algo depende de que sean exactamente iguales: un conteo, una libreta, un mapa \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+El código de seis dígitos se lee en ese orden: \bits{101100} tiene capacidad limitada, clasifica y conserva varias alternativas, y no tiene las otras tres.
+
+\subsection*{Por qué importa la pieza 4: el problema del promedio}
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\foreach \x/\t in {0/{Lo que pasa},5.4/{Si predice una sola respuesta},10.8/{Si conserva varias}}{
+ \draw[linea,line width=.8pt] (\x,0) -- (\x+4,0);
+ \node[font=\sffamily\small\bfseries] at (\x+2,1.75) {\t};}
+\fill[gris] (.6,.25) circle (.2) (3.4,.25) circle (.2);
+\node[e] at (2,.95) {la mitad de las veces a cada lado};
+\fill[trazo] (7.4,.25) circle (.2);
+\node[e] at (7.4,.95) {el promedio: donde nunca cae};
+\fill[trazo!65] (11.4,.25) circle (.2) (14.2,.25) circle (.2);
+\node[e] at (12.8,.95) {las dos opciones reales};
+\end{tikzpicture}
+\end{dibujo}
+
+Si una pelota sale por la izquierda o por la derecha, la respuesta que minimiza el error de distancia es \emph{el medio}, donde nunca aparece. Cinco de los seis modelos existen para evitar ese error. El tercero lo ignora a propósito, porque en su mundo no hay azar.
+
+\subsection*{Cómo leer cada modelo}
+
+Cada uno trae la escena que lo inspira, su funcionamiento, sus seis piezas y las \textbf{inspiraciones}: qué problema resolvía el modelo original, qué herramienta introdujo, qué código le corresponde y qué tomamos. Los códigos vienen de las fichas del proyecto, salvo donde dice \nuestra: esos los asignamos ahora con la misma pauta, sin segunda revisión. Un «?» significa que el paper no permite decidir.
+
+\clearpage
+\section*{Dominio 1: imagen y video}
+
+En este dominio casi siempre se redondea el código o no se limita. Las dos celdas verdes hacen algo intermedio: lo limitan con \textbf{ruido}, sin redondearlo. Es como mirar por un vidrio empañado: no hay casillas, pero tampoco se distingue el detalle fino.
+
+\subsection*{Modelo 1. Escondite \quad \bits{101100}}
+
+\textbf{La escena.} Una pelota rueda detrás de una pantalla. Un bebé de pocos meses ya espera que reaparezca, y mira más tiempo cuando ocurre algo imposible. Los psicólogos llaman \emph{permanencia del objeto} a saber que algo sigue existiendo aunque no se vea, y \emph{violación de la expectativa} a medir la sorpresa con el tiempo de mirada (Baillargeon, Spelke y Wasserman, 1985; hay autores que discuten esa lectura).
+
+\textbf{El problema.} Detrás de la pantalla la pelota puede desviarse. El modelo debe mantener vivas varias posibilidades sin inventar lugares imposibles.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[caja] (a) at (0,0) {\cj{Imagen}{La pelota antes de\\esconderse}};
+\node[caja] (b) at (5.4,0) {\cj{Codificador con ruido}{La resume en un número\\algo borroso}};
+\node[clave] (c) at (10.8,0) {\cj{Predictor}{Reparte probabilidad\\entre muchas zonas}};
+\node[clave] (d) at (10.8,-2.5) {\cj{Nube de posibilidades}{Sortea varios lugares,\\con decimales}};
+\node[caja] (g) at (5.4,-2.5) {\cj{Imagina la salida}{Dibuja la pelota donde\\podría reaparecer}};
+\node[caja] (h) at (0,-2.5) {\cj{Sorpresa}{Alta si reaparece donde\\casi no la esperaba}};
+\draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--node[e,right]{sortea}(d); \draw[f] (d)--(g); \draw[f] (g)--(h);
+\draw[f] (d.east) -- ++(.55,0) |- node[e,pos=.25,right]{otro} node[e,pos=.25,right,yshift=-9pt]{paso} (c.east);
+\end{tikzpicture}
+\end{dibujo}
+
+\textbf{Paso a paso}
+\begin{enumerate}
+  \item El codificador resume la posición de la pelota en un número entre $-1$ y $1$, y le suma un poco de ruido. Ese ruido fija cuánto detalle cabe.
+  \item El predictor divide ese rango en zonas y dice qué probabilidad tiene cada una. Se entrena como quien responde una alternativa: gana si dio harta probabilidad a la zona correcta. Esa pérdida se llama \emph{entropía cruzada}.
+  \item Se sortean 16 «pelotas imaginarias». Cada una cae en una zona, pero en un punto cualquiera de ella: \textbf{no se redondea al centro}.
+  \item Cada pelota imaginaria vuelve al predictor para el paso siguiente. Al final, la nube dice dónde podría salir la real.
+\end{enumerate}
+
+\piezas{\bits{101100}}{\si & El ruido del codificador deja pasar pocos bits}{\no & Lo que sigue recibe la posición como número}{\si & Reparte probabilidad entre zonas y se entrena con entropía cruzada}{\si & Mantiene 16 pelotas imaginarias a la vez}{\no & Cada pelota conserva sus decimales}{\no & Nadie pregunta si dos posiciones son la misma}
+
+\subsubsection*{Inspiraciones}
+
+\inspi{ADEPT}{Smith et al., 2019, \href{https://papers.nips.cc/paper_files/paper/2019/file/e88f243bf341ded9b4ced444795c3f17-Paper.pdf}{NeurIPS}}
+{Que una máquina se sorprenda ante escenas físicamente imposibles, como las personas.}
+{Un \emph{filtro de partículas}: una nube de hipótesis sobre dónde está cada objeto, que sigue avanzando aunque el objeto esté tapado. Un simulador de física, no aprendido, mueve cada hipótesis.}
+{Locus: el estado de cada objeto. \bits{000100}: varias hipótesis con decimales, sin límite ni clasificación \nuestra.}
+{La nube y la medida de sorpresa. Cambiamos el simulador por un predictor que aprende mirando.}
+
+\inspi{Stop Regressing (HL-Gauss)}{Farebrother et al., 2024, \href{https://arxiv.org/abs/2403.03950}{arXiv 2403.03950}}
+{Las redes que estiman cuánto vale una acción se entrenan mal castigando la distancia, sobre todo si son grandes.}
+{Convertir el número en un \emph{histograma}, es decir, barras de probabilidad sobre zonas vecinas, y entrenar clasificando.}
+{Locus: el valor que la red debe acertar. \bits{001000}: clasifica, pero al final entrega el promedio del histograma.}
+{Clasificar una cantidad continua. La diferencia es que no promediamos: sorteamos, y así aparece la pieza 4.}
+
+\inspi{Branch-JEPA}{Song et al., 2026, \href{https://arxiv.org/abs/2607.05238}{arXiv 2607.05238}}
+{Un modelo de mundo con una sola respuesta promedia futuros incompatibles.}
+{Un predictor con seis ramas: entrega varios futuros con su peso y no los promedia.}
+{Locus: el estado futuro. \bits{000100}.}
+{La idea de entregar el conjunto completo. Será el rival natural: varias ramas sin clasificar.}
+
+\textbf{Pariente más cercano.} No encontramos un caso seguro de \bits{101100}. Hay al menos tres papers dudosos, con dígitos «?», que podrían serlo.
+
+\textbf{Qué lo pondría en duda.} Que predecir varias ramas castigando distancia, sin la pieza 3, dé la misma nube. Entonces clasificar no aportaría.
+
+\clearpage
+\subsection*{Modelo 2. Enfoque \quad \bits{100100}}
+
+\textbf{La escena.} Un recién nacido ve borroso y su vista se afina durante meses. Podría parecer un defecto, pero un estudio propone lo contrario. A niños operados tarde de cataratas congénitas, que empezaron a ver con nitidez de golpe, les cuesta más reconocer caras. Una red entrenada primero con caras borrosas y luego nítidas también funcionó mejor que con el orden inverso (Vogelsang et al., 2018).
+
+\textbf{El problema.} Completar una cara de la que solo se ve la mitad superior. Hay varias bocas posibles: el modelo debe proponer bocas distintas y bien formadas, no una mezcla de todas.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[caja] (a) at (0,0) {\cj{Cara completa}{Se usa solo\\para entrenar}};
+\node[clave] (b) at (5.4,0) {\cj{Codificador que enfoca}{Mucho ruido al nacer,\\poco al crecer}};
+\node[caja] (c) at (10.8,0) {\cj{Código continuo}{16 números, sin redondear}};
+\node[caja] (d) at (0,-2.5) {\cj{Mitad visible y azar}{Los ojos, más un punto\\de partida al azar}};
+\node[clave] (g) at (5.4,-2.5) {\cj{Predictor de flujo}{Mueve ese punto, de a\\poco, hasta un código}};
+\node[caja] (h) at (10.8,-2.5) {\cj{Dibujante}{Convierte el código\\en una boca}};
+\draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (d)--(g); \draw[f] (g)--(h);
+\draw[f] (c.south) -- ++(0,-.55) -| node[e,pos=.25,above]{enseña adónde llegar} (g.north);
+\end{tikzpicture}
+\end{dibujo}
+
+\textbf{Paso a paso}
+\begin{enumerate}
+  \item El codificador resume la cara en 16 números y les suma ruido. Al comienzo el ruido es grande, así que solo sobreviven los rasgos gruesos. Va bajando con el entrenamiento.
+  \item El predictor aprende a \emph{transportar}: parte de números al azar y los mueve de a poco hasta un código válido, mirando la mitad visible. Se entrena castigando la distancia entre la flecha que propone y la correcta. Esto se llama \emph{flow matching}, y es pariente de la \emph{difusión}, la técnica de muchos generadores de imágenes.
+  \item Con otro punto de partida llega a otra boca. De ahí salen las alternativas, sin tener una lista de ellas.
+\end{enumerate}
+
+\piezas{\bits{100100}}{\si & El ruido limita el código, y ese límite se relaja con la «edad»}{\no & El dibujante recibe los números tal cual}{\no & Castiga distancia entre flechas; no hay clases}{\si & Cada punto de partida lleva a una boca distinta}{\no & Los 16 números nunca se ajustan a una lista}{\no & No se comparan códigos}
+
+\subsubsection*{Inspiraciones}
+
+\inspi{Latent Diffusion}{Rombach et al., 2022, \href{https://arxiv.org/abs/2112.10752}{arXiv 2112.10752}}
+{Generar imágenes píxel por píxel con difusión cuesta cientos de días de cómputo.}
+{Generar dentro de un código comprimido y dibujar la imagen solo al final.}
+{Locus: los trozos comprimidos de la imagen. \bits{?001?0}: varias alternativas y sin clasificar; el límite y el redondeo dependen de la versión.}
+{Generar en el código y no en la imagen.}
+
+\inspi{Flow Matching}{Lipman et al., 2023, \href{https://arxiv.org/abs/2210.02747}{arXiv 2210.02747}}
+{Entrenar modelos que transforman azar en datos era lento, porque había que simular todo el recorrido.}
+{Enseñar directamente la flecha que lleva de cada punto de azar a un dato, sin simular.}
+{Locus: la imagen generada. \bits{000100} \nuestra.}
+{El predictor. Es la forma más simple que conocemos de tener la pieza 4 sin la 3.}
+
+\inspi{Meyer et al.}{2024, \href{https://arxiv.org/abs/2312.01203}{arXiv 2312.01203}}
+{Saber por qué un agente aprende mejor con códigos discretos que con continuos.}
+{Comparar, en un mismo modelo de mundo, códigos densos, discretos y \emph{esparsos}, donde pocos números están activos.}
+{Locus: el estado. Su versión esparsa es \bits{100100}, el \textbf{único caso confirmado} de esta combinación.}
+{La prueba de que se puede limitar sin redondear. Cambiamos esparsidad por ruido, y control por imagen.}
+
+\textbf{La idea de crecer} viene de Vogelsang et al. (2018) y de \emph{The importance of starting small} (Elman, 1993), donde una red aprendió gramática solo si empezaba con poco. Rohde y Plaut (1999) no lograron repetir esa ventaja, así que es una hipótesis discutida. No llevan código: proponen un orden de entrenamiento, no una forma de representar.
+
+\textbf{Qué lo pondría en duda.} Que dé lo mismo crecer o partir con la vista ya enfocada, o que quitar el ruido por completo sea mejor.
+
+\clearpage
+\section*{Dominio 2: programas}
+
+Un programa es una receta: pasos en orden. Ejecutarla es exacto, así que aquí la igualdad (pieza 6) es habitual. Lo raro de estas dos celdas es usarla junto con clasificación y un código que conserva parecidos.
+
+\subsection*{Modelo 3. Recetas \quad \bits{101011}}
+
+\textbf{La escena.} Una niña juega a la Torre de Hanói: mover discos entre tres postes, de a uno y sin poner uno grande sobre uno chico. Al principio prueba. Después piensa «primero saco este, luego muevo aquel». Más tarde ya no piensa cada movimiento: «paso la torre chica» se volvió un solo paso. Con versiones de este juego se ha estudiado cómo planifican los niños de edad preescolar (Klahr y Robinson, 1981).
+
+\textbf{El problema.} Encontrar la receta que lleva de una foto a otra, con poco tiempo para pensar, y aprender atajos con la práctica.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[caja] (a) at (0,0) {\cj{Foto del juego}{Inicio y meta}};
+\node[caja] (b) at (5.4,0) {\cj{Codificador que redondea}{Una lista corta de niveles,\\como (2, 0, 1, 1)}};
+\node[caja] (c) at (10.8,0) {\cj{Predictor}{Para cada instrucción,\\un solo código siguiente}};
+\node[clave] (d) at (10.8,-2.5) {\cj{¿Ya pasé por aquí?}{Si el código es idéntico,\\no vuelve a explorar}};
+\node[caja] (g) at (5.4,-2.5) {\cj{Receta}{La lista de instrucciones\\que llega a la meta}};
+\node[clave] (h) at (0,-2.5) {\cj{De noche}{Lo que se repite pasa a\\ser una instrucción nueva}};
+\draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--node[e,right]{imagina}(d); \draw[f] (d)--node[e,above]{meta}(g); \draw[f] (g)--(h);
+\draw[f] (h.south) -- ++(0,-.45) -- ++(13.5,0) |- (c.east);
+\node[e] at (6.6,-3.88) {instrucciones nuevas};
+\end{tikzpicture}
+\end{dibujo}
+
+\textbf{Paso a paso}
+\begin{enumerate}
+  \item El codificador resume la foto en pocas casillas y redondea cada una a un nivel. Fotos distintas de la misma posición deberían dar el mismo código.
+  \item El predictor responde, para cada instrucción, qué nivel tendrá cada casilla. Se entrena clasificando y se queda con el nivel más probable: \textbf{un solo futuro}, porque el juego no tiene azar.
+  \item De día busca \emph{en anchura}: prueba recetas de un paso, luego de dos, y así. Si llega a un código que ya visitó, lo descarta. Termina cuando el código es idéntico al de la meta.
+  \item De noche repasa sus recetas. Si dos instrucciones seguidas aparecen mucho, las guarda como una sola. Mañana llegará más lejos pensando lo mismo.
+\end{enumerate}
+
+\piezas{\bits{101011}}{\si & Pocas casillas con pocos niveles cada una}{\no & Los niveles se entregan como números: el 2 está entre el 1 y el 3}{\si & El predictor clasifica el nivel de cada casilla}{\no & Se queda con el más probable}{\si & Codificador y predictor entregan siempre niveles válidos}{\si & Descarta códigos repetidos y reconoce la meta por igualdad}
+
+\subsubsection*{Inspiraciones}
+
+\inspi{DCWM}{Scannell et al., 2025, \href{https://arxiv.org/abs/2503.00653}{arXiv 2503.00653}}
+{Los modelos de mundo para robots usan códigos continuos. ¿Sirven los discretos?}
+{Redondear cada casilla a niveles ordenados (la técnica se llama FSQ) y clasificar el código siguiente en vez de castigar distancia.}
+{Locus: el estado. Su versión sin sorteo es \bits{1010?0}, casi nuestra combinación, pero sin identidad.}
+{El codificador y el predictor.}
+
+\inspi{STRIPS-WM}{Ajith y Chamzas, 2026, \href{https://arxiv.org/abs/2606.06832}{arXiv 2606.06832}}
+{Pasar de fotos a un plan de varios pasos sin que nadie escriba las reglas del mundo.}
+{Aprende propiedades de sí o no, y qué necesita y qué cambia cada acción. Con eso usa un planificador clásico.}
+{Locus: el estado. \bits{101011}, pero nuestras dos revisiones no coincidieron. Es el \textbf{pariente más cercano}.}
+{Planificar por igualdad sobre códigos aprendidos. Usamos niveles ordenados en vez de sí o no, y agregamos la noche.}
+
+\inspi{DreamCoder}{Ellis et al., 2021, \href{https://arxiv.org/abs/2006.08381}{arXiv 2006.08381}}
+{Escribir programas buscando a ciegas es inviable: hay demasiados.}
+{Un ciclo de sueño y vigilia. Despierto resuelve tareas; dormido guarda los trozos repetidos en una \emph{biblioteca} y entrena una red que guía la búsqueda.}
+{Locus: el programa. \bits{001111} cuando la respuesta se comprueba de forma exacta.}
+{La fase que convierte lo repetido en una pieza nueva.}
+
+\textbf{Qué lo pondría en duda.} Que reconocer códigos «parecidos» funcione igual, o que los atajos nocturnos no ahorren búsqueda. También que un solo error del predictor rompa la igualdad: ya nos pasó con el banco de seis perillas.
+
+\clearpage
+\subsection*{Modelo 4. Contar \quad \bits{101111}}
+
+\textbf{La escena.} Una niña de dos años y medio recita «uno, dos, tres, cuatro», pero si le piden \emph{dos} galletas entrega un puñado. Primero entiende solo «uno». Tiempo después, «dos». Luego «tres». Y de pronto entiende todos: descubrió que contar sirve para saber cuántos hay. Los psicólogos llaman \emph{conocedores de uno}, \emph{de dos} o \emph{de tres} a esas etapas, y \emph{principio cardinal} al salto final (Wynn, 1992).
+
+\textbf{El problema.} ¿Puede un modelo pasar por las mismas etapas, sin programarlas, solo oyendo palabras junto a grupos de objetos?
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[caja] (a) at (0,0) {\cj{De día: escucha}{«dos», y ve\\dos galletas}};
+\node[caja] (b) at (5.4,0) {\cj{Red que propone}{Escribe varias reglas\\que podrían explicarlo}};
+\node[clave] (c) at (10.8,0) {\cj{Cajón de reglas}{Guarda las mejores,\\sin repetidas idénticas}};
+\node[caja] (d) at (0,-2.5) {\cj{De noche: inventa}{Sueña una regla y lo\\que se oiría con ella}};
+\node[caja] (g) at (5.4,-2.5) {\cj{Entrena la red}{Con lo soñado y con\\el cajón}};
+\node[caja] (h) at (10.8,-2.5) {\cj{¿Cuántas galletas?}{Responde con las reglas\\del cajón}};
+\draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--(h); \draw[f] (d)--(g); \draw[f] (g)--(b);
+\draw[f] (c.south west) -- node[e,above,sloped]{repasa} (g.north east);
+\end{tikzpicture}
+\end{dibujo}
+
+\textbf{Una regla es un programa corto.} Por ejemplo:
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{@{}L{8.6cm}Y@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Programa} & \textbf{Etapa que produce} \\ \midrule
+si hay 1, di «uno»; si no, no sé & Conocedor de uno \\
+si hay 1, «uno»; si hay 2, «dos»; si no, no sé & Conocedor de dos \\
+si hay 1, «uno»; si no, saca un objeto, cuenta el resto y di la palabra siguiente & Principio cardinal \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+La última es corta y explica todos los números, pero se llama a sí misma. A eso se le dice \emph{recursión}. Suponemos que es más difícil de inventar, y por eso el modelo la adopta solo cuando los datos la justifican.
+
+\textbf{Paso a paso}
+\begin{enumerate}
+  \item De día, la red mira lo oído hasta ahora y propone varios programas. Cada uno recibe un puntaje: qué tan bien explica los datos, menos lo complicado que es.
+  \item Los mejores quedan en un cajón. Si un programa es idéntico a otro, no entra de nuevo.
+  \item De noche sueña: inventa programas, imagina qué se oiría si fueran ciertos y entrena a la red para adivinarlos. También repasa el cajón.
+\end{enumerate}
+
+\piezas{\bits{101111}}{\si & Un programa son pocas piezas de un vocabulario chico}{\no & Cada pieza se entrega como un vector fijo que describe \emph{qué hace}: dos piezas que hacen cosas parecidas quedan cerca}{\si & La red elige la pieza siguiente clasificando}{\si & Propone y guarda varios programas a la vez}{\si & Un programa siempre está hecho de piezas válidas}{\si & El cajón descarta los idénticos}
+
+\subsubsection*{Inspiraciones}
+
+\inspi{Piantadosi, Tenenbaum y Goodman}{2012, \href{https://web.stanford.edu/~ngoodman/papers/COGNIT2374.pdf}{Cognition}}
+{Explicar por qué los niños aprenden los números por etapas y luego de un salto.}
+{Tratar cada significado como un \emph{programa} y elegir con estadística bayesiana: gana el que equilibra ser simple con explicar lo oído.}
+{Locus: el programa. \bits{00011?}: varias hipótesis, hechas de piezas válidas, sin red que las prediga \nuestra.}
+{La escena, el tipo de programas y el costo de la recursión. Agregamos una red que aprende a proponer.}
+
+\inspi{Memoised Wake-Sleep}{Hewitt, Le y Tenenbaum, 2020, \href{https://arxiv.org/abs/2007.03132}{arXiv 2007.03132}}
+{En el sueño-vigilia clásico, la red olvida los buenos programas que encontró y debe redescubrirlos.}
+{Un cajón por dato con los mejores programas distintos, que se repasa de noche.}
+{Locus: el programa. \bits{?01111}: el paper no presenta su vocabulario como un límite.}
+{El cajón y el ciclo completo. Es el \textbf{pariente más cercano}, y quizá usa la misma combinación.}
+
+\textbf{Qué tendría de nuevo.} Probablemente no la combinación, sino juntarla con el desarrollo del número. En una búsqueda breve no encontramos a nadie que lo haga.
+
+\textbf{Qué lo pondría en duda.} Que las etapas aparezcan solo porque elegimos bien los costos. Hay que mostrar qué pasa con otros, y que una búsqueda al azar con el mismo esfuerzo no logre lo mismo.
+
+\clearpage
+\section*{Dominio 3: audio y voz, dedicado al desarrollo}
+
+Los dos modelos comparten \bits{110111}: \textbf{varias apuestas sin clasificar}, cada una redondeada a una unidad de una lista y con una libreta que las reconoce por igualdad. El informe recomendaba no seguir esta combinación por ahora, porque WorldCoder (\bits{?10111}) probablemente ya la usa. Pero ese trabajo escribe programas con un modelo de lenguaje: en audio no la encontramos.
+
+\textbf{¿Cómo se hacen apuestas sin clasificar?} La red tiene varias salidas, llamadas \emph{cabezas}, y cada una propone una respuesta. Solo se corrige la que quedó más cerca. Con el tiempo se especializan: una aprende una opción y otra, la otra. Se llama \emph{el ganador se lo lleva todo}.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\draw[linea,line width=.8pt] (0,0)--(12,0);
+\foreach \x in {2,10}{\fill[gris] (\x,0) circle (.13);}
+\node[e] at (2,-.4) {respuesta posible A}; \node[e] at (10,-.4) {respuesta posible B};
+\fill[trazo] (4.3,.7) circle (.13) (7.9,.7) circle (.13);
+\node[e] at (4.3,1.05) {cabeza 1}; \node[e] at (7.9,1.05) {cabeza 2};
+\draw[f,draw=trazo] (4.15,.62)--(2.25,.12); \draw[f,draw=trazo] (8.05,.62)--(9.75,.12);
+\node[e,align=center] at (6,.35) {cada una se acerca a la que\\le queda más cerca};
+\end{tikzpicture}
+\end{dibujo}
+
+\subsection*{Modelo 5. Balbuceo \quad \bits{110111}}
+
+\textbf{La escena.} Entre los seis y los diez meses, más o menos, un bebé repite «ba-ba-ba». Está haciendo experimentos: mueve la boca, se escucha y descubre qué gesto produce qué sonido. Después usa eso para imitar.
+
+\textbf{El problema.} Es ir al revés: dado un sonido, encontrar el gesto. Y \textbf{gestos distintos pueden dar el mismo sonido}. Promediar dos gestos correctos puede dar uno que no sirve: es el problema del promedio otra vez.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[caja] (a) at (0,0) {\cj{Sonido que quiere imitar}{Una vocal de un adulto}};
+\node[clave] (b) at (5.4,0) {\cj{Varias apuestas}{Seis gestos posibles\\de la boca}};
+\node[caja] (c) at (10.8,0) {\cj{Repertorio}{Cada apuesta pasa al gesto\\conocido más cercano}};
+\node[clave] (d) at (10.8,-2.5) {\cj{Libreta por gesto}{Cómo sonó y cuántas\\veces lo probó}};
+\node[caja] (g) at (5.4,-2.5) {\cj{Prueba y se escucha}{Hace el gesto elegido}};
+\node[caja] (h) at (0,-2.5) {\cj{De noche}{Repasa la libreta y\\corrige sus apuestas}};
+\draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--(d); \draw[f] (d)--node[e,above]{elige}(g); \draw[f] (g)--(h);
+\draw[f] (h.north east) -- (b.south west);
+\draw[f] (g.south) -- ++(0,-.35) -| node[e,pos=.25,below]{anota el resultado} (d.south);
+\end{tikzpicture}
+\end{dibujo}
+
+\textbf{Paso a paso}
+\begin{enumerate}
+  \item La red recibe un sonido y propone seis gestos: cuánto abrir la mandíbula, dónde poner la lengua y cuánto redondear los labios.
+  \item Cada apuesta se cambia por el gesto más cercano de un repertorio de unos cien.
+  \item Un «oído interno» recibe el \emph{número} de cada gesto e imagina cómo sonará. La libreta guarda, para cada gesto exacto, cómo sonó y cuántas veces lo hizo. Con ambas cosas elige uno, y a veces prefiere uno poco probado: es una forma simple de curiosidad.
+  \item De noche repasa la libreta: toma pares de sonido y gesto y corrige la cabeza más cercana.
+\end{enumerate}
+
+\piezas{\bits{110111}}{\si & Unos cien gestos posibles, cerca de 7 bits}{\si & El oído interno recibe «gesto 37», no sus medidas}{\no & Se corrige por distancia entre gestos}{\si & Seis cabezas, seis apuestas}{\si & Toda apuesta pasa a un gesto del repertorio}{\si & La libreta busca y cuenta por el número exacto del gesto}
+
+\subsubsection*{Inspiraciones}
+
+\inspi{Moulin-Frier, Nguyen y Oudeyer}{2014, \href{https://doi.org/10.3389/fpsyg.2013.01006}{Frontiers in Psychology}}
+{Explicar por qué el desarrollo vocal pasa por etapas parecidas en distintos bebés.}
+{\emph{Motivación intrínseca}: el aprendiz elige practicar lo que más lo hace progresar. Con un tracto vocal simulado, las etapas aparecen solas.}
+{Locus: el gesto. \bits{000???}: usa gestos continuos; no pudimos leer el detalle de su modelo interno \nuestra.}
+{El escenario y la curiosidad, en su versión más simple: contar cuántas veces probó cada gesto.}
+
+\inspi{VQ-VAE}{van den Oord et al., 2017, \href{https://arxiv.org/abs/1711.00937}{arXiv 1711.00937}}
+{Aprender, sin etiquetas, un código discreto que resuma imágenes o voz.}
+{Una lista aprendida de vectores, el \emph{diccionario}: cada código se cambia por el vector más cercano.}
+{Locus: el código. \bits{?00010}: redondea y entrega el vector, no su número.}
+{El repertorio de gestos. Nosotros entregamos el número.}
+
+\inspi{Multiple Choice Learning}{Guzmán-Rivera et al., 2012, \href{https://proceedings.neurips.cc/paper/2012/hash/cfbce4c1d7c425baf21d6b6f2babe6be-Abstract.html}{NeurIPS}}
+{Hay preguntas con varias respuestas razonables, y un modelo que da una sola queda corto.}
+{Entrenar varias salidas y corregir solo la mejor.}
+{Locus: la respuesta. \bits{000100} \nuestra.}
+{Las cabezas. También las usa el modelo 6.}
+
+\textbf{Pariente más cercano.} \href{https://aclanthology.org/2024.cl-4.5}{Georges et al. (2024)}: un agente aprende a imitar voz con un tracto vocal simulado y unidades discretas tipo VQ-VAE. No vimos en su resumen varias apuestas ni una libreta por gesto, pero falta leerlo completo.
+
+\textbf{Qué lo pondría en duda.} Que baste una sola apuesta, o que la libreta sola, sin red, imite igual de bien.
+
+\clearpage
+\subsection*{Modelo 6. Primeras palabras \quad \bits{110111}}
+
+\textbf{La escena.} Al hablar no hacemos pausas entre palabras: «mira el perro» suena «miraelperro». En un experimento famoso, bebés de ocho meses oyeron dos minutos de sílabas sin pausas, como «bidakupadotigolabu\dots». Después distinguieron las «palabras» de otras combinaciones, solo porque ciertas sílabas iban siempre juntas (Saffran, Aslin y Newport, 1996).
+
+\textbf{El problema.} Hallar las palabras sin que nadie las marque, con sílabas que nunca suenan dos veces igual.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\foreach \s/\x/\c in {bi/0/trazo,da/1/trazo,ku/2/trazo,pa/3/gris,do/4/gris,ti/5/gris,go/6/trazo,la/7/trazo,bu/8/trazo}{
+ \node[draw=\c,fill=\c!10,rounded corners=2pt,minimum width=.8cm,minimum height=.6cm] at (\x,0) {\s};}
+\foreach \x in {2.5,5.5}{\draw[dashed,gris] (\x,-.75)--(\x,.55);}
+\node[e] at (1,-.65) {las apuestas coinciden}; \node[e] at (4,-.65) {coinciden}; \node[e] at (7,-.65) {coinciden};
+\node[e] at (2.5,.8) {se separan}; \node[e] at (5.5,.8) {se separan};
+\end{tikzpicture}
+
+\medskip
+\begin{tikzpicture}[mapa]
+\node[caja] (a) at (0,0) {\cj{Sonido continuo}{Sílabas con distintas voces}};
+\node[caja] (b) at (5.4,0) {\cj{Unidad más cercana}{«esto es la unidad 7»}};
+\node[clave] (c) at (10.8,0) {\cj{Varias apuestas}{Cuatro sonidos que\\podrían venir}};
+\node[caja] (d) at (10.8,-2.5) {\cj{¿Coinciden?}{Si se separan, aquí\\termina una palabra}};
+\node[clave] (g) at (5.4,-2.5) {\cj{Vocabulario}{Cuenta cada secuencia\\exacta: 7-2-9}};
+\node[caja] (h) at (0,-2.5) {\cj{Reconoce palabras}{Lo que se repite se queda;\\lo demás se olvida}};
+\draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--(d); \draw[f] (d)--node[e,above]{corta}(g); \draw[f] (g)--(h);
+\end{tikzpicture}
+\end{dibujo}
+
+\textbf{Paso a paso}
+\begin{enumerate}
+  \item Cada sílaba oída se cambia por la unidad más cercana de una lista que el modelo aprende solo.
+  \item Con las dos últimas unidades, cuatro cabezas apuestan cómo sonará la siguiente. Cada apuesta es un sonido, no una clase, y también se lleva a su unidad más cercana.
+  \item \textbf{La señal son las apuestas.} Dentro de una palabra solo puede venir una cosa y las cuatro coinciden. Al terminar puede venir cualquier palabra y se separan. Ahí corta.
+  \item El trozo cortado se anota en un vocabulario que cuenta secuencias idénticas. Lo que se repite se refuerza; lo que no, se olvida.
+\end{enumerate}
+
+\piezas{\bits{110111}}{\si & Una lista corta de unidades de sonido}{\si & El predictor recibe «unidad 7», no el sonido}{\no & Las apuestas se corrigen por distancia entre sonidos}{\si & Cuatro apuestas; que se separen es la señal}{\si & Lo oído y lo apostado pasan a una unidad de la lista}{\si & El vocabulario cuenta secuencias exactas}
+
+\subsubsection*{Inspiraciones}
+
+\inspi{PARSER}{Perruchet y Vinter, 1998, \href{https://doi.org/10.1006/jmla.1998.2576}{J. of Memory and Language}}
+{Explicar cómo se descubren palabras sin suponer que el cerebro calcula estadísticas.}
+{Una memoria de \emph{trozos}: los que se repiten se refuerzan, los demás se olvidan, y los conocidos sirven para cortar lo que sigue.}
+{Locus: la sílaba. \bits{100011}: unidades dadas y comparadas por igualdad, sin predictor \nuestra.}
+{El vocabulario con refuerzo y olvido. PARSER recibe sílabas ya escritas; el nuestro las oye con ruido.}
+
+\inspi{wav2vec 2.0}{Baevski et al., 2020, \href{https://arxiv.org/abs/2006.11477}{arXiv 2006.11477}}
+{Reconocer voz exige muchas horas de audio transcrito, que la mayoría de los idiomas no tiene.}
+{Tapar trozos del audio y aprender a reconocer cuál falta entre varios, usando unidades de sonido que descubre solo.}
+{Locus: el objetivo que debe acertar. \bits{100010}.}
+{Aprender unidades sin etiquetas y entrenar prediciendo lo que falta.}
+
+\textbf{Multiple Choice Learning}, descrito en el modelo 5, aporta las cabezas.
+
+\textbf{Pariente más cercano.} \href{https://arxiv.org/abs/2012.07551}{Kamper y van Niekerk (2020)}: sacan unidades discretas de la voz y se las pasan a un algoritmo que separa palabras. No vimos que usen el desacuerdo entre apuestas como señal de corte.
+
+\textbf{Qué lo pondría en duda.} Que una sola apuesta baste, porque también falla al terminar cada palabra. Esa sorpresa podría ser señal suficiente.
+
+\clearpage
+\section*{Comparación y plan de pruebas}
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{2.3cm}L{3.2cm}YL{3.3cm}@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Modelo} & \textbf{¿Aprende dormido?} & \textbf{Pregunta que lo decide} & \textbf{Riesgo principal} \\ \midrule
+1. Escondite & No en esta versión & ¿Imagina solo lugares posibles, y todos? & Que clasificar no aporte \\ \sep
+2. Enfoque & No en esta versión & ¿Conviene nacer con vista borrosa? & Que crecer dé lo mismo \\ \sep
+3. Recetas & Sí: repasa sus recetas & ¿La igualdad y los atajos ahorran búsqueda? & STRIPS-WM es muy parecido \\ \sep
+4. Contar & Sí: sueña reglas y repasa & ¿Aparecen las etapas de los niños? & Que dependan de costos puestos a mano \\ \sep
+5. Balbuceo & Sí: repasa su libreta & ¿Varias apuestas imitan mejor que una? & Que baste la libreta \\ \sep
+6. Primeras palabras & No en esta versión & ¿El desacuerdo marca el fin de una palabra? & Que baste una apuesta \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+Aquí «dormir» tiene el sentido del informe: solo cuenta si algo \emph{aprende} con datos soñados o repasados.
+
+\textbf{Qué probaremos.} Cada modelo se construye en miniatura, en un mundo donde se conoce la respuesta correcta. Se compara con versiones de sí mismo a las que se les quita \textbf{una sola pieza}, con los mismos datos y el mismo entrenamiento, y se repite con varias semillas, es decir, con distintos puntos de partida al azar.
+
+\textbf{Cómo elegiremos.} Con tres preguntas:
+
+\begin{enumerate}
+  \item \textbf{¿Funciona?} Resuelve su mundo de juguete.
+  \item \textbf{¿Sus piezas hacen falta?} Pierde algo cuando se le quita una.
+  \item \textbf{¿Queda algo nuevo que decir?} No existe ya un pariente que haga lo mismo.
+\end{enumerate}
+
+%RESULTADOS%
+
+\section*{Límites}
+
+\begin{itemize}
+  \item \textbf{Los modelos son propuestas de un modelo de lenguaje.} También lo son los códigos marcados como nuestros.
+  \item \textbf{No todo se leyó completo.} En los trabajos que ya estaban en el proyecto usamos sus fichas. De los demás (ADEPT, Flow Matching, Vogelsang, Elman, Rohde y Plaut, Piantadosi, Moulin-Frier, Georges, Guzmán-Rivera, PARSER, Kamper, Klahr, Wynn, Saffran y Baillargeon) consultamos resúmenes y descripciones en buscadores. Conviene leer los que inspiren el modelo elegido.
+  \item \textbf{La búsqueda de parientes fue breve.} «No lo encontramos» no significa que no exista.
+  \item \textbf{Los mundos de prueba son de juguete.} Sirven para elegir una dirección, no para afirmar que un modelo funciona en problemas reales.
+\end{itemize}
+
+\section*{Referencias que no tienen enlace arriba}
+{\small
+\begin{itemize}
+  \item Baillargeon, R., Spelke, E. S. y Wasserman, S. (1985). Object permanence in five-month-old infants. \emph{Cognition}, 20, 191--208.
+  \item Elman, J. L. (1993). Learning and development in neural networks: the importance of starting small. \emph{Cognition}, 48, 71--99.
+  \item Klahr, D. y Robinson, M. (1981). Formal assessment of problem-solving and planning processes in preschool children. \emph{Cognitive Psychology}, 13, 113--148.
+  \item Rohde, D. y Plaut, D. (1999). Sobre el efecto de «empezar con poco». \href{https://www.cnbc.cmu.edu/~plaut/papers/pdf/RohdePlaut99Cog.startingSmall.pdf}{\emph{Cognition}}.
+  \item Saffran, J. R., Aslin, R. N. y Newport, E. L. (1996). \href{https://pubmed.ncbi.nlm.nih.gov/8943209/}{Statistical learning by 8-month-old infants}. \emph{Science}, 274, 1926--1928.
+  \item Vogelsang, L. et al. (2018). \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC6217435}{Potential downside of high initial visual acuity}. \emph{PNAS}, 115(44), 11333--11338.
+  \item Wynn, K. (1992). Trabajo original sobre las etapas del conteo; lo conocemos por \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC2836733}{trabajos posteriores que lo describen}.
+  \item WorldCoder: Tang et al. (2024). \href{https://arxiv.org/abs/2402.12275}{arXiv 2402.12275}.
+\end{itemize}}
+\end{document}
