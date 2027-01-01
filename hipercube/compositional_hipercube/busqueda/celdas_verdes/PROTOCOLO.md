@@ -73,3 +73,10 @@ lenguaje existe la lista PRISMA-trAIce (Holst et al., 2025, JMIR AI, e80247). Mi
 ## Cambios
 **Antes de bajar resultados** (solo se habían visto las cantidades). `P2`, `P3`, `R1` y `R2` traían entre 8 y 28 trabajos, así que se agregaron `P4` y `R3`.
 Ninguna consulta pasó de 500. La vía independiente ya había terminado, pero no se abrió su contenido para escribirlas.
+
+**Durante la descarga, antes de cribar.**
+- OpenAlex exige clave para paginar con cursor: se usa `page=`, que da los mismos resultados.
+- Entran al cribado, con su vía anotada, los trabajos de la vía independiente y 26 que el proyecto ya había leído con piezas en `?` compatibles con
+  una celda (`previos.csv`). Estos últimos pasan directo a la lectura.
+- Al reunir `previos.csv` se vio que casi toda la familia Latplan figura como `1?1011`: la duda es si un código de bits cuenta como número (`0`) o como
+  one-hot (`1`). Por eso la pauta de lectura pide marcar los códigos binarios, y el resultado se informa con las dos lecturas.

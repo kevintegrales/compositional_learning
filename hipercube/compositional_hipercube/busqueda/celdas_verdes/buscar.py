@@ -1,5 +1,5 @@
 """Búsqueda dirigida a las cinco celdas verdes. Reglas en PROTOCOLO.md; consultas en consultas.csv; semillas en semillas.csv.
-Uso: python3 buscar.py --contar | --ejecutar | --citas | --juntar
+Uso: python3 buscar.py --contar | --ejecutar | --citas | --agregar | --juntar
 Las respuestas crudas quedan en crudo/ (sin versionar); registro.csv guarda fecha, total y huella de cada una."""
 import csv
 import gzip
@@ -27,16 +27,17 @@ def leer(n):
 
 
 def pedir(url):
+    u = url if isinstance(url, urllib.request.Request) else urllib.request.Request(url, headers={"User-Agent": "literature-review-script/1.0"})
     for i in range(10):
         try:
-            return json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "literature-review-script/1.0"}), timeout=90))
+            return json.load(urllib.request.urlopen(u, timeout=90))
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504):
                 raise
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             pass
         time.sleep(4 * (i + 1))
-    raise SystemExit("sin respuesta: " + url[:120])
+    raise SystemExit("sin respuesta: " + u.full_url[:120])
 
 
 def url_s2(q, **k):
@@ -109,11 +110,13 @@ def ejecutar():
                     break
             guardar(f"{c['id']}_s2", c["consulta"], d)
         if not (CRUDO / f"{c['id']}_oa.json.gz").exists():
-            d, cur = [], "*"
-            while cur:
-                r = pedir(url_oa(c["consulta"], **{"per-page": 200, "cursor": cur}))
+            d, pag = [], 1  # sin clave, OpenAlex permite page=1, 2, 3… pero no cursor
+            while True:
+                r = pedir(url_oa(c["consulta"], **{"per-page": 200, "page": pag}))
                 d += [plano_oa(w) for w in r["results"]]
-                cur = r["meta"].get("next_cursor") if r["results"] else None
+                if pag * 200 >= r["meta"]["count"]:
+                    break
+                pag += 1
                 time.sleep(1)
             guardar(f"{c['id']}_oa", c["consulta"], d)
 
@@ -133,6 +136,22 @@ def citas():
             guardar(n, f"{lado} de {s['clave_s2']}", d)
 
 
+def agregar():
+    """Vía independiente (independiente/*.jsonl) y trabajos previos (previos.csv): se completan con Semantic Scholar y se criban igual."""
+    for n in ("programas", "imagen", "audio", "previos"):
+        filas = leer("previos.csv") if n == "previos" else [json.loads(x) for x in open(AQUI / "independiente" / f"{n}.jsonl", encoding="utf-8")]
+        ids = [("ARXIV:" + f["arxiv"]) if f["arxiv"] else ("DOI:" + f.get("doi", "")) if f.get("doi") else "" for f in filas]
+        cuerpo = json.dumps({"ids": [i for i in ids if i]}).encode()
+        r = iter(pedir(urllib.request.Request(f"{S2}/batch?fields={CAMPOS}", cuerpo, {"User-Agent": "literature-review-script/1.0", "Content-Type": "application/json"})))
+        sal = []
+        for f, i in zip(filas, ids):
+            p = next(r) if i else None
+            base = {"id": "", "titulo": f.get("titulo", ""), "resumen": "", "arxiv": f["arxiv"], "doi": f.get("doi", ""), "fecha": str(f.get("anio", "")),
+                    "pdf": f.get("url", "") if f.get("url", "").endswith(".pdf") else ""}
+            sal.append({**(plano_s2(p) if p else base), "celda": f.get("celda") or f["celda_posible"]})
+        guardar("indep_" + n if n != "previos" else n, "lista", sal)
+
+
 def norm(t):
     return re.sub(r"[^a-z0-9]+", "", t.lower())
 
@@ -145,7 +164,7 @@ def juntar():
     brutos = 0
     for ruta in sorted(CRUDO.glob("*.json.gz")):
         n = ruta.name[:-8]
-        cel = celda[n.split("_")[0]] if not n.startswith("cita_") else sem[n[5:].rsplit("_", 1)[0]]
+        cel = None if n.startswith(("indep_", "previos")) else celda[n.split("_")[0]] if not n.startswith("cita_") else sem[n[5:].rsplit("_", 1)[0]]
         for p in json.load(gzip.open(ruta, "rt", encoding="utf-8")):
             brutos += 1
             if not p["titulo"] or p["fecha"] > CORTE:
@@ -158,7 +177,7 @@ def juntar():
             for c in ("resumen", "arxiv", "doi", "pdf"):
                 g[c] = g[c] or p[c]
             g["vias"].add(n)
-            g["celdas"].add(cel)
+            g["celdas"].add(cel or p["celda"])
             for k in ks:
                 indice.setdefault(k, g)
     grupos.sort(key=lambda g: norm(g["titulo"]))
@@ -172,4 +191,4 @@ def juntar():
 
 
 if __name__ == "__main__":
-    {"--contar": contar, "--ejecutar": ejecutar, "--citas": citas, "--juntar": juntar}[sys.argv[1]]()
+    {"--contar": contar, "--ejecutar": ejecutar, "--citas": citas, "--agregar": agregar, "--juntar": juntar}[sys.argv[1]]()
