@@ -85,3 +85,12 @@ Ninguna consulta pasó de 500. La vía independiente ya había terminado, pero n
 celdas y dejado las otras sin leer. Se cambia por un cupo de textos leídos por celda: 40 para `101011`, que es la que el autor está decidiendo, y 20 para cada una de las demás.
 Orden: previos, los que ambos lectores marcaron `si`, los que marcó uno; dentro de cada grupo, al azar con semilla fija. Si uno no tiene copia
 accesible, entra el siguiente. Lo que queda fuera del cupo se informa como «guardado sin leer».
+
+**Tras la primera lectura (116 textos).**
+- Para `101100` los trabajos compatibles eran de texto, no de imagen. Se lee todo lo que quedaba de esa celda marcado `si` por algún lector.
+- El tercer lector no ve solo los desacuerdos: revisa **todo** trabajo que algún lector codificó como compatible con una celda, para no dar una celda por ocupada
+  solo porque dos modelos coinciden. Anota además el dominio. Tampoco sabe qué combinaciones buscamos.
+- No se siguen las citas de los trabajos que ocupan celdas (segunda ronda): ya no cambiarían el estado de esas celdas.
+
+**Al cerrar.** El tercer lector revisó 63: 54 compatibles de la primera tanda y los 9 textos agregados. «Acordada» se aplicó así: el tercer lector da la combinación
+exacta y al menos uno de los dos primeros la leyó compatible. Se corrigió el cupo de `101100`, de 20 a 40, para leer lo que quedaba.

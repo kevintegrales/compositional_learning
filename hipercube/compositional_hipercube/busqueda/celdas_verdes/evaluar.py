@@ -90,7 +90,7 @@ def bajar(url, destino):
     return "ok"
 
 
-CUPO = {"101011": 40, "101111": 20, "101100": 20, "100100": 20, "110111": 20}
+CUPO = {"101011": 40, "101111": 20, "101100": 40, "100100": 20, "110111": 20}
 
 
 def orden():
@@ -129,7 +129,7 @@ def textos():
                 e = "fuera_de_cupo"
             elif d.exists():
                 e = "ok"
-            elif est.get(k, "pendiente") not in ("pendiente", "sin_respuesta", "fuera_de_cupo"):
+            elif est.get(k, "pendiente") not in ("pendiente", "fuera_de_cupo"):
                 e = est[k]
             elif ax or pdf[f["n"]].startswith("http"):
                 e = bajar(f"https://arxiv.org/pdf/{ax}" if ax else pdf[f["n"]], d)
@@ -191,5 +191,43 @@ def lectura():
         json.dump(R, f, ensure_ascii=False, indent=0)
 
 
+def resultado():
+    """Estado de cada celda. Confirmado: el tercer lector da la combinación exacta y al menos uno de los dos primeros la leyó compatible (máximo dos `?`)."""
+    T = {r["clave"]: r for r in leer("textos.csv")}
+    R = json.load(open(A / "lectura_ab.json", encoding="utf-8"))
+    F = jl("arbitraje_*.jsonl")
+    print("arbitrados", len(F), "citas no halladas %d de %d" % revisar_citas(F))
+    igual = lambda b, v: all(x in ("?", y) for x, y in zip(b, v)) and b.count("?") <= 2
+    filas = []
+    for f in F:
+        for c in f["condiciones"]:
+            b = c["bits_citados"]
+            for v in CELDAS:
+                if not igual(b, v):
+                    continue
+                ap = sum(any(igual(d["bits_citados"], v) for d in R[x][f["clave"]]["condiciones"]) for x in "ab")
+                ex = sum(any(d["bits_citados"] == v for d in R[x][f["clave"]]["condiciones"]) for x in "ab")
+                dom = CELDAS[v] in f["dominio"]
+                filas.append({"celda": v, "estado": "confirmado" if b == v and ap else "dudoso", "en_dominio": "si" if dom else "no", "clave": f["clave"],
+                              "titulo": T[f["clave"]]["titulo"], "dominio": f["dominio"], "papel": c["papel"], "bits": b, "lectores_exactos": ex, "lectores_compatibles": ap,
+                              "binario": "si" if c.get("binario") else "no", "seguridad": c["seguridad"], "punto_debil": c["punto_debil"], "descripcion": c["descripcion"]})
+    filas.sort(key=lambda r: (list(CELDAS).index(r["celda"]), r["estado"], r["en_dominio"] == "no", -r["lectores_exactos"], r["clave"]))
+    escribir("ocupantes.csv", filas)
+    for v in CELDAS:
+        X = [r for r in filas if r["celda"] == v]
+        k = lambda e, d: len({r["clave"] for r in X if r["estado"] == e and r["en_dominio"] == d})
+        print(v, "confirmados en el dominio", k("confirmado", "si"), "fuera", k("confirmado", "no"), "| dudosos en", k("dudoso", "si"), "fuera", k("dudoso", "no"))
+    C = {r["n"]: r["vias"].split(";") for r in leer("candidatos.csv")}
+    n_de = {r["clave"]: r["n"] for r in leer("textos.csv")}
+    L = {r["n"]: r for r in leer("cribado.csv")}
+    rel = [n for n in C if "si" in (L[n]["a"], L[n]["b"])]
+    I = {n for n in rel if any(w.startswith("indep") for w in C[n])}
+    S = {n for n in rel if any(not w.startswith(("indep", "previos")) for w in C[n])}
+    m = len(I & S)
+    print("relevantes (algún `si`): vía fija", len(S), "| independiente", len(I), "| ambas", m, "| Chapman %.0f" % ((len(I) + 1) * (len(S) + 1) / (m + 1) - 1))
+    con = {n_de[r["clave"]] for r in filas if r["estado"] == "confirmado"}
+    print("vías de los confirmados:", Counter(("fija" if any(not w.startswith(("indep", "previos")) for w in C[n]) else "") + "+" + ("indep" if any(w.startswith("indep") for w in C[n]) else "") + "+" + ("previo" if "previos" in C[n] else "") for n in con))
+
+
 if __name__ == "__main__":
-    {"--cribado": cribado, "--textos": textos, "--lectura": lectura}[sys.argv[1]]()
+    {"--cribado": cribado, "--textos": textos, "--lectura": lectura, "--resultado": resultado}[sys.argv[1]]()
