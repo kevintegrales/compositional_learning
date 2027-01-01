@@ -1,0 +1,349 @@
+{"n": 846, "decision": "duda", "celda": "101100", "nota": "texto con flujo en latente continuo; pérdida y límite inciertos"}
+{"n": 1518, "decision": "no", "celda": "", "nota": "algoritmo genético para calibración"}
+{"n": 1560, "decision": "no", "celda": "", "nota": "ensayo, sin experimentos"}
+{"n": 191, "decision": "no", "celda": "", "nota": "muestrea tokens discretos sin igualdad exacta"}
+{"n": 921, "decision": "duda", "celda": "101111", "nota": "VQ y selección autorregresiva de regiones; identidad incierta"}
+{"n": 384, "decision": "no", "celda": "", "nota": "revisión general"}
+{"n": 663, "decision": "no", "celda": "", "nota": "evaluación de ChatGPT, sin método propio"}
+{"n": 956, "decision": "no", "celda": "", "nota": "latente gaussiano continuo, predicción determinista"}
+{"n": 1349, "decision": "no", "celda": "", "nota": "difusión discreta, estados redondeados sin igualdad"}
+{"n": 1441, "decision": "si", "celda": "101100", "nota": "flujo continuo de datos categóricos con entropía cruzada"}
+{"n": 519, "decision": "no", "celda": "", "nota": "modelo de mundo sin límite deliberado ni identidad"}
+{"n": 1213, "decision": "no", "celda": "", "nota": "aceleración de difusión en alta resolución"}
+{"n": 605, "decision": "no", "celda": "", "nota": "extracción de cadenas por frecuencia, sin alternativas"}
+{"n": 1510, "decision": "duda", "celda": "101100", "nota": "difusión continua de texto; pérdida no indicada"}
+{"n": 516, "decision": "si", "celda": "101111", "nota": "vigilia-sueño, biblioteca de lemas y verificación exacta"}
+{"n": 1566, "decision": "duda", "celda": "101100", "nota": "flujo con varias soluciones en tareas discretas"}
+{"n": 1370, "decision": "no", "celda": "", "nota": "panorama de un desafío"}
+{"n": 106, "decision": "duda", "celda": "101100", "nota": "difusión continua de texto; pérdida no indicada"}
+{"n": 1275, "decision": "no", "celda": "", "nota": "programación reactiva, otro tema"}
+{"n": 1615, "decision": "no", "celda": "", "nota": "teoría de objetivos de difusión"}
+{"n": 684, "decision": "no", "celda": "", "nota": "video con prior geométrico, sin límite deliberado"}
+{"n": 978, "decision": "no", "celda": "", "nota": "actas de congreso"}
+{"n": 1265, "decision": "no", "celda": "", "nota": "síntesis enumerativa sin predictor entrenado"}
+{"n": 769, "decision": "duda", "celda": "", "nota": "sin resumen; variables latentes, título ambiguo"}
+{"n": 1485, "decision": "duda", "celda": "101111", "nota": "búsqueda neuronal de expresiones con población; pérdida incierta"}
+{"n": 927, "decision": "duda", "celda": "101111", "nota": "programas probabilísticos neuronales; redondeo e identidad inciertos"}
+{"n": 580, "decision": "no", "celda": "", "nota": "calibración de razonamiento en LLM"}
+{"n": 546, "decision": "si", "celda": "100100", "nota": "flujo sobre latentes de VQGAN para video"}
+{"n": 1395, "decision": "no", "celda": "", "nota": "tokenizador adaptativo determinista, sin predicción de alternativas"}
+{"n": 437, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 1117, "decision": "no", "celda": "", "nota": "experimento con infantes"}
+{"n": 462, "decision": "duda", "celda": "100100", "nota": "difusión latente de secuencias discretas de ADN"}
+{"n": 1240, "decision": "duda", "celda": "101100", "nota": "sin resumen; cuello de botella de información"}
+{"n": 478, "decision": "no", "celda": "", "nota": "difusión discreta redondeada sin igualdad exacta"}
+{"n": 1484, "decision": "duda", "celda": "101111", "nota": "latente refinado y fórmulas candidatas; redondeo e identidad inciertos"}
+{"n": 1622, "decision": "no", "celda": "", "nota": "unidades discretas predichas por clasificación, sin igualdad"}
+{"n": 583, "decision": "duda", "celda": "110111", "nota": "sin resumen; modelos de segmentación de palabras"}
+{"n": 153, "decision": "no", "celda": "", "nota": "VAE gaussiano estándar"}
+{"n": 415, "decision": "no", "celda": "", "nota": "poda con cuello de información"}
+{"n": 1017, "decision": "no", "celda": "", "nota": "varias trayectorias continuas sin límite de capacidad"}
+{"n": 1692, "decision": "si", "celda": "100100", "nota": "latente compacto y flujo autorregresivo multimodal"}
+{"n": 1575, "decision": "no", "celda": "", "nota": "tokens clasificados, sin igualdad exacta"}
+{"n": 758, "decision": "no", "celda": "", "nota": "VAE gaussiano continuo"}
+{"n": 229, "decision": "duda", "celda": "101100", "nota": "probabilidades categóricas refinadas en muestras múltiples"}
+{"n": 316, "decision": "si", "celda": "110111", "nota": "segmentación bayesiana con léxico discreto"}
+{"n": 1514, "decision": "no", "celda": "", "nota": "guía de flujo sin límite ni identidad"}
+{"n": 278, "decision": "duda", "celda": "100100", "nota": "latentes compactos predichos; generador no especificado"}
+{"n": 1583, "decision": "duda", "celda": "110111", "nota": "agrupa segmentos de habla en unidades; alternativas inciertas"}
+{"n": 1210, "decision": "no", "celda": "", "nota": "propuesta teórica"}
+{"n": 675, "decision": "no", "celda": "", "nota": "detección de anomalías"}
+{"n": 199, "decision": "no", "celda": "", "nota": "benchmark"}
+{"n": 380, "decision": "no", "celda": "", "nota": "traducción autorregresiva"}
+{"n": 1342, "decision": "no", "celda": "", "nota": "difusión discreta redondeada sin igualdad"}
+{"n": 458, "decision": "no", "celda": "", "nota": "traducción entre unidades por clasificación"}
+{"n": 1197, "decision": "no", "celda": "", "nota": "experimento humano"}
+{"n": 1657, "decision": "no", "celda": "", "nota": "video enmascarado con tokens discretos, sin identidad"}
+{"n": 1002, "decision": "no", "celda": "", "nota": "difusión enmascarada discreta"}
+{"n": 641, "decision": "duda", "celda": "100100", "nota": "difusión desde código de baja tasa; locus incierto"}
+{"n": 715, "decision": "no", "celda": "", "nota": "benchmark de degradación de cámara"}
+{"n": 163, "decision": "no", "celda": "", "nota": "ensayo"}
+{"n": 1381, "decision": "no", "celda": "", "nota": "herramienta de segmentación en subpalabras"}
+{"n": 137, "decision": "no", "celda": "", "nota": "reconocimiento de entidades"}
+{"n": 1698, "decision": "no", "celda": "", "nota": "difusión en latente VAE sin límite deliberado"}
+{"n": 444, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 768, "decision": "no", "celda": "", "nota": "herramientas para lengua ainu"}
+{"n": 1338, "decision": "no", "celda": "", "nota": "códigos VQ muestreados y redondeados, sin igualdad"}
+{"n": 1183, "decision": "no", "celda": "", "nota": "difusión para optimización, sin límite deliberado"}
+{"n": 1160, "decision": "no", "celda": "", "nota": "recursos lingüísticos"}
+{"n": 151, "decision": "duda", "celda": "101100", "nota": "sin resumen; difusión discreta, título insuficiente"}
+{"n": 1516, "decision": "no", "celda": "", "nota": "corpus bibliométrico"}
+{"n": 170, "decision": "no", "celda": "", "nota": "sistema con LLM y representación intermedia"}
+{"n": 395, "decision": "no", "celda": "", "nota": "inferencia amortizada en modelos gráficos"}
+{"n": 1065, "decision": "no", "celda": "", "nota": "fusión de sensores, otro tema"}
+{"n": 429, "decision": "duda", "celda": "110111", "nota": "difusión mixta sobre unidades de habla; identidad incierta"}
+{"n": 149, "decision": "duda", "celda": "101111", "nota": "regresión simbólica con varias búsquedas; pérdida e identidad inciertas"}
+{"n": 1270, "decision": "no", "celda": "", "nota": "síntesis de voz con tokens clasificados y sin igualdad"}
+{"n": 941, "decision": "no", "celda": "", "nota": "redes de espigas, sin varias alternativas"}
+{"n": 810, "decision": "no", "celda": "", "nota": "segmentación china supervisada para reconocimiento"}
+{"n": 1181, "decision": "no", "celda": "", "nota": "muestreo de Langevin en salida continua sin límite"}
+{"n": 1059, "decision": "no", "celda": "", "nota": "reconocimiento de fuego"}
+{"n": 499, "decision": "duda", "celda": "101100", "nota": "difusión continua en símplex o embeddings; pérdida incierta"}
+{"n": 1610, "decision": "no", "celda": "", "nota": "conjunto de datos de código"}
+{"n": 183, "decision": "duda", "celda": "110111", "nota": "descubre palabras, bayesiano no paramétrico; redondeo incierto"}
+{"n": 344, "decision": "duda", "celda": "100100", "nota": "compresión controlada y difusión; locus incierto"}
+{"n": 1604, "decision": "no", "celda": "", "nota": "difusión para series de tiempo"}
+{"n": 848, "decision": "no", "celda": "", "nota": "modelo de lenguaje general"}
+{"n": 1710, "decision": "no", "celda": "", "nota": "códigos entregados como vector, sin varias alternativas"}
+{"n": 548, "decision": "no", "celda": "", "nota": "plataforma de noticias"}
+{"n": 992, "decision": "no", "celda": "", "nota": "sin resumen; ODE continua, sin límite aparente"}
+{"n": 430, "decision": "duda", "celda": "101100", "nota": "difusión latente de texto con diversidad"}
+{"n": 12, "decision": "no", "celda": "", "nota": "difusión enmascarada de códigos, sin igualdad"}
+{"n": 464, "decision": "si", "celda": "110111", "nota": "unidades acústicas con proceso de Dirichlet"}
+{"n": 952, "decision": "no", "celda": "", "nota": "etiquetado de secuencias chinas"}
+{"n": 793, "decision": "no", "celda": "", "nota": "datos sintéticos médicos"}
+{"n": 655, "decision": "no", "celda": "", "nota": "recolección de datos para planificación"}
+{"n": 889, "decision": "duda", "celda": "101011", "nota": "sin resumen; modelos discretos para planificación clásica"}
+{"n": 1696, "decision": "si", "celda": "100100", "nota": "tokens compactos de video y difusión sobre ellos"}
+{"n": 562, "decision": "no", "celda": "", "nota": "planificación de movimiento, otro tema"}
+{"n": 1729, "decision": "no", "celda": "", "nota": "experimento humano"}
+{"n": 1313, "decision": "duda", "celda": "101111", "nota": "latentes discretos muestreados y ramificación; identidad incierta"}
+{"n": 1318, "decision": "no", "celda": "", "nota": "difusión de campos de radio sin límite deliberado"}
+{"n": 885, "decision": "no", "celda": "", "nota": "tesis de difusión de video sin límite deliberado"}
+{"n": 64, "decision": "no", "celda": "", "nota": "programación genética sin predictor entrenado"}
+{"n": 1545, "decision": "no", "celda": "", "nota": "informe de avance sin método propio"}
+{"n": 924, "decision": "duda", "celda": "110111", "nota": "unidades acústicas por proceso de Dirichlet; salida posiblemente blanda"}
+{"n": 18, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 232, "decision": "duda", "celda": "101100", "nota": "difusión híbrida continua y discreta; redondeo incierto"}
+{"n": 40, "decision": "no", "celda": "", "nota": "adquisición infantil"}
+{"n": 1511, "decision": "duda", "celda": "100100", "nota": "flujo en latentes continuos de texto; límite incierto"}
+{"n": 1219, "decision": "si", "celda": "101011", "nota": "estados latentes discretos y búsqueda de planes"}
+{"n": 1713, "decision": "no", "celda": "", "nota": "criptografía"}
+{"n": 599, "decision": "no", "celda": "", "nota": "fusión de unidades; modelo de lenguaje por clasificación"}
+{"n": 1678, "decision": "no", "celda": "", "nota": "predice índices por clasificación sin igualdad"}
+{"n": 1506, "decision": "si", "celda": "101100", "nota": "difusión continua en símplex para tokens categóricos"}
+{"n": 646, "decision": "duda", "celda": "101111", "nota": "síntesis de programas relajada; redondeo e identidad inciertos"}
+{"n": 1451, "decision": "duda", "celda": "100100", "nota": "capacidad de canales controlada, generación posterior"}
+{"n": 567, "decision": "no", "celda": "", "nota": "análisis sintáctico chino"}
+{"n": 1478, "decision": "no", "celda": "", "nota": "clasificación LVQ médica"}
+{"n": 1437, "decision": "duda", "celda": "110111", "nota": "léxico de pronunciación con mezcla; pérdida incierta"}
+{"n": 560, "decision": "no", "celda": "", "nota": "análisis de sentimientos"}
+{"n": 1305, "decision": "no", "celda": "", "nota": "archivo de datos de una revisión"}
+{"n": 528, "decision": "no", "celda": "", "nota": "cuello de información para clasificación, sin alternativas"}
+{"n": 1012, "decision": "no", "celda": "", "nota": "máquina de Boltzmann tensorial, sin límite deliberado"}
+{"n": 1594, "decision": "duda", "celda": "110111", "nota": "unidades VQ de baja tasa; alternativas e identidad inciertas"}
+{"n": 1308, "decision": "no", "celda": "", "nota": "regularización de cuello de información, sin alternativas"}
+{"n": 679, "decision": "si", "celda": "100100", "nota": "latentes comprimidos de video y refinamiento por flujo"}
+{"n": 110, "decision": "no", "celda": "", "nota": "análisis de texto tibetano por reglas"}
+{"n": 132, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 41, "decision": "no", "celda": "", "nota": "auditoría de seguridad de código"}
+{"n": 801, "decision": "no", "celda": "", "nota": "actas de congreso"}
+{"n": 102, "decision": "no", "celda": "", "nota": "estímulo perceptual, otro tema"}
+{"n": 1278, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 1650, "decision": "si", "celda": "110111", "nota": "descubre palabras en voz con Pitman-Yor jerárquico"}
+{"n": 566, "decision": "no", "celda": "", "nota": "códigos binarios para recuperación, sin alternativas"}
+{"n": 494, "decision": "duda", "celda": "101100", "nota": "difusión continua de tokens en símplex; pérdida incierta"}
+{"n": 942, "decision": "no", "celda": "", "nota": "tokens enmascarados discretos sin igualdad"}
+{"n": 538, "decision": "no", "celda": "", "nota": "atención dispersa"}
+{"n": 46, "decision": "no", "celda": "", "nota": "video guiado por trayectorias, sin límite deliberado"}
+{"n": 467, "decision": "duda", "celda": "110111", "nota": "sin resumen; descubrimiento de estructuras lingüísticas en voz"}
+{"n": 1310, "decision": "no", "celda": "", "nota": "submetas visuales sin límite ni identidad"}
+{"n": 968, "decision": "no", "celda": "", "nota": "difusión enmascarada discreta sin igualdad"}
+{"n": 1288, "decision": "no", "celda": "", "nota": "refuerzo para difusión de texto discreta"}
+{"n": 948, "decision": "si", "celda": "110111", "nota": "segmentación bayesiana de palabras con unidades discretas"}
+{"n": 1546, "decision": "no", "celda": "", "nota": "teoría de difusión enmascarada"}
+{"n": 346, "decision": "no", "celda": "", "nota": "clasificador médico"}
+{"n": 502, "decision": "no", "celda": "", "nota": "estudio de base de datos léxica"}
+{"n": 1089, "decision": "si", "celda": "101111", "nota": "búsqueda deductiva guiada por red, programas verificados"}
+{"n": 56, "decision": "no", "celda": "", "nota": "actas de congreso"}
+{"n": 525, "decision": "duda", "celda": "101100", "nota": "latentes binarios relajados muestreados; entrega incierta"}
+{"n": 1653, "decision": "si", "celda": "110111", "nota": "segmentación no supervisada de retículas con léxico aprendido"}
+{"n": 59, "decision": "no", "celda": "", "nota": "actas de congreso"}
+{"n": 1587, "decision": "si", "celda": "101111", "nota": "síntesis neuronal de programas con biblioteca y verificación"}
+{"n": 1243, "decision": "no", "celda": "", "nota": "sustitutos de simuladores, sin límite"}
+{"n": 748, "decision": "no", "celda": "", "nota": "actas de congreso"}
+{"n": 358, "decision": "no", "celda": "", "nota": "percepción del habla"}
+{"n": 324, "decision": "no", "celda": "", "nota": "filogenia, otro tema"}
+{"n": 1569, "decision": "no", "celda": "", "nota": "difusión de series de tiempo"}
+{"n": 790, "decision": "duda", "celda": "100100", "nota": "sin resumen; cuello de información y ruido"}
+{"n": 472, "decision": "duda", "celda": "101111", "nota": "códigos como vector y estocásticos; identidad no indicada"}
+{"n": 587, "decision": "no", "celda": "", "nota": "experimento con infantes"}
+{"n": 864, "decision": "no", "celda": "", "nota": "detección forense de imágenes"}
+{"n": 1467, "decision": "si", "celda": "101011", "nota": "predicados binarios, grafo finito y planificación simbólica"}
+{"n": 405, "decision": "no", "celda": "", "nota": "automatización con LLM"}
+{"n": 1362, "decision": "no", "celda": "", "nota": "palabras prosódicas supervisadas"}
+{"n": 935, "decision": "duda", "celda": "101111", "nota": "sin resumen; infiere programas de formas con autoentrenamiento"}
+{"n": 54, "decision": "no", "celda": "", "nota": "actas de congreso"}
+{"n": 1673, "decision": "si", "celda": "101100", "nota": "flujo continuo para datos categóricos"}
+{"n": 1725, "decision": "duda", "celda": "101011", "nota": "sin resumen; planificación por novedad, identidad posible"}
+{"n": 1110, "decision": "si", "celda": "101111", "nota": "latente discreto de ecuaciones con métrica y muestreo"}
+{"n": 1512, "decision": "no", "celda": "", "nota": "codificador cuantizado para voz, sin predicción"}
+{"n": 1090, "decision": "si", "celda": "101111", "nota": "búsqueda de programas guiada por red y verificada"}
+{"n": 127, "decision": "duda", "celda": "101100", "nota": "difusión continua de texto; pérdida no indicada"}
+{"n": 994, "decision": "duda", "celda": "110111", "nota": "sin resumen; oráculo simbólico para improvisar música"}
+{"n": 798, "decision": "no", "celda": "", "nota": "difusión discreta de tokens acústicos sin igualdad"}
+{"n": 421, "decision": "no", "celda": "", "nota": "guía de difusión de imágenes"}
+{"n": 1152, "decision": "duda", "celda": "101100", "nota": "difusión continua sobre embeddings; pérdida no indicada"}
+{"n": 297, "decision": "no", "celda": "", "nota": "actas de congreso"}
+{"n": 1389, "decision": "duda", "celda": "101011", "nota": "símbolos VQ y conteo exacto; predicción incierta"}
+{"n": 1709, "decision": "duda", "celda": "100100", "nota": "flujo para tokens acústicos FSQ; redondeo incierto"}
+{"n": 1158, "decision": "no", "celda": "", "nota": "modelo de lenguaje de código"}
+{"n": 689, "decision": "no", "celda": "", "nota": "relación teórica entre GFlowNets e inferencia variacional"}
+{"n": 259, "decision": "si", "celda": "101011", "nota": "sin resumen; estados latentes simbólicos y planificación clásica"}
+{"n": 728, "decision": "no", "celda": "", "nota": "modelo clínico multimodal sin límite deliberado"}
+{"n": 263, "decision": "no", "celda": "", "nota": "difusión en forma cerrada, continua"}
+{"n": 1479, "decision": "duda", "celda": "101100", "nota": "flujo de texto en hiperesfera; pérdida no explícita"}
+{"n": 416, "decision": "no", "celda": "", "nota": "reconocimiento de voz supervisado"}
+{"n": 510, "decision": "no", "celda": "", "nota": "trazos neurosimbólicos, sin discretización indicada"}
+{"n": 724, "decision": "no", "celda": "", "nota": "difusión sobre vectores CLIP sin límite"}
+{"n": 309, "decision": "no", "celda": "", "nota": "tesis de representación de escenas 4D"}
+{"n": 1661, "decision": "no", "celda": "", "nota": "pesos compartidos en modelos de lenguaje"}
+{"n": 716, "decision": "no", "celda": "", "nota": "estudio de llamadas animales"}
+{"n": 774, "decision": "no", "celda": "", "nota": "latente de alta dimensión, sin límite"}
+{"n": 474, "decision": "no", "celda": "", "nota": "difusión enmascarada de códigos RVQ sin igualdad"}
+{"n": 349, "decision": "duda", "celda": "101100", "nota": "coordenadas cuantizadas con distribución discreta; redondeo incierto"}
+{"n": 1549, "decision": "no", "celda": "", "nota": "VQ-VAE con EM; sin igualdad exacta"}
+{"n": 1040, "decision": "no", "celda": "", "nota": "eficiencia de transformadores de difusión"}
+{"n": 1178, "decision": "no", "celda": "", "nota": "difusión en píxeles sin límite"}
+{"n": 1263, "decision": "no", "celda": "", "nota": "manual de programación"}
+{"n": 1630, "decision": "no", "celda": "", "nota": "códigos como vector, sin predicción de alternativas"}
+{"n": 329, "decision": "si", "celda": "100100", "nota": "flujo MSE sobre embeddings de tokens, sin redondeo explícito"}
+{"n": 9, "decision": "no", "celda": "", "nota": "segmentación bayesiana, sin código limitado"}
+{"n": 972, "decision": "no", "celda": "", "nota": "agente LLM para código"}
+{"n": 1136, "decision": "duda", "celda": "101111", "nota": "conjunto de programas lógicos verificados; sin predictor claro"}
+{"n": 433, "decision": "no", "celda": "", "nota": "difusión enmascarada discreta sin igualdad"}
+{"n": 1055, "decision": "no", "celda": "", "nota": "audio tokenizado con LLM, predicción por clasificación"}
+{"n": 150, "decision": "no", "celda": "", "nota": "latente de alta capacidad, contradice el límite"}
+{"n": 95, "decision": "si", "celda": "110111", "nota": "unidades acústicas bayesianas no paramétricas y búsqueda"}
+{"n": 485, "decision": "duda", "celda": "101100", "nota": "latentes discretos con relajación; entrega incierta"}
+{"n": 1716, "decision": "no", "celda": "", "nota": "modelo de lenguaje sobre unidades, sin igualdad"}
+{"n": 1462, "decision": "no", "celda": "", "nota": "inferencia variacional continua"}
+{"n": 970, "decision": "no", "celda": "", "nota": "traducción de voz con LLM"}
+{"n": 1625, "decision": "no", "celda": "", "nota": "embeddings de código para detección de clones"}
+{"n": 930, "decision": "no", "celda": "", "nota": "acciones latentes, sin discretización ni identidad indicadas"}
+{"n": 756, "decision": "duda", "celda": "101111", "nota": "sin resumen; políticas como programas lógicos"}
+{"n": 1412, "decision": "no", "celda": "", "nota": "revisión sobre infantes"}
+{"n": 473, "decision": "no", "celda": "", "nota": "difusión discreta sin igualdad"}
+{"n": 61, "decision": "duda", "celda": "100100", "nota": "cuello de información y difusión latente; dominio afectivo"}
+{"n": 161, "decision": "duda", "celda": "110111", "nota": "descubre unidades y léxico; alternativas inciertas"}
+{"n": 855, "decision": "no", "celda": "", "nota": "acciones VQ predichas por clasificación, sin igualdad"}
+{"n": 1423, "decision": "no", "celda": "", "nota": "agente espacial sin entrenamiento"}
+{"n": 173, "decision": "no", "celda": "", "nota": "ensayo sobre refuerzo"}
+{"n": 626, "decision": "no", "celda": "", "nota": "síntesis de voz con tokens, sin igualdad"}
+{"n": 1346, "decision": "no", "celda": "", "nota": "arte y moda"}
+{"n": 524, "decision": "no", "celda": "", "nota": "texto por difusión discreta, imagen continua sin límite"}
+{"n": 731, "decision": "no", "celda": "", "nota": "experimento con infantes"}
+{"n": 803, "decision": "no", "celda": "", "nota": "código latente compacto sin alternativas"}
+{"n": 602, "decision": "no", "celda": "", "nota": "atribución con cuello de información"}
+{"n": 1348, "decision": "no", "celda": "", "nota": "biblioteca de software"}
+{"n": 1175, "decision": "si", "celda": "101111", "nota": "síntesis neuronal de programas guiada por ejecución"}
+{"n": 664, "decision": "no", "celda": "", "nota": "redes recurrentes en SCAN"}
+{"n": 965, "decision": "si", "celda": "110111", "nota": "segmentación bayesiana sobre unidades discretas"}
+{"n": 955, "decision": "no", "celda": "", "nota": "latente gaussiano continuo sin límite"}
+{"n": 168, "decision": "no", "celda": "", "nota": "difusión enmascarada discreta"}
+{"n": 1366, "decision": "duda", "celda": "110111", "nota": "sin resumen; adquisición del lenguaje, posible modelo"}
+{"n": 261, "decision": "no", "celda": "", "nota": "biblioteca de difusión para decisiones"}
+{"n": 836, "decision": "no", "celda": "", "nota": "charlas"}
+{"n": 1582, "decision": "no", "celda": "", "nota": "recurso léxico vietnamita"}
+{"n": 373, "decision": "si", "celda": "100100", "nota": "capacidad latente controlada por niveles y difusión"}
+{"n": 988, "decision": "no", "celda": "", "nota": "detección de falsificación"}
+{"n": 1307, "decision": "si", "celda": "100100", "nota": "compresión a pocos bits con decodificación por difusión"}
+{"n": 69, "decision": "no", "celda": "", "nota": "modelo de mundo y acción sin límite deliberado"}
+{"n": 761, "decision": "no", "celda": "", "nota": "difusión en píxeles sin límite"}
+{"n": 1285, "decision": "no", "celda": "", "nota": "subpalabras para reconocimiento uigur"}
+{"n": 461, "decision": "no", "celda": "", "nota": "estimador de gradiente para latentes binarios"}
+{"n": 136, "decision": "no", "celda": "", "nota": "métrica de comparación de voz"}
+{"n": 320, "decision": "duda", "celda": "101100", "nota": "difusión continua de texto por verosimilitud; pérdida incierta"}
+{"n": 660, "decision": "no", "celda": "", "nota": "tokens RVQ predichos por clasificación, sin igualdad"}
+{"n": 1112, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 1015, "decision": "no", "celda": "", "nota": "difusión en píxeles, verosimilitud"}
+{"n": 304, "decision": "no", "celda": "", "nota": "planificación clásica conceptual"}
+{"n": 1120, "decision": "duda", "celda": "101100", "nota": "difusión continua de texto con soluciones diversas"}
+{"n": 215, "decision": "no", "celda": "", "nota": "difusión discreta por bloques sin igualdad"}
+{"n": 1387, "decision": "duda", "celda": "110111", "nota": "agrupa habla en léxico; varias alternativas inciertas"}
+{"n": 925, "decision": "duda", "celda": "101011", "nota": "operadores simbólicos aprendidos con VAE; detalles insuficientes"}
+{"n": 1521, "decision": "no", "celda": "", "nota": "rompecabezas matemático"}
+{"n": 535, "decision": "no", "celda": "", "nota": "experimento con estudiantes"}
+{"n": 445, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 1063, "decision": "no", "celda": "", "nota": "sistema robótico industrial"}
+{"n": 1642, "decision": "si", "celda": "110111", "nota": "fonemas y palabras con modelo bayesiano no paramétrico"}
+{"n": 135, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 342, "decision": "no", "celda": "", "nota": "física teórica"}
+{"n": 874, "decision": "no", "celda": "", "nota": "difusión enmascarada discreta sin igualdad"}
+{"n": 704, "decision": "no", "celda": "", "nota": "experimento con niños"}
+{"n": 204, "decision": "no", "celda": "", "nota": "entrenamiento de difusión en imágenes"}
+{"n": 826, "decision": "duda", "celda": "101100", "nota": "capacidad controlada y latente discreto relajado"}
+{"n": 631, "decision": "duda", "celda": "101100", "nota": "sin resumen; flujo para generar texto"}
+{"n": 601, "decision": "no", "celda": "", "nota": "muestreo discreto de modelos enmascarados"}
+{"n": 593, "decision": "no", "celda": "", "nota": "reconocimiento de texto en escena"}
+{"n": 85, "decision": "duda", "celda": "101111", "nota": "búsqueda de expresiones por refuerzo; identidad incierta"}
+{"n": 753, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 284, "decision": "no", "celda": "", "nota": "tokens comprimidos como entrada, no predichos"}
+{"n": 426, "decision": "duda", "celda": "101100", "nota": "sin resumen; difusión para secuencias, tipo incierto"}
+{"n": 1702, "decision": "duda", "celda": "101011", "nota": "árbol de búsqueda sobre acciones discretas; estado incierto"}
+{"n": 1245, "decision": "no", "celda": "", "nota": "actas o libro"}
+{"n": 1144, "decision": "no", "celda": "", "nota": "guía en difusión discreta"}
+{"n": 39, "decision": "no", "celda": "", "nota": "optimización bayesiana guiada con difusión"}
+{"n": 1321, "decision": "no", "celda": "", "nota": "latente continuo sin límite deliberado"}
+{"n": 526, "decision": "no", "celda": "", "nota": "política con modelos de mundo continuos"}
+{"n": 167, "decision": "duda", "celda": "100100", "nota": "difusión por token frente a VQ; límite incierto"}
+{"n": 374, "decision": "no", "celda": "", "nota": "síntesis de voz ASMR con LLM"}
+{"n": 1246, "decision": "no", "celda": "", "nota": "panorama de programación con datos"}
+{"n": 1083, "decision": "si", "celda": "100100", "nota": "capacidad limitada con ruido y difusión jerárquica"}
+{"n": 7, "decision": "no", "celda": "", "nota": "síntesis de otros estudios"}
+{"n": 31, "decision": "no", "celda": "", "nota": "desambiguación de homógrafos"}
+{"n": 386, "decision": "no", "celda": "", "nota": "mezcla de VAE sin límite deliberado"}
+{"n": 668, "decision": "si", "celda": "101111", "nota": "sintetizador neuronal con programas muestreados y consistencia exacta"}
+{"n": 1150, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 1740, "decision": "duda", "celda": "101111", "nota": "regiones VQ elegidas por transformador; identidad incierta"}
+{"n": 1357, "decision": "no", "celda": "", "nota": "compactación de código con LLM"}
+{"n": 65, "decision": "no", "celda": "", "nota": "algoritmo de agrupamiento, otro tema"}
+{"n": 1667, "decision": "no", "celda": "", "nota": "nombres de variables con LLM"}
+{"n": 685, "decision": "no", "celda": "", "nota": "difusión con prior geométrico sin límite"}
+{"n": 166, "decision": "no", "celda": "", "nota": "audio continuo de alta tasa, contradice el límite"}
+{"n": 1466, "decision": "no", "celda": "", "nota": "planificador clásico sin predictor"}
+{"n": 736, "decision": "duda", "celda": "101111", "nota": "sin resumen; inducción de programas probabilísticos"}
+{"n": 987, "decision": "si", "celda": "100100", "nota": "códec de baja tasa con flujo en latente"}
+{"n": 94, "decision": "si", "celda": "110111", "nota": "unidades acústicas y léxico bayesianos no paramétricos"}
+{"n": 1415, "decision": "no", "celda": "", "nota": "caché para difusión discreta"}
+{"n": 796, "decision": "no", "celda": "", "nota": "one-hot y argmax, contradice vector sin redondeo"}
+{"n": 1166, "decision": "no", "celda": "", "nota": "refuerzo para modelos de lenguaje"}
+{"n": 359, "decision": "no", "celda": "", "nota": "curiosidad con características continuas sin límite"}
+{"n": 1721, "decision": "no", "celda": "", "nota": "búsqueda enumerativa sin predictor entrenado"}
+{"n": 1385, "decision": "no", "celda": "", "nota": "tesis de modelado de formas"}
+{"n": 347, "decision": "no", "celda": "", "nota": "tokens semánticos con LLM y flujo, sin igualdad"}
+{"n": 1540, "decision": "no", "celda": "", "nota": "métodos formales en industria"}
+{"n": 1644, "decision": "duda", "celda": "101100", "nota": "latentes discretos con inferencia exacta; entrega incierta"}
+{"n": 370, "decision": "no", "celda": "", "nota": "códigos VQ analizados, sin varias alternativas"}
+{"n": 148, "decision": "si", "celda": "101100", "nota": "difusión en símplex y gaussiana para datos categóricos"}
+{"n": 1271, "decision": "no", "celda": "", "nota": "códigos de radar"}
+{"n": 126, "decision": "no", "celda": "", "nota": "robustez de LLM generadores de código"}
+{"n": 1471, "decision": "no", "celda": "", "nota": "búsqueda de núcleos sin predictor por clasificación"}
+{"n": 75, "decision": "no", "celda": "", "nota": "corpus y síntesis de gaélico"}
+{"n": 246, "decision": "si", "celda": "101011", "nota": "estados latentes simbólicos y planificación exacta"}
+{"n": 255, "decision": "no", "celda": "", "nota": "códigos de movimiento con modelo de lenguaje"}
+{"n": 1095, "decision": "no", "celda": "", "nota": "revisión"}
+{"n": 1429, "decision": "si", "celda": "110111", "nota": "segmentación acústica con HDP-HMM"}
+{"n": 1654, "decision": "no", "celda": "", "nota": "descubre palabras con traductor neuronal y alineación blanda"}
+{"n": 240, "decision": "no", "celda": "", "nota": "nota teórica sin experimentos"}
+{"n": 390, "decision": "si", "celda": "101011", "nota": "cuello binario, reglas simbólicas y planificación"}
+{"n": 237, "decision": "si", "celda": "101100", "nota": "flujo continuo hacia el símplex para datos categóricos"}
+{"n": 1435, "decision": "duda", "celda": "110111", "nota": "sin resumen; unidades acústicas derivadas automáticamente"}
+{"n": 564, "decision": "duda", "celda": "101011", "nota": "grafo de grupos latentes para planificar; redondeo incierto"}
+{"n": 441, "decision": "no", "celda": "", "nota": "proceso discreto sobre modalidades sin igualdad"}
+{"n": 1719, "decision": "duda", "celda": "101100", "nota": "flujo en latentes continuos de texto; límite incierto"}
+{"n": 1665, "decision": "no", "celda": "", "nota": "detección de palabras en uigur"}
+{"n": 1391, "decision": "no", "celda": "", "nota": "algoritmo general de refuerzo"}
+{"n": 1345, "decision": "no", "celda": "", "nota": "difusión enmascarada discreta de células"}
+{"n": 377, "decision": "no", "celda": "", "nota": "tutorial"}
+{"n": 1744, "decision": "no", "celda": "", "nota": "gradientes para VAE"}
+{"n": 590, "decision": "no", "celda": "", "nota": "predicción de video con embedding continuo"}
+{"n": 417, "decision": "no", "celda": "", "nota": "modelos econométricos de transporte"}
+{"n": 1448, "decision": "no", "celda": "", "nota": "bibliografía comentada"}
+{"n": 1003, "decision": "no", "celda": "", "nota": "teoría de difusión enmascarada discreta"}
+{"n": 918, "decision": "no", "celda": "", "nota": "fronteras de palabra con red de retardo"}
+{"n": 489, "decision": "no", "celda": "", "nota": "VAE multimodal continuo para representación"}
+{"n": 1442, "decision": "no", "celda": "", "nota": "redes de espigas para eficiencia, salida continua"}
+{"n": 1011, "decision": "no", "celda": "", "nota": "biblioteca gráfica"}
+{"n": 1608, "decision": "no", "celda": "", "nota": "entrenamiento de difusión enmascarada"}
+{"n": 29, "decision": "no", "celda": "", "nota": "clasificación de lesiones"}
+{"n": 1068, "decision": "no", "celda": "", "nota": "refuerzo para tokens de voz, sin igualdad"}
+{"n": 1312, "decision": "no", "celda": "", "nota": "métricas de evaluación de léxicos"}
+{"n": 207, "decision": "si", "celda": "101111", "nota": "reglas simbólicas probabilísticas, planes candidatos y verificación"}
+{"n": 152, "decision": "no", "celda": "", "nota": "estudio cultural"}
+{"n": 1233, "decision": "no", "celda": "", "nota": "evaluación de modelos de código"}
+{"n": 1638, "decision": "duda", "celda": "110111", "nota": "sin resumen; aprendizaje no supervisado de léxico"}
+{"n": 578, "decision": "duda", "celda": "100100", "nota": "difusión de trayectorias dispersas, futuros múltiples; límite incierto"}
+{"n": 734, "decision": "no", "celda": "", "nota": "reconocimiento de acciones"}
+{"n": 830, "decision": "no", "celda": "", "nota": "refuerzo para LLM con verificación externa"}
+{"n": 862, "decision": "duda", "celda": "101111", "nota": "síntesis neuronal de programas; verificación y alternativas inciertas"}

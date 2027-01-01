@@ -80,3 +80,8 @@ Ninguna consulta pasó de 500. La vía independiente ya había terminado, pero n
   una celda (`previos.csv`). Estos últimos pasan directo a la lectura.
 - Al reunir `previos.csv` se vio que casi toda la familia Latplan figura como `1?1011`: la duda es si un código de bits cuenta como número (`0`) o como
   one-hot (`1`). Por eso la pauta de lectura pide marcar los códigos binarios, y el resultado se informa con las dos lecturas.
+
+**Después de cribar, antes de leer.** Pasaron 776 trabajos, muchos más que los 120 previstos. La regla original habría gastado todo el cupo en las primeras
+celdas y dejado las otras sin leer. Se cambia por un cupo de textos leídos por celda: 40 para `101011`, que es la que el autor está decidiendo, y 20 para cada una de las demás.
+Orden: previos, los que ambos lectores marcaron `si`, los que marcó uno; dentro de cada grupo, al azar con semilla fija. Si uno no tiene copia
+accesible, entra el siguiente. Lo que queda fuera del cupo se informa como «guardado sin leer».
