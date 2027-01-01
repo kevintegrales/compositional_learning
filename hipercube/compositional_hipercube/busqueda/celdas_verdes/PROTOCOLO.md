@@ -71,4 +71,5 @@ Para el informe: PRISMA-S (Rethlefsen et al., 2021, doi:10.1186/s13643-020-01542
 lenguaje existe la lista PRISMA-trAIce (Holst et al., 2025, JMIR AI, e80247). Miembros del comité de PRISMA han dicho que no la respaldan, así que se usa solo como guía.
 
 ## Cambios
-(ninguno)
+**Antes de bajar resultados** (solo se habían visto las cantidades). `P2`, `P3`, `R1` y `R2` traían entre 8 y 28 trabajos, así que se agregaron `P4` y `R3`.
+Ninguna consulta pasó de 500. La vía independiente ya había terminado, pero no se abrió su contenido para escribirlas.
