@@ -2,7 +2,8 @@
 Uso: python3 evaluar.py --cribado     une a los dos lectores, mide acuerdo y deja cribado.csv
      python3 evaluar.py --textos      baja el texto de lo que pasó (reanudable) y deja textos.csv
      python3 evaluar.py --lectura     comprueba citas, mide acuerdo por pieza y deja desacuerdos.jsonl
-     python3 evaluar.py --resultado   estado de cada celda y cobertura"""
+     python3 evaluar.py --resultado   estado de cada celda y cobertura
+     python3 evaluar.py --sueno       cuáles de los leídos son de sueño-vigilia"""
 import csv
 import json
 import re
@@ -230,5 +231,41 @@ def resultado():
     print("vías de los confirmados:", Counter(("fija" if any(not w.startswith(("indep", "previos")) for w in C[n]) else "") + "+" + ("indep" if any(w.startswith("indep") for w in C[n]) else "") + "+" + ("previo" if "previos" in C[n] else "") for n in con))
 
 
+# Tercera lectura (a mano, sobre el texto) donde los dos lectores no coinciden o donde S8 había dicho otra cosa.
+FINAL_SUENO = {
+    "2509.22925": ("no", "destilación común: el criterio la deja fuera; S8 también dijo no"),
+    "1912.05492": ("no", "las transiciones inventadas son de AMA2, el método previo que usa de comparación; S8 lo había puesto en frontera"),
+    "2106.04615": ("no", "se entrena con trayectorias reales de expertos y la búsqueda solo actúa; S8 lo había puesto en frontera por ser familia MuZero"),
+    "1903.11277": ("frontera", "ambos lectores dijeron no; se mantiene S8: usa el clasificador de Latplan, que aprende con ejemplos generados"),
+    "2612.45930": ("frontera", "aprende de sus propias muestras, pero un verificador externo las puntúa; igual que 1801.03526"),
+    "2612.06003": ("frontera", "ídem, solo en la etapa final"),
+}
+
+
+def sueno():
+    a, b = ({r["clave"]: r for r in jl(f"sueno_{x}_*.jsonl")} for x in "ab")
+    T = [r for r in leer("textos.csv") if r["estado"] == "ok"]
+    O = defaultdict(set)
+    for r in leer("ocupantes.csv"):
+        if r["estado"] == "confirmado":
+            O[r["clave"]].add(r["celda"] + ("" if r["en_dominio"] == "si" else " (otro dominio)"))
+    filas, malas = [], 0
+    for r in T:
+        k = r["clave"]
+        x, y = a[k], b[k]
+        txt = plano((A / "textos" / f"{k}.txt").read_text(encoding="utf-8"))
+        malas += sum(bool(z["cita"]) and plano(z["cita"]) not in txt for z in (x, y))
+        v, nota = FINAL_SUENO.get(k, (x["veredicto"], "") if x["veredicto"] == y["veredicto"] else ("SIN RESOLVER", ""))
+        c = next((z for z in (y, x) if z["veredicto"] == v), y)
+        filas.append({"clave": k, "titulo": r["titulo"], "celda_buscada": r["celda"], "ocupa": ";".join(sorted(O[k])), "final": v, "a": x["veredicto"], "b": y["veredicto"],
+                      "que_aprende": c["que_aprende"], "de_donde": c["de_donde"], "cita": c["cita"], "nota": nota or c["nota"]})
+    orden = ["estricto", "aprende_de_lo_imaginado", "frontera", "duda", "SIN RESOLVER", "no"]
+    filas.sort(key=lambda f: (orden.index(f["final"]), f["clave"]))
+    escribir("sueno.csv", filas)
+    print("acuerdo %.2f kappa %.2f" % kappa([a[r["clave"]]["veredicto"] for r in T], [b[r["clave"]]["veredicto"] for r in T]), "| citas no halladas", malas)
+    print(Counter(f["final"] for f in filas))
+    print("entre los que ocupan celda:", Counter(f["final"] for f in filas if f["ocupa"]))
+
+
 if __name__ == "__main__":
-    {"--cribado": cribado, "--textos": textos, "--lectura": lectura, "--resultado": resultado}[sys.argv[1]]()
+    {"--cribado": cribado, "--textos": textos, "--lectura": lectura, "--resultado": resultado, "--sueno": sueno}[sys.argv[1]]()

@@ -23,3 +23,6 @@ marcó `no`. Lo que S8 ya había clasificado se compara al final, y las diferenc
 
 Salida, un JSON por línea:
 `{"clave": "...", "veredicto": "...", "que_aprende": "qué parte se entrena con lo inventado, o vacío", "de_donde": "de dónde salen esos datos", "cita": "literal, 5 a 40 palabras, o vacío si es no", "nota": "máximo 20 palabras"}`
+
+**Nota de ejecución.** Una primera pasada se cortó sin entregar nada. Para la segunda, cada lector recibe por artículo el comienzo del texto y los pasajes con palabras de sueño,
+generación o entrenamiento, y abre el texto completo cuando eso no alcanza.

@@ -20,10 +20,10 @@ que eso se codifica según la forma de entrega, y un 0/1 suelto da geometría `0
 **El autor decidió (02-01-2027) contarlos aparte.** Con códigos de más de dos valores, como los de Recetas, no encontramos ningún caso en programas.
 Fuera del dominio hay uno que no depende de esa duda: **VQ-WM** (2610.25600, control de robots). Aprende un diccionario de estados, predice el siguiente con
 entropía cruzada, se queda con el más probable y busca en anchura sobre códigos. Es el pariente más cercano de Recetas en la forma del código.
-Esta búsqueda no revisó quién, además, aprende dormido.
+Ninguno de ellos aprende dormido; VQ-WM está en la frontera (`RESULTADO_SUENO.md`).
 
 **`101111`, Contar.** Latent Programmer predice un plan de códigos y guarda varios con una búsqueda en haz. De DreamCoder no se pudo decidir la forma de entrega:
-sus detalles están en un suplemento que no leímos. Memoised Wake-Sleep tampoco quedó confirmado.
+sus detalles están en un suplemento que no leímos. Memoised Wake-Sleep se leyó como `111111`, así que no cuenta aquí.
 
 **`101100`, Escondite.** Los tres casos son de texto: difusión continua que se entrena clasificando palabras (2605.05629, 2605.07013, 2608.06529). En imagen, Purrception
 clasifica códigos y se mueve siempre en continuo, pero redondea una vez antes de dibujar (su algoritmo de muestreo termina en `Decoder(Quantize(z))`). Por eso los dos lectores le pusieron `101110`.
@@ -41,7 +41,7 @@ repeticiones. No tienen una red que reciba el código ni una pérdida que lo pre
 | Distintos | 1745 |
 | Descartados por título y resumen | 969 |
 | Pasan | 776 |
-| Leídos completos, dos veces | 125 |
+| Leídos completos, dos veces (un trabajo estaba repetido: 124 distintos) | 125 |
 | Sin copia accesible | 43 |
 | Guardados sin leer | 608 |
 | Revisados por el tercer lector | 63 |
