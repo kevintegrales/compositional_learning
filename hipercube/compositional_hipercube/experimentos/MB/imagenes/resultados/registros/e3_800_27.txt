@@ -1,0 +1,6 @@
+{'semilla': 27, 'nivel': '800', 'version': '100100', 'forma': 'nada', 'noche': 'ninguna', 'reconoce': 0.824, 'error': 4.174, 'completa': 0.583, 'completa_8': 0.774, 'sueno_valido': 0.992, 'separa': 0.984}
+{'semilla': 27, 'nivel': '800', 'version': '100100', 'forma': 'nada', 'noche': 'mezcla', 'reconoce': 0.933, 'error': 2.414, 'completa': 0.67, 'completa_8': 0.853, 'sueno_valido': 0.992, 'separa': 0.984}
+{'semilla': 27, 'nivel': '800', 'version': '100100', 'forma': 'nada', 'noche': 'repaso', 'reconoce': 0.807, 'error': 4.111, 'completa': 0.587, 'completa_8': 0.72, 'sueno_valido': 0.992, 'separa': 0.984}
+{'semilla': 27, 'nivel': '800', 'version': '100100', 'forma': 'nada', 'noche': 'mezcla_filtro', 'reconoce': 0.921, 'error': 2.48, 'completa': 0.656, 'completa_8': 0.848, 'sueno_valido': 0.992, 'separa': 0.984}
+{'semilla': 27, 'nivel': '800', 'version': '100100', 'forma': 'siestas', 'noche': 'ninguna', 'reconoce': 0.803, 'error': 4.875, 'completa': 0.533, 'completa_8': 0.781, 'sueno_valido': 0.146, 'separa': 0.035}
+{'semilla': 27, 'nivel': '800', 'version': '100100', 'forma': 'siestas', 'noche': 'mezcla', 'reconoce': 0.8, 'error': 4.795, 'completa': 0.533, 'completa_8': 0.767, 'sueno_valido': 0.146, 'separa': 0.035}
