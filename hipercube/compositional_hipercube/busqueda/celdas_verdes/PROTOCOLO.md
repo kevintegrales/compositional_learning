@@ -94,3 +94,5 @@ accesible, entra el siguiente. Lo que queda fuera del cupo se informa como «gua
 
 **Al cerrar.** El tercer lector revisó 63: 54 compatibles de la primera tanda y los 9 textos agregados. «Acordada» se aplicó así: el tercer lector da la combinación
 exacta y al menos uno de los dos primeros la leyó compatible. Se corrigió el cupo de `101100`, de 20 a 40, para leer lo que quedaba.
+
+**02-01-2027, por decisión del autor, con los resultados a la vista.** Los códigos de dos valores por unidad se cuentan aparte. No cambia ninguna codificación: solo cómo se informa.

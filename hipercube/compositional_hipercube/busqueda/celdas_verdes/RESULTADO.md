@@ -2,21 +2,22 @@
 
 1 de enero de 2027. Reglas en `PROTOCOLO.md`; todos los casos, con su punto débil, en `ocupantes.csv`.
 
-**Respuesta.** Cuatro de las cinco celdas tienen al menos un trabajo que las ocupa. El 0 de la tabla significaba «no lo habíamos encontrado, o lo teníamos con
+**Respuesta.** Cuatro de las cinco celdas tienen al menos un trabajo que las ocupa; `101011`, solo con códigos de dos valores. El 0 de la tabla significaba «no lo habíamos encontrado, o lo teníamos con
 una duda», no «nadie lo hace». Solo `101100` en imagen y video sigue sin un caso, y por muy poco.
 
-| Celda | Estado | Trabajos en el dominio | Ejemplo más claro | Cuánto creerle |
+| Celda | Estado | Trabajos en el dominio: más de dos valores / dos valores | Ejemplo más claro | Cuánto creerle |
 |---|---|---:|---|---|
-| `101011` · Programas | ocupada, **según cómo se lea una regla** | 9 | Latplan (2107.00110), STRIPS-WM (2606.06832) | Alto si un bit 0/1 cuenta como número; si cuenta como categoría, quedan 0 |
-| `101111` · Programas | ocupada | 1 (y 6 dudosos) | Latent Programmer (2012.00377) | Medio: su «igualdad» es que el haz enumera códigos |
-| `101100` · Imagen y video | no encontrada | 0 (3 en texto) | Más cercano: Purrception (2510.01478) | Medio: a Purrception solo la separa un redondeo al final |
-| `100100` · Imagen y video | ocupada | 3 (y 2 dudosos) | Unified Latents (2602.17270) | Alto |
-| `110111` · Audio y voz | ocupada, con una reserva | 6 (y 2 dudosos) | Kamper et al. (1606.06950) | Medio: son modelos bayesianos; dos piezas casi no aplican |
+| `101011` · Programas | ocupada **solo con códigos de dos valores** | 0 / 9 | Latplan (2107.00110), STRIPS-WM (2606.06832) | Alto para los de dos valores, con la pieza 2 indistinguible; «0» es «no encontrada» |
+| `101111` · Programas | ocupada | 1 / 0 (y 6 dudosos) | Latent Programmer (2012.00377) | Medio: su «igualdad» es que el haz enumera códigos |
+| `101100` · Imagen y video | no encontrada | 0 / 0 (3 en texto) | Más cercano: Purrception (2510.01478) | Medio: a Purrception solo la separa un redondeo al final |
+| `100100` · Imagen y video | ocupada | 3 / 0 (y 2 dudosos) | Unified Latents (2602.17270) | Alto |
+| `110111` · Audio y voz | ocupada, con una reserva | 6 / 0 (y 2 dudosos) | Kamper et al. (1606.06950) | Medio: son modelos bayesianos; dos piezas casi no aplican |
 
 ## Celda por celda
 
 **`101011`, Recetas.** Los 9 son planificadores sobre símbolos verdadero/falso aprendidos o predichos por un modelo. Los 9 usan **códigos de dos valores**. La rúbrica dice
-que eso se codifica según la forma de entrega, y un 0/1 suelto da geometría `0`. Con la otra lectura serían `111011` y la celda quedaría sin casos en programas.
+que eso se codifica según la forma de entrega, y un 0/1 suelto da geometría `0`. Pero dos valores siempre están a la misma distancia, así que ahí la pieza 2 no distingue nada.
+**El autor decidió (02-01-2027) contarlos aparte.** Con códigos de más de dos valores, como los de Recetas, no encontramos ningún caso en programas.
 Fuera del dominio hay uno que no depende de esa duda: **VQ-WM** (2610.25600, control de robots). Aprende un diccionario de estados, predice el siguiente con
 entropía cruzada, se queda con el más probable y busca en anchura sobre códigos. Es el pariente más cercano de Recetas en la forma del código.
 Esta búsqueda no revisó quién, además, aprende dormido.

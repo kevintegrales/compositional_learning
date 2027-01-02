@@ -216,7 +216,8 @@ def resultado():
     for v in CELDAS:
         X = [r for r in filas if r["celda"] == v]
         k = lambda e, d: len({r["clave"] for r in X if r["estado"] == e and r["en_dominio"] == d})
-        print(v, "confirmados en el dominio", k("confirmado", "si"), "fuera", k("confirmado", "no"), "| dudosos en", k("dudoso", "si"), "fuera", k("dudoso", "no"))
+        q = lambda b: len({r["clave"] for r in X if r["estado"] == "confirmado" and r["en_dominio"] == "si" and r["binario"] == b})
+        print(v, f"[códigos de más de dos valores {q('no')}, de dos valores {q('si')}]", "confirmados en el dominio", k("confirmado", "si"), "fuera", k("confirmado", "no"), "| dudosos en", k("dudoso", "si"), "fuera", k("dudoso", "no"))
     C = {r["n"]: r["vias"].split(";") for r in leer("candidatos.csv")}
     n_de = {r["clave"]: r["n"] for r in leer("textos.csv")}
     L = {r["n"]: r for r in leer("cribado.csv")}
