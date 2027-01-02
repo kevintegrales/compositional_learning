@@ -14,7 +14,7 @@ if cual_ == "collage":
         ok = [(i, j) for i, j in zip(a, b) if (td[j] - ti[i]) % 8 > 1][:6]; A_ = X[jnp.array([i for i, _ in ok])]; B_ = X[jnp.array([j for _, j in ok])]; D = G["D"]
         z = jnp.concatenate([cod(pd, A_)[:, :D], cod(pd, B_)[:, D:]], 1); S = dib(pd, z)
         fig, ax = plt.subplots(3, 6, figsize=(6.3, 3.3))
-        for f, (im, t) in enumerate(((A_, "Recuerdo 1"), (B_, "Recuerdo 2"), (S, "Sueño: izquierda del 1,\nderecha del 2"))):
+        for f, (im, t) in enumerate(((A_, "Recuerdo 1"), (B_, "Recuerdo 2"), (S, "Sueño: una mitad\nde cada recuerdo"))):
             for c in range(6): ax[f, c].imshow(np.array(im[c]).reshape(24, 24), cmap="Blues", vmin=0, vmax=1); ax[f, c].set_xticks([]); ax[f, c].set_yticks([])
             ax[f, 0].set_ylabel(t, rotation=0, ha="right", va="center")
         plt.tight_layout(pad=.4); plt.savefig("pdf/suenos.pdf"); plt.close()

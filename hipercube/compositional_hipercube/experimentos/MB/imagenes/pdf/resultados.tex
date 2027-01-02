@@ -1,0 +1,139 @@
+\section*{Resultados de Escondite nocturno}
+
+\textbf{La prueba.} La pelota pasa 4 u 8 pantallas ocultas. En el mundo de \emph{esquinas} cada pantalla la manda a una de cuatro direcciones; en el de \emph{arco}, a cualquier punto de una curva. En el de \emph{pocos ejemplos} el modelo vio solo 2.000 pasos sueltos de día. La medida principal es \textbf{atrapa}: 100 si pone la mano tan bien como se puede, sabiendo solo el comienzo y las pantallas. Son \semUno\ repeticiones por mundo.
+
+\begin{dibujo}\includegraphics[width=\linewidth]{curva.pdf}\end{dibujo}
+{\footnotesize Línea gris: el modelo imagina recorridos en el momento. Línea azul: una sola predicción de la intuición aprendida de noche. Las líneas finas son repeticiones.}
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}Yccccccc@{}}
+\toprule
+\rowcolor{cabecera} & \multicolumn{4}{c}{\textbf{De día, recorridos}} & \textbf{Noche} & \multicolumn{2}{c}{\textbf{Vivió de verdad}}\\
+\rowcolor{cabecera}\textbf{Atrapa} & 1 & 16 & 64 & 256 & & 2.000 & 200.000\\ \midrule
+\filasMano \bottomrule
+\end{tabularx}
+\end{tabla}
+
+Las dos últimas columnas son el mismo modelo, entrenado con recorridos largos \emph{reales}. Con 200.000 se ve el techo.
+
+\subsection*{¿Sirve la noche?}
+
+Diferencia en «atrapa» entre la intuición y cada rival, con su intervalo del 95~\%. En negrita, las que no cruzan el cero.
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Ycccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{La noche menos\dots} & \textbf{16 recorridos} & \textbf{64 recorridos} & \textbf{256 recorridos} & \textbf{2.000 reales}\\ \midrule
+\filasManoDif \bottomrule
+\end{tabularx}
+\end{tabla}
+
+@@V_NOCHE1@@
+
+\begin{dibujo}\includegraphics[width=.9\linewidth]{nubes.pdf}\end{dibujo}
+{\footnotesize Dónde podría reaparecer la pelota, en una escena de la corrida de ensayo. La intuición cubre casi todos los lugares posibles con una predicción, aunque deja algunos puntos entre medio.}
+
+\subsection*{¿Hace falta clasificar?}
+
+Comparamos de noche nuestras dos miradas (\bits{101100}) con 115 ramas sin clasificar (\bits{100100}). Las dos entregan casi la misma cantidad de números. En «atrapa», más es mejor; en distancia e imposibles, menos es mejor.
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Clasificar menos ramas} & \textbf{Atrapa} & \textbf{Distancia $\times$1000} & \textbf{\% imposibles}\\ \midrule
+\filasPiezaTres \bottomrule
+\end{tabularx}
+\end{tabla}
+
+@@V_CLASE@@
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}Ycccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Versión, de noche} {\footnotesize (promedio de los 4 mundos)} & \textbf{Atrapa} & \textbf{Distancia} & \textbf{\% imposibles} & \textbf{Sorpresa}\\ \midrule
+\filasVersiones \bottomrule
+\end{tabularx}
+\end{tabla}
+
+\emph{Distancia} compara la nube del modelo con la verdadera: menos es mejor. \emph{Sorpresa} es qué tan bien distingue un final posible de uno imposible: 50 es adivinar y 100 es perfecto.
+
+@@V_VERS@@
+
+\clearpage
+\section*{Resultados de Collage nocturno}
+
+\textbf{La prueba.} Solo parejas que el modelo nunca vio, con \semDos\ repeticiones. \textbf{Reconoce}: acierta las dos figuras, leyendo el código con una regla simple aprendida en las parejas vistas. \textbf{Completa}: se tapa parte de la escena, el modelo propone 8 ideas y al menos una acierta la figura. Todas las noches tienen la misma cantidad de pasos.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}Ycccccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Qué hace de noche} & \multicolumn{2}{c}{\textbf{800 imágenes}} & \multicolumn{2}{c}{\textbf{3.000 imágenes}} & \multicolumn{2}{c}{\textbf{Sin límite}}\\
+\rowcolor{cabecera}{\footnotesize \% de aciertos} & Reconoce & Completa & Reconoce & Completa & Reconoce & Completa\\ \midrule
+\filasCollage \bottomrule
+\end{tabularx}
+\end{tabla}
+
+La última fila no es un modelo: nosotros recortamos fotos reales por la mitad y las pegamos. Sirve de techo.
+
+\begin{dibujo}\includegraphics[width=.86\linewidth]{ideas.pdf}\end{dibujo}
+{\footnotesize Tres escenas de parejas nuevas, con una parte tapada, y seis formas de completarlas. Corrida de ensayo, sin límite de datos.}
+
+\subsection*{¿Sirve la noche, y hace falta mezclar?}
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Puntos de diferencia} & \textbf{Reconoce} & \textbf{Completa} {\footnotesize (una de 8)} & \textbf{Completa} {\footnotesize (cada idea)}\\ \midrule
+\multicolumn{4}{@{}l}{\emph{Soñar mezclas menos repasar fotos reales}}\\
+\filasMezclaRepaso \midrule
+\multicolumn{4}{@{}l}{\emph{Soñar mezclas menos soñar recuerdos enteros}}\\
+\filasMezclaFiel \bottomrule
+\end{tabularx}
+\end{tabla}
+
+@@V_NOCHE2@@
+
+\subsection*{¿Hace falta limitar la información?}
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Con ruido menos sin ruido} & \textbf{Reconoce} & \textbf{Completa} {\footnotesize (una de 8)} & \textbf{Completa} {\footnotesize (cada idea)}\\ \midrule
+\filasPiezaUno \bottomrule
+\end{tabularx}
+\end{tabla}
+
+\begin{tabla}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Yccccccccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Soñando mezclas} & \multicolumn{3}{c}{\textbf{800 imágenes}} & \multicolumn{3}{c}{\textbf{3.000 imágenes}} & \multicolumn{3}{c}{\textbf{Sin límite}}\\
+\rowcolor{cabecera} & Válido & Rec. & Comp. & Válido & Rec. & Comp. & Válido & Rec. & Comp.\\ \midrule
+\filasRuido \bottomrule
+\end{tabularx}
+\end{tabla}
+
+\emph{Válido} es el porcentaje de sueños que son una escena posible del mundo, según un juez que el modelo no usa.
+
+@@V_RUIDO@@
+
+\clearpage
+\section*{Hacia dónde avanzar}
+
+@@V_RUMBO@@
+
+\subsection*{Ideas para profundizar}
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{@{}L{3.5cm}YY@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Idea} & \textbf{Qué haría el modelo} & \textbf{Qué la echaría abajo}\\ \midrule
+1. Collage en movimiento & Dos figuras distintas se esconden. De noche mezcla figuras de un recuerdo con recorridos de otro, y aprende qué reaparecerá y dónde. Junta los dos modelos en uno & Que dos redes separadas lo hagan igual \\ \sep
+2. Figuras en cualquier lugar & Quita la ayuda de que cada figura esté en su lado. El modelo debe descubrir qué es «una parte» antes de poder mezclarla & Que sin esa ayuda la mezcla produzca escenas sin sentido \\ \sep
+3. Descartar malos sueños & Antes de aprender de un sueño, lo mira y revisa si recupera el código que lo creó. Si no, lo olvida & Que entrenar con todos dé lo mismo \\ \sep
+4. Soñar con lo que sorprendió & Cada noche parte de los recuerdos en que más se equivocó ese día & Que elegir recuerdos al azar funcione igual \\ \sep
+5. Muchas noches & Alterna días y noches cortas, en vez de una noche al final. Lo soñado mejora los sueños siguientes & Que aprenda de sus propios errores y empeore noche a noche \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+Ninguna de las cinco está probada. 

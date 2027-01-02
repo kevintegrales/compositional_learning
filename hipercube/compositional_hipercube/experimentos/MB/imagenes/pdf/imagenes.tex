@@ -1,0 +1,438 @@
+% Compilar dos veces con pdfLaTeX: pdflatex imagenes
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.08}
+\raggedbottom
+\usepackage[indent=0pt]{parskip}
+\usepackage{amsmath}
+\usepackage{array,tabularx,booktabs}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt,parsep=0pt}
+\usepackage{needspace}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\raggedright}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\raggedright}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\raggedright}{}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt}{5pt}
+\titlespacing*{\subsection}{0pt}{11pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{9pt}{2pt}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[colorlinks=true,urlcolor=blue!60!black,linkcolor=blue!60!black,pdftitle={Modelos de imágenes que sueñan}]{hyperref}
+
+\definecolor{verde}{HTML}{CAECC8}
+\definecolor{cabecera}{HTML}{F2F2F2}
+\definecolor{trazo}{HTML}{2A78D6}
+\definecolor{fondo}{HTML}{E4EEF9}
+\definecolor{linea}{HTML}{B5B3A8}
+\definecolor{gris}{HTML}{555555}
+
+\newcommand{\bits}[1]{\mbox{\texttt{#1}}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\sep}{\arrayrulecolor{black!15}\midrule\arrayrulecolor{black}}
+\newenvironment{tabla}{\par\smallskip\noindent\begin{minipage}{\linewidth}\small\setstretch{1}}{\end{minipage}\par\medskip}
+
+\tikzset{
+  mapa/.style={x=1cm,y=1cm,font=\sffamily\footnotesize},
+  caja/.style={draw=linea,rounded corners=3pt,line width=.6pt,align=center,text width=3.5cm,minimum height=1.35cm,inner sep=3pt},
+  clave/.style={caja,draw=trazo,fill=fondo,line width=1pt},
+  f/.style={-{Latex[length=2mm]},draw=linea!70!black,line width=.6pt},
+  e/.style={font=\sffamily\scriptsize,text=gris,inner sep=2pt}}
+\newcommand{\cj}[2]{\textbf{#1}\\[1pt]{\scriptsize\color{gris}#2}}
+\newenvironment{dibujo}{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering}{\end{minipage}\par\medskip}
+
+% Ficha de una inspiración: nombre, enlace, problema, herramienta, locus y código, qué tomamos
+\newcommand{\inspi}[6]{\par\smallskip\noindent\begin{minipage}{\linewidth}\small\setstretch{1}%
+\begin{tabularx}{\linewidth}{@{}L{2.5cm}Y@{}}\toprule
+\multicolumn{2}{@{}l}{\textbf{#1}\quad{\footnotesize #2}}\\ \sep
+\textcolor{gris}{Problema} & #3\\
+\textcolor{gris}{Herramienta} & #4\\
+\textcolor{gris}{Locus y código} & #5\\
+\textcolor{gris}{Qué tomamos} & #6\\ \bottomrule\end{tabularx}\end{minipage}\par\medskip}
+
+% Tabla de las seis piezas de un modelo
+\newcommand{\piezas}[7]{\begin{tabla}\begin{tabularx}{\linewidth}{@{}L{4.3cm}cY@{}}\toprule
+\rowcolor{cabecera}\textbf{Pieza} & #1 & \textbf{Dónde se ve en este modelo}\\ \midrule
+1 Capacidad limitada & #2\\ 2 Entregado como índice & #3\\ 3 Se entrena clasificando & #4\\
+4 Varias alternativas & #5\\ 5 Redondeo & #6\\ 6 Identidad exacta & #7\\ \bottomrule\end{tabularx}\end{tabla}}
+\newcommand{\si}{\cellcolor{verde}1}
+\newcommand{\no}{0}
+\newcommand{\nuestra}{\textit{(codificación nuestra)}}
+
+\title{\vspace{-1.4cm}Modelos de imágenes que aprenden mientras duermen}
+\author{Kevin Cardemil}
+\date{2 de enero de 2027}
+
+\input{cifras}
+\begin{document}
+\maketitle
+\vspace{-6mm}
+
+Este documento profundiza en los dos modelos de imágenes del informe anterior, \textbf{Escondite} y \textbf{Enfoque}. Ahora los dos duermen: de noche, separados del mundo, entrenan una de sus partes con imágenes o recorridos que ellos mismos inventan.
+
+\section*{Resumen}
+
+Pendiente.
+
+\section*{Lo mínimo para leer el resto}
+
+\begin{itemize}
+  \item \textbf{Red neuronal:} una función con muchos números ajustables. \emph{Entrenarla} es ajustarlos para que se equivoque menos.
+  \item \textbf{Código:} la lista corta de números con que un modelo resume una imagen. La red que lo produce es el \textbf{codificador}; la que vuelve del código a la imagen es el \textbf{dibujante}.
+  \item \textbf{Predictor:} la red que adivina un código que no se ve, por ejemplo el que viene o el de una parte tapada.
+  \item \textbf{Locus:} el objeto que miramos dentro del modelo para ponerle los seis dígitos. Aquí, casi siempre, el código de una imagen.
+  \item \textbf{Dormir:} entrenar alguna parte con datos que no llegan en ese momento, porque se inventan o se recuerdan. Imaginar para decidir, sin aprender nada, \emph{no} es dormir.
+\end{itemize}
+
+\subsection*{Las seis piezas, con un ejemplo}
+
+El modelo debe predecir en qué casilla caerá una pelota, y su código es un número entre 0 y 1.
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{@{}L{3.5cm}YY@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Pieza} & \textbf{Si vale 0} & \textbf{Si vale 1} \\ \midrule
+1 Capacidad limitada & Guarda 0,6237\dots\ con todos sus decimales & Solo se distinguen unos pocos valores, por límite de niveles o porque se agrega ruido \\ \sep
+2 Entregado como índice & La red siguiente recibe un número: 0,6 está cerca de 0,7 & Recibe «es la casilla 6 de 10»: ninguna casilla está más cerca que otra \\ \sep
+3 Se entrena clasificando & Se castiga la distancia al valor correcto & Se reparte probabilidad entre casillas y se castiga dar poca a la correcta \\ \sep
+4 Varias alternativas & Entrega una sola respuesta & Conserva varias: «quizá a la izquierda, quizá a la derecha» \\ \sep
+5 Redondeo & El valor sigue adelante tal como salió & Se cambia por el valor válido más cercano: 0,6237 pasa a 0,6 \\ \sep
+6 Identidad exacta & Nada pregunta si dos códigos son el mismo, o basta que se parezcan & Algo depende de que sean exactamente iguales: un conteo, una libreta, un mapa \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+El código de seis dígitos se lee en ese orden: \bits{101100} tiene capacidad limitada, clasifica y conserva varias alternativas, y no tiene las otras tres.
+
+\subsection*{Por qué importa la pieza 4: el problema del promedio}
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\foreach \x/\t in {0/{Lo que pasa},5.4/{Si predice una sola respuesta},10.8/{Si conserva varias}}{
+ \draw[linea,line width=.8pt] (\x,0) -- (\x+4,0);
+ \node[font=\sffamily\small\bfseries] at (\x+2,1.75) {\t};}
+\fill[gris] (.6,.25) circle (.2) (3.4,.25) circle (.2);
+\node[e] at (2,.95) {la mitad de las veces a cada lado};
+\fill[trazo] (7.4,.25) circle (.2);
+\node[e] at (7.4,.95) {el promedio: donde nunca cae};
+\fill[trazo!65] (11.4,.25) circle (.2) (14.2,.25) circle (.2);
+\node[e] at (12.8,.95) {las dos opciones reales};
+\end{tikzpicture}
+\end{dibujo}
+
+Si una pelota sale por la izquierda o por la derecha, la respuesta que minimiza el error de distancia es \emph{el medio}, donde nunca aparece. 
+
+\section*{Qué hay ya en imágenes, y quién sueña}
+
+Dos búsquedas del proyecto cambiaron lo que podíamos decir de estos modelos. Las combinaciones por sí solas no son tan nuevas; \textbf{soñar con ellas} podría serlo.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{3.9cm}cL{1.9cm}Y@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Trabajo} & \textbf{Código} & \textbf{¿Aprende dormido?} & \textbf{Qué nos dice} \\ \midrule
+Unified Latents (2026), KATok (2026) y Denoising Multi-Beta VAE (2025) & \bits{100100} & No & La combinación de Enfoque ya existe en imagen \\ \sep
+Purrception (2025) & \bits{101110} & No & Casi la de Escondite: solo redondea al final, antes de dibujar \\ \sep
+DIAMOND, DDVI y MyGO & \bits{000100} & Sí, o aprenden de lo imaginado & Sueñan con imágenes, pero sin limitar la información \\ \sep
+PAD (Deperrois et al., 2022) & \bits{000000} & Sí & Sueña mezclando recuerdos. Es el pariente más cercano de Collage en la idea de la noche \\ \sep
+\cellcolor{verde}\textbf{Collage nocturno} & \bits{100100} & Sí & No encontramos a nadie que sueñe con esta combinación en imágenes \\ \sep
+\cellcolor{verde}\textbf{Escondite nocturno} & \bits{101100} & Sí & Tampoco, y ni siquiera encontramos la combinación despierta \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+«No encontramos» no es «no existe». La búsqueda general estima que le falta cerca de la mitad de los trabajos, y la de sueño-vigilia tiene solo 35 trabajos estrictos.
+
+\textbf{Qué cambió en los modelos.} En las pruebas anteriores, Escondite imaginaba muchos lugares imposibles (24~\% en el mundo de 3 pasos) y Enfoque mejoraba poco. En ninguno de los dos la noche tenía un papel. La regla para rehacerlos fue: \textbf{la noche debe enseñar algo que de día no se puede aprender}.
+
+\clearpage
+\section*{Modelo 1. Escondite nocturno \quad \bits{101100}}
+
+\textbf{La escena.} Una pelota rueda detrás de una pantalla. Un bebé de pocos meses ya espera que reaparezca, y mira más tiempo cuando ocurre algo imposible (Baillargeon, Spelke y Wasserman, 1985; hay autores que discuten esa lectura).
+
+\textbf{El problema.} Detrás de cada pantalla la pelota se desvía al azar. Tras cuatro pantallas hay cientos de finales posibles. Imaginarlos todos en el momento toma tiempo, y la mano hay que ponerla ya.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[caja] (a) at (0,0) {\cj{De día: un paso}{Ve la pelota antes y\\después de una pantalla}};
+\node[clave] (b) at (5.4,0) {\cj{Predictor de un paso}{Reparte probabilidad\\entre zonas y sortea}};
+\node[clave] (c) at (10.8,0) {\cj{De noche: recorridos}{Parte de un recuerdo e\\imagina 4 u 8 pasos}};
+\node[clave] (d) at (10.8,-2.5) {\cj{Intuición}{Salta del comienzo\\al final, sin los pasos}};
+\node[caja] (g) at (5.4,-2.5) {\cj{Al día siguiente}{De un vistazo, dónde\\podría reaparecer}};
+\node[caja] (h) at (0,-2.5) {\cj{Mano y sorpresa}{Dónde ponerla, y si lo que\\pasó era posible}};
+\draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--node[e,right]{enseña}(d); \draw[f] (d)--(g); \draw[f] (g)--(h);
+\end{tikzpicture}
+\end{dibujo}
+
+\textbf{Paso a paso}
+\begin{enumerate}
+  \item El codificador resume la foto de la pelota en dos números, con un poco de ruido. Ese ruido fija cuánto detalle cabe.
+  \item \textbf{De día} aprende un solo paso: dada la pelota y la pantalla, dónde queda. \textbf{Mira dos veces:} primero reparte probabilidad entre 576 zonas, y después entre 36 rincones de la zona sorteada. El lugar final conserva decimales, no se redondea.
+  \item \textbf{De noche} parte de posiciones recordadas, inventa secuencias de pantallas y encadena pasos hasta el final. Hace 200.000 recorridos.
+  \item Con esos sueños entrena otra red, la \textbf{intuición}: recibe el comienzo y las pantallas, y responde de una vez dónde terminará. Nunca vio un recorrido largo real.
+\end{enumerate}
+
+\textbf{Qué hace la noche.} Convierte muchas predicciones lentas en una sola rápida. Es la diferencia entre calcular una jugada y verla.
+
+\piezas{\bits{101100}}{\si & El ruido del codificador deja pasar pocos bits}{\no & Lo que sigue recibe la posición como números}{\si & Las dos miradas se entrenan clasificando}{\si & Sortea muchos finales; no los promedia}{\no & El lugar conserva sus decimales}{\no & Nadie pregunta si dos posiciones son la misma}
+
+\textbf{Qué lo pondría en duda.} Que pensar un poco más de día alcance lo mismo. Y que usar \emph{ramas}, es decir, varias respuestas con su peso y sin clasificar (\bits{100100}), dé la misma intuición.
+
+\subsection*{Inspiraciones}
+
+\inspi{ADEPT}{Smith et al., 2019, \href{https://papers.nips.cc/paper_files/paper/2019/file/e88f243bf341ded9b4ced444795c3f17-Paper.pdf}{NeurIPS}}
+{Que una máquina se sorprenda ante escenas físicamente imposibles, como las personas.}
+{Un \emph{filtro de partículas}: una nube de hipótesis sobre dónde está cada objeto, que avanza aunque esté tapado. La mueve un simulador de física que no aprende.}
+{Locus: el estado de cada objeto. \bits{000100}: varias hipótesis con decimales \nuestra.}
+{La nube y la sorpresa. Cambiamos el simulador por un predictor que aprende mirando.}
+
+\inspi{$\gamma$-models}{Janner et al., 2020, \href{https://arxiv.org/abs/2010.14496}{arXiv 2010.14496}}
+{Predecir lejos encadenando pasos es lento y acumula errores.}
+{Un modelo que salta directo al futuro lejano, entrenado con sus propias predicciones cortas. El costo se paga al entrenar y no al usarlo.}
+{Locus: el estado futuro. \bits{000100}: genera varios futuros, sin límite ni clasificación \nuestra.}
+{La idea de saltar. Es el \textbf{pariente más cercano} de nuestra noche, aunque no la llama sueño ni separa dos fases.}
+
+\inspi{Stop Regressing (HL-Gauss)}{Farebrother et al., 2024, \href{https://arxiv.org/abs/2403.03950}{arXiv 2403.03950}}
+{Las redes que estiman cuánto vale una acción se entrenan mal castigando la distancia.}
+{Convertir el número en barras de probabilidad sobre zonas y entrenar clasificando.}
+{Locus: el valor que debe acertar. \bits{001000}: clasifica, pero entrega el promedio.}
+{Clasificar una cantidad continua. Nosotros no promediamos: sorteamos.}
+
+\inspi{Purrception}{Mati\c{s}an et al., 2025, \href{https://arxiv.org/abs/2510.01478}{arXiv 2510.01478}}
+{Los generadores de imágenes con códigos discretos pierden la noción de qué códigos se parecen.}
+{Clasificar qué código viene, pero moverse siempre en el espacio continuo.}
+{Locus: los trozos de imagen. \bits{101110}: redondea una vez, al final.}
+{La separación entre clasificar y redondear. Probamos las dos opciones.}
+
+\clearpage
+\section*{Modelo 2. Collage nocturno \quad \bits{100100}}
+
+\textbf{La escena.} Un niño ha visto perros con collar y gatos con gorro, pero nunca un gato con collar. Aun así lo reconocería. Una idea discutida sobre los sueños dice que su rareza sirve para eso: mezclar lo vivido evita que el cerebro se aprenda los días de memoria (Hoel, 2021).
+
+\textbf{El problema.} Hay ocho figuras y cada escena tiene una a la izquierda y otra a la derecha. De día el modelo ve solo 16 de las 64 parejas posibles. Después debe reconocer las otras 48 y completarlas cuando una parte está tapada.
+
+\begin{dibujo}
+\begin{tikzpicture}[mapa]
+\node[caja] (a) at (0,0) {\cj{De día}{Escenas con pocas parejas}};
+\node[clave] (b) at (5.4,0) {\cj{Código en dos mitades}{12 números para cada lado,\\con ruido}};
+\node[caja] (c) at (10.8,0) {\cj{Dibujante por partes}{Dibuja cada mitad y las\\suma}};
+\node[clave] (d) at (10.8,-2.5) {\cj{De noche: mezcla}{Mitad de un recuerdo con\\mitad de otro, y lo dibuja}};
+\node[clave] (g) at (5.4,-2.5) {\cj{Aprende del sueño}{A leer el código del dibujo,\\entero o con una parte tapada}};
+\node[caja] (h) at (0,-2.5) {\cj{Al día siguiente}{Reconoce y completa\\parejas nuevas}};
+\draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--(d); \draw[f] (d)--(g); \draw[f] (g)--(h);
+\end{tikzpicture}
+\end{dibujo}
+
+\textbf{Paso a paso}
+\begin{enumerate}
+  \item \textbf{De día} el codificador resume la escena en dos mitades de 12 números y les suma ruido. El dibujante pinta cada mitad por separado y suma los dos dibujos. Nadie le dice qué mitad es cada figura.
+  \item También de día, un \textbf{predictor de flujo} aprende a completar: parte de números al azar y los mueve de a poco hasta el código de la escena, mirando solo la parte visible. Con otro punto de partida sale otra idea.
+  \item \textbf{De noche} toma dos recuerdos, junta la mitad del código de uno con la mitad del otro, y dibuja el resultado. Como él mismo inventó el código, \textbf{conoce la respuesta correcta}.
+  \item Con ese sueño entrena al codificador, que debe recuperar el código, y al predictor, que debe completarlo. Entre medio repasa fotos reales, para no olvidar.
+\end{enumerate}
+
+\begin{dibujo}\includegraphics[width=.86\linewidth]{suenos.pdf}\end{dibujo}
+{\footnotesize Sueños de una corrida de ensayo con datos sin límite. Abajo aparecen parejas que el modelo nunca vio.}
+
+\textbf{Qué hace la noche.} Fabrica las parejas que faltan. De día no hay de dónde aprenderlas.
+
+\textbf{Y Enfoque, ¿dónde quedó?} Es el mismo código y el mismo predictor. Nacer con vista borrosa pasó a ser una variante: el ruido parte alto y baja con la edad.
+
+\piezas{\bits{100100}}{\si & El ruido limita el código de cada mitad}{\no & El dibujante recibe los números tal cual}{\no & Castiga distancia; no hay clases}{\si & Cada punto de partida lleva a otra forma de completar}{\no & Los números no se ajustan a una lista}{\no & No se comparan códigos}
+
+\textbf{Qué lo pondría en duda.} Que repasar más fotos reales sirva lo mismo. Que dibujar recuerdos enteros, sin mezclarlos, baste. O que la noche funcione igual sin ruido, que es la pieza 1.
+
+\subsection*{Inspiraciones}
+
+\inspi{Sueño-vigilia original}{Hinton, Dayan, Frey y Neal, 1995, \href{https://www.cs.toronto.edu/~hinton/absps/ws.htm}{\emph{Science}}}
+{Entrenar sin etiquetas una red que reconoce causas y otra que genera imágenes.}
+{De día aprende la que genera. De noche la que genera inventa «fantasías», y la que reconoce aprende a adivinar de dónde salieron.}
+{Locus: las causas ocultas. No le ponemos código: sus unidades de sí o no admiten dos lecturas.}
+{La noche misma: aprender a reconocer los propios dibujos. Ahí la fantasía no mezcla recuerdos.}
+
+\inspi{PAD}{Deperrois et al., 2022, \href{https://elifesciences.org/articles/76384}{\emph{eLife}}}
+{Explicar para qué sirven las distintas fases del sueño.}
+{Una noche con dos fases. En una redibuja un recuerdo con partes tapadas y aprende a recuperar su código. En la otra promedia dos recuerdos, agrega azar, y una parte intenta distinguir el sueño de lo real.}
+{Locus: el código de la imagen. \bits{000000} al dormir, según la búsqueda del proyecto.}
+{Tapar los sueños y combinar recuerdos. Nosotros no promediamos: \textbf{intercambiamos mitades}, y medimos en parejas nunca vistas.}
+
+\inspi{Consistencia composicional}{Wiedemer et al., 2024, \href{https://arxiv.org/abs/2310.05327}{arXiv 2310.05327}}
+{¿Cuándo una red que aprendió objetos por separado entiende combinaciones nuevas?}
+{Un dibujante que suma partes, y una pérdida: mezclar partes de dos imágenes, dibujar la mezcla y exigir que el codificador la recupere. Con esa pérdida, su medida de reconstrucción en combinaciones nuevas subió de 0,72 a 0,79 (Tabla 1).}
+{Locus: el código de cada objeto. \bits{000000}: sin límite ni alternativas \nuestra.}
+{El dibujante y la mezcla. Es el \textbf{pariente más cercano}. No lo plantea como sueño, no limita la información y no completa partes tapadas de varias maneras.}
+
+\inspi{Unified Latents}{Heek et al., 2026, \href{https://arxiv.org/abs/2602.17270}{arXiv 2602.17270}}
+{Cuánta información debe guardar el código de una imagen para que después sea fácil generarla.}
+{Agregar al código un ruido fijo, que pone un tope conocido a los bits.}
+{Locus: el código de la imagen. \bits{100100}.}
+{Limitar con ruido. Es nuestra misma combinación, pero sin noche.}
+
+\clearpage
+\section*{Resultados de Escondite nocturno}
+
+\textbf{La prueba.} La pelota pasa 4 u 8 pantallas ocultas. En el mundo de \emph{esquinas} cada pantalla la manda a una de cuatro direcciones; en el de \emph{arco}, a cualquier punto de una curva. En el de \emph{pocos ejemplos} el modelo vio solo 2.000 pasos sueltos de día. La medida principal es \textbf{atrapa}: 100 si pone la mano tan bien como se puede, sabiendo solo el comienzo y las pantallas. Son \semUno\ repeticiones por mundo.
+
+\begin{dibujo}\includegraphics[width=\linewidth]{curva.pdf}\end{dibujo}
+{\footnotesize Línea gris: el modelo imagina recorridos en el momento. Línea azul: una sola predicción de la intuición aprendida de noche. Las líneas finas son repeticiones.}
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}Yccccccc@{}}
+\toprule
+\rowcolor{cabecera} & \multicolumn{4}{c}{\textbf{De día, recorridos}} & \textbf{Noche} & \multicolumn{2}{c}{\textbf{Vivió de verdad}}\\
+\rowcolor{cabecera}\textbf{Atrapa} & 1 & 16 & 64 & 256 & & 2.000 & 200.000\\ \midrule
+\filasMano \bottomrule
+\end{tabularx}
+\end{tabla}
+
+Las dos últimas columnas son el mismo modelo, entrenado con recorridos largos \emph{reales}. Con 200.000 se ve el techo.
+
+\subsection*{¿Sirve la noche?}
+
+Diferencia en «atrapa» entre la intuición y cada rival, con su intervalo del 95~\%. En negrita, las que no cruzan el cero.
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Ycccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{La noche menos\dots} & \textbf{16 recorridos} & \textbf{64 recorridos} & \textbf{256 recorridos} & \textbf{2.000 reales}\\ \midrule
+\filasManoDif \bottomrule
+\end{tabularx}
+\end{tabla}
+
+Pendiente.
+
+\begin{dibujo}\includegraphics[width=.9\linewidth]{nubes.pdf}\end{dibujo}
+{\footnotesize Dónde podría reaparecer la pelota, en una escena de la corrida de ensayo. La intuición cubre casi todos los lugares posibles con una predicción, aunque deja algunos puntos entre medio.}
+
+\subsection*{¿Hace falta clasificar?}
+
+Comparamos de noche nuestras dos miradas (\bits{101100}) con 115 ramas sin clasificar (\bits{100100}). Las dos entregan casi la misma cantidad de números. En «atrapa», más es mejor; en distancia e imposibles, menos es mejor.
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Clasificar menos ramas} & \textbf{Atrapa} & \textbf{Distancia $\times$1000} & \textbf{\% imposibles}\\ \midrule
+\filasPiezaTres \bottomrule
+\end{tabularx}
+\end{tabla}
+
+Pendiente.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}Ycccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Versión, de noche} {\footnotesize (promedio de los 4 mundos)} & \textbf{Atrapa} & \textbf{Distancia} & \textbf{\% imposibles} & \textbf{Sorpresa}\\ \midrule
+\filasVersiones \bottomrule
+\end{tabularx}
+\end{tabla}
+
+\emph{Distancia} compara la nube del modelo con la verdadera: menos es mejor. \emph{Sorpresa} es qué tan bien distingue un final posible de uno imposible: 50 es adivinar y 100 es perfecto.
+
+Pendiente.
+
+\clearpage
+\section*{Resultados de Collage nocturno}
+
+\textbf{La prueba.} Solo parejas que el modelo nunca vio, con \semDos\ repeticiones. \textbf{Reconoce}: acierta las dos figuras, leyendo el código con una regla simple aprendida en las parejas vistas. \textbf{Completa}: se tapa parte de la escena, el modelo propone 8 ideas y al menos una acierta la figura. Todas las noches tienen la misma cantidad de pasos.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}Ycccccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Qué hace de noche} & \multicolumn{2}{c}{\textbf{800 imágenes}} & \multicolumn{2}{c}{\textbf{3.000 imágenes}} & \multicolumn{2}{c}{\textbf{Sin límite}}\\
+\rowcolor{cabecera}{\footnotesize \% de aciertos} & Reconoce & Completa & Reconoce & Completa & Reconoce & Completa\\ \midrule
+\filasCollage \bottomrule
+\end{tabularx}
+\end{tabla}
+
+La última fila no es un modelo: nosotros recortamos fotos reales por la mitad y las pegamos. Sirve de techo.
+
+\begin{dibujo}\includegraphics[width=.86\linewidth]{ideas.pdf}\end{dibujo}
+{\footnotesize Tres escenas de parejas nuevas, con una parte tapada, y seis formas de completarlas. Corrida de ensayo, sin límite de datos.}
+
+\subsection*{¿Sirve la noche, y hace falta mezclar?}
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Puntos de diferencia} & \textbf{Reconoce} & \textbf{Completa} {\footnotesize (una de 8)} & \textbf{Completa} {\footnotesize (cada idea)}\\ \midrule
+\multicolumn{4}{@{}l}{\emph{Soñar mezclas menos repasar fotos reales}}\\
+\filasMezclaRepaso \midrule
+\multicolumn{4}{@{}l}{\emph{Soñar mezclas menos soñar recuerdos enteros}}\\
+\filasMezclaFiel \bottomrule
+\end{tabularx}
+\end{tabla}
+
+Pendiente.
+
+\subsection*{¿Hace falta limitar la información?}
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Con ruido menos sin ruido} & \textbf{Reconoce} & \textbf{Completa} {\footnotesize (una de 8)} & \textbf{Completa} {\footnotesize (cada idea)}\\ \midrule
+\filasPiezaUno \bottomrule
+\end{tabularx}
+\end{tabla}
+
+\begin{tabla}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Yccccccccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Soñando mezclas} & \multicolumn{3}{c}{\textbf{800 imágenes}} & \multicolumn{3}{c}{\textbf{3.000 imágenes}} & \multicolumn{3}{c}{\textbf{Sin límite}}\\
+\rowcolor{cabecera} & Válido & Rec. & Comp. & Válido & Rec. & Comp. & Válido & Rec. & Comp.\\ \midrule
+\filasRuido \bottomrule
+\end{tabularx}
+\end{tabla}
+
+\emph{Válido} es el porcentaje de sueños que son una escena posible del mundo, según un juez que el modelo no usa.
+
+Pendiente.
+
+\clearpage
+\section*{Hacia dónde avanzar}
+
+Pendiente.
+
+\subsection*{Ideas para profundizar}
+
+\begin{tabla}
+\begin{tabularx}{\linewidth}{@{}L{3.5cm}YY@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Idea} & \textbf{Qué haría el modelo} & \textbf{Qué la echaría abajo}\\ \midrule
+1. Collage en movimiento & Dos figuras distintas se esconden. De noche mezcla figuras de un recuerdo con recorridos de otro, y aprende qué reaparecerá y dónde. Junta los dos modelos en uno & Que dos redes separadas lo hagan igual \\ \sep
+2. Figuras en cualquier lugar & Quita la ayuda de que cada figura esté en su lado. El modelo debe descubrir qué es «una parte» antes de poder mezclarla & Que sin esa ayuda la mezcla produzca escenas sin sentido \\ \sep
+3. Descartar malos sueños & Antes de aprender de un sueño, lo mira y revisa si recupera el código que lo creó. Si no, lo olvida & Que entrenar con todos dé lo mismo \\ \sep
+4. Soñar con lo que sorprendió & Cada noche parte de los recuerdos en que más se equivocó ese día & Que elegir recuerdos al azar funcione igual \\ \sep
+5. Muchas noches & Alterna días y noches cortas, en vez de una noche al final. Lo soñado mejora los sueños siguientes & Que aprenda de sus propios errores y empeore noche a noche \\
+\bottomrule
+\end{tabularx}
+\end{tabla}
+
+Ninguna de las cinco está probada. 
+
+
+\section*{Límites}
+
+\begin{itemize}
+  \item \textbf{Los mundos son de juguete y los diseñamos nosotros.} Son imágenes de 16×16 y 24×24 con figuras simples. En Collage cada figura está siempre en su lado, lo que facilita separar las mitades.
+  \item \textbf{El «mismo esfuerzo» es aproximado.} En Collage igualamos la cantidad de pasos de entrenamiento. En Escondite contamos predicciones al decidir; dormir cuesta además 200.000 recorridos y un entrenamiento, que se pagan una vez.
+  \item \textbf{Los modelos y sus códigos son propuestas de un modelo de lenguaje,} y nadie más ha revisado estos resultados.
+  \item \textbf{Lo que leímos.} De PAD, $\gamma$-models, Purrception, Unified Latents y Wiedemer et al. leímos partes del texto. De Hinton et al. y Hoel, resúmenes. De los demás usamos las fichas del proyecto.
+\end{itemize}
+
+\section*{Referencias sin enlace arriba}
+{\footnotesize
+\begin{itemize}
+  \item Baillargeon, R., Spelke, E. S. y Wasserman, S. (1985). Object permanence in five-month-old infants. \emph{Cognition}, 20, 191--208.
+  \item Hoel, E. (2021). \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC8134940}{The overfitted brain: Dreams evolved to assist generalization}. \emph{Patterns}.
+  \item DIAMOND: \href{https://arxiv.org/abs/2405.12399}{arXiv 2405.12399}. KATok: \href{https://arxiv.org/abs/2608.24293}{arXiv 2608.24293}. Denoising Multi-Beta VAE: \href{https://arxiv.org/abs/2507.06613}{arXiv 2507.06613}. DDVI: \href{https://arxiv.org/abs/2401.02739}{arXiv 2401.02739}. MyGO: \href{https://arxiv.org/abs/2508.21296}{arXiv 2508.21296}.
+\end{itemize}}
+\end{document}

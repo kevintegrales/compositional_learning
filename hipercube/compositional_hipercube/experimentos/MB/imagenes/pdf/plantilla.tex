@@ -132,7 +132,6 @@ El código de seis dígitos se lee en ese orden: \bits{101100} tiene capacidad l
 
 Si una pelota sale por la izquierda o por la derecha, la respuesta que minimiza el error de distancia es \emph{el medio}, donde nunca aparece. 
 
-\clearpage
 \section*{Qué hay ya en imágenes, y quién sueña}
 
 Dos búsquedas del proyecto cambiaron lo que podíamos decir de estos modelos. Las combinaciones por sí solas no son tan nuevas; \textbf{soñar con ellas} podría serlo.
@@ -167,7 +166,7 @@ PAD (Deperrois et al., 2022) & \bits{000000} & Sí & Sueña mezclando recuerdos.
 \node[caja] (a) at (0,0) {\cj{De día: un paso}{Ve la pelota antes y\\después de una pantalla}};
 \node[clave] (b) at (5.4,0) {\cj{Predictor de un paso}{Reparte probabilidad\\entre zonas y sortea}};
 \node[clave] (c) at (10.8,0) {\cj{De noche: recorridos}{Parte de un recuerdo e\\imagina 4 u 8 pasos}};
-\node[clave] (d) at (10.8,-2.5) {\cj{Intuición}{Aprende del recuerdo\\al final, sin los pasos}};
+\node[clave] (d) at (10.8,-2.5) {\cj{Intuición}{Salta del comienzo\\al final, sin los pasos}};
 \node[caja] (g) at (5.4,-2.5) {\cj{Al día siguiente}{De un vistazo, dónde\\podría reaparecer}};
 \node[caja] (h) at (0,-2.5) {\cj{Mano y sorpresa}{Dónde ponerla, y si lo que\\pasó era posible}};
 \draw[f] (a)--(b); \draw[f] (b)--(c); \draw[f] (c)--node[e,right]{enseña}(d); \draw[f] (d)--(g); \draw[f] (g)--(h);
@@ -185,6 +184,8 @@ PAD (Deperrois et al., 2022) & \bits{000000} & Sí & Sueña mezclando recuerdos.
 \textbf{Qué hace la noche.} Convierte muchas predicciones lentas en una sola rápida. Es la diferencia entre calcular una jugada y verla.
 
 \piezas{\bits{101100}}{\si & El ruido del codificador deja pasar pocos bits}{\no & Lo que sigue recibe la posición como números}{\si & Las dos miradas se entrenan clasificando}{\si & Sortea muchos finales; no los promedia}{\no & El lugar conserva sus decimales}{\no & Nadie pregunta si dos posiciones son la misma}
+
+\textbf{Qué lo pondría en duda.} Que pensar un poco más de día alcance lo mismo. Y que usar \emph{ramas}, es decir, varias respuestas con su peso y sin clasificar (\bits{100100}), dé la misma intuición.
 
 \subsection*{Inspiraciones}
 
@@ -211,8 +212,6 @@ PAD (Deperrois et al., 2022) & \bits{000000} & Sí & Sueña mezclando recuerdos.
 {Clasificar qué código viene, pero moverse siempre en el espacio continuo.}
 {Locus: los trozos de imagen. \bits{101110}: redondea una vez, al final.}
 {La separación entre clasificar y redondear. Probamos las dos opciones.}
-
-\textbf{Qué lo pondría en duda.} Que pensar un poco más de día alcance lo mismo. Y que usar \emph{ramas}, es decir, varias respuestas con su peso y sin clasificar (\bits{100100}), dé la misma intuición.
 
 \clearpage
 \section*{Modelo 2. Collage nocturno \quad \bits{100100}}
@@ -250,6 +249,8 @@ PAD (Deperrois et al., 2022) & \bits{000000} & Sí & Sueña mezclando recuerdos.
 
 \piezas{\bits{100100}}{\si & El ruido limita el código de cada mitad}{\no & El dibujante recibe los números tal cual}{\no & Castiga distancia; no hay clases}{\si & Cada punto de partida lleva a otra forma de completar}{\no & Los números no se ajustan a una lista}{\no & No se comparan códigos}
 
+\textbf{Qué lo pondría en duda.} Que repasar más fotos reales sirva lo mismo. Que dibujar recuerdos enteros, sin mezclarlos, baste. O que la noche funcione igual sin ruido, que es la pieza 1.
+
 \subsection*{Inspiraciones}
 
 \inspi{Sueño-vigilia original}{Hinton, Dayan, Frey y Neal, 1995, \href{https://www.cs.toronto.edu/~hinton/absps/ws.htm}{\emph{Science}}}
@@ -276,8 +277,6 @@ PAD (Deperrois et al., 2022) & \bits{000000} & Sí & Sueña mezclando recuerdos.
 {Locus: el código de la imagen. \bits{100100}.}
 {Limitar con ruido. Es nuestra misma combinación, pero sin noche.}
 
-\textbf{Qué lo pondría en duda.} Que repasar más fotos reales sirva lo mismo. Que dibujar recuerdos enteros, sin mezclarlos, baste. O que la noche funcione igual sin ruido, que es la pieza 1.
-
 \clearpage
 @@RESULTADOS@@
 
@@ -295,6 +294,6 @@ PAD (Deperrois et al., 2022) & \bits{000000} & Sí & Sueña mezclando recuerdos.
 \begin{itemize}
   \item Baillargeon, R., Spelke, E. S. y Wasserman, S. (1985). Object permanence in five-month-old infants. \emph{Cognition}, 20, 191--208.
   \item Hoel, E. (2021). \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC8134940}{The overfitted brain: Dreams evolved to assist generalization}. \emph{Patterns}.
-  \item KATok: \href{https://arxiv.org/abs/2608.24293}{arXiv 2608.24293}. Denoising Multi-Beta VAE: \href{https://arxiv.org/abs/2507.06613}{arXiv 2507.06613}. DDVI: \href{https://arxiv.org/abs/2401.02739}{arXiv 2401.02739}. MyGO: \href{https://arxiv.org/abs/2508.21296}{arXiv 2508.21296}.
+  \item DIAMOND: \href{https://arxiv.org/abs/2405.12399}{arXiv 2405.12399}. KATok: \href{https://arxiv.org/abs/2608.24293}{arXiv 2608.24293}. Denoising Multi-Beta VAE: \href{https://arxiv.org/abs/2507.06613}{arXiv 2507.06613}. DDVI: \href{https://arxiv.org/abs/2401.02739}{arXiv 2401.02739}. MyGO: \href{https://arxiv.org/abs/2508.21296}{arXiv 2508.21296}.
 \end{itemize}}
 \end{document}
