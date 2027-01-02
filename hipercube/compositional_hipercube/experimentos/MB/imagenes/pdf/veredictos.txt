@@ -3,13 +3,13 @@
   \item \textbf{Escondite nocturno} sigue una pelota que pasa detrás de varias pantallas. De día aprende un solo paso. De noche imagina recorridos largos, y con ellos entrena una \emph{intuición} que dice de un vistazo dónde puede reaparecer.
   \item \textbf{Collage nocturno} ve escenas con dos figuras, pero solo 16 de las 64 parejas posibles. De noche junta la mitad de un recuerdo con la mitad de otro, dibuja esa escena nueva y aprende de ella.
   \item \textbf{La noche ayudó en los dos,} y cumplió las reglas que fijamos antes de comparar. La intuición, con una sola predicción, superó a imaginar 64 recorridos en los 4 mundos. Soñar mezclas acertó entre 8 y 10 puntos más que repasar fotos reales al completar parejas nuevas.
-  \item \textbf{Clasificar no le sirve a Escondite.} Sin la pieza 3 resultó mejor. Por eso conviene que pase de \bits{101100} a \bits{100100}.
-  \item \textbf{La pieza 1 no se ganó su lugar en Collage.} Hicimos una segunda prueba para darle su mejor oportunidad y tampoco ganó. Según la regla, Collage pasa a ser \bits{000100}. En Escondite sí pareció importante con pocos ejemplos, pero falta confirmarlo.
-  \item \textbf{Guardar una figura en cada parte del código va de la mano con acertar.} Dos ayudas de día mejoraron el resultado con 800 y 3.000 imágenes, pero no logramos asegurar esa separación siempre.
-  \item \textbf{Recomendación:} seguir con Escondite en \bits{100100}, con pocos ejemplos, que es donde las dos cosas, la noche y el ruido, más parecen aportar. Al final hay una tabla con lo que se gana y se pierde en novedad.
+  \item \textbf{Clasificar no le sirve a Escondite.} Sin la pieza 3 resultó mejor.
+  \item \textbf{Limitar la información tampoco hizo falta.} Le dimos a la pieza 1 dos oportunidades más, una en cada modelo, y no ganó en ninguna.
+  \item \textbf{Los dos modelos terminan en \bits{000100}:} guardan varias alternativas y nada más. Otros ya sueñan imágenes con esa combinación, así que lo nuevo tendría que estar en la noche.
+  \item \textbf{Recomendación:} seguir con \bits{000100} y poner la novedad en \emph{cómo} se sueña: mezclar mitades de recuerdos y aprender una intuición. Si lo principal es una combinación que nadie haya usado, la opción es \bits{101100}, que rinde menos. Al final hay una tabla para elegir.
 \end{itemize}
 
-Son mundos de juguete, con \semUno\ repeticiones en Escondite y \semDos\ en la primera prueba de Collage, porque se acabó el tiempo. La segunda tiene las \semTres\ planeadas.
+Son mundos de juguete, con \semUno\ repeticiones en Escondite y \semDos\ en la primera prueba de Collage, porque se acabó el tiempo. La segunda y la tercera tienen las 10 planeadas.
 
 ## V_NOCHE1
 \textbf{Sí, en los 4 mundos.} La regla pedía igualar a 64 recorridos en al menos 3, y los supera en todos. Con 256 recorridos, pensar de día gana por unos 4 puntos, salvo con pocos ejemplos.
@@ -46,9 +46,9 @@ El ruido serviría entonces para \emph{ordenar} el código, y no siempre lo logr
 Lo demás de la tabla también es exploratorio. Con una sola respuesta se completa 16 puntos peor, así que la pieza 4 hace falta. Partir con vista borrosa, la idea original de Enfoque, no ayudó: salió peor que el ruido bajo fijo.
 
 ## V_RUMBO
-\textbf{La noche es lo que mejor resistió.} Ganó en los dos modelos y, en Collage, en dos pruebas, aunque comparten 6 repeticiones. Las combinaciones, en cambio, se fueron simplificando: la pieza 3 no le sirvió a Escondite y la pieza 1 no le sirvió a Collage.
+\textbf{La noche es lo que mejor resistió.} Ganó en los dos modelos y en las tres pruebas, aunque comparten repeticiones. Las piezas 1 y 3, en cambio, se fueron cayendo. Solo la pieza 4, guardar varias alternativas, hizo falta siempre.
 
-\textbf{Recomendamos seguir con Escondite en \bits{100100} y pocos ejemplos.} Es el caso donde la noche ganó por más y el único donde el ruido mostró un efecto grande: unos 18 puntos, en las 5 repeticiones. Hay dos advertencias. Lo vimos después de mirar los datos, y lo medimos en la versión que clasifica, no en la de ramas. El paso siguiente es comparar \bits{100100} con \bits{000100} ahí. Si el ruido no gana, las dos ideas terminan en \bits{000100}, y la novedad quedaría solo en cómo se usa la noche.
+\textbf{Recomendamos seguir con \bits{000100}, con la noche como centro.} Es la versión más simple y ninguna otra de las probadas le ganó con claridad. El costo es que la combinación deja de ser una novedad. Lo propio sería la manera de soñar: fabricar escenas nuevas con mitades de recuerdos, y convertir recorridos imaginados en una respuesta inmediata. Antes de afirmarlo, hay que revisar con detalle qué hacen de noche DIAMOND, DDVI y MyGO.
 
 ## V_SEGUNDA
 \begin{enumerate}

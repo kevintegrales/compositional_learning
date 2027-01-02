@@ -1,0 +1,30 @@
+\clearpage
+\section*{Tercera prueba: el ruido con pocos ejemplos}
+
+\textbf{La idea.} En la primera prueba de Escondite, con 2.000 ejemplos, quitar el ruido costó unos 18 puntos. Pero eso fue en la versión que clasifica. Aquí lo probamos en la versión con ramas, que había resultado mejor: \bits{100100} contra \bits{000100}, con \semCuatro\ repeticiones y la regla escrita de antemano.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}Yccccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{De noche} & \multicolumn{2}{c}{\textbf{Atrapa}} & \multicolumn{3}{c}{\textbf{Con ruido menos sin ruido}}\\
+\rowcolor{cabecera} & Con & Sin & Atrapa & Distancia $\times$1000 & Atrapa, 5 nuevas\\ \midrule
+\tresRegla \bottomrule
+\end{tabularx}
+\end{tabla}
+
+La última columna usa solo las 5 repeticiones que no habíamos mirado antes.
+
+\textbf{¿Hace falta la pieza 1? No.} No ganó en ninguna cantidad de ejemplos, y con 10.000 perdió unos 3 puntos. \textbf{Se suelta también en Escondite,} que pasa a ser \bits{000100}. La pista de los 18 puntos no se repitió con ramas. Con 500 ejemplos los resultados varían mucho, así que no descartamos una ayuda pequeña ahí.
+
+\textbf{¿Y la noche?} También la medimos sin ruido, como control:
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{La noche menos\dots, en \bits{000100}} & \textbf{64 recorridos} & \textbf{256 recorridos} & \textbf{2.000 reales}\\ \midrule
+\tresNoche \bottomrule
+\end{tabularx}
+\end{tabla}
+
+Con 500 y 2.000 ejemplos, la intuición aprendida de noche le gana incluso a imaginar 256 recorridos en el momento. La noche no depende del ruido ni de clasificar.
+

@@ -28,3 +28,4 @@ ok e4_ruido.py 10000 28 18:29
 ok e4_ruido.py 500 29 18:29
 ok e4_ruido.py 2000 29 18:35
 ok e4_ruido.py 10000 29 18:35
+TERMINADO, quedaron 0

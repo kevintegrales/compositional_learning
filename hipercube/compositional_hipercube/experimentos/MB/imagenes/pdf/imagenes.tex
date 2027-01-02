@@ -75,6 +75,7 @@
 
 \input{cifras}
 \input{cifras3}
+\input{cifras4}
 \begin{document}
 \maketitle
 \vspace{-6mm}
@@ -87,13 +88,13 @@ Este documento profundiza en los dos modelos de imágenes del informe anterior, 
   \item \textbf{Escondite nocturno} sigue una pelota que pasa detrás de varias pantallas. De día aprende un solo paso. De noche imagina recorridos largos, y con ellos entrena una \emph{intuición} que dice de un vistazo dónde puede reaparecer.
   \item \textbf{Collage nocturno} ve escenas con dos figuras, pero solo 16 de las 64 parejas posibles. De noche junta la mitad de un recuerdo con la mitad de otro, dibuja esa escena nueva y aprende de ella.
   \item \textbf{La noche ayudó en los dos,} y cumplió las reglas que fijamos antes de comparar. La intuición, con una sola predicción, superó a imaginar 64 recorridos en los 4 mundos. Soñar mezclas acertó entre 8 y 10 puntos más que repasar fotos reales al completar parejas nuevas.
-  \item \textbf{Clasificar no le sirve a Escondite.} Sin la pieza 3 resultó mejor. Por eso conviene que pase de \bits{101100} a \bits{100100}.
-  \item \textbf{La pieza 1 no se ganó su lugar en Collage.} Hicimos una segunda prueba para darle su mejor oportunidad y tampoco ganó. Según la regla, Collage pasa a ser \bits{000100}. En Escondite sí pareció importante con pocos ejemplos, pero falta confirmarlo.
-  \item \textbf{Guardar una figura en cada parte del código va de la mano con acertar.} Dos ayudas de día mejoraron el resultado con 800 y 3.000 imágenes, pero no logramos asegurar esa separación siempre.
-  \item \textbf{Recomendación:} seguir con Escondite en \bits{100100}, con pocos ejemplos, que es donde las dos cosas, la noche y el ruido, más parecen aportar. Al final hay una tabla con lo que se gana y se pierde en novedad.
+  \item \textbf{Clasificar no le sirve a Escondite.} Sin la pieza 3 resultó mejor.
+  \item \textbf{Limitar la información tampoco hizo falta.} Le dimos a la pieza 1 dos oportunidades más, una en cada modelo, y no ganó en ninguna.
+  \item \textbf{Los dos modelos terminan en \bits{000100}:} guardan varias alternativas y nada más. Otros ya sueñan imágenes con esa combinación, así que lo nuevo tendría que estar en la noche.
+  \item \textbf{Recomendación:} seguir con \bits{000100} y poner la novedad en \emph{cómo} se sueña: mezclar mitades de recuerdos y aprender una intuición. Si lo principal es una combinación que nadie haya usado, la opción es \bits{101100}, que rinde menos. Al final hay una tabla para elegir.
 \end{itemize}
 
-Son mundos de juguete, con \semUno\ repeticiones en Escondite y \semDos\ en la primera prueba de Collage, porque se acabó el tiempo. La segunda tiene las \semTres\ planeadas.
+Son mundos de juguete, con \semUno\ repeticiones en Escondite y \semDos\ en la primera prueba de Collage, porque se acabó el tiempo. La segunda y la tercera tienen las 10 planeadas.
 
 \section*{Lo mínimo para leer el resto}
 
@@ -488,11 +489,42 @@ Además, de forma exploratoria:
 
 
 \clearpage
+\section*{Tercera prueba: el ruido con pocos ejemplos}
+
+\textbf{La idea.} En la primera prueba de Escondite, con 2.000 ejemplos, quitar el ruido costó unos 18 puntos. Pero eso fue en la versión que clasifica. Aquí lo probamos en la versión con ramas, que había resultado mejor: \bits{100100} contra \bits{000100}, con \semCuatro\ repeticiones y la regla escrita de antemano.
+
+\begin{tabla}\footnotesize
+\begin{tabularx}{\linewidth}{@{}Yccccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{De noche} & \multicolumn{2}{c}{\textbf{Atrapa}} & \multicolumn{3}{c}{\textbf{Con ruido menos sin ruido}}\\
+\rowcolor{cabecera} & Con & Sin & Atrapa & Distancia $\times$1000 & Atrapa, 5 nuevas\\ \midrule
+\tresRegla \bottomrule
+\end{tabularx}
+\end{tabla}
+
+La última columna usa solo las 5 repeticiones que no habíamos mirado antes.
+
+\textbf{¿Hace falta la pieza 1? No.} No ganó en ninguna cantidad de ejemplos, y con 10.000 perdió unos 3 puntos. \textbf{Se suelta también en Escondite,} que pasa a ser \bits{000100}. La pista de los 18 puntos no se repitió con ramas. Con 500 ejemplos los resultados varían mucho, así que no descartamos una ayuda pequeña ahí.
+
+\textbf{¿Y la noche?} También la medimos sin ruido, como control:
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{La noche menos\dots, en \bits{000100}} & \textbf{64 recorridos} & \textbf{256 recorridos} & \textbf{2.000 reales}\\ \midrule
+\tresNoche \bottomrule
+\end{tabularx}
+\end{tabla}
+
+Con 500 y 2.000 ejemplos, la intuición aprendida de noche le gana incluso a imaginar 256 recorridos en el momento. La noche no depende del ruido ni de clasificar.
+
+
+\clearpage
 \section*{Hacia dónde avanzar}
 
-\textbf{La noche es lo que mejor resistió.} Ganó en los dos modelos y, en Collage, en dos pruebas, aunque comparten 6 repeticiones. Las combinaciones, en cambio, se fueron simplificando: la pieza 3 no le sirvió a Escondite y la pieza 1 no le sirvió a Collage.
+\textbf{La noche es lo que mejor resistió.} Ganó en los dos modelos y en las tres pruebas, aunque comparten repeticiones. Las piezas 1 y 3, en cambio, se fueron cayendo. Solo la pieza 4, guardar varias alternativas, hizo falta siempre.
 
-\textbf{Recomendamos seguir con Escondite en \bits{100100} y pocos ejemplos.} Es el caso donde la noche ganó por más y el único donde el ruido mostró un efecto grande: unos 18 puntos, en las 5 repeticiones. Hay dos advertencias. Lo vimos después de mirar los datos, y lo medimos en la versión que clasifica, no en la de ramas. El paso siguiente es comparar \bits{100100} con \bits{000100} ahí. Si el ruido no gana, las dos ideas terminan en \bits{000100}, y la novedad quedaría solo en cómo se usa la noche.
+\textbf{Recomendamos seguir con \bits{000100}, con la noche como centro.} Es la versión más simple y ninguna otra de las probadas le ganó con claridad. El costo es que la combinación deja de ser una novedad. Lo propio sería la manera de soñar: fabricar escenas nuevas con mitades de recuerdos, y convertir recorridos imaginados en una respuesta inmediata. Antes de afirmarlo, hay que revisar con detalle qué hacen de noche DIAMOND, DDVI y MyGO.
 
 \subsection*{Qué se gana y qué se pierde en novedad}
 
@@ -505,12 +537,12 @@ Cambiar de combinación tiene un costo. La decisión queda abierta.
 Trabajos hallados en imágenes & Ninguno. El más cercano es Purrception, \bits{101110} & Tres, entre ellos Unified Latents & Varios\\ \sep
 ¿Alguno sueña con imágenes? & No encontramos & No encontramos & Sí: DIAMOND, DDVI y MyGO\\ \sep
 Qué sería lo nuevo & La combinación y la noche & Usarla para soñar & Solo la forma de soñar\\ \sep
-Qué dicen las pruebas & En Escondite atrapa entre 1 y 3 puntos menos que \bits{100100} en tres mundos, y 7 menos con pocos ejemplos & La mejor de las probadas en Escondite. En Collage no supera a \bits{000100} & Suficiente en Collage. En Escondite falta probarla\\
+Qué dicen las pruebas & En Escondite atrapa entre 1 y 3 puntos menos que \bits{100100} en tres mundos, y 7 menos con pocos ejemplos & No supera a \bits{000100} en Collage, ni en Escondite con pocos ejemplos & Suficiente en los dos modelos. En Escondite solo la probamos con esquinas y hasta 10.000 ejemplos\\
 \bottomrule
 \end{tabularx}
 \end{tabla}
 
-Si pesa más \textbf{que nadie la haya usado}, \bits{101100} sigue siendo una opción: la noche también funcionó con ella. Si pesa más \textbf{que rinda sin dejar de ser nueva al soñar}, conviene \bits{100100}. «No encontramos» significa que la búsqueda no los halló, no que no existan.
+Si pesa más \textbf{que nadie la haya usado}, la opción es \bits{101100}: la noche también funcionó con ella, y ahí el ruido sí ayudó con pocos ejemplos. Si pesa más \textbf{que rinda y sea simple}, conviene \bits{000100}. En \bits{100100} queda poco a favor: sería nueva al soñar, pero con una pieza que no aporta. «No encontramos» significa que la búsqueda no los halló, no que no existan.
 
 
 \needspace{6cm}\subsection*{Ideas para profundizar}
@@ -536,7 +568,7 @@ Ninguna de las cuatro está probada. Había una quinta, descartar los malos sue�
   \item \textbf{Los mundos son de juguete y los diseñamos nosotros.} Son imágenes de 16×16 y 24×24 con figuras simples. En Collage cada figura está siempre en su lado, lo que facilita separar las mitades.
   \item \textbf{El «mismo esfuerzo» es aproximado.} En Collage igualamos la cantidad de pasos de entrenamiento. En Escondite contamos predicciones al decidir; dormir cuesta además 200.000 recorridos y un entrenamiento, que se pagan una vez.
   \item \textbf{Los modelos y sus códigos son propuestas de un modelo de lenguaje,} y nadie más ha revisado estos resultados.
-  \item \textbf{Cuántas cosas probamos.} Las reglas de la primera prueba usan unas 40 comparaciones y las de la segunda, 12 más, aparte de unas 20 exploratorias. Antes de la segunda probamos 4 ajustes de las ayudas. Todo va sin corregir los intervalos por hacer tantas. Por eso miramos el patrón y no una cifra suelta.
+  \item \textbf{Cuántas cosas probamos.} Las reglas de la primera prueba usan unas 40 comparaciones y las de la segunda, 12 más, aparte de unas 20 exploratorias. La tercera usa 3, más 3 de control. Antes de la segunda probamos 4 ajustes de las ayudas. Todo va sin corregir los intervalos por hacer tantas. Por eso miramos el patrón y no una cifra suelta.
   \item \textbf{Una corrección al informe de los seis modelos.} Ahí dijimos que Memoised Wake-Sleep probablemente usa \bits{101111}. La búsqueda ahora lo lee como \bits{111111}.
   \item \textbf{Lo que leímos.} De PAD, $\gamma$-models, Purrception, Unified Latents y Wiedemer et al. leímos partes del texto. De Hinton et al. y Hoel, resúmenes. De los demás usamos las fichas del proyecto.
 \end{itemize}

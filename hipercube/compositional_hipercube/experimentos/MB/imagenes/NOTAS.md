@@ -30,3 +30,9 @@ Exploratorio: separar y completar van juntos (correlación 0,87 a 0,92 dentro de
 **Novedad.** `101100`: nadie encontrado en imágenes; pierde 1–3 puntos en tres mundos de Escondite y 7 con pocos ejemplos. `100100`: existe en imágenes, nadie encontrado que sueñe con ella. `000100`: ya la usan soñando DIAMOND, DDVI y MyGO. Detalle en `pdf/novedad.tex`. La dirección final la elige el autor.
 
 Rehacer: `python3 tablas.py; python3 tablas3.py; python3 figura.py; python3 figura3.py; cd pdf; python3 armar.py; pdflatex imagenes` (dos veces).
+
+## Tercera vuelta: el ruido en Escondite con pocos ejemplos
+
+Semillas 20–29 completas, sin fallos. Análisis: `tablas4.py`. Regla de PLAN3.md: **no se cumple** (0 de 3). Con ruido menos sin ruido, en «atrapa»: +5,4±7,5 con 500 ejemplos, +2,2±3,9 con 2.000 y −3,2±1,9 con 10.000. La pieza 1 se suelta también en Escondite: queda `000100`. La pista de 18 puntos valía solo para la versión que clasifica.
+
+Control: sin ruido, la noche gana a 64 recorridos en las 3 cantidades, y a 256 con 500 y 2.000 ejemplos.
