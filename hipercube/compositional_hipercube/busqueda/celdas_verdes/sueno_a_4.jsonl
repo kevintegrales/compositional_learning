@@ -1,0 +1,31 @@
+{"clave": "2612.09464", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Modelo STRIPS aprendido de transiciones reales; BFS solo planifica."}
+{"clave": "2106.04298", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Discretizacion y segmentacion no supervisada sobre habla real."}
+{"clave": "2605.15725", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Ajuste con rollout latente es autocondicionarse con la propia prediccion."}
+{"clave": "2608.24293", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Tokenizador y difusion sobre latentes de videos reales."}
+{"clave": "1602.01208", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Inferencia bayesiana sobre datos reales presentes."}
+{"clave": "2402.12275", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Programa del mundo ajustado a experiencia real; solo planifica con el."}
+{"clave": "2006.08084", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Subrutinas supervisadas con datos sinteticos de algoritmos, no de un modelo."}
+{"clave": "2012.09126", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "VAE sobre fotogramas reales; planificacion con simulador."}
+{"clave": "2607.10951", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusion entrenada sobre datos reales."}
+{"clave": "1801.03526", "veredicto": "frontera", "que_aprende": "RNN generadora de programas", "de_donde": "mejores programas muestreados por la propia RNN, puntuados por ejecucion real", "cita": "we train an RNN on a dataset of K best programs from a priority queue of the generated programs so far", "nota": "Muestras propias, pero evaluadas con interprete real; sin fases ni marco de sueno."}
+{"clave": "2004.12850", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Modelo simbolico desde transiciones reales; planificador clasico."}
+{"clave": "2412.10958", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusion sobre latentes de datos reales."}
+{"clave": "2403.15476", "veredicto": "estricto", "que_aprende": "redes de inferencia de programas (pinf)", "de_donde": "muestras de un modelo generativo pgen ejecutadas como datos pareados", "cita": "we sample a collection of synthesized (T P G , Z G ) pairings from the network. Finally, we produce an associated X G for each generation", "nota": "Lo llama wake-sleep; alterna inferencia sobre datos reales y entrenamiento."}
+{"clave": "2607.09059", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Sin entrenamiento descrito con datos inventados; busqueda verificada en ejemplos."}
+{"clave": "2510.01478", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Flow matching sobre codigos de imagenes reales."}
+{"clave": "2007.14381", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Entrena con programas aleatorios del DSL, no de un modelo aprendido."}
+{"clave": "2601.17124", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Tokenizador y generadores con imagenes reales."}
+{"clave": "2612.41338", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Solo muestreador sin entrenamiento."}
+{"clave": "2104.05930", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Prior entrenado en Wikipedia; DSR es RL base con evaluacion real."}
+{"clave": "2606.11656", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Flujo sobre codigos de movimientos reales."}
+{"clave": "2602.17270", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Prior y decodificador sobre latentes de datos reales."}
+{"clave": "2107.00110", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Modelo PDDL desde pares de imagenes reales; planifica."}
+{"clave": "2406.11838", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Autorregresivo con perdida de difusion sobre datos reales."}
+{"clave": "2511.16117", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Tokenizador y difusion sobre datos reales."}
+{"clave": "2610.32604", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Ajuste de un LLM con datos reales de instrucciones."}
+{"clave": "2408.14390", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Busqueda de patrones en habla real."}
+{"clave": "2410.23156", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Predicados y operadores aprendidos de interaccion; solo planifica."}
+{"clave": "1803.03481", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Remuestreo de latentes sobre datos reales recientes (inferencia)."}
+{"clave": "2211.04236", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Autocondicionamiento con la propia prediccion."}
+{"clave": "1606.05967", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Descubrimiento bayesiano de unidades sobre habla real."}
+{"clave": "2605.18530", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusion sobre texto real; autocondicionamiento."}

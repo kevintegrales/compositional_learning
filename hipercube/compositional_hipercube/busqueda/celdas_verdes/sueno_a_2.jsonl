@@ -1,0 +1,31 @@
+{"clave": "s2_0367b1f4541e", "veredicto": "aprende_de_lo_imaginado", "que_aprende": "heurística (DQN) con Q-learning", "de_donde": "pares inicio-meta generados tomando pasos aleatorios con el modelo latente aprendido", "cita": "Given a trained model and offline data, training data consisting of pairs of start and goal states can then be generated to train a heuristic function", "nota": "No lo llama sueño; habla de imaginación."}
+{"clave": "2012.02532", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Árbol destila el decodificador sobre interacciones reales; planifica con reglas."}
+{"clave": "2211.15089", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusión entrenada con texto real; autocondicionamiento o muestreo no es soñar."}
+{"clave": "2312.05531", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Síntesis de programas con LLM; sin entrenamiento con datos inventados."}
+{"clave": "1904.03876", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Bayes variacional sobre habla real."}
+{"clave": "1506.06646", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Gibbs sobre habla real; los datos sintéticos son solo de evaluación."}
+{"clave": "1907.08352", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "GNN entrenada con trazas dadas; planifica sin soñar."}
+{"clave": "2008.11649", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Embeddings entrenados con texto real."}
+{"clave": "2206.03027", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "VAE y modelo de transición entrenados con demostraciones reales."}
+{"clave": "2604.17830", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Búsqueda con VLM sin entrenamiento; Dream-VL es línea base."}
+{"clave": "2110.06149", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Modelo entrenado con trayectorias reales; solo planifica con él."}
+{"clave": "2605.03413", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Programas latentes inferidos de observaciones reales."}
+{"clave": "2606.06832", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Predicados y operadores aprendidos de transiciones reales."}
+{"clave": "2608.06529", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Continúa preentrenamiento con texto real; realimenta su propia predicción."}
+{"clave": "2010.08713", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "VAE entrenado con imágenes reales; muestras solo se emparejan con referencia."}
+{"clave": "2007.03132", "veredicto": "estricto", "que_aprende": "modelo generativo p y red de reconocimiento (fase sleep)", "de_donde": "programas repasados desde memoria hallados por la red; variante: muestras fantaseadas", "cita": "During sleep:replay, z is sampled from", "nota": "Por defecto repasa programas recordados junto a datos reales; fantasy es opcional."}
+{"clave": "2512.15923", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusión entrenada con datos reales."}
+{"clave": "2005.09282", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "HMM bayesiano de subespacio con habla real."}
+{"clave": "2306.11434", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Heurísticas de plausibilidad en búsqueda; nada entrena con lo imaginado."}
+{"clave": "2503.00653", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Actor y crítico usan transiciones del buffer real; MPC al decidir."}
+{"clave": "2311.17901", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusión autosupervisada con imágenes reales."}
+{"clave": "2610.25600", "veredicto": "frontera", "que_aprende": "cuantizador/libro de códigos, y dinámica discreta sobre sus códigos", "de_donde": "tiempos de primer paso calculados con rollouts imaginados del controlador en el modelo latente", "cita": "We estimate the first-passage time from z to z", "nota": "Códigos elegidos por cobertura, no por gradiente; dinámica entrena con transiciones reales."}
+{"clave": "2303.04912", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Aprende de interacción real con experto; planifica para preguntar."}
+{"clave": "2406.02383", "veredicto": "estricto", "que_aprende": "red de programas y red de edición", "de_donde": "programas soñados muestreados de un generador entrenado con los mejores programas, y ejecutados", "cita": "are sampled from this network. The weights of p(z|x) are then finetuned using paired data sourced from", "nota": "Rondas de inferencia y ajuste; los llama 'dreamed'."}
+{"clave": "1606.06950", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Gibbs e inferencia sobre habla real."}
+{"clave": "2507.06613", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusión sobre latentes de un VAE con datos reales."}
+{"clave": "2609.12874", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusión sobre tokens de vídeos reales."}
+{"clave": "1210.4889", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Clasificadores sobre observaciones; reglas derivadas de sus parámetros."}
+{"clave": "1802.06053", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Modelos bayesianos sobre habla real."}
+{"clave": "2410.14758", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Difusión y consistencia entrenadas con imágenes reales."}
+{"clave": "1511.06279", "veredicto": "no", "que_aprende": "", "de_donde": "", "cita": "", "nota": "Supervisado con trazas de ejecución dadas."}
