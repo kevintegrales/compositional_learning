@@ -269,3 +269,6 @@ Cada fila es una búsqueda (web, arXiv, Semantic Scholar, lista de citas, etc.).
 
 <!-- celdas_verdes -->
 | 2027-01-01 | Celdas verdes | 13 consultas en Semantic Scholar y OpenAlex, citas de 6 semillas y 3 búsquedas web independientes (`busqueda/celdas_verdes/`) | 1 745 candidatos, 125 leídos, 29 ocupan alguna celda; ver `RESULTADO.md` | sí |
+
+<!-- solo_sueno -->
+| 2027-01-02 | solo_sueno | 10 consultas fijas en Semantic Scholar y OpenAlex sobre sueño-vigilia (`busqueda/solo_sueno/consultas.csv`, fechas en `registro.csv`) | 2196 distintos; 26 leídos dos veces; 14 estrictos nuevos | sí |

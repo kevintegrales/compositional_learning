@@ -3,3 +3,4 @@ textos/
 candidatos.jsonl
 *.tmp
 lotes/
+__pycache__/

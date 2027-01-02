@@ -1,0 +1,68 @@
+Trabajos reunidos: 177. Por grupo: {'aprende_de_lo_imaginado': 85, 'frontera': 56, 'estricto': 35, 'no': 1}. Por origen: {('mapa_101', 'aprende_de_lo_imaginado'): 53, ('mapa_101', 'frontera'): 34, ('mapa_101', 'estricto'): 14, ('S8', 'frontera'): 15, ('S8', 'aprende_de_lo_imaginado'): 22, ('S8', 'estricto'): 3, ('celdas_verdes', 'estricto'): 4, ('celdas_verdes', 'aprende_de_lo_imaginado'): 1, ('celdas_verdes', 'frontera'): 5, ('busqueda_nueva', 'aprende_de_lo_imaginado'): 9, ('busqueda_nueva', 'estricto'): 14, ('busqueda_nueva', 'no'): 1, ('busqueda_nueva', 'frontera'): 2}
+Estrictos por lo soñado: {'ambos': 9, 'inventado': 18, 'recordado': 8}
+Citas: {'sí': 93, 'sin_cita': 34, 'ya comprobada': 50}; NO: []; estrictos sin cita: ['spens2025offline']
+Lectores nuevos: mismo veredicto 23/26; misma pieza 154/162
+Segundo lector sobre lo que ya teníamos: 30 leídos; cambian tras decidir: ['robinson2022sleep', 'thiele2017spikingws', 'marinari2026dreaming', 'tziafas2024lrll']
+
+== estricto: 35 trabajos; con alguna combinación clara y firme al dormir: 22; dominios {'memoria': 16, 'representacion': 9, 'imagen': 15, 'control': 3, 'programas': 7, 'otros': 3}
+combinaciones usadas: 6 de 24 (cualquier fase 6); en cero: ['001000', '001100', '100000', '100011', '100100', '100110', '100111', '101000', '101010', '101011', '101100', '101110', '101111', '110010', '110011', '110111', '111011', '111110']
+dos valores: {'100010': ['2003.11859', '2601.17523'], '100110': ['n97'], '101110': ['n124', 'n248'], '111110': ['bornschein2015rws']}
+regla vieja: 18 empatadas entre las menos usadas: {'001000': ('control',), '001100': ('representacion',), '100000': ('control',), '100011': ('memoria',), '100100': ('representacion',), '100110': ('imagen',), '100111': (), '101000': (), '101010': ('memoria',), '101011': (), '101100': (), '101110': (), '101111': ('programas',), '110010': ('imagen',), '110011': (), '110111': ('programas',), '111011': ('programas',), '111110': ('programas',)}
+regla vieja: cambia al quitar uno de 15 trabajos (de 35): ['behrouz2026llmsleep', 'daniels2022wakesleep', 'deperrois2022dreaming', 'jayasinghe2026robots', 'kemker2018fearnet', 'lee2026sleep', 'sorrenti2023wscl', 'spens2025offline', '2003.11859', '2303.10725', '2601.17523', 'n97', 'n110', 'n121', 'n138']
+  VERDE 100000 memoria: vecinos 10 de 16; despierto True; dudosos []; 
+  dudosa    001000 memoria: vecinos 7 de 16; despierto True; dudosos ['daniels2022wakesleep', 'sorrenti2023wscl']; ['daniels2022wakesleep', 'deperrois2022dreaming', 'jayasinghe2026robots', 'kemker2018fearnet', 'lee2026sleep', 'n155', 'n528']
+  VERDE 100000 imagen: vecinos 6 de 15; despierto True; dudosos []; ['n110', 'n153', 'n155', 'n232', 'n328', 'n528']
+  VERDE 001000 imagen: vecinos 4 de 15; despierto True; dudosos []; ['n110', 'n153', 'n155', 'n528']
+  dudosa    000100 control: vecinos 3 de 3; despierto True; dudosos ['guzel2025imagined']; ['capone2022dream', 'n155', 'n480']
+  dudosa    001000 control: vecinos 3 de 3; despierto True; dudosos ['hansen2024tdmpc2', 'schrittwieser2020muzero', 'ye2021efficientzero']; ['capone2022dream', 'n155', 'n480']
+  VERDE 001100 imagen: vecinos 3 de 15; despierto True; dudosos []; ['n138', 'n222', 'n97']
+  dudosa    100000 control: vecinos 3 de 3; despierto True; dudosos ['hamrick2021planning']; ['capone2022dream', 'n155', 'n480']
+  dudosa    100011 memoria: vecinos 3 de 16; despierto True; dudosos ['marinari2026dreaming', 'shinde2026scm']; ['2303.10725', 'n232', 'n328']
+  VERDE 100100 imagen: vecinos 3 de 15; despierto True; dudosos []; ['n138', 'n222', 'n97']
+  dudosa    100110 imagen: vecinos 3 de 15; despierto True; dudosos ['n97']; ['n110', 'n232', 'n328']
+  VERDE 100110 memoria: vecinos 3 de 16; despierto True; dudosos []; ['2303.10725', 'n232', 'n328']
+  VERDE 101010 memoria: vecinos 3 de 16; despierto True; dudosos []; ['2303.10725', 'n232', 'n328']
+  dudosa    101111 programas: vecinos 3 de 7; despierto True; dudosos ['2306.07856', 'ellis2021dreamcoder', 'hewitt2020mws']; ['2107.06393', '2403.15476', '2406.02383']
+  VERDE 110010 imagen: vecinos 3 de 15; despierto True; dudosos []; ['n110', 'n232', 'n328']
+  dudosa    110010 memoria: vecinos 3 de 16; despierto True; dudosos ['singh2022cls']; ['2303.10725', 'n232', 'n328']
+  VERDE 110111 imagen: vecinos 3 de 15; despierto True; dudosos []; ['2403.15476', '2406.02383', 'n110']
+  dudosa    110111 programas: vecinos 3 de 7; despierto True; dudosos ['2003.04300']; ['2107.06393', '2403.15476', '2406.02383']
+  dudosa    111011 programas: vecinos 3 de 7; despierto True; dudosos ['1705.00154', '1903.11277']; ['2107.06393', '2403.15476', '2406.02383']
+  dudosa    111110 imagen: vecinos 3 de 15; despierto True; dudosos ['bornschein2015rws']; ['2403.15476', '2406.02383', 'n110']
+  dudosa    111110 programas: vecinos 3 de 7; despierto True; dudosos ['hewitt2020mws', 'n1768']; ['2107.06393', '2403.15476', '2406.02383']
+regla nueva con cualquier fase: entran []; salen []
+regla nueva con solo inventado o ambos: entran []; salen [('100110', 'memoria'), ('101010', 'memoria'), ('110010', 'imagen')]
+regla nueva, al quitar un trabajo salen: {('101010', 'memoria'): 3, ('100110', 'memoria'): 3, ('110111', 'imagen'): 3, ('001100', 'imagen'): 3, ('100100', 'imagen'): 3, ('110010', 'imagen'): 3}
+
+== ampliada: 120 trabajos; con alguna combinación clara y firme al dormir: 80; dominios {'control': 57, 'memoria': 36, 'representacion': 10, 'imagen': 19, 'programas': 12, 'otros': 8, 'busqueda': 2, 'audio': 2}
+combinaciones usadas: 11 de 24 (cualquier fase 11); en cero: ['001100', '100000', '100011', '100100', '100110', '100111', '101000', '101010', '101011', '101100', '110011', '110111', '111011']
+dos valores: {'100010': ['2003.11859', '2011.14960', '2601.17523'], '100011': ['s2_0367b1f4541e'], '100110': ['n97'], '101110': ['n124', 'n248'], '111110': ['bornschein2015rws']}
+regla vieja: 13 empatadas entre las menos usadas: {'001100': ('audio',), '100000': ('control',), '100011': ('imagen',), '100100': ('audio',), '100110': ('imagen',), '100111': ('programas',), '101000': ('control',), '101010': ('memoria',), '101011': ('programas',), '101100': ('control',), '110011': ('memoria',), '110111': ('programas',), '111011': ('programas',)}
+regla vieja: cambia al quitar uno de 20 trabajos (de 120): ['bornschein2015rws', 'seslr2025', 'vandeven2018rtf', 'zhang2022genGap', 's2_0367b1f4541e', '2010.05767', '2303.10725', '2403.15476', '2406.02383', 'n7', 'n97', 'n110', 'n124', 'n138', 'n153', 'n232', 'n242', 'n248', 'n328', 'n1980']
+  dudosa    100000 control: vecinos 32 de 57; despierto True; dudosos ['hamrick2021planning']; 
+  dudosa    100000 memoria: vecinos 16 de 36; despierto True; dudosos ['caselles2019strigger', 'liu2024teach']; 
+  dudosa    001000 memoria: vecinos 13 de 36; despierto True; dudosos ['atkinson2018pseudo', 'daniels2022wakesleep', 'dream2learn2026', 'shin2017dgr', 'sorrenti2023wscl']; 
+  VERDE 111010 control: vecinos 11 de 57; despierto True; dudosos []; 
+  dudosa    111111 control: vecinos 11 de 57; despierto True; dudosos ['1802.04325', 'hasselt2019parametric', 'n40']; 
+  dudosa    001100 control: vecinos 8 de 57; despierto True; dudosos ['ye2021efficientzero']; ['2502.04296', 'alonso2024diamond', 'cohen2025simulus', 'ha2018worldmodels', 'hafner2025dreamerv3', 'lu2023synther', 'wong2026probdream', 'zheng2023ensemble']
+  dudosa    001100 memoria: vecinos 7 de 36; despierto True; dudosos ['atkinson2018pseudo', 'shin2017dgr']; ['atkinson2018pseudo', 'ketz2019world', 'lesort2019genmodels', 'n222', 'n539', 'spens2025offline', 'wu2018memoryreplaygan']
+  VERDE 100000 imagen: vecinos 7 de 19; despierto True; dudosos []; ['n110', 'n153', 'n155', 'n232', 'n328', 'n528', 'zhang2022genGap']
+  VERDE 100100 memoria: vecinos 7 de 36; despierto True; dudosos []; ['atkinson2018pseudo', 'ketz2019world', 'lesort2019genmodels', 'n222', 'n539', 'spens2025offline', 'wu2018memoryreplaygan']
+  VERDE 100100 control: vecinos 6 de 57; despierto True; dudosos []; ['2502.04296', 'alonso2024diamond', 'ha2018worldmodels', 'lu2023synther', 'wong2026probdream', 'zheng2023ensemble']
+  VERDE 001000 imagen: vecinos 5 de 19; despierto True; dudosos []; ['n110', 'n153', 'n155', 'n528', 'zhang2022genGap']
+  VERDE 001100 imagen: vecinos 5 de 19; despierto True; dudosos []; ['n138', 'n1980', 'n222', 'n539', 'n97']
+  VERDE 100100 imagen: vecinos 5 de 19; despierto True; dudosos []; ['n138', 'n1980', 'n222', 'n539', 'n97']
+  VERDE 101010 memoria: vecinos 4 de 36; despierto True; dudosos []; ['2303.10725', 'n232', 'n328', 'vandeven2018rtf']
+  VERDE 001000 representacion: vecinos 3 de 10; despierto True; dudosos []; ['n110', 'n153', 'zhang2022genGap']
+  VERDE 100000 representacion: vecinos 3 de 10; despierto True; dudosos []; ['n110', 'n153', 'zhang2022genGap']
+  dudosa    100011 memoria: vecinos 3 de 36; despierto True; dudosos ['marinari2026dreaming', 'shinde2026scm']; ['2303.10725', 'n232', 'n328']
+  dudosa    100110 imagen: vecinos 3 de 19; despierto True; dudosos ['n97']; ['n110', 'n232', 'n328']
+  VERDE 100110 memoria: vecinos 3 de 36; despierto True; dudosos []; ['2303.10725', 'n232', 'n328']
+  VERDE 110010 imagen: vecinos 3 de 19; despierto True; dudosos []; ['n110', 'n232', 'n328']
+  VERDE 110111 imagen: vecinos 3 de 19; despierto True; dudosos []; ['2403.15476', '2406.02383', 'n110']
+  dudosa    110111 programas: vecinos 3 de 12; despierto True; dudosos ['2003.04300', 'n40']; ['2107.06393', '2403.15476', '2406.02383']
+  dudosa    111011 programas: vecinos 3 de 12; despierto True; dudosos ['1705.00154', '1903.11277']; ['2107.06393', '2403.15476', '2406.02383']
+  dudosa    111110 imagen: vecinos 3 de 19; despierto True; dudosos ['bornschein2015rws']; ['2403.15476', '2406.02383', 'n110']
+regla nueva con cualquier fase: entran [('101000', 'control')]; salen []
+regla nueva con solo inventado o ambos: entran []; salen [('100110', 'memoria'), ('101010', 'memoria'), ('110010', 'imagen')]
+regla nueva, al quitar un trabajo salen: {('100000', 'representacion'): 3, ('001000', 'representacion'): 3, ('100110', 'memoria'): 3, ('110111', 'imagen'): 3, ('110010', 'imagen'): 3}

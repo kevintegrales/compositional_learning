@@ -50,3 +50,18 @@ No se fuerzan cinco: pueden ser más, menos o ninguna. Se ordenan por el número
 Los lectores son modelos de lenguaje. «0» significa «no lo encontramos». Ser verde no dice que vaya a funcionar: es una conjetura.
 
 ## Cambios
+**Después de bajar, antes de leer.**
+- `V6` salió con una comilla de más al escribir el archivo; se dejó y se agregó `V10`, la misma bien escrita.
+- De los 2196 trabajos, un filtro por palabras dejó 564 (`filtrar.py`). De esos, el primer lector eligió por título y luego por resumen. No se cribó dos veces.
+- No se leen los autopublicados sin revisión ni comité (Zenodo, SSRN y parecidos): eran muchos y sin forma de comprobar sus experimentos.
+- Se usaron dos lectores de modelos distintos para lo nuevo y un segundo lector para 30 veredictos de lo que ya teníamos.
+
+**Después de leer, antes de contar.**
+- Un trabajo con **más de dos** piezas en `?` no cuenta como dudoso: es compatible con casi todo y borraría columnas enteras. Es el mismo límite de `../celdas_verdes/PROTOCOLO.md`.
+- Si dos lecturas de un mismo trabajo difieren en una pieza, queda `?`. Si una dice `?` y la otra decide, vale la que decide.
+- Cada trabajo cuenta en todos los dominios que le puso algún lector, como en el informe.
+
+**Después de contar.**
+- **Error en la regla de reemplazo.** Decía que con tres vecinos «quitar uno no la borra». Es falso: con tres justos, quitar uno la deja en dos. No se cambió el mínimo. Las celdas se
+  separan en *firmes* (aguantan perder cualquier trabajo) y *frágiles* (tres justos).
+- Se agregó, ya con los resultados a la vista, un resumen más exigente: verdes que salen en **las dos** tablas y son firmes en la ampliada.
