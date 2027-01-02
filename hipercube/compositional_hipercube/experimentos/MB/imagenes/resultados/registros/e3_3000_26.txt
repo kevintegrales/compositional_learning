@@ -1,0 +1,3 @@
+{'semilla': 26, 'nivel': '3000', 'version': '100100', 'forma': 'nada', 'noche': 'ninguna', 'reconoce': 0.98, 'error': 1.777, 'completa': 0.617, 'completa_8': 0.836, 'sueno_valido': 1.0, 'separa': 0.998}
+{'semilla': 26, 'nivel': '3000', 'version': '100100', 'forma': 'nada', 'noche': 'mezcla', 'reconoce': 0.997, 'error': 1.168, 'completa': 0.722, 'completa_8': 0.914, 'sueno_valido': 1.0, 'separa': 0.998}
+{'semilla': 26, 'nivel': '3000', 'version': '100100', 'forma': 'nada', 'noche': 'repaso', 'reconoce': 0.991, 'error': 1.588, 'completa': 0.643, 'completa_8': 0.805, 'sueno_valido': 1.0, 'separa': 0.998}

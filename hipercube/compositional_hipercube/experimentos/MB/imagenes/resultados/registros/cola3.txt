@@ -10,3 +10,7 @@ ok e3_partes.py sin_limite 22 13:21
 ok e3_partes.py 800 23 13:21
 ok e3_partes.py 3000 23 13:21
 ok e3_partes.py sin_limite 23 13:21
+ok e3_partes.py 800 24 14:13
+ok e3_partes.py 3000 24 14:14
+ok e3_partes.py sin_limite 24 14:14
+ok e3_partes.py 800 25 14:14
