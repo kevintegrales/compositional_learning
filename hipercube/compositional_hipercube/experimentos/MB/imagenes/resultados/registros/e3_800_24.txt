@@ -1,0 +1,1 @@
+{'semilla': 24, 'nivel': '800', 'version': '100100', 'forma': 'nada', 'noche': 'ninguna', 'reconoce': 0.811, 'error': 4.434, 'completa': 0.562, 'completa_8': 0.759, 'sueno_valido': 0.972, 'separa': 0.966}
