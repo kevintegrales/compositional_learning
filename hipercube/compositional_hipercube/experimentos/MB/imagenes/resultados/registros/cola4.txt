@@ -14,3 +14,15 @@ ok e4_ruido.py 2000 24 18:04
 ok e4_ruido.py 500 24 18:04
 ok e4_ruido.py 10000 24 18:04
 ok e4_ruido.py 500 25 18:04
+ok e4_ruido.py 2000 25 18:12
+ok e4_ruido.py 500 26 18:12
+ok e4_ruido.py 10000 25 18:12
+ok e4_ruido.py 2000 26 18:13
+ok e4_ruido.py 500 27 18:21
+ok e4_ruido.py 10000 26 18:21
+ok e4_ruido.py 2000 27 18:21
+ok e4_ruido.py 10000 27 18:21
+ok e4_ruido.py 500 28 18:29
+ok e4_ruido.py 2000 28 18:29
+ok e4_ruido.py 10000 28 18:29
+ok e4_ruido.py 500 29 18:29

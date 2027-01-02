@@ -6,3 +6,12 @@
 {'semilla': 25, 'nivel': '10000', 'version': '100100', 'como': 'noche', 'distancia': 0.048, 'imposibles': 0.024, 'atrapa': 0.882, 'sorpresa': 0.964, 'predicciones': 1}
 {'semilla': 25, 'nivel': '10000', 'version': '100100', 'como': 'vivido_poco', 'distancia': 0.493, 'imposibles': 0.063, 'atrapa': 0.4, 'sorpresa': 0.678, 'predicciones': 1}
 {'semilla': 25, 'nivel': '10000', 'version': '100100', 'como': 'vivido_mucho', 'distancia': 0.047, 'imposibles': 0.015, 'atrapa': 0.905, 'sorpresa': 0.972, 'predicciones': 1}
+{'semilla': 25, 'nivel': '10000', 'version': '000100', 'como': 'dia_1', 'distancia': 0.664, 'imposibles': 0.005, 'atrapa': 0.43, 'sorpresa': 0.546, 'predicciones': 4}
+{'semilla': 25, 'nivel': '10000', 'version': '000100', 'como': 'dia_4', 'distancia': 0.32, 'imposibles': 0.002, 'atrapa': 0.484, 'sorpresa': 0.649, 'predicciones': 16}
+{'semilla': 25, 'nivel': '10000', 'version': '000100', 'como': 'dia_16', 'distancia': 0.167, 'imposibles': 0.006, 'atrapa': 0.66, 'sorpresa': 0.82, 'predicciones': 64}
+{'semilla': 25, 'nivel': '10000', 'version': '000100', 'como': 'dia_64', 'distancia': 0.085, 'imposibles': 0.008, 'atrapa': 0.817, 'sorpresa': 0.926, 'predicciones': 256}
+{'semilla': 25, 'nivel': '10000', 'version': '000100', 'como': 'dia_256', 'distancia': 0.053, 'imposibles': 0.008, 'atrapa': 0.881, 'sorpresa': 0.973, 'predicciones': 1024}
+{'semilla': 25, 'nivel': '10000', 'version': '000100', 'como': 'noche', 'distancia': 0.051, 'imposibles': 0.015, 'atrapa': 0.888, 'sorpresa': 0.968, 'predicciones': 1}
+{'semilla': 25, 'nivel': '10000', 'version': '000100', 'como': 'vivido_poco', 'distancia': 0.507, 'imposibles': 0.082, 'atrapa': 0.367, 'sorpresa': 0.655, 'predicciones': 1}
+{'semilla': 25, 'nivel': '10000', 'version': '000100', 'como': 'vivido_mucho', 'distancia': 0.045, 'imposibles': 0.011, 'atrapa': 0.904, 'sorpresa': 0.975, 'predicciones': 1}
+listo ['final', '10000', '25'] 497 s
