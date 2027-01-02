@@ -112,6 +112,8 @@ número, o un vector continuo.
 - *El locus no se entrega a ninguna red* (es la salida final, p. ej. un valor). **Decisión:** 0 con `na`.
 - *K = 2 por unidad.* Dos puntos siempre son equidistantes, así que one-hot y vector no se distinguen
   en geometría. Se codifica según la forma de entrega, pero se anota en `dudas`.
+  **Decisión del autor (02-01-2027):** es un caso aparte. Los conteos por combinación se informan separados: códigos de más de dos
+  valores y códigos de dos valores, con el aviso de que en los segundos la pieza 2 no se puede distinguir.
 
 ## Bit 3 · Pérdida
 

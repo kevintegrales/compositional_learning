@@ -266,3 +266,6 @@ Cada fila es una búsqueda (web, arXiv, Semantic Scholar, lista de citas, etc.).
 | 2026-12-26 | Ampliación, nivel 1 | Semantic Scholar: referencias y citantes de los 176 artículos de `busqueda/base.csv` (34 semillas) | 6 512 candidatos con 3 o más enlaces; 18 huérfanos; ver `busqueda/resumen_nivel1.md` | sí |
 | 2026-12-26 | Ampliación, nivel 1 | Lote de prueba de 100 por título y resumen (`busqueda/cribado/lote01_*`) | Pasan 51 de 75 candidatos; 0 de 15 incluidos conocidos descartados; sin inclusiones todavía | sí |
 | 2026-12-26 | Ampliación, nivel 1 | Cribado por título y resumen de los 2 849 candidatos con 3 o más enlaces con semillas (`busqueda/cribado/nivel1/`) | Pasan 2 252 (1 023 sí, 1 229 duda); 0 de 63 controles descartados; sin inclusiones todavía | sí |
+
+<!-- celdas_verdes -->
+| 2027-01-01 | Celdas verdes | 13 consultas en Semantic Scholar y OpenAlex, citas de 6 semillas y 3 búsquedas web independientes (`busqueda/celdas_verdes/`) | 1 745 candidatos, 125 leídos, 29 ocupan alguna celda; ver `RESULTADO.md` | sí |

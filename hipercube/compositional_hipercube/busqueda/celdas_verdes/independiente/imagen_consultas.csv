@@ -1,0 +1,26 @@
+n,consulta,nuevos_relevantes
+1,latent diffusion information-limited latent fixed noise encoder bitrate control image generation unified latents,1
+2,continuous latent actions sparsity noise regularization latent action world model video,2
+3,diffusion autoencoder information bottleneck compact semantic latent noise-regularized capacity image generation,0
+4,sparse latent representation image generation diffusion sparse codes k-sparse autoencoder prior sampling,1
+5,soft categorical tokenizer continuous image tokens softmax codebook mixture diffusion autoregressive generation,1
+6,autoregressive image generation continuous tokens discretized per-dimension bins cross-entropy soft token prediction post-training quantization continuous latent,1
+7,discrete diffusion over codes weighted average embedding soft token no argmax image generation continuous embedding cross-entropy,1
+8,video prediction stochastic latent information bottleneck beta minimal latent variable action learned from video diffusion,2
+9,union of subspaces sparse latent space dictionary VQ alternative image generation prior over sparse codes LASER transformer coefficients,3
+10,"continuous tokenizer KL as rate constraint bits per token trade-off reconstruction generation latent diffusion rate-distortion ""bits""  learned tokenizer",1
+11,continuous visual autoregressive image generation logistic mixture or discretized distribution over bins expected value continuous token classification head,0
+12,diffuse in binary latent space image synthesis binary latent diffusion Bernoulli flow matching on binary or FSQ latents continuous no quantization at sampling,2
+13,Gaussian channel latent noise-calibrated capacity hierarchical VAE progressive coding generative image model uniform noise quantization-aware diffusion,1
+14,world model diffusion forcing latent FSQ or bounded low-capacity bottleneck continuous tokens flow matching video prediction quantization-free rollout,1
+15,latent action information bottleneck KL weight ablation continuous latent action flow matching video world model robot rather than VQ,1
+16,classification instead of regression diffusion model image generation predict categorical distribution over pixel or latent bins cross-entropy continuous state expectation denoiser,0
+17,variational flow matching categorical endpoint image generation discretized mixture cross-entropy continuous flow simplex CatFlow images,2
+18,"continuous diffusion on VQ code embeddings with cross-entropy classification of codebook index, continuous-time image generation score interpolation analog",3
+19,analog bits self-conditioning diffusion image generation discrete data continuous bits binary tokens bitwise diffusion head,1
+20,"video generation binary or FSQ tokens continuous flow matching cross-entropy prediction of codes, continuous token flow with categorical supervision video",1
+21,denoising tokenizer noise injection in latent robust bottleneck hyperspherical latents fixed variance autoregressive image generation,1
+22,Gaussian mixture or diffusion head predicts FSQ / quantized latents continuous relaxation image generation unified tokenizer discrete and continuous comparison bits per dimension,0
+23,minimal sufficient latent world model rate-limited stochastic representation video prediction diffusion decoder compact state bits per frame target KL,1
+24,sparse coding latent world model video generation sparse continuous tokens L1 or top-k slots stochastic prediction flow matching,0
+25,image inpainting or compression generative model rate-constrained continuous latent diffusion prior joint training encoder ELBO bitrate end-to-end VAE latent score-based,0

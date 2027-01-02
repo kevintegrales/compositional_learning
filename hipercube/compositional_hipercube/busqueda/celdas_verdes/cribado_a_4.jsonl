@@ -1,0 +1,349 @@
+{"n": 1745, "decision": "duda", "celda": "110111", "nota": "tokenizador discreto posible, decodificador flow-matching"}
+{"n": 1094, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1100, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 481, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 699, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 123, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1217, "decision": "si", "celda": "101011", "nota": "código booleano VAE; planificación por novedad exacta"}
+{"n": 1735, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 486, "decision": "si", "celda": "101011", "nota": "embeddings binarios para planificador simbólico"}
+{"n": 575, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1434, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 737, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 681, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 164, "decision": "duda", "celda": "101111", "nota": "tokens VQ progresivos, VAR, codificación entrópica"}
+{"n": 1737, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 497, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1111, "decision": "duda", "celda": "101011", "nota": "tesis neurosimbólica: programas, activaciones booleanas"}
+{"n": 1050, "decision": "si", "celda": "100100", "nota": "códigos VQ, flujo regresivo sin redondear"}
+{"n": 738, "decision": "si", "celda": "101111", "nota": "memoriza variables discretas, varias hipótesis"}
+{"n": 931, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 6, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1535, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 205, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 371, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1056, "decision": "si", "celda": "110111", "nota": "RVQ baja tasa, decodificado con flow matching"}
+{"n": 356, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 791, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 442, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 50, "decision": "duda", "celda": "100100", "nota": "tokens latentes de longitud variable"}
+{"n": 1071, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 984, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 242, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 719, "decision": "si", "celda": "110111", "nota": "tokens RVQ, flow matching discreto, TTS"}
+{"n": 916, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 296, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 570, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1500, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 908, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 101, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 869, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1556, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 337, "decision": "si", "celda": "110111", "nota": "tokens FSQ predichos por LM, TTS"}
+{"n": 592, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 72, "decision": "duda", "celda": "110111", "nota": "sin resumen"}
+{"n": 213, "decision": "duda", "celda": "100100", "nota": "sin resumen; VAE con codificación progresiva"}
+{"n": 1397, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 858, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 615, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1684, "decision": "si", "celda": "110111", "nota": "VQ y dispersión, unidades acústicas, bajo bitrate"}
+{"n": 354, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1603, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 730, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 52, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 778, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1174, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1119, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1046, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1439, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 222, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 270, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 609, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 197, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1469, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 90, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1154, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 367, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1350, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 385, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 418, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 382, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 853, "decision": "si", "celda": "100100", "nota": "latente disperso con diccionario, generativo continuo"}
+{"n": 993, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1565, "decision": "duda", "celda": "101011", "nota": "sin resumen"}
+{"n": 1026, "decision": "duda", "celda": "110111", "nota": "sin resumen"}
+{"n": 298, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1605, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 749, "decision": "duda", "celda": "101011", "nota": "sin resumen; cuantización vectorial"}
+{"n": 234, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 630, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 282, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 202, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1004, "decision": "duda", "celda": "110111", "nota": "tokens de imagen muestreados, transformer enmascarado"}
+{"n": 804, "decision": "duda", "celda": "101111", "nota": "sin resumen; búsqueda de programas guiada"}
+{"n": 1680, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 14, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 175, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 77, "decision": "duda", "celda": "101111", "nota": "sin resumen"}
+{"n": 1534, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 829, "decision": "si", "celda": "110111", "nota": "códigos VQ-VAE muestreados, música"}
+{"n": 1742, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 932, "decision": "si", "celda": "101111", "nota": "edita programas, población de candidatos"}
+{"n": 1639, "decision": "duda", "celda": "110111", "nota": "sin resumen"}
+{"n": 431, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 71, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1498, "decision": "si", "celda": "100100", "nota": "VAE de audio con tasa objetivo"}
+{"n": 389, "decision": "duda", "celda": "101011", "nota": "variables discretas, entrenado con algoritmo genético"}
+{"n": 544, "decision": "duda", "celda": "110111", "nota": "sin resumen"}
+{"n": 797, "decision": "si", "celda": "110111", "nota": "tokens de audio predichos, un codebook"}
+{"n": 403, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1598, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1206, "decision": "duda", "celda": "110111", "nota": "conjuntos de fonos como claves exactas"}
+{"n": 1440, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 335, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1727, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1694, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 551, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 352, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1082, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 412, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 493, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1379, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1446, "decision": "si", "celda": "110111", "nota": "unidades acústicas discretizadas, codebook variable"}
+{"n": 1224, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 509, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 182, "decision": "si", "celda": "110111", "nota": "unidades acústicas bayesianas, retícula de alternativas"}
+{"n": 376, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 141, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 757, "decision": "duda", "celda": "110111", "nota": "unidades discretas; informe autogenerado"}
+{"n": 1049, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1326, "decision": "si", "celda": "110111", "nota": "tokens DAC, modelos generativos comparados"}
+{"n": 125, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 811, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 177, "decision": "duda", "celda": "101111", "nota": "latentes discretos, estimador de gradiente"}
+{"n": 280, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1228, "decision": "duda", "celda": "100100", "nota": "sin resumen"}
+{"n": 625, "decision": "si", "celda": "101111", "nota": "FSQ redondea; MaskGIT sobre códigos"}
+{"n": 1456, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 727, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 573, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 219, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1477, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 506, "decision": "duda", "celda": "110111", "nota": "sin resumen; descubrimiento no supervisado de palabras"}
+{"n": 1156, "decision": "duda", "celda": "110111", "nota": "unidades bayesianas como objetivos de DNN"}
+{"n": 1053, "decision": "duda", "celda": "100100", "nota": "latentes compactos comprimidos, difusión conjunta"}
+{"n": 1292, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1526, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1741, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1410, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 331, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 623, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 983, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 439, "decision": "si", "celda": "110111", "nota": "VQ-VAE con prior de difusión"}
+{"n": 1093, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1627, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 488, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1651, "decision": "si", "celda": "110111", "nota": "descubre tipos de palabra, muestreo Gibbs"}
+{"n": 1220, "decision": "duda", "celda": "101100", "nota": "sin resumen"}
+{"n": 1374, "decision": "duda", "celda": "100100", "nota": "cuello de información, modelos generativos adaptativos"}
+{"n": 959, "decision": "duda", "celda": "101111", "nota": "sin resumen; inducción de programas"}
+{"n": 178, "decision": "duda", "celda": "110111", "nota": "sin resumen"}
+{"n": 903, "decision": "si", "celda": "100100", "nota": "latente con esparsidad impuesta, generativo"}
+{"n": 398, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 450, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 504, "decision": "si", "celda": "110111", "nota": "descubre fonemas y palabras, bayesiano"}
+{"n": 1458, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 782, "decision": "duda", "celda": "110111", "nota": "palabras y clases inducidas bayesianas, texto"}
+{"n": 1689, "decision": "si", "celda": "110111", "nota": "codebook de unidades acústicas, ultra bajo bitrate"}
+{"n": 1273, "decision": "duda", "celda": "101111", "nota": "predice tokens VQ recurrentemente"}
+{"n": 1104, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1616, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1664, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1030, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 868, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 540, "decision": "si", "celda": "101111", "nota": "acciones latentes VQ, búsqueda sobre códigos"}
+{"n": 27, "decision": "si", "celda": "110111", "nota": "cuello discreto, lenguaje emergente, reconstrucción"}
+{"n": 764, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1427, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 501, "decision": "duda", "celda": "110111", "nota": "unidades discretas; predicción de clusters"}
+{"n": 1037, "decision": "si", "celda": "110111", "nota": "codebook de excitación, cuantización vectorial"}
+{"n": 1398, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1334, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1629, "decision": "duda", "celda": "110111", "nota": "unidades discretas corregidas por LM enmascarado"}
+{"n": 1258, "decision": "si", "celda": "101100", "nota": "posteriores categóricas sobre VQ, flujo continuo"}
+{"n": 1238, "decision": "duda", "celda": "110111", "nota": "enumeración exacta con memoización, sin CE"}
+{"n": 545, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 138, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1261, "decision": "duda", "celda": "101011", "nota": "piezas en tokens discretos, razonamiento simbólico"}
+{"n": 881, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 313, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 88, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 893, "decision": "si", "celda": "110111", "nota": "estados abstractos discretos, autómata estocástico"}
+{"n": 105, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1671, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1432, "decision": "duda", "celda": "110111", "nota": "cuantización vectorial con mezcla gaussiana"}
+{"n": 23, "decision": "si", "celda": "110111", "nota": "unidades VQ sin entropía cruzada"}
+{"n": 557, "decision": "si", "celda": "101011", "nota": "predicados aprendidos para planificador simbólico"}
+{"n": 1530, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1028, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 788, "decision": "duda", "celda": "110111", "nota": "sin resumen; unidades multigrama"}
+{"n": 962, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 2, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 89, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1264, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1551, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1192, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 815, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 115, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 974, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 381, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 746, "decision": "si", "celda": "100100", "nota": "FSQ continuo frente a discreto, difusión"}
+{"n": 1422, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1743, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 364, "decision": "duda", "celda": "101011", "nota": "retícula discreta de programas"}
+{"n": 1324, "decision": "si", "celda": "110111", "nota": "VQ-VAE, descubrimiento de unidades de habla"}
+{"n": 614, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1289, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1360, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 647, "decision": "si", "celda": "101011", "nota": "predicados simbólicos y planificación por búsqueda"}
+{"n": 321, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 670, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 742, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 706, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 291, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 15, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 294, "decision": "duda", "celda": "100100", "nota": "latente no paramétrico con regularización informacional"}
+{"n": 365, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1131, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1599, "decision": "si", "celda": "101111", "nota": "modos discretos; planificación ramificando sobre ellos"}
+{"n": 1602, "decision": "duda", "celda": "100100", "nota": "sin resumen; cuello de información"}
+{"n": 1676, "decision": "si", "celda": "110111", "nota": "partículas discretas, varios modos, búsqueda determinista"}
+{"n": 1581, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 861, "decision": "si", "celda": "101111", "nota": "síntesis de programas con búsqueda guiada"}
+{"n": 1259, "decision": "si", "celda": "110111", "nota": "tokens RVQ predichos autorregresivamente"}
+{"n": 82, "decision": "duda", "celda": "110111", "nota": "descubrimiento de léxico sin supervisión, texto"}
+{"n": 1404, "decision": "duda", "celda": "101100", "nota": "embeddings blandos sobre tokens discretos"}
+{"n": 1636, "decision": "duda", "celda": "100100", "nota": "latentes espacialmente dispersos, generativo"}
+{"n": 1172, "decision": "duda", "celda": "101011", "nota": "latentes discretos en modelos de mundo"}
+{"n": 124, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 710, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 67, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 97, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 843, "decision": "si", "celda": "101111", "nota": "búsqueda neuronal de programas"}
+{"n": 289, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1457, "decision": "si", "celda": "110111", "nota": "codebook único de audio y flow matching"}
+{"n": 1580, "decision": "duda", "celda": "110111", "nota": "sin resumen; autoencoders VQ"}
+{"n": 537, "decision": "si", "celda": "110111", "nota": "tokens RVQ, predice embeddings"}
+{"n": 1168, "decision": "si", "celda": "110111", "nota": "unidades acústicas discretas, recuperación por tokens"}
+{"n": 42, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1097, "decision": "si", "celda": "101111", "nota": "programas muestreados y cola de prioridad"}
+{"n": 1061, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1086, "decision": "si", "celda": "101011", "nota": "números en representación binaria, ejecución exacta"}
+{"n": 305, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 616, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1528, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 603, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1247, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 697, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1022, "decision": "si", "celda": "101111", "nota": "programas muestreados con memoria de trayectorias"}
+{"n": 1685, "decision": "si", "celda": "101011", "nota": "estados VQ y búsqueda discreta"}
+{"n": 1527, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 775, "decision": "si", "celda": "101100", "nota": "embeddings VQ, difusión continua"}
+{"n": 443, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1019, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 57, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 884, "decision": "si", "celda": "101111", "nota": "induce sistemas de reglas explícitas"}
+{"n": 755, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1001, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 807, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1538, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1356, "decision": "duda", "celda": "100100", "nota": "espacio latente compacto de programas, búsqueda"}
+{"n": 1593, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1388, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 971, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 850, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 146, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1688, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1421, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1624, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1542, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1681, "decision": "si", "celda": "101111", "nota": "códigos VQ de trayectorias, clasificación multimodal"}
+{"n": 1658, "decision": "duda", "celda": "110111", "nota": "sin resumen; SOM y LVQ"}
+{"n": 1102, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1320, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1444, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 422, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 317, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1067, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 928, "decision": "si", "celda": "101011", "nota": "abstracción simbólica discreta para planificar"}
+{"n": 813, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 620, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 391, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 5, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 856, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 171, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 103, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1623, "decision": "duda", "celda": "110111", "nota": "sin resumen"}
+{"n": 1081, "decision": "duda", "celda": "101111", "nota": "sin resumen; wake-sleep"}
+{"n": 913, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1674, "decision": "duda", "celda": "101111", "nota": "latentes discretos muestreados, estimador de gradiente"}
+{"n": 1164, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 457, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 394, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 849, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1272, "decision": "duda", "celda": "100100", "nota": "compresión con difusión, restricción tasa-distorsión"}
+{"n": 1647, "decision": "duda", "celda": "110111", "nota": "sin resumen; descubrimiento de términos"}
+{"n": 277, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 162, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 315, "decision": "duda", "celda": "110111", "nota": "sin resumen; cuantización vectorial"}
+{"n": 1330, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1396, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 906, "decision": "si", "celda": "110111", "nota": "abstracciones discretas aprendidas para planificar"}
+{"n": 702, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1652, "decision": "si", "celda": "110111", "nota": "unidades discretas bayesianas y neuronales"}
+{"n": 964, "decision": "si", "celda": "101111", "nota": "síntesis de programas y bibliotecas"}
+{"n": 1561, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 957, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 718, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 144, "decision": "si", "celda": "110111", "nota": "tokens de audio discretos muestreados"}
+{"n": 1115, "decision": "si", "celda": "110111", "nota": "tokens FSQ predichos por flow matching"}
+{"n": 432, "decision": "si", "celda": "110111", "nota": "tokens VQ-VAE, difusión discreta"}
+{"n": 399, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 759, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1242, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1712, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1176, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1707, "decision": "si", "celda": "110111", "nota": "flow matching previo al cuantizador del códec"}
+{"n": 762, "decision": "si", "celda": "110111", "nota": "unidades discretas, flow matching condicional"}
+{"n": 1499, "decision": "duda", "celda": "110111", "nota": "vocabulario aprendido de imagen, transformer"}
+{"n": 1291, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 665, "decision": "si", "celda": "110111", "nota": "tokeniza imágenes con codebook de difusión"}
+{"n": 1353, "decision": "si", "celda": "100100", "nota": "codificación dispersa en VAE"}
+{"n": 859, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1069, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1400, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 307, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 142, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 68, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 496, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1222, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1121, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 682, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1129, "decision": "si", "celda": "110111", "nota": "unidades acústicas bayesianas no paramétricas"}
+{"n": 656, "decision": "duda", "celda": "110111", "nota": "sin resumen; segmentación bayesiana"}
+{"n": 1645, "decision": "duda", "celda": "110111", "nota": "sin resumen; adquisición de léxico"}
+{"n": 1163, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1496, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 3, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 817, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1649, "decision": "duda", "celda": "110111", "nota": "segmentos agrupados en léxico, determinista"}
+{"n": 1733, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 648, "decision": "si", "celda": "101011", "nota": "predicados simbólicos y planificación por búsqueda"}
+{"n": 967, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 203, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1445, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 195, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 1034, "decision": "duda", "celda": "101100", "nota": "sin resumen; difusión categórica"}
+{"n": 622, "decision": "si", "celda": "101111", "nota": "aprendizaje de bibliotecas, síntesis de programas"}
+{"n": 1048, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
+{"n": 789, "decision": "no", "celda": "", "nota": "sin indicio compatible"}
