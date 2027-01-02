@@ -1,0 +1,8 @@
+ok e4_ruido.py 500 20 17:39
+ok e4_ruido.py 500 21 17:39
+ok e4_ruido.py 2000 20 17:39
+ok e4_ruido.py 10000 20 17:39
+ok e4_ruido.py 2000 21 17:48
+ok e4_ruido.py 2000 22 17:48
+ok e4_ruido.py 10000 21 17:48
+ok e4_ruido.py 500 22 17:48
