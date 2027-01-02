@@ -22,3 +22,4 @@ ok e2_collage.py sin_limite 21 05:04
 ok e1_escondite.py 4pasos_arco 21 05:07
 ok e1_escondite.py 4pasos_poco 21 05:12
 ok e1_escondite.py 8pasos 21 05:15
+ok e1_escondite.py 4pasos 22 05:41
