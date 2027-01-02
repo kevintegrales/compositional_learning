@@ -47,3 +47,4 @@ ok e1_escondite.py 4pasos 25 09:27
 ok e2_collage.py 800 25 09:34
 ok e2_collage.py 3000 25 09:34
 ok e2_collage.py sin_limite 25 09:41
+TERMINADO, quedaron 31

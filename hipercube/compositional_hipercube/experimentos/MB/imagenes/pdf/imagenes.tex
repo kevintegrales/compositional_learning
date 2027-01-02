@@ -82,7 +82,16 @@ Este documento profundiza en los dos modelos de imágenes del informe anterior, 
 
 \section*{Resumen}
 
-Pendiente.
+\begin{itemize}
+  \item \textbf{Escondite nocturno} sigue una pelota que pasa detrás de varias pantallas. De día aprende un solo paso. De noche imagina recorridos largos, y con ellos entrena una \emph{intuición} que dice de un vistazo dónde puede reaparecer.
+  \item \textbf{Collage nocturno} ve escenas con dos figuras, pero solo 16 de las 64 parejas posibles. De noche junta la mitad de un recuerdo con la mitad de otro, dibuja esa escena nueva y aprende de ella.
+  \item \textbf{La noche ayudó en los dos,} y cumplió las reglas que fijamos antes de comparar. La intuición, con una sola predicción, superó a imaginar 64 recorridos en los 4 mundos. Soñar mezclas acertó entre 8 y 10 puntos más que repasar fotos reales al completar parejas nuevas.
+  \item \textbf{Clasificar no le sirve a Escondite.} Sin la pieza 3 resultó mejor. Por eso conviene que pase de \bits{101100} a \bits{100100}, la misma combinación de Collage.
+  \item \textbf{La pieza 1 quedó sin probar.} Limitar la información ayudó en algunos mundos y en otros no.
+  \item \textbf{Recomendación:} seguir con una sola combinación, \bits{100100}, y juntar los dos modelos en uno que sueñe escenas con varias figuras en movimiento.
+\end{itemize}
+
+Son mundos de juguete, con \semUno\ repeticiones en Escondite y \semDos\ en Collage. Planeábamos hasta 10, pero se acabó el tiempo.
 
 \section*{Lo mínimo para leer el resto}
 
@@ -308,7 +317,9 @@ Diferencia en «atrapa» entre la intuición y cada rival, con su intervalo del 
 \end{tabularx}
 \end{tabla}
 
-Pendiente.
+\textbf{Sí, en los 4 mundos.} La regla pedía igualar a 64 recorridos en al menos 3, y los supera en todos. Con 256 recorridos, pensar de día gana por unos 4 puntos, salvo con pocos ejemplos.
+
+El caso de \textbf{pocos ejemplos} es el más llamativo. Con 2.000 pasos sueltos y una noche se llega a 68. Con 2.000 recorridos completos de verdad, que son más experiencia, se llega a 48. En los otros mundos la comparación con 2.000 reales es menos justa, porque de día el modelo vio 200.000 pasos.
 
 \begin{dibujo}\includegraphics[width=.9\linewidth]{nubes.pdf}\end{dibujo}
 {\footnotesize Dónde podría reaparecer la pelota, en una escena de la corrida de ensayo. La intuición cubre casi todos los lugares posibles con una predicción, aunque deja algunos puntos entre medio.}
@@ -325,7 +336,7 @@ Comparamos de noche nuestras dos miradas (\bits{101100}) con 115 ramas sin clasi
 \end{tabularx}
 \end{tabla}
 
-Pendiente.
+\textbf{No.} La regla pedía que clasificar ganara en al menos 2 mundos, y no ganó en ninguno. Las ramas quedan más cerca de la verdad en los 4 y atrapan mejor en 3. Clasificar solo imagina un poco menos de lugares imposibles, cerca de medio punto, en 2 mundos. Agregamos el mundo del arco para darle una oportunidad, y tampoco ahí ganó. \textbf{La pieza 3 se suelta.}
 
 \begin{tabla}\footnotesize
 \begin{tabularx}{\linewidth}{@{}Ycccc@{}}
@@ -337,7 +348,11 @@ Pendiente.
 
 \emph{Distancia} compara la nube del modelo con la verdadera: menos es mejor. \emph{Sorpresa} es qué tan bien distingue un final posible de uno imposible: 50 es adivinar y 100 es perfecto.
 
-Pendiente.
+Esta segunda tabla es exploratoria. Muestra dos cosas más:
+\begin{itemize}
+  \item \textbf{La pieza 4 es indispensable.} Con una sola respuesta, la mano casi nunca queda bien puesta y la sorpresa no distingue nada.
+  \item \textbf{El ruido ayuda solo con pocos ejemplos.} Ahí suma unos 18 puntos. En los otros tres mundos no se nota o resta cerca de 1.
+\end{itemize}
 
 \clearpage
 \section*{Resultados de Collage nocturno}
@@ -371,7 +386,9 @@ La última fila no es un modelo: nosotros recortamos fotos reales por la mitad y
 \end{tabularx}
 \end{tabla}
 
-Pendiente.
+\textbf{Sí a las dos.} Las reglas pedían ganar en 2 de las 3 cantidades de datos. Mezclar ganó en las tres, aunque al reconocer solo hay diferencia grande con 800 imágenes: con más datos, todos los modelos ya aciertan casi siempre. Repasar fotos reales fue incluso un poco peor que no dormir. Lo que ayuda, entonces, no es entrenar más, sino entrenar con escenas \emph{nuevas}.
+
+Queda espacio para mejorar: con 800 imágenes, la ayuda humana llega a 90 al completar y el modelo, a 79.
 
 \subsection*{¿Hace falta limitar la información?}
 
@@ -394,14 +411,32 @@ Pendiente.
 
 \emph{Válido} es el porcentaje de sueños que son una escena posible del mundo, según un juez que el modelo no usa.
 
-Pendiente.
+\textbf{No lo pudimos mostrar.} La regla pedía ganar en 2 de las 3 cantidades de datos. Limitar la información ganó solo sin límite de imágenes, por 3,5 puntos.
+
+Mirando cada repetición aparece una explicación posible. \textbf{Todo depende de que cada mitad del código guarde una figura.} Si las figuras quedan repartidas entre las dos mitades, al mezclar salen escenas imposibles.
+\begin{itemize}
+  \item Sin límite de imágenes y con ruido, las mitades se separaron en las 6 repeticiones, y el modelo completó 93 o 94~\%.
+  \item Sin ruido, se separaron solo en 2 de 6. Esas dos llegaron a 93 y 94~\%. Las otras cuatro, a 88 u 89~\%.
+  \item Con 800 imágenes, el ruido no aseguró la separación. Las 3 repeticiones que se separaron bien completaron entre 81 y 84~\%, y las 2 peores, 74 y 75~\%.
+\end{itemize}
+
+El ruido serviría entonces para \emph{ordenar} el código, y no siempre lo logra. Lo vimos después de mirar los datos, así que es una hipótesis para la próxima prueba.
+
+Lo demás de la tabla también es exploratorio. Con una sola respuesta se completa 16 puntos peor, así que la pieza 4 hace falta. Partir con vista borrosa, la idea original de Enfoque, no ayudó: salió peor que el ruido bajo fijo.
 
 \clearpage
 \section*{Hacia dónde avanzar}
 
-Pendiente.
+\textbf{Recomendamos seguir con \bits{100100} en imágenes, con la noche como centro.} Tres razones:
+\begin{enumerate}
+  \item La noche ayudó en los dos modelos, y por motivos distintos: en uno enseña a responder rápido y en el otro fabrica lo que falta.
+  \item Escondite funciona mejor sin clasificar, así que los dos llegan a la misma combinación.
+  \item Esa combinación ya existe en imágenes, pero no encontramos a nadie que sueñe con ella.
+\end{enumerate}
 
-\subsection*{Ideas para profundizar}
+\textbf{El paso siguiente es lograr que cada parte del código guarde una figura, siempre.} De eso dependió la calidad de los sueños, y es donde la pieza 1 puede ganarse su lugar o perderlo. Si tampoco ahí ayuda, el modelo honesto sería \bits{000100}, que es la combinación de DIAMOND, y habría que buscar la novedad solo en la noche.
+
+\needspace{6cm}\subsection*{Ideas para profundizar}
 
 \begin{tabla}
 \begin{tabularx}{\linewidth}{@{}L{3.5cm}YY@{}}
@@ -409,7 +444,7 @@ Pendiente.
 \rowcolor{cabecera}\textbf{Idea} & \textbf{Qué haría el modelo} & \textbf{Qué la echaría abajo}\\ \midrule
 1. Collage en movimiento & Dos figuras distintas se esconden. De noche mezcla figuras de un recuerdo con recorridos de otro, y aprende qué reaparecerá y dónde. Junta los dos modelos en uno & Que dos redes separadas lo hagan igual \\ \sep
 2. Figuras en cualquier lugar & Quita la ayuda de que cada figura esté en su lado. El modelo debe descubrir qué es «una parte» antes de poder mezclarla & Que sin esa ayuda la mezcla produzca escenas sin sentido \\ \sep
-3. Descartar malos sueños & Antes de aprender de un sueño, lo mira y revisa si recupera el código que lo creó. Si no, lo olvida & Que entrenar con todos dé lo mismo \\ \sep
+3. Descartar malos sueños & Cerca de un tercio de los sueños con 800 imágenes salió imposible. Antes de aprender de un sueño, lo mira y revisa si recupera el código que lo creó. Si no, lo olvida & Que entrenar con todos dé lo mismo \\ \sep
 4. Soñar con lo que sorprendió & Cada noche parte de los recuerdos en que más se equivocó ese día & Que elegir recuerdos al azar funcione igual \\ \sep
 5. Muchas noches & Alterna días y noches cortas, en vez de una noche al final. Lo soñado mejora los sueños siguientes & Que aprenda de sus propios errores y empeore noche a noche \\
 \bottomrule
@@ -425,6 +460,8 @@ Ninguna de las cinco está probada.
   \item \textbf{Los mundos son de juguete y los diseñamos nosotros.} Son imágenes de 16×16 y 24×24 con figuras simples. En Collage cada figura está siempre en su lado, lo que facilita separar las mitades.
   \item \textbf{El «mismo esfuerzo» es aproximado.} En Collage igualamos la cantidad de pasos de entrenamiento. En Escondite contamos predicciones al decidir; dormir cuesta además 200.000 recorridos y un entrenamiento, que se pagan una vez.
   \item \textbf{Los modelos y sus códigos son propuestas de un modelo de lenguaje,} y nadie más ha revisado estos resultados.
+  \item \textbf{Cuántas cosas probamos.} Las reglas usan unas 40 comparaciones, sin corregir los intervalos por hacer tantas. Por eso miramos el patrón y no una cifra suelta.
+  \item \textbf{Una corrección al informe de los seis modelos.} Ahí dijimos que Memoised Wake-Sleep probablemente usa \bits{101111}. La búsqueda ahora lo lee como \bits{111111}.
   \item \textbf{Lo que leímos.} De PAD, $\gamma$-models, Purrception, Unified Latents y Wiedemer et al. leímos partes del texto. De Hinton et al. y Hoel, resúmenes. De los demás usamos las fichas del proyecto.
 \end{itemize}
 
