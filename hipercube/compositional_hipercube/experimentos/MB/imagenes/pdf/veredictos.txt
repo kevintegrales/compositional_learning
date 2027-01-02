@@ -3,12 +3,13 @@
   \item \textbf{Escondite nocturno} sigue una pelota que pasa detrás de varias pantallas. De día aprende un solo paso. De noche imagina recorridos largos, y con ellos entrena una \emph{intuición} que dice de un vistazo dónde puede reaparecer.
   \item \textbf{Collage nocturno} ve escenas con dos figuras, pero solo 16 de las 64 parejas posibles. De noche junta la mitad de un recuerdo con la mitad de otro, dibuja esa escena nueva y aprende de ella.
   \item \textbf{La noche ayudó en los dos,} y cumplió las reglas que fijamos antes de comparar. La intuición, con una sola predicción, superó a imaginar 64 recorridos en los 4 mundos. Soñar mezclas acertó entre 8 y 10 puntos más que repasar fotos reales al completar parejas nuevas.
-  \item \textbf{Clasificar no le sirve a Escondite.} Sin la pieza 3 resultó mejor. Por eso conviene que pase de \bits{101100} a \bits{100100}, la misma combinación de Collage.
-  \item \textbf{La pieza 1 quedó sin probar.} Limitar la información ayudó en algunos mundos y en otros no.
-  \item \textbf{Recomendación:} seguir con una sola combinación, \bits{100100}, y juntar los dos modelos en uno que sueñe escenas con varias figuras en movimiento.
+  \item \textbf{Clasificar no le sirve a Escondite.} Sin la pieza 3 resultó mejor. Por eso conviene que pase de \bits{101100} a \bits{100100}.
+  \item \textbf{La pieza 1 no se ganó su lugar en Collage.} Hicimos una segunda prueba para darle su mejor oportunidad y tampoco ganó. Según la regla, Collage pasa a ser \bits{000100}. En Escondite sí pareció importante con pocos ejemplos, pero falta confirmarlo.
+  \item \textbf{Guardar una figura en cada parte del código va de la mano con acertar.} Dos ayudas de día mejoraron el resultado con 800 y 3.000 imágenes, pero no logramos asegurar esa separación siempre.
+  \item \textbf{Recomendación:} seguir con Escondite en \bits{100100}, con pocos ejemplos, que es donde las dos cosas, la noche y el ruido, más parecen aportar. Al final hay una tabla con lo que se gana y se pierde en novedad.
 \end{itemize}
 
-Son mundos de juguete, con \semUno\ repeticiones en Escondite y \semDos\ en Collage. Planeábamos hasta 10, pero se acabó el tiempo.
+Son mundos de juguete, con \semUno\ repeticiones en Escondite y \semDos\ en la primera prueba de Collage, porque se acabó el tiempo. La segunda tiene las \semTres\ planeadas.
 
 ## V_NOCHE1
 \textbf{Sí, en los 4 mundos.} La regla pedía igualar a 64 recorridos en al menos 3, y los supera en todos. Con 256 recorridos, pensar de día gana por unos 4 puntos, salvo con pocos ejemplos.
@@ -40,16 +41,30 @@ Mirando cada repetición aparece una explicación posible. \textbf{Todo depende 
   \item Con 800 imágenes, el ruido no aseguró la separación. Las 3 repeticiones que se separaron bien completaron entre 81 y 84~\%, y las 2 peores, 74 y 75~\%.
 \end{itemize}
 
-El ruido serviría entonces para \emph{ordenar} el código, y no siempre lo logra. Lo vimos después de mirar los datos, así que es una hipótesis para la próxima prueba.
+El ruido serviría entonces para \emph{ordenar} el código, y no siempre lo logra. Lo vimos después de mirar los datos, así que aquí es solo una hipótesis. Además, «válido» no prueba por sí solo que las mitades se separen. La segunda prueba, más abajo, lo mide directamente.
 
 Lo demás de la tabla también es exploratorio. Con una sola respuesta se completa 16 puntos peor, así que la pieza 4 hace falta. Partir con vista borrosa, la idea original de Enfoque, no ayudó: salió peor que el ruido bajo fijo.
 
 ## V_RUMBO
-\textbf{Recomendamos seguir con \bits{100100} en imágenes, con la noche como centro.} Tres razones:
+\textbf{La noche es lo que mejor resistió.} Ganó en los dos modelos y, en Collage, en dos pruebas, aunque comparten 6 repeticiones. Las combinaciones, en cambio, se fueron simplificando: la pieza 3 no le sirvió a Escondite y la pieza 1 no le sirvió a Collage.
+
+\textbf{Recomendamos seguir con Escondite en \bits{100100} y pocos ejemplos.} Es el caso donde la noche ganó por más y el único donde el ruido mostró un efecto grande: unos 18 puntos, en las 5 repeticiones. Hay dos advertencias. Lo vimos después de mirar los datos, y lo medimos en la versión que clasifica, no en la de ramas. El paso siguiente es comparar \bits{100100} con \bits{000100} ahí. Si el ruido no gana, las dos ideas terminan en \bits{000100}, y la novedad quedaría solo en cómo se usa la noche.
+
+## V_SEGUNDA
 \begin{enumerate}
-  \item La noche ayudó en los dos modelos, y por motivos distintos: en uno enseña a responder rápido y en el otro fabrica lo que falta.
-  \item Escondite funciona mejor sin clasificar, así que los dos llegan a la misma combinación.
-  \item Esa combinación ya existe en imágenes, pero no encontramos a nadie que sueñe con ella.
+  \item \textbf{¿Logran separar? No lo pudimos mostrar.} El resultado cambia demasiado de una repetición a otra: con 800 imágenes, a veces separa 100~\% y a veces 11~\%. En el ensayo, con 3 repeticiones, parecía funcionar siempre. Lo que sí mejoró mucho antes de dormir fue reconocer, 18 puntos con 800 imágenes.
+  \item \textbf{¿Mejoran el resultado final? Sí,} con 800 y 3.000 imágenes. Sin límite de datos ya no se nota.
+  \item \textbf{¿Hace falta la pieza 1? No.} No ganó en ninguna de las tres cantidades de datos. La regla era clara: \textbf{la pieza 1 se suelta en Collage}, que pasa a ser \bits{000100}.
+  \item \textbf{¿Hace falta la noche? Sí, en las tres.} Soñar mezclas acierta entre 8 y 13 puntos más que repasar fotos reales, incluso cuando el modelo ya durmió siestas de día. Es el resultado más firme del informe.
 \end{enumerate}
 
-\textbf{El paso siguiente es lograr que cada parte del código guarde una figura, siempre.} De eso dependió la calidad de los sueños, y es donde la pieza 1 puede ganarse su lugar o perderlo. Si tampoco ahí ayuda, el modelo honesto sería \bits{000100}, que es la combinación de DIAMOND, y habría que buscar la novedad solo en la noche.
+## V_SEPARA
+\textbf{Separar y acertar van juntos.} Comparando modelos con la misma ayuda, el mismo ruido y la misma cantidad de datos, la relación entre las dos medidas es de 0,87 a 0,92, donde 1 sería perfecta. Con 800 imágenes, los que separan más del 80~\% completan 86~\% en promedio. Los que separan menos del 20~\%, 77~\%. Esto apoya la sospecha, pero no prueba que separar sea la causa.
+
+Además, de forma exploratoria:
+\begin{itemize}
+  \item \textbf{El ruido sí ordena el código} cuando no hay otras ayudas: «separa» sube entre 32 y 45 puntos. Pero eso casi no llega al resultado final, donde suma entre 1 y 2 puntos.
+  \item \textbf{De las dos ayudas, la que trabaja es el reparto.} Las siestas solas no mejoran «completa», y sin límite de imágenes la empeoran un poco.
+  \item \textbf{Descartar los malos sueños no sirvió.} Quedó igual con 800 imágenes y cerca de 1 punto peor con más.
+\end{itemize}
+

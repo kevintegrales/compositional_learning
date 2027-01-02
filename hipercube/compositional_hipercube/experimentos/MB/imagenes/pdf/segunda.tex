@@ -1,0 +1,48 @@
+\clearpage
+\section*{Segunda prueba: una figura por cada parte del código}
+
+\textbf{La idea.} La primera prueba de Collage dejó una sospecha: los sueños salen bien solo si cada mitad del código guarda una figura. Aquí la pusimos a prueba, con \semTres\ repeticiones y reglas escritas de antemano. De día agregamos dos ayudas, sin etiquetas:
+
+\begin{itemize}
+  \item \textbf{Siestas.} Mientras aprende, mezcla mitades de dos recuerdos, dibuja la mezcla y se exige poder volver a leerla.
+  \item \textbf{Reparto.} Las dos mitades no deben pintar los mismos puntos, y cada una pone al menos un quinto de la tinta.
+\end{itemize}
+
+También hay una medida nueva. \textbf{Separa} es el porcentaje de mezclas que traen de verdad una figura de cada recuerdo. «Válido», la medida anterior, no bastaba: si una mitad guarda toda la escena, el sueño es válido, pero es una copia.
+
+\begin{tabla}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Yccccccccc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Ayuda de día} & \multicolumn{3}{c}{\textbf{800 imágenes}} & \multicolumn{3}{c}{\textbf{3.000 imágenes}} & \multicolumn{3}{c}{\textbf{Sin límite}}\\
+\rowcolor{cabecera}{\footnotesize \% en parejas nuevas} & Separa & Rec. & Comp. & Separa & Rec. & Comp. & Separa & Rec. & Comp.\\ \midrule
+\multicolumn{10}{@{}l}{\emph{Con ruido (\bits{100100})}}\\
+\dosConRuido \midrule
+\multicolumn{10}{@{}l}{\emph{Sin ruido (\bits{000100})}}\\
+\dosSinRuido \bottomrule
+\end{tabularx}
+\end{tabla}
+
+«Separa» se mide antes de dormir. «Reconoce» y «completa», después de soñar mezclas.
+
+\begin{tabla}\small
+\begin{tabularx}{\linewidth}{@{}Ycc@{}}
+\toprule
+\rowcolor{cabecera}\textbf{Puntos de diferencia} & \textbf{Medida principal} & \textbf{Reconoce}\\ \midrule
+\multicolumn{3}{@{}l}{\emph{1. ¿Las dos ayudas logran separar? Ayudas menos nada, en «separa», antes de dormir}}\\
+\dosReglaUno \midrule
+\multicolumn{3}{@{}l}{\emph{2. ¿Mejoran lo que se aprende al soñar? Ayudas menos nada, en «completa»}}\\
+\dosReglaDos \midrule
+\multicolumn{3}{@{}l}{\emph{3. ¿Hace falta la pieza 1? Con ruido menos sin ruido, en «completa»}}\\
+\dosReglaTres \midrule
+\multicolumn{3}{@{}l}{\emph{4. ¿Hace falta la noche? Soñar mezclas menos repasar fotos reales, en «completa»}}\\
+\dosReglaCuatro \bottomrule
+\end{tabularx}
+\end{tabla}
+
+@@V_SEGUNDA@@
+
+\begin{dibujo}\includegraphics[width=\linewidth]{separa.pdf}\end{dibujo}
+{\footnotesize Cada punto es un modelo ya entrenado, con cualquiera de las cuatro ayudas. A la derecha, los que guardan una figura por mitad.}
+
+@@V_SEPARA@@
+
