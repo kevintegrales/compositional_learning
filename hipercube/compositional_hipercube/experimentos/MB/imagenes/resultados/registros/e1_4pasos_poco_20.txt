@@ -46,3 +46,12 @@
 {'semilla': 20, 'nivel': '4pasos_poco', 'version': '101000', 'como': 'noche', 'distancia': 0.632, 'imposibles': 0.255, 'atrapa': 0.192, 'sorpresa': 0.506, 'predicciones': 1}
 {'semilla': 20, 'nivel': '4pasos_poco', 'version': '101000', 'como': 'vivido_poco', 'distancia': 0.624, 'imposibles': 0.195, 'atrapa': 0.316, 'sorpresa': 0.536, 'predicciones': 1}
 {'semilla': 20, 'nivel': '4pasos_poco', 'version': '101000', 'como': 'vivido_mucho', 'distancia': 0.659, 'imposibles': 0.165, 'atrapa': 0.182, 'sorpresa': 0.511, 'predicciones': 1}
+{'semilla': 20, 'nivel': '4pasos_poco', 'version': '001100_fino', 'como': 'dia_1', 'distancia': 0.643, 'imposibles': 0.045, 'atrapa': 0.375, 'sorpresa': 0.548, 'predicciones': 4}
+{'semilla': 20, 'nivel': '4pasos_poco', 'version': '001100_fino', 'como': 'dia_4', 'distancia': 0.47, 'imposibles': 0.052, 'atrapa': 0.387, 'sorpresa': 0.6, 'predicciones': 16}
+{'semilla': 20, 'nivel': '4pasos_poco', 'version': '001100_fino', 'como': 'dia_16', 'distancia': 0.413, 'imposibles': 0.057, 'atrapa': 0.406, 'sorpresa': 0.656, 'predicciones': 64}
+{'semilla': 20, 'nivel': '4pasos_poco', 'version': '001100_fino', 'como': 'dia_64', 'distancia': 0.398, 'imposibles': 0.06, 'atrapa': 0.414, 'sorpresa': 0.704, 'predicciones': 256}
+{'semilla': 20, 'nivel': '4pasos_poco', 'version': '001100_fino', 'como': 'dia_256', 'distancia': 0.396, 'imposibles': 0.058, 'atrapa': 0.424, 'sorpresa': 0.745, 'predicciones': 1024}
+{'semilla': 20, 'nivel': '4pasos_poco', 'version': '001100_fino', 'como': 'noche', 'distancia': 0.199, 'imposibles': 0.045, 'atrapa': 0.579, 'sorpresa': 0.888, 'predicciones': 1}
+{'semilla': 20, 'nivel': '4pasos_poco', 'version': '001100_fino', 'como': 'vivido_poco', 'distancia': 0.539, 'imposibles': 0.06, 'atrapa': 0.428, 'sorpresa': 0.634, 'predicciones': 1}
+{'semilla': 20, 'nivel': '4pasos_poco', 'version': '001100_fino', 'como': 'vivido_mucho', 'distancia': 0.063, 'imposibles': 0.029, 'atrapa': 0.85, 'sorpresa': 0.958, 'predicciones': 1}
+listo ['final', '4pasos_poco', '20'] 1521 s

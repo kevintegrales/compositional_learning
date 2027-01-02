@@ -3,3 +3,5 @@ ok e1_escondite.py 4pasos_arco 20 03:35
 ok e2_collage.py 3000 20 03:43
 ok e2_collage.py 800 20 03:43
 ok e2_collage.py sin_limite 20 03:43
+ok e1_escondite.py 4pasos_poco 20 04:00
+ok e1_escondite.py 8pasos 20 04:12
