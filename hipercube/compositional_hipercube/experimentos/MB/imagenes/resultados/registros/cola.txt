@@ -27,3 +27,5 @@ ok e2_collage.py 800 22 06:04
 ok e2_collage.py 3000 22 06:07
 ok e1_escondite.py 4pasos_arco 22 06:08
 ok e2_collage.py sin_limite 22 06:13
+ok e1_escondite.py 4pasos_poco 22 06:30
+ok e1_escondite.py 8pasos 22 06:36
