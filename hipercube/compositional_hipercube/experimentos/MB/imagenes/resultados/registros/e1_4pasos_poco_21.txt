@@ -1,0 +1,16 @@
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_fino', 'como': 'dia_1', 'distancia': 0.648, 'imposibles': 0.04, 'atrapa': 0.387, 'sorpresa': 0.546, 'predicciones': 4}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_fino', 'como': 'dia_4', 'distancia': 0.356, 'imposibles': 0.036, 'atrapa': 0.442, 'sorpresa': 0.639, 'predicciones': 16}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_fino', 'como': 'dia_16', 'distancia': 0.238, 'imposibles': 0.042, 'atrapa': 0.493, 'sorpresa': 0.763, 'predicciones': 64}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_fino', 'como': 'dia_64', 'distancia': 0.206, 'imposibles': 0.044, 'atrapa': 0.572, 'sorpresa': 0.833, 'predicciones': 256}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_fino', 'como': 'dia_256', 'distancia': 0.191, 'imposibles': 0.046, 'atrapa': 0.593, 'sorpresa': 0.874, 'predicciones': 1024}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_fino', 'como': 'noche', 'distancia': 0.142, 'imposibles': 0.055, 'atrapa': 0.672, 'sorpresa': 0.896, 'predicciones': 1}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_fino', 'como': 'vivido_poco', 'distancia': 0.425, 'imposibles': 0.041, 'atrapa': 0.459, 'sorpresa': 0.749, 'predicciones': 1}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_fino', 'como': 'vivido_mucho', 'distancia': 0.059, 'imposibles': 0.032, 'atrapa': 0.825, 'sorpresa': 0.95, 'predicciones': 1}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_una', 'como': 'dia_1', 'distancia': 0.649, 'imposibles': 0.08, 'atrapa': 0.346, 'sorpresa': 0.541, 'predicciones': 4}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_una', 'como': 'dia_4', 'distancia': 0.344, 'imposibles': 0.065, 'atrapa': 0.438, 'sorpresa': 0.625, 'predicciones': 16}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_una', 'como': 'dia_16', 'distancia': 0.21, 'imposibles': 0.063, 'atrapa': 0.533, 'sorpresa': 0.759, 'predicciones': 64}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_una', 'como': 'dia_64', 'distancia': 0.169, 'imposibles': 0.064, 'atrapa': 0.597, 'sorpresa': 0.845, 'predicciones': 256}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_una', 'como': 'dia_256', 'distancia': 0.149, 'imposibles': 0.065, 'atrapa': 0.631, 'sorpresa': 0.881, 'predicciones': 1024}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_una', 'como': 'noche', 'distancia': 0.123, 'imposibles': 0.08, 'atrapa': 0.694, 'sorpresa': 0.89, 'predicciones': 1}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_una', 'como': 'vivido_poco', 'distancia': 0.422, 'imposibles': 0.052, 'atrapa': 0.446, 'sorpresa': 0.741, 'predicciones': 1}
+{'semilla': 21, 'nivel': '4pasos_poco', 'version': '101100_una', 'como': 'vivido_mucho', 'distancia': 0.059, 'imposibles': 0.045, 'atrapa': 0.805, 'sorpresa': 0.94, 'predicciones': 1}
