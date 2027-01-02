@@ -1,0 +1,8 @@
+{'semilla': 24, 'nivel': '8pasos', 'version': '101100_fino', 'como': 'dia_1', 'distancia': 0.637, 'imposibles': 0.025, 'atrapa': 0.4, 'sorpresa': 0.542, 'predicciones': 8}
+{'semilla': 24, 'nivel': '8pasos', 'version': '101100_fino', 'como': 'dia_4', 'distancia': 0.302, 'imposibles': 0.018, 'atrapa': 0.476, 'sorpresa': 0.647, 'predicciones': 32}
+{'semilla': 24, 'nivel': '8pasos', 'version': '101100_fino', 'como': 'dia_16', 'distancia': 0.151, 'imposibles': 0.012, 'atrapa': 0.661, 'sorpresa': 0.828, 'predicciones': 128}
+{'semilla': 24, 'nivel': '8pasos', 'version': '101100_fino', 'como': 'dia_64', 'distancia': 0.08, 'imposibles': 0.012, 'atrapa': 0.818, 'sorpresa': 0.929, 'predicciones': 512}
+{'semilla': 24, 'nivel': '8pasos', 'version': '101100_fino', 'como': 'dia_256', 'distancia': 0.042, 'imposibles': 0.011, 'atrapa': 0.912, 'sorpresa': 0.976, 'predicciones': 2048}
+{'semilla': 24, 'nivel': '8pasos', 'version': '101100_fino', 'como': 'noche', 'distancia': 0.062, 'imposibles': 0.021, 'atrapa': 0.863, 'sorpresa': 0.967, 'predicciones': 1}
+{'semilla': 24, 'nivel': '8pasos', 'version': '101100_fino', 'como': 'vivido_poco', 'distancia': 0.362, 'imposibles': 0.018, 'atrapa': 0.486, 'sorpresa': 0.812, 'predicciones': 1}
+{'semilla': 24, 'nivel': '8pasos', 'version': '101100_fino', 'como': 'vivido_mucho', 'distancia': 0.06, 'imposibles': 0.008, 'atrapa': 0.889, 'sorpresa': 0.977, 'predicciones': 1}

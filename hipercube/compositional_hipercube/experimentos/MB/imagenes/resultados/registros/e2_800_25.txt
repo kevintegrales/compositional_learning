@@ -1,0 +1,2 @@
+{'semilla': 25, 'nivel': '800', 'version': '100100', 'noche': 'ninguna', 'parejas': 'vistas', 'reconoce': 0.886, 'error': 3.924, 'completa': 0.732, 'completa_8': 0.895, 'bien_formada': 0.854, 'otra_figura': 0.965, 'error_visible': 2.69, 'sueno_valido': 0.978}
+{'semilla': 25, 'nivel': '800', 'version': '100100', 'noche': 'ninguna', 'parejas': 'nuevas', 'reconoce': 0.835, 'error': 4.443, 'completa': 0.586, 'completa_8': 0.76, 'bien_formada': 0.812, 'otra_figura': 0.959, 'error_visible': 2.959, 'sueno_valido': 0.978}
